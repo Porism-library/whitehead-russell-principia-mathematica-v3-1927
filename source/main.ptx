@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Alfred North Whitehead, Bertrand Russell, Principia Mathematica, Volume III, Cambridge, Cambridge University Press, 1927. -->
+<!-- Catalog record: books/whitehead-russell-principia-mathematica-v3-1927.yml.  Scan: internet-archive in.ernet.dli.2015.220247. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-whitehead-russell-principia-mathematica-v3-1927">
+        <title>Principia Mathematica, Volume III</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Alfred North Whitehead</personname></author>
+                <author><personname>Bertrand Russell</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface to Volume III, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: D. Well-ordered series -->
+        <part xml:id="part-5-section-d">
+            <title>Well-ordered series</title>
+            <!-- Original: *250. Elementary properties of well-ordered series, printed pages 4-17 -->
+            <xi:include href="entries/star-250.ptx"/>
+            <!-- Original: *251. Ordinal numbers, printed pages 18-26 -->
+            <xi:include href="entries/star-251.ptx"/>
+            <!-- Original: *252. Segments of well-ordered series, printed pages 27-31 -->
+            <xi:include href="entries/star-252.ptx"/>
+            <!-- Original: *253. Sectional relations of well-ordered series, printed pages 32-43 -->
+            <xi:include href="entries/star-253.ptx"/>
+            <!-- Original: *254. Greater and less among well-ordered series, printed pages 44-57 -->
+            <xi:include href="entries/star-254.ptx"/>
+            <!-- Original: *255. Greater and less among ordinal numbers, printed pages 58-72 -->
+            <xi:include href="entries/star-255.ptx"/>
+            <!-- Original: *256. The series of ordinals, printed pages 73-80 -->
+            <xi:include href="entries/star-256.ptx"/>
+            <!-- Original: *257. The transfinite ancestral relation, printed pages 81-95 -->
+            <xi:include href="entries/star-257.ptx"/>
+            <!-- Original: *258. Zermelo's theorem, printed pages 96-101 -->
+            <xi:include href="entries/star-258.ptx"/>
+            <!-- Original: *259. Inductively defined correlations, printed pages 102-107 -->
+            <xi:include href="entries/star-259.ptx"/>
+        </part>
+        <!-- Original: E. Finite and infinite series and ordinals -->
+        <part xml:id="part-5-section-e">
+            <title>Finite and infinite series and ordinals</title>
+            <!-- Original: *260. On finite intervals in a series, printed pages 109-117 -->
+            <xi:include href="entries/star-260.ptx"/>
+            <!-- Original: *261. Finite and infinite series, printed pages 118-130 -->
+            <xi:include href="entries/star-261.ptx"/>
+            <!-- Original: *262. Finite ordinals, printed pages 131-142 -->
+            <xi:include href="entries/star-262.ptx"/>
+            <!-- Original: *263. Progressions, printed pages 143-155 -->
+            <xi:include href="entries/star-263.ptx"/>
+            <!-- Original: *264. Derivatives of well-ordered series, printed pages 156-168 -->
+            <xi:include href="entries/star-264.ptx"/>
+            <!-- Original: *265. The series of alephs, printed pages 169-178 -->
+            <xi:include href="entries/star-265.ptx"/>
+        </part>
+        <!-- Original: F. Compact series, rational series, and continuous series -->
+        <part xml:id="part-5-section-f">
+            <title>Compact series, rational series, and continuous series</title>
+            <!-- Original: *270. Compact series, printed pages 180-185 -->
+            <xi:include href="entries/star-270.ptx"/>
+            <!-- Original: *271. Median classes in series, printed pages 186-190 -->
+            <xi:include href="entries/star-271.ptx"/>
+            <!-- Original: *272. Similarity of position, printed pages 191-198 -->
+            <xi:include href="entries/star-272.ptx"/>
+            <!-- Original: *273. Rational series, printed pages 199-206 -->
+            <xi:include href="entries/star-273.ptx"/>
+            <!-- Original: *274. On series of finite sub-classes of a series, printed pages 207-217 -->
+            <xi:include href="entries/star-274.ptx"/>
+            <!-- Original: *275. Continuous series, printed pages 218-220 -->
+            <xi:include href="entries/star-275.ptx"/>
+            <!-- Original: *276. On series of infinite sub-classes of a series, printed pages 221-230 -->
+            <xi:include href="entries/star-276.ptx"/>
+        </part>
+        <!-- Original: VI. Quantity -->
+        <part xml:id="part-6">
+            <title>Quantity</title>
+        </part>
+        <!-- Original: A. Generalization of number -->
+        <part xml:id="part-6-section-a">
+            <title>Generalization of number</title>
+            <!-- Original: *300. Positive and negative integers, and numerical relations, printed pages 235-243 -->
+            <xi:include href="entries/star-300.ptx"/>
+            <!-- Original: *301. Numerically defined powers of relations, printed pages 244-250 -->
+            <xi:include href="entries/star-301.ptx"/>
+            <!-- Original: *302. On relative primes, printed pages 251-259 -->
+            <xi:include href="entries/star-302.ptx"/>
+            <!-- Original: *303. Ratios, printed pages 260-277 -->
+            <xi:include href="entries/star-303.ptx"/>
+            <!-- Original: *304. The series of ratios, printed pages 278-282 -->
+            <xi:include href="entries/star-304.ptx"/>
+            <!-- Original: *305. Multiplication of simple ratios, printed pages 283-288 -->
+            <xi:include href="entries/star-305.ptx"/>
+            <!-- Original: *306. Addition of simple ratios, printed pages 289-295 -->
+            <xi:include href="entries/star-306.ptx"/>
+            <!-- Original: *307. Generalized ratios, printed pages 296-298 -->
+            <xi:include href="entries/star-307.ptx"/>
+            <!-- Original: *308. Addition of generalized ratios, printed pages 299-308 -->
+            <xi:include href="entries/star-308.ptx"/>
+            <!-- Original: *309. Multiplication of generalized ratios, printed pages 309-315 -->
+            <xi:include href="entries/star-309.ptx"/>
+            <!-- Original: *310. The series of real numbers, printed pages 316-319 -->
+            <xi:include href="entries/star-310.ptx"/>
+            <!-- Original: *311. Addition of concordant real numbers, printed pages 320-326 -->
+            <xi:include href="entries/star-311.ptx"/>
+            <!-- Original: *312. Algebraic addition of real numbers, printed pages 327-332 -->
+            <xi:include href="entries/star-312.ptx"/>
+            <!-- Original: *313. Multiplication of real numbers, printed pages 333-335 -->
+            <xi:include href="entries/star-313.ptx"/>
+            <!-- Original: *314. Real numbers as relations, printed pages 336-338 -->
+            <xi:include href="entries/star-314.ptx"/>
+        </part>
+        <!-- Original: B. Vector-families -->
+        <part xml:id="part-6-section-b">
+            <title>Vector-families</title>
+            <!-- Original: *330. Elementary properties of vector-families, printed pages 350-359 -->
+            <xi:include href="entries/star-330.ptx"/>
+            <!-- Original: *331. Connected families, printed pages 360-366 -->
+            <xi:include href="entries/star-331.ptx"/>
+            <!-- Original: *332. On the representative of a relation in a family, printed pages 367-375 -->
+            <xi:include href="entries/star-332.ptx"/>
+            <!-- Original: *333. Open families, printed pages 376-382 -->
+            <xi:include href="entries/star-333.ptx"/>
+            <!-- Original: *334. Serial families, printed pages 383-389 -->
+            <xi:include href="entries/star-334.ptx"/>
+            <!-- Original: *335. Initial families, printed pages 390-392 -->
+            <xi:include href="entries/star-335.ptx"/>
+            <!-- Original: *336. The series of vectors, printed pages 393-402 -->
+            <xi:include href="entries/star-336.ptx"/>
+            <!-- Original: *337. Multiples and sub-multiples of vectors, printed pages 403-406 -->
+            <xi:include href="entries/star-337.ptx"/>
+        </part>
+        <!-- Original: C. Measurement -->
+        <part xml:id="part-6-section-c">
+            <title>Measurement</title>
+            <!-- Original: *350. Ratios of members of a family, printed pages 412-417 -->
+            <xi:include href="entries/star-350.ptx"/>
+            <!-- Original: *351. Submultipliable families, printed pages 418-422 -->
+            <xi:include href="entries/star-351.ptx"/>
+            <!-- Original: *352. Rational multiples of a given vector, printed pages 423-430 -->
+            <xi:include href="entries/star-352.ptx"/>
+            <!-- Original: *353. Rational families, printed pages 431-435 -->
+            <xi:include href="entries/star-353.ptx"/>
+            <!-- Original: *354. Rational nets, printed pages 436-441 -->
+            <xi:include href="entries/star-354.ptx"/>
+            <!-- Original: *356. Measurement by real numbers, printed pages 442-451 -->
+            <xi:include href="entries/star-356.ptx"/>
+            <!-- Original: *359. Existence-theorems for vector-families, printed pages 452-456 -->
+            <xi:include href="entries/star-359.ptx"/>
+        </part>
+        <!-- Original: D. Cyclic families -->
+        <part xml:id="part-6-section-d">
+            <title>Cyclic families</title>
+            <!-- Original: *370. Elementary properties of cyclic families, printed pages 462-465 -->
+            <xi:include href="entries/star-370.ptx"/>
+            <!-- Original: *371. The series of vectors, printed pages 466-469 -->
+            <xi:include href="entries/star-371.ptx"/>
+            <!-- Original: *372. Integral sections of the series of vectors, printed pages 470-474 -->
+            <xi:include href="entries/star-372.ptx"/>
+            <!-- Original: *373. Submultiples of identity, printed pages 475-484 -->
+            <xi:include href="entries/star-373.ptx"/>
+            <!-- Original: *374. Principal submultiples, printed pages 485-486 -->
+            <xi:include href="entries/star-374.ptx"/>
+            <!-- Original: *375. Principal ratios, printed pages 487-491 -->
+            <xi:include href="entries/star-375.ptx"/>
+        </part>
+
+    </book>
+</pretext>
