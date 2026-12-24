@@ -28,13 +28,14 @@
         <title>Principia Mathematica, Volume III</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Alfred North Whitehead</personname></author>
-                <author><personname>Bertrand Russell</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface to Volume III, printed pages v-vi -->
             <xi:include href="entries/preface.ptx"/>
         </frontmatter>
