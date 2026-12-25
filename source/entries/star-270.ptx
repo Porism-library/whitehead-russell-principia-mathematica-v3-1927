@@ -2,7 +2,441 @@
 <!-- Original: *270. Compact series -->
 <chapter xml:id="star-270" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Compact series</title>
+    <!-- page 180 (PDF 194) -->
+    <!-- The scan prints the heading "*270. COMPACT SERIES." -->
+    <!-- Signs, each read on a zoom: \mathrel{\dot{\subset}} is the C with a point inside (inclusion of -->
+    <!-- relations, P ⋐ P²), \subset the plain C (inclusion of classes); \mathbin{\dot{\cup}} and -->
+    <!-- \mathbin{\dot{\cap}} the cup and cap with a point; \fieldlim the hook with a barb at top and -->
+    <!-- foot (*270·42), \restriction the hook with a barb at the top only (*270·55); \relsum the sign -->
+    <!-- of P ✝ Q (*160); \pmdarrow the arrow with ., under it (*165), followed by the semicolon of -->
+    <!-- *150; \addterm and \addtermleft the signs of P +→ x and x ←+ P (*161).  References inside -->
+    <!-- the formulae are kept as printed text, without links. -->
+
+    <!-- Original: italic heading "Summary of *270." -->
+    <paragraphs xml:id="star-270-summary">
+        <title>Summary of *270</title>
+
+        <p>
+            The propositions of the present number are mostly either obvious or
+            repetitions of previously proved propositions. The latter are repeated here
+            for convenience of reference.
+        </p>
+
+        <p>
+            We put
+            <md>
+                <mrow>\mathrm{comp} = \hat{P}\,(P \mathrel{\dot{\subset}} P^2) \quad \mathrm{Df},</mrow>
+            </md>
+            so that the class of compact series is <m>\mathrm{Ser} \cap \mathrm{comp}</m>. We have
+            <md>
+                <mrow>\text{*270·11.}\quad \vdash :.\, P \in \mathrm{comp} \,.\equiv :\, xPy \,.\supset_{x,y} .\, \exists!\, \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y</mrow>
+            </md>
+            <md>
+                <mrow>\text{*270·34.}\quad \vdash :\, P \in \mathrm{trans} \cap \mathrm{comp} \,.\supset .\, \varsigma\desc P = \mathrm{sgm}\desc P</mrow>
+            </md>
+            The proposition <m>\varsigma\desc P_\ast = \mathrm{sgm}\desc P_\ast</m>, which was proved in *212<!-- XREF: Volume II, *212, not in this book -->, is a particular
+            case of the above.
+            <md>
+                <mrow>\text{*270·41.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{Ser} \cap \mathrm{comp}</mrow>
+            </md>
+            <em>I.e.</em> a series which is similar to a compact series is a compact series.
+            <md>
+                <mrow>\text{*270·56.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, Q \in \Omega \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc\breve{Q} \,.\supset .\, P^Q \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+            </md>
+            <!-- A speck over the second u of "manufacturing" on PDF 194; not part of the text. -->
+            This proposition gives us a means of manufacturing compact series of
+            various types, such as <m>\omega \mathbin{\mathrm{exp}_r} \omega</m>, <m>\omega \mathbin{\mathrm{exp}_r} \omega_1</m>, etc.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
     <p>
-        Not yet transcribed (printed pages 180-185).
+        <md>
+            <mrow xml:id="star-270-01">\text{*270·01.}\quad \mathrm{comp} = \hat{P}\,(P \mathrel{\dot{\subset}} P^2) \quad \mathrm{Df}</mrow>
+        </md>
+        Here <q>comp</q> is an abbreviation for <q>compact.</q> <q>Compact</q> series are
+        the same as the series which Cantor calls <q>überall dicht.</q>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-1">\text{*270·1.}\quad \vdash :\, P \in \mathrm{comp} \,.\equiv .\, P \mathrel{\dot{\subset}} P^2 \qquad \text{[(*270·01)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-11">\text{*270·11.}\quad \vdash :.\, P \in \mathrm{comp} \,.\equiv :\, xPy \,.\supset_{x,y} .\, \exists!\, \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y \qquad \text{[*270·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-12">\text{*270·12.}\quad \vdash :\, P \in \mathrm{comp} \,.\equiv .\, \breve{P} \in \mathrm{comp} \qquad \text{[*270·11]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-13">\text{*270·13.}\quad \vdash :\, P \in \mathrm{trans} \cap \mathrm{comp} \,.\equiv .\, P = P^2 \qquad \text{[*270·1 . *201·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-14">\amp \text{*270·14.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\equiv .\, P \in \mathrm{Rl}\desc J \cap \mathrm{connex} \,.\, P = P^2 \,.\equiv .\, P \in \mathrm{Ser} \,.\, P = P^2</mrow>
+            <mrow>\amp \qquad\qquad \text{[*270·13]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-15">\text{*270·15.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\equiv .\, P \in \mathrm{Ser} \,.\, P_1 = \dot{\Lambda} \qquad \text{[*201·65 . *270·14]}</mrow>
+        </md>
+    </p>
+
+    <!-- page 181 (PDF 195) -->
+    <p>
+        <md>
+            <mrow xml:id="star-270-2">\text{*270·2.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\sim \exists!\, \overrightarrow{\mathrm{max}}_P\desc\overrightarrow{P}\desc x \qquad \text{[*205·25 . *270·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-201">\text{*270·201.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\sim \exists!\, \overrightarrow{\mathrm{min}}_P\desc\convdom\desc P \,.\sim \exists!\, \overrightarrow{\mathrm{max}}_P\desc\mathrm{D}\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck under the inverted commas of "(P̆²)“D‘P" in line (1), and the p of "Hp" in line (2) -->
+        <!-- is damaged; neither changes the reading. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*37·25} \,. \qquad \supset \vdash .\, \overrightarrow{\mathrm{min}}_P\desc\convdom\desc P = \breve{P}\pdesc\mathrm{D}\desc P - (\breve{P}^2)\pdesc\mathrm{D}\desc P \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*270·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{min}}_P\desc\convdom\desc P = \Lambda \tag{2}</mrow>
+            <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{max}}_P\desc\mathrm{D}\desc P = \Lambda \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-202">\amp \text{*270·202.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\sim \exists!\, \overrightarrow{\mathrm{min}}_P\desc\breve{P}\pdesc\alpha \,.\sim \exists!\, \overrightarrow{\mathrm{max}}_P\desc P\pdesc\alpha</mrow>
+            <mrow>\amp \qquad\qquad \text{[Proof as in *270·201]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-203">\text{*270·203.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\sim \exists!\, \overrightarrow{\mathrm{seq}}_P\desc\iota\desc x \qquad \text{[*206·42 . *270·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-204">\amp \text{*270·204.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \,.\supset .\sim \mathrm{E}!\, \mathrm{max}_P\desc\alpha</mrow>
+            <mrow>\amp \qquad\qquad \text{[*206·451 . *270·15]}</mrow>
+        </md>
+        <!-- The point after "*270·205" is printed like a comma (a broken point); read as the usual point. -->
+        <md>
+            <mrow xml:id="star-270-205">\text{*270·205.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\supset .\, \mathrm{lt}_P = \mathrm{seq}_P \qquad \text{[*207·1 . *270·204]}</mrow>
+        </md>
+        <!-- A speck under the C of "C‘P" in *270·21; not part of the text. -->
+        <md>
+            <mrow xml:id="star-270-21">\text{*270·21.}\quad \vdash :\, P \in \mathrm{Rl}\desc J \cap \mathrm{comp} \,.\, x \in C\desc P \,.\supset .\, x \,\mathrm{lt}_P\, (\overrightarrow{P}\desc x) \qquad \text{[*207·31 . *270·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-211">\text{*270·211.}\quad \vdash :\, P \in \mathrm{Rl}\desc J \cap \mathrm{comp} \,.\supset .\, \mathrm{D}\desc\mathrm{lt}_P = C\desc P \qquad \text{[*270·21]}</mrow>
+        </md>
+        <!-- The last letter of "member" is cut by the right edge of the scan. -->
+        Thus if a relation is compact and contained in diversity, every member
+        of its field is a limit-point.
+    </p>
+
+    <p>
+        <!-- A speck in the margin before "*270·212"; not part of the text. -->
+        <md>
+            <mrow xml:id="star-270-212">\text{*270·212.}\quad \vdash :\, P \in \mathrm{connex} \,.\, \mathrm{D}\desc\mathrm{lt}_P = C\desc P \,.\supset .\, P \in \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*207·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P \subset -\convdom\desc(P \mathbin{\dot{-}} P^2) \,.</mrow>
+            <mrow>\amp [\text{*33·251}] \qquad\qquad\qquad \supset .\, \convdom\desc(P \mathbin{\dot{-}} P^2) = \Lambda \,.</mrow>
+            <mrow>\amp [\text{*270·1}] \qquad\qquad\qquad\quad \supset .\, P \in \mathrm{comp} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The subscript of the last "lt" is cut off by the right edge of the scan (only a trace -->
+        <!-- shows); read as P, as in "D‘lt_P" earlier in the line. -->
+        <md>
+            <mrow xml:id="star-270-22">\amp \text{*270·22.}\quad \vdash :.\, P \in \mathrm{Rl}\desc J \cap \mathrm{connex} \,.\supset :\, P \in \mathrm{comp} \,.\equiv .\, \mathrm{D}\desc\mathrm{lt}_P = C\desc P \,.\equiv .\, \convdom\desc P \subset \mathrm{D}\desc\mathrm{lt}_P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*270·211·212 . *207·18]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-23">\text{*270·23.}\quad \vdash :\, P \in \mathrm{comp} - \iota\desc\dot{\Lambda} \,.\supset .\, P \mathrel{\sim\in} \mathrm{Bord}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*270·201} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\sim \exists!\, \overrightarrow{\mathrm{min}}_P\desc\alpha \,.</mrow>
+            <mrow>\amp [\text{*250·101}] \qquad\qquad\qquad\quad \supset .\, P \mathrel{\sim\in} \mathrm{Bord} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-24">\text{*270·24.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} - \iota\desc\dot{\Lambda} \,.\supset .\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*270·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathrel{\sim\in} \Omega \,.</mrow>
+            <mrow>\amp [\text{*261·31}] \qquad\qquad\qquad \supset .\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck under the minus sign; not part of the text. -->
+        <md>
+            <mrow xml:id="star-270-3">\amp \text{*270·3.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\supset .\, \mathrm{sect}\desc P - \mathrm{D}\desc P_\epsilon = P_\ast\pdesc C\desc P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*211·351 . *270·15]}</mrow>
+        </md>
+    </p>
+
+    <!-- page 182 (PDF 196) -->
+    <p>
+        <md>
+            <mrow xml:id="star-270-31">\text{*270·31.}\quad \vdash :\, P \in \mathrm{trans} \cap \mathrm{comp} \,.\supset .\, \mathrm{D}\desc P_\epsilon = \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \qquad \text{[*211·51 . *270·14]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-32">\text{*270·32.}\quad \vdash :\, P \in \mathrm{trans} \cap \mathrm{comp} \,.\supset .\, \overrightarrow{P}\desc x \in \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \qquad \text{[*211·452 . *270·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-321">\text{*270·321.}\quad \vdash :\, \overrightarrow{P}\pdesc C\desc P \subset \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \,.\supset .\, P \in \mathrm{comp} \qquad \text{[*211·451 . *270·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-322">\amp \text{*270·322.}\quad \vdash :.\, P \in \mathrm{trans} \,.\supset :\, \overrightarrow{P}\pdesc C\desc P \subset \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \,.\equiv .\, P \in \mathrm{comp}</mrow>
+            <mrow>\amp \qquad\qquad \text{[*270·32·321]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-33">\amp \text{*270·33.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, P \in \mathrm{comp} \,.\equiv .\, \convdom\desc\mathrm{max}_P \cap \convdom\desc\mathrm{seq}_P = \Lambda</mrow>
+            <mrow>\amp \qquad\qquad \text{[*211·551 . *270·14]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-34">\text{*270·34.}\quad \vdash :\, P \in \mathrm{trans} \cap \mathrm{comp} \,.\supset .\, \varsigma\desc P = \mathrm{sgm}\desc P \qquad \text{[*270·31 . (*212·01·02)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-35">\amp \text{*270·35.}\quad \vdash :.\, P \in \mathrm{trans} \cap \mathrm{connex} \cap \mathrm{comp} \,.\supset :\, P \in \mathrm{Ded} \,.\equiv .\, \convdom\desc\mathrm{max}_P = -\convdom\desc\mathrm{seq}_P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*214·4 . *270·13]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-351">\amp \text{*270·351.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, P \in \mathrm{comp} \cap \mathrm{Ded} \,.\equiv .\, \convdom\desc\mathrm{max}_P = -\convdom\desc\mathrm{seq}_P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*214·41 . *270·14]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        A series which is compact and Dedekindian is one which has Dedekindian
+        continuity. Thus the above proposition states that a series which has Dedekindian
+        continuity is a series such that every class has either a maximum or
+        a sequent, but not both.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-352">\amp \text{*270·352.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \cap \mathrm{Ded} \,.\, \alpha \in \mathrm{sect}\desc P \,.\supset .\, \mathrm{limax}_P\desc\alpha = \mathrm{limin}_P\desc(C\desc P - \alpha)</mrow>
+            <mrow>\amp \qquad\qquad \text{[*214·42]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-36">\amp \text{*270·36.}\quad \vdash :\, P \in \mathrm{Rl}\desc J \cap \mathrm{comp} \,.\supset .\, \delta_P\desc C\desc P = \convdom\desc P \,.\, \nabla\desc P = P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*216·2 . *270·211 . (*216·05)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-4">\text{*270·4.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Specks above the line of step (1) and above the point after "S;Q" in it; not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*201·2} \,. \qquad \supset \vdash :\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\supset .\, (S \pmsemi Q)^2 = S \pmsemi Q^2 \,.\, P = S \pmsemi Q \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*270·1} \,.\supset \vdash :\, P \in \mathrm{comp} \,.\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\supset .\, S \pmsemi Q \mathrel{\dot{\subset}} S \pmsemi Q^2 \,.</mrow>
+            <mrow>\amp [\text{*150·31}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \breve{S} \pmsemi S \pmsemi Q \mathrel{\dot{\subset}} \breve{S} \pmsemi S \pmsemi Q^2 \,.</mrow>
+            <mrow>\amp [\text{*151·252}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Q \mathrel{\dot{\subset}} Q^2 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-401">\text{*270·401.}\quad \vdash :\, P \in \mathrm{comp} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \mathrm{comp} \qquad \text{[*270·4 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-41">\text{*270·41.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{Ser} \cap \mathrm{comp} \qquad \text{[*270·4 . *204·22]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-270-411">\text{*270·411.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \mathrm{Ser} \cap \mathrm{comp} \qquad \text{[*270·41 . *155·12]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-42">\text{*270·42.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\, P \fieldlim \overleftarrow{P}_\ast\desc x,\ P \fieldlim \overrightarrow{P}_\ast\desc x \in \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*270·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y, z \in \overleftarrow{P}_\ast\desc x \,.\, yPz \,.\supset .\, (\exists w) \,.\, yPw \,.\, wPz \,.</mrow>
+            <mrow>\amp [\text{*90·16}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\exists w) \,.\, w \in \overleftarrow{P}_\ast\desc x \,.\, yPw \,.\, wPz \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*270·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \overleftarrow{P}_\ast\desc x \in \mathrm{comp} \tag{2}</mrow>
+            <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \overrightarrow{P}_\ast\desc x \in \mathrm{comp} \tag{3}</mrow>
+            <!-- page 183 (PDF 197) -->
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-5">\amp \text{*270·5.}\quad \vdash :\, P, Q \in \mathrm{Ser} \cap \mathrm{comp} \,.\, C\desc P \cap C\desc Q = \Lambda \,.\sim (\mathrm{E}!\, B\desc\breve{P} \,.\, \mathrm{E}!\, B\desc Q) \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \relsum Q \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*160·51} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (P \relsum Q)^2 = P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} \mathrm{D}\desc P \uparrow C\desc Q \mathbin{\dot{\cup}} C\desc P \uparrow \convdom\desc Q</mrow>
+            <mrow>\amp [\text{*93·103} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\quad = P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} C\desc P \uparrow C\desc Q \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*270·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \relsum Q \mathrel{\dot{\subset}} (P \relsum Q)^2 \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, \text{*204·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-51">\amp \text{*270·51.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\, C\desc P \subset \mathrm{Ser} \cap \mathrm{comp} \,.\, P \in \mathrm{Rel}^2\,\mathrm{excl} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Sigma\desc P \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- The index 2 of "(Σ‘P)²" in line (5) is broken; read as 2, as in line (4). -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*204·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \in \mathrm{Ser} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*162·1} \,.\supset</mrow>
+            <mrow>\amp \vdash .\, (\Sigma\desc P)^2 = (\dot{s}\desc C\desc P)^2 \mathbin{\dot{\cup}} (F \pmsemi P)^2 \mathbin{\dot{\cup}} (\dot{s}\desc C\desc P) \mathbin{|} (F \pmsemi P) \mathbin{\dot{\cup}} (F \pmsemi P) \mathbin{|} (\dot{s}\desc C\desc P) \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*270·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x\,(\dot{s}\desc C\desc P)\,y \,.\supset .\, (\exists Q) \,.\, Q \in C\desc P \,.\, xQ^2y \,.</mrow>
+            <mrow>\amp [\text{*41·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, x\,(\dot{s}\desc C\desc P)^2\,y \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*270·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x\,(F \pmsemi P)\,y \,.\supset .\, x\,(F \pmsemi P^2)\,y \,.</mrow>
+            <mrow>\amp [\text{*163·12} \,.\, \text{*201·2}] \qquad\qquad\qquad\qquad\quad \supset .\, x\,(F \pmsemi P)^2\,y \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\, \text{*162·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \mathrel{\dot{\subset}} (\Sigma\desc P)^2 \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- The s of "is" in the first line is damaged in the print ("ir"); read as "is". -->
+    <p>
+        The hypothesis of <xref ref="star-270-51" text="custom">*270·51</xref> is in excess of what is required for the
+        conclusion, which only requires, in place of <m>P \in \mathrm{comp}</m>, that there should be
+        no two consecutive relations in <m>C\desc P</m> of which the first has a last term while
+        the second has a first term. This is proved in the following proposition.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-52">\amp \text{*270·52.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \mathrm{Ser} \cap \mathrm{comp} \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad B\pdesc\breve{P}_1\pdesc(C\desc P \cap \mathrm{Cnv}\pdesc\convdom\desc B) = \Lambda \,.\supset .\, \Sigma\desc P \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck under the C of "C‘Q" in the fifth line; not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*270·1} \,.\, \text{*163·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc C\desc P \mathrel{\dot{\subset}} (\dot{s}\desc C\desc P)^2 \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*201·63} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, F \pmsemi P = F \pmsemi P_1 \mathbin{\dot{\cup}} F \pmsemi P^2 \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*93·103} \,. \qquad\qquad \supset \vdash :.\, \mathrm{Hp} \,.\, Q P_1 R \,.\supset :\, \mathrm{D}\desc Q = C\desc Q \,.\vee .\, \convdom\desc R = C\desc R \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, x\,(F \pmsemi P_1)\,y \,.\supset :</mrow>
+            <mrow>\amp \qquad\qquad (\exists Q, R) :\, x \in \mathrm{D}\desc Q \,.\, y \in C\desc R \,.\vee .\, x \in C\desc Q \,.\, y \in \convdom\desc R :\, Q P_1 R :</mrow>
+            <mrow>\amp [\text{*33·13·131·17}]</mrow>
+            <mrow>\amp \qquad \supset :\, (\exists Q, R, z) :\, xQz \,.\, z \in C\desc Q \,.\, y \in C\desc R \,.\vee .\, x \in C\desc Q \,.\, z \in C\desc R \,.\, zRy :\, Q P_1 R :</mrow>
+            <mrow>\amp [\text{*150·52} \,.\, \text{*201·63}] \quad \supset :\, x\,\{(\dot{s}\desc C\desc P) \mathbin{|} (F \pmsemi P)\}\,y \,.\vee .\, x\,\{(F \pmsemi P) \mathbin{|} (\dot{s}\desc C\desc P)\}\,y :</mrow>
+            <mrow>\amp [\text{*162·1}] \qquad\qquad \supset :\, x\,(\Sigma\desc P)^2\,y \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*163·12} \,.\, \text{*201·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, F \pmsemi P^2 = (F \pmsemi P)^2 \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\, \text{*162·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, F \pmsemi P \mathrel{\dot{\subset}} (\Sigma\desc P)^2 \tag{6}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\, \text{*162·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \mathrel{\dot{\subset}} (\Sigma\desc P)^2 \tag{7}</mrow>
+            <mrow>\amp \vdash .\, (4) \,.\, (7) \,.\, \text{*204·52} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 184 (PDF 198) -->
+    <p>
+        <!-- A speck above the point after "excl" in the first line; read as the usual point. -->
+        <md>
+            <mrow xml:id="star-270-521">\amp \text{*270·521.}\quad \vdash :.\, P \in \mathrm{Ser} \cap \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \mathrm{Ser} \cap \mathrm{comp} :</mrow>
+            <mrow>\amp \quad C\desc P \cap \mathrm{Cnv}\pdesc\convdom\desc B = \Lambda \,.\vee .\, C\desc P \cap \convdom\desc B = \Lambda :\supset .\, \Sigma\desc P \in \mathrm{Ser} \cap \mathrm{comp} \qquad \text{[*270·52]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-53">\text{*270·53.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, Q \in \mathrm{Ser} \cap \mathrm{comp} \,.\sim (\mathrm{E}!\, B\desc Q \,.\, \mathrm{E}!\, B\desc\breve{Q}) \,.\supset .\, P \times Q \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck under the point after "*166·13" in line (8); not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*166·1} \,.\supset \vdash .\, P \times Q = \Sigma\desc Q \pmdarrow \pmsemi P \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·21} \,.\supset \vdash .\, Q \pmdarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·25} \,.\, \text{*204·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, Q \pmdarrow \pmsemi P \in \mathrm{Ser} \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·26} \,.\, \text{*270·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q \pmdarrow \pmsemi P \subset \mathrm{Ser} \cap \mathrm{comp} \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*151·5} \,.\, \text{*165·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\sim \mathrm{E}!\, B\desc Q \,.\supset .\, C\desc Q \pmdarrow \pmsemi P \cap \convdom\desc B = \Lambda \tag{5}</mrow>
+            <mrow>\amp \vdash .\, \text{*151·5} \,.\, \text{*165·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\sim \mathrm{E}!\, B\desc\breve{Q} \,.\supset .\, C\desc Q \pmdarrow \pmsemi P \cap \mathrm{Cnv}\pdesc\convdom\desc B = \Lambda \tag{6}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\, (6) \,.\, \text{*270·521} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, P \times Q \in \mathrm{Ser} \cap \mathrm{comp} \tag{7}</mrow>
+            <mrow>\amp \vdash .\, \text{*166·13} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, P \times Q \in \mathrm{Ser} \cap \mathrm{comp} \tag{8}</mrow>
+            <mrow>\amp \vdash .\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-54">\text{*270·54.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\, x \mathrel{\sim\in} C\desc P \,.\supset .\, P \addterm x \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck in the margin before the first line; not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*204·51} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \addterm x \in \mathrm{Ser} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*161·1} \,. \qquad\ \ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (P \addterm x)^2 = P^2 \mathbin{\dot{\cup}} \mathrm{D}\desc P \uparrow \iota\desc x</mrow>
+            <mrow>\amp [\text{*93·103}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = P^2 \mathbin{\dot{\cup}} C\desc P \uparrow \iota\desc x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, \text{*270·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \addterm x \mathrel{\dot{\subset}} (P \addterm x)^2 \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-541">\amp \text{*270·541.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\sim \mathrm{E}!\, B\desc P \,.\, x \mathrel{\sim\in} C\desc P \,.\supset .\, x \addtermleft P \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+            <mrow>\amp \qquad\qquad \text{[Proof as in *270·54]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-270-55">\amp \text{*270·55.}\quad \vdash :\, P \in \Omega \,.\, C\desc P \subset \mathrm{Ser} \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\, C\desc P \cap \mathrm{Cnv}\pdesc\convdom\desc B = \Lambda \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\desc P \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*251·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Pi\desc P \in \mathrm{Ser} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*250·21} \,.\, \text{*93·103} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in C\desc P \,.\, M \in F_\Delta\desc C\desc P \,.\supset .\, (\exists x) \,.\, (M\desc\breve{P}_1\desc Q)\,(\breve{P}_1\desc Q)\,x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*200·43} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp}\,(2) \,.\, (M\desc\breve{P}_1\desc Q)\,(\breve{P}_1\desc Q)\,x \,.\, L = M \restriction (-\iota\desc\breve{P}_1\desc Q) \mathbin{\dot{\cup}} x \downarrow (\breve{P}_1\desc Q) \,.\supset .\, M\,(\Pi\desc P)\,L \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*200·43} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp}\,(3) \,.\, N \in F_\Delta\desc C\desc P \,.\, (M\desc Q)\,Q\,(N\desc Q) \,.\, M \restriction \overrightarrow{P}\desc Q = N \restriction \overrightarrow{P}\desc Q \,.\supset .\, L\,(\Pi\desc P)\,N \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, M, N \in F_\Delta\desc C\desc P \,.\, Q \in C\desc P \,.\, (M\desc Q)\,Q\,(N\desc Q) \,.\, M \restriction \overrightarrow{P}\desc Q = N \restriction \overrightarrow{P}\desc Q \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists L) \,.\, M\,(\Pi\desc P)\,L \,.\, L\,(\Pi\desc P)\,N \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (5) \,.\, \text{*200·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Pi\desc P \mathrel{\dot{\subset}} (\Pi\desc P)^2 \tag{6}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 185 (PDF 199) -->
+    <p>
+        <md>
+            <mrow xml:id="star-270-56">\text{*270·56.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, Q \in \Omega \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc\breve{Q} \,.\supset .\, P^Q \in \mathrm{Ser} \cap \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*176·151} \,. \qquad\qquad\qquad \supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, P^Q \in \mathrm{Ser} \cap \mathrm{comp} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*176·181·182} \,. \qquad\qquad \supset \vdash .\, P^Q \mathrel{\mathrm{smor}} \Pi\desc P \pmdarrow \pmsemi Q \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·25} \,.\, \text{*251·121} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, P \pmdarrow \pmsemi Q \in \Omega \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·26} \,.\, \text{*204·21} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P \pmdarrow \pmsemi Q \subset \mathrm{Ser} \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·25} \,.\, \text{*151·5} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\sim \mathrm{E}!\, B\desc\mathrm{Cnv}\desc P \pmdarrow \pmsemi Q \tag{5}</mrow>
+            <mrow>\amp \vdash .\, \text{*165·26} \,.\, \text{*151·5} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P \pmdarrow \pmsemi Q \cap \mathrm{Cnv}\pdesc\convdom\desc B = \Lambda \tag{6}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (5) \,.\, (6) \,.\, \text{*270·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \Pi\desc P \pmdarrow \pmsemi Q \in \mathrm{Ser} \cap \mathrm{comp} \,.</mrow>
+            <mrow>\amp [(2) \,.\, \text{*270·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^Q \in \mathrm{Ser} \cap \mathrm{comp} \tag{7}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- A speck after "β" in the second line and over the i of "if"; not part of the text. -->
+    <p>
+        By means of the above proposition, compact series can be manufactured by
+        taking series of such types as <m>\omega \mathbin{\mathrm{exp}_r} \omega</m>, <m>\omega \mathbin{\mathrm{exp}_r} \omega_1</m>, <m>\omega_1 \mathbin{\mathrm{exp}_r} \omega</m>, etc. Any power
+        <m>\alpha \mathbin{\mathrm{exp}_r} \beta</m> consists of compact series, if <m>\beta</m> is an ordinal having no immediate
+        predecessor, and <m>\alpha</m> is any serial number having no immediate predecessor
+        (<em>i.e.</em> not formed by adding <m>\dot{1}</m> to a serial number).
     </p>
 </chapter>
