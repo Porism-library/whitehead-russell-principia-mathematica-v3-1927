@@ -2,7 +2,978 @@
 <!-- Original: *251. Ordinal numbers -->
 <chapter xml:id="star-251" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ordinal numbers</title>
+    <!-- page 18 (PDF 32) -->
+    <!-- The scan prints the heading "*251. ORDINAL NUMBERS." -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links. -->
+
+    <!-- Original: italic heading "Summary of *251." -->
+    <paragraphs xml:id="star-251-summary">
+        <title>Summary of *251</title>
+
+        <p>
+            The name <q>ordinal numbers</q> is commonly confined to the relation-numbers
+            of well-ordered series, and will be so confined in what follows. The
+            relation-numbers of series in general are commonly called <lq/>order-types<!-- Original: footnote * --><fn>We shall also speak of them as <q>serial numbers.</q></fn>.<rq/>
+            <!-- lq/rq instead of q: PreTeXt allows no footnote inside q, and the page sets the mark inside the quotation. -->
+            Thus <m>\alpha</m> is an order-type if <m>\alpha \in \mathrm{Nr}\pdesc\mathrm{Ser}</m>, and <m>\alpha</m> is an ordinal number if <m>\alpha \in \mathrm{Nr}\pdesc\Omega</m>.
+            In the present number we shall be concerned with a few of the simpler
+            properties of ordinal numbers and of the sums, products, and powers of
+            well-ordered series.
+        </p>
+
+        <p>
+            We put
+            <md>
+                <mrow>\mathrm{NO} = \mathrm{Nr}\pdesc\Omega \quad \mathrm{Df},</mrow>
+            </md>
+            where <q>NO</q> stands for <q>ordinal number.</q>
+        </p>
+
+        <p>
+            We prove in this number that any relation similar to a well-ordered
+            relation is well-ordered (<xref ref="star-251-11" text="custom">*251·11</xref>), and therefore any relation similar to a
+            well-ordered series is a well-ordered series (<xref ref="star-251-111" text="custom">*251·111</xref>). We prove
+            <md>
+                <mrow>\amp \text{*251·132·142.}\quad \vdash :\, \alpha \in \mathrm{NO} \,.\equiv .\, \alpha \dot{+} \dot{1} \in \mathrm{NO} \,.\equiv .\, \dot{1} \dot{+} \alpha \in \mathrm{NO}</mrow>
+                <mrow>\amp \text{*251·15·16.}\quad \vdash .\, 0_r, 2_r \in \mathrm{NO}</mrow>
+                <mrow>\amp \text{*251·24.}\quad \vdash :\, \alpha, \beta \in \mathrm{NO} \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We prove that if <m>P</m> is a well-ordered series of mutually exclusive
+            well-ordered series, <m>\Sigma\desc P</m> is a well-ordered series (<xref ref="star-251-21" text="custom">*251·21</xref>); that if <m>P</m> is a
+            well-ordered series of series, <m>\Pi\desc P</m> is a series (<xref ref="star-251-3" text="custom">*251·3</xref>); that if <m>P</m> is a series and <m>Q</m>
+            is a well-ordered series, <m>P^Q</m> and <m>P \mathbin{\mathrm{exp}} Q</m> are series (<xref ref="star-251-42" text="custom">*251·42</xref>); that if <m>P</m>, <m>Q</m> are
+            well-ordered series, so is <m>P \times Q</m> (<xref ref="star-251-55" text="custom">*251·55</xref>), and therefore the product of two
+            ordinal numbers is an ordinal number (<xref ref="star-251-56" text="custom">*251·56</xref>).
+        </p>
+
+        <p>
+            In virtue of the uniqueness of the correlator of two well-ordered series,
+            we have
+            <md>
+                <mrow>\amp \text{*251·61.}\quad \vdash :.\, P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \exists!\,(P \mathrel{\overline{\mathrm{smor}}} Q) \cap \mathrm{Rl}\desc\mathrm{smor} \,.\equiv .\, P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q</mrow>
+            </md>
+            whence, without assuming the multiplicative axiom,
+            <!-- page 19 (PDF 33) -->
+            <md>
+                <mrow>\amp \text{*251·621.}\quad \vdash :\, C\desc P \subset \Omega \,.\, \exists!\,(P \mathrel{\overline{\mathrm{smor}}} Q) \cap \mathrm{Rl}\desc\mathrm{smor} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\,\mathrm{Nr}\desc P = \Sigma\,\mathrm{Nr}\desc Q \,.\, \Pi\,\mathrm{Nr}\desc P = \Pi\,\mathrm{Nr}\desc Q</mrow>
+                <mrow>\amp \text{*251·65.}\quad \vdash :\, \alpha \in \mathrm{NO} - \iota\desc\Lambda \,.\, \beta \in \mathrm{NR} \,.\, P \in \beta \,.\, C\desc P \subset \alpha \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\,\mathrm{Nr}\desc P = \beta \mathbin{\dot{\times}} \alpha \,.\, \Pi\,\mathrm{Nr}\desc P = \alpha \mathbin{\mathrm{exp}_r} \beta</mrow>
+            </md>
+        </p>
+
+        <p>
+            Finally, we have propositions (<xref ref="star-251-7" text="custom">*251·7</xref><xref ref="star-251-71" text="custom">·71</xref>) showing that the existence of an
+            existent <m>\Omega</m> in any type is equivalent to the existence of <m>2_r</m> in that type, and
+            therefore holds for every type of homogeneous relations, except (possibly, so
+            far as our primitive propositions can show) in the type of relations of
+            individuals to individuals.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *251·01 -->
+    <paragraphs xml:id="star-251-01">
+        <title>*251·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{NO} = \mathrm{Nr}\pdesc\Omega \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·1 -->
+    <paragraphs xml:id="star-251-1">
+        <title>*251·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO} \,.\equiv .\, (\exists P) \,.\, P \in \Omega \,.\, \alpha = \mathrm{Nr}\desc P \qquad [(\text{*251·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·11 -->
+    <paragraphs xml:id="star-251-11">
+        <title>*251·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Bord} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*205·8} \,.\, \text{*250·1} \,.\, \text{*37·431} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, P \in \mathrm{Bord} \,.\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\supset :\, \alpha \subset C\desc P \,.\, \exists!\,\alpha \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\breve{S}\pdesc\alpha :</mrow>
+                <mrow>\amp [\text{*37·63·431}] \qquad \supset :\, \beta \in \breve{S}\tdesc\mathrm{Cl\,ex}\desc C\desc P \,.\, \exists!\,\beta \,.\supset_\beta .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\beta :</mrow>
+                <mrow>\amp [\text{*71·491}] \qquad \supset :\, \beta \in \mathrm{Cl\,ex}\desc\breve{S}\pdesc C\desc P \,.\supset_\beta .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\beta :</mrow>
+                <mrow>\amp [\text{*151·11·131.*37·25}] \qquad \supset :\, \beta \in \mathrm{Cl\,ex}\desc C\desc Q \,.\supset_\beta .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\beta :</mrow>
+                <mrow>\amp [\text{*250·1}] \qquad \supset :\, Q \in \mathrm{Bord} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·111 -->
+    <paragraphs xml:id="star-251-111">
+        <title>*251·111</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \Omega \qquad [\text{*251·11} \,.\, \text{*204·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·12 -->
+    <paragraphs xml:id="star-251-12">
+        <title>*251·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Bord} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{Bord} \qquad [\text{*251·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·121 -->
+    <paragraphs xml:id="star-251-121">
+        <title>*251·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \subset \Omega \qquad [\text{*251·111}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·122 -->
+    <paragraphs xml:id="star-251-122">
+        <title>*251·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO} \,.\supset .\, \alpha \subset \Omega \qquad [\text{*251·121·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·13 -->
+    <paragraphs xml:id="star-251-13">
+        <title>*251·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \,.\equiv .\, P \addterm z \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*205·83} \,.\, \text{*250·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, C\desc P \cap \alpha \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}\,(P \addterm z)\desc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·831} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, C\desc(P \addterm z) \cap \alpha = \iota\desc z \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}\,(P \addterm z)\desc\alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*161·14} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\, \exists!\, C\desc(P \addterm z) \cap \alpha \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, C\desc P \cap \alpha \,.\vee .\, C\desc P \cap \alpha = \Lambda \,.\, \exists!\, \iota\desc z \cap \alpha :</mrow>
+                <mrow>\amp [\text{*161·14}] \qquad \supset :\, \exists!\, C\desc P \cap \alpha \,.\vee .\, C\desc(P \addterm z) \cap \alpha = \iota\desc z \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \exists!\, C\desc(P \addterm z) \cap \alpha \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}\,(P \addterm z)\desc\alpha \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*250·101} \,. \qquad \supset \vdash :\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \,.\supset .\, P \addterm z \in \mathrm{Bord} \tag{5}</mrow>
+                <!-- The page shows a speck after the membership sign in line (6), "P ε.Bord"; read as P ∈ Bord. -->
+                <mrow>\amp \vdash .\, \text{*250·14·104} \,.\, \text{*200·41} \,.\supset \vdash :\, P \addterm z \in \mathrm{Bord} \,.\supset .\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 20 (PDF 34) -->
+    <!-- Original: *251·131 -->
+    <paragraphs xml:id="star-251-131">
+        <title>*251·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, z \mathrel{\sim\in} C\desc P \,.\equiv .\, P \addterm z \in \Omega \qquad [\text{*204·51} \,.\, \text{*251·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·132 -->
+    <paragraphs xml:id="star-251-132">
+        <title>*251·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO} \,.\equiv .\, \alpha \dot{+} \dot{1} \in \mathrm{NO}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The sign written \pmsemi is printed as a turned semicolon (comma above, point below). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·111} \,.\, \text{*181·12} \,.\supset \vdash :\, P \in \Omega \,.\equiv .\, {\downarrow}\,\Lambda_x \pmsemi \iota \pmsemi P \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*181·11.(*181·01).*251·131}] \qquad \equiv .\, P \mathbin{\dot{+}\mkern-14mu\rightarrow} x \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*181·3.*251·1}] \qquad \equiv .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \in \mathrm{NO} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·14 -->
+    <paragraphs xml:id="star-251-14">
+        <title>*251·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \,.\equiv .\, z \addtermleft P \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*205·832} \,.\, \text{*161·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, z \mathrel{\sim\in} \alpha \,.\supset .\, \overrightarrow{\mathrm{min}}\,(z \addtermleft P)\desc\alpha = \overrightarrow{\mathrm{min}}_P\desc\alpha :</mrow>
+                <mrow>\amp [\text{*250·101}] \supset :\, \exists!\,(\alpha \cap C\desc P) \,.\, z \mathrel{\sim\in} \alpha \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}\,(z \addtermleft P)\desc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·833} \,.\, \text{*161·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, z \in \alpha \,.\, \dot{\exists}!\, P \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}\,(z \addtermleft P)\desc\alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset :\, \exists!\, \alpha \cap C\desc(z \addtermleft P) \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}\,(z \addtermleft P)\desc\alpha :</mrow>
+                <mrow>\amp [\text{*250·101}] \qquad \supset :\, z \addtermleft P \in \mathrm{Bord} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*161·201} \,.\, \text{*250·4} \,. \qquad \supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, z \addtermleft P \in \mathrm{Bord} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad \supset \vdash :\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \,.\supset .\, z \addtermleft P \in \mathrm{Bord} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·14·104} \,.\, \text{*200·41} \,.\supset \vdash :\, z \addtermleft P \in \mathrm{Bord} \,.\supset .\, P \in \mathrm{Bord} \,.\, z \mathrel{\sim\in} C\desc P \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·141 -->
+    <paragraphs xml:id="star-251-141">
+        <title>*251·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, z \mathrel{\sim\in} C\desc P \,.\equiv .\, z \addtermleft P \in \Omega \qquad [\text{*204·51} \,.\, \text{*251·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·142 -->
+    <paragraphs xml:id="star-251-142">
+        <title>*251·142</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO} \,.\equiv .\, \dot{1} \dot{+} \alpha \in \mathrm{NO} \qquad [\text{Proof as in *251·132}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·15 -->
+    <paragraphs xml:id="star-251-15">
+        <title>*251·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 0_r \in \mathrm{NO} \qquad [\text{*250·4} \,.\, \text{*153·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·16 -->
+    <paragraphs xml:id="star-251-16">
+        <title>*251·16</title>
+        <p>
+            <!-- The point between the references carries a speck below it, like a comma; read as the usual point. -->
+            <md>
+                <mrow>\vdash .\, 2_r \in \mathrm{NO} \qquad [\text{*250·41} \,.\, \text{*153·211}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·17 -->
+    <paragraphs xml:id="star-251-17">
+        <title>*251·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, x \neq y \,.\, x \neq z \,.\, y \neq z \,.\supset .\, x \downarrow y \addterm z \in \Omega \qquad [\text{*251·131} \,.\, \text{*250·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·171 -->
+    <paragraphs xml:id="star-251-171">
+        <title>*251·171</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 2_r \dot{+} \dot{1} \in \mathrm{NO} \qquad [\text{*251·16·132}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·2 -->
+    <paragraphs xml:id="star-251-2">
+        <title>*251·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Bord} \,.\, C\desc P \subset \mathrm{Bord} \,.\supset .\, \Sigma\desc P \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*162·23} \,. \qquad \supset \vdash :\, \exists!\, \alpha \cap C\desc\Sigma\desc P \,.\supset .\, \exists!\, \alpha \cap F\pdesc C\desc P \,.</mrow>
+                <mrow>\amp [\text{*37·264}] \qquad \supset .\, \exists!\, C\desc P \cap \breve{F}\pdesc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·46} \,.\, \text{*33·5} \,.\supset \vdash :\, Q \in \breve{F}\pdesc\alpha \,.\supset .\, \exists!\, \alpha \cap C\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*250·101} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \exists!\, \alpha \cap C\desc\Sigma\desc P \,.\supset .\, (\exists Q) \,.\, Q \mathrel{\mathrm{min}_P} \breve{F}\pdesc\alpha \,.\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*205·85}] \qquad \supset .\, \exists!\, \overrightarrow{\mathrm{min}}\,(\Sigma\desc P)\desc\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*250·101} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 21 (PDF 35) -->
+    <!-- Original: *251·21 -->
+    <paragraphs xml:id="star-251-21">
+        <title>*251·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \Omega \,.\, C\desc P \subset \Omega \,.\supset .\, \Sigma\desc P \in \Omega \qquad [\text{*204·52} \,.\, \text{*251·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·211 -->
+    <paragraphs xml:id="star-251-211">
+        <title>*251·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \in \mathrm{NO} \,.\, \mathrm{Nr}\pdesc C\desc P \subset \mathrm{NO} \,.\supset .\, \Sigma\,\mathrm{Nr}\desc P \in \mathrm{NO}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- \pmarcarrow is the sign of *182 as printed: a downward arrow with an arc over it and a point and comma under it; -->
+            <!-- it is followed by the turned semicolon (\pmsemi). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*182·16·162} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc \pmarcarrow \pmsemi P \in \mathrm{NO} \,.\, \pmarcarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*182·05·11} \,.\, \text{*151·65} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\pdesc C\desc \pmarcarrow \pmsemi P \subset \mathrm{NO} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*251·122} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \pmarcarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \Omega \,.\, C\desc \pmarcarrow \pmsemi P \subset \Omega \,.</mrow>
+                <mrow>\amp [\text{*251·21}] \qquad \supset .\, \Sigma\desc \pmarcarrow \pmsemi P \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*251·1.(*183·01)}] \qquad \supset .\, \Sigma\,\mathrm{Nr}\desc P \in \mathrm{NO} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·22 -->
+    <paragraphs xml:id="star-251-22">
+        <title>*251·22</title>
+        <p>
+            <!-- \relsum is the sum of two relations as printed: an upward arrow crossed by a bar, like a plus with an arrow-head. -->
+            <md>
+                <mrow>\vdash :\, P, Q \in \mathrm{Bord} \,.\, C\desc P \cap C\desc Q = \Lambda \,.\supset .\, P \relsum Q \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*162·3} \,.\, \text{*163·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim(P = \dot{\Lambda} \,.\, Q = \dot{\Lambda}) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad P \downarrow Q \in \mathrm{Bord} \,.\, C\desc(P \downarrow Q) \subset \mathrm{Bord} \,.\, P \downarrow Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\desc(P \downarrow Q) = P \relsum Q \,.</mrow>
+                <mrow>\amp [\text{*251·2}] \qquad \supset .\, P \relsum Q \in \mathrm{Bord} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*160·21} \,.\, \text{*250·4} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\, Q = \dot{\Lambda} \,.\supset .\, P \relsum Q \in \mathrm{Bord} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·23 -->
+    <paragraphs xml:id="star-251-23">
+        <title>*251·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, C\desc P \cap C\desc Q = \Lambda \,.\supset .\, P \relsum Q \in \Omega \qquad [\text{*204·5} \,.\, \text{*251·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·24 -->
+    <paragraphs xml:id="star-251-24">
+        <title>*251·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO} \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·111} \,.\, \text{*180·12·11} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\supset .\, {\downarrow}(\Lambda \cap C\desc Q) \pmsemi \iota \pmsemi P \in \Omega \,.\, (\Lambda \cap C\desc P){\downarrow} \pmsemi \iota \pmsemi Q \in \Omega \,.</mrow>
+                <mrow>\amp \qquad\qquad C\desc {\downarrow}(\Lambda \cap C\desc Q) \pmsemi \iota \pmsemi P \cap C\desc(\Lambda \cap C\desc P){\downarrow} \pmsemi \iota \pmsemi Q = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*251·23.(*181·01)}] \supset .\, P + Q \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*180·3.*251·1}] \qquad \supset .\, \mathrm{Nr}\desc P \dot{+} \mathrm{Nr}\desc Q \in \mathrm{NO} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·25 -->
+    <paragraphs xml:id="star-251-25">
+        <title>*251·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \relsum Q \in \Omega \,.\equiv .\, P, Q \in \Omega \,.\, C\desc P \cap C\desc Q = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*204·5} \,. \qquad \supset \vdash :\, P \relsum Q \in \Omega \,.\supset .\, P, Q \in \mathrm{Ser} \,.\, C\desc P \cap C\desc Q = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*205·84} \,.\supset \vdash :.\, P \relsum Q \in \Omega \,.\supset :\, \exists!\, C\desc P \cap \alpha \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\alpha :</mrow>
+                <mrow>\amp [\text{*250·11}] \qquad \supset :\, P \in \mathrm{Bord} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*205·841} \,.\supset \vdash :.\, P \relsum Q \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, \alpha - C\desc P \cap C\desc(P \relsum Q) \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc(\alpha - C\desc P) :</mrow>
+                <!-- page 22 (PDF 36) -->
+                <mrow>\amp [\text{*160·14.(1)}] \qquad \supset :\, \exists!\, \alpha \cap C\desc Q \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc(\alpha - C\desc P) \,.</mrow>
+                <mrow>\amp [\text{*205·15.(1)}] \qquad \supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_Q\desc\alpha :</mrow>
+                <mrow>\amp [\text{*250·101}] \qquad \supset :\, Q \in \mathrm{Bord} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :\, P \relsum Q \in \Omega \,.\supset .\, P, Q \in \Omega \,.\, C\desc P \cap C\desc Q = \Lambda \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*251·23} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·26 -->
+    <paragraphs xml:id="star-251-26">
+        <title>*251·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO} - \iota\desc\Lambda \,.\equiv .\, \alpha \dot{+} \beta \in \mathrm{NO} - \iota\desc\Lambda \qquad [\text{*251·25}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·3 -->
+    <paragraphs xml:id="star-251-3">
+        <title>*251·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, C\desc P \subset \mathrm{Ser} \,.\supset .\, \Pi\desc P \in \mathrm{Ser} \qquad [\text{*204·57} \,.\, \text{*250·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·31 -->
+    <paragraphs xml:id="star-251-31">
+        <title>*251·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{E}!!\, B\pdesc C\desc P \,.\supset .\, B \restriction C\desc P \in F_\Delta\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In line (2) the inclusion sign has a point inside its curve: relational inclusion, written with a dot accent. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*71·571} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, B \restriction C\desc P \in 1 \to \mathrm{Cls} \,.\, \convdom\desc(B \restriction C\desc P) = C\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*93·103} \,.\supset \vdash .\, B \mathrel{\dot{\subset}} F \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*80·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·32 -->
+    <paragraphs xml:id="star-251-32">
+        <title>*251·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{E}!!\, B\pdesc C\desc P \,.\, \dot{\exists}!\, P \,.\supset .\, B \restriction C\desc P = B\desc\Pi\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*172·162} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{B}\desc\Pi\desc P = B_\Delta\desc C\desc P</mrow>
+                <mrow>\amp [\text{*82·21}] \qquad\qquad = \iota\desc(B \restriction C\desc P) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·33 -->
+    <paragraphs xml:id="star-251-33">
+        <title>*251·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, C\desc P \subset \Omega - \iota\desc\dot{\Lambda} \,.\, \dot{\exists}!\, P \,.\supset .\, \dot{\exists}!\, \Pi\desc P \,.\, B \restriction C\desc P = B\desc\Pi\desc P</mrow>
+                <mrow>\amp \qquad [\text{*250·13} \,.\, \text{*251·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·34 -->
+    <paragraphs xml:id="star-251-34">
+        <title>*251·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \exists!\, \epsilon_\Delta\desc C\pdesc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·33} \,.\, \text{*173·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \dot{\exists}!\, \mathrm{Prod}\desc P \,.</mrow>
+                <mrow>\amp [\text{*173·161}] \qquad \supset .\, \exists!\, \mathrm{Prod}\desc C\pdesc C\desc P</mrow>
+                <mrow>\amp [\text{*115·1}] \qquad \supset .\, \exists!\, \epsilon_\Delta\desc C\pdesc C\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*83·15} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, \exists!\, \epsilon_\Delta\desc C\pdesc C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·35 -->
+    <paragraphs xml:id="star-251-35">
+        <title>*251·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, P \in \Omega \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad \alpha P_{\mathrm{cl}} \beta \,.\equiv :\, \alpha, \beta \in \mathrm{Cl}\desc C\desc P : (\exists z) \,.\, z \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*170·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \alpha, \beta \in \mathrm{Cl}\desc C\desc P : (\exists z) \,.\, z \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z :\supset .\, \alpha P_{\mathrm{cl}} \beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*170·23·1} \,.\, \text{*250·121} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, \alpha P_{\mathrm{cl}} \beta \,.\supset :\, \alpha, \beta \in \mathrm{Cl}\desc C\desc P : (\exists z) \,.\, z \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 23 (PDF 37) -->
+    <!-- Original: *251·351 -->
+    <paragraphs xml:id="star-251-351">
+        <title>*251·351</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \breve{P} \in \Omega \,.\supset :.\, \alpha P_{\mathrm{lc}} \beta \,.\equiv :</mrow>
+                <mrow>\amp \qquad \alpha, \beta \in \mathrm{Cl}\desc C\desc P : (\exists z) \,.\, z \in \beta - \alpha \,.\, \alpha \cap \overleftarrow{P}\desc z = \beta \cap \overleftarrow{P}\desc z \qquad [\text{*251·35} \,.\, \text{*170·101}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·36 -->
+    <paragraphs xml:id="star-251-36">
+        <title>*251·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_{\mathrm{cl}} \in \mathrm{Ser}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The inclusion in (1) and the union in (6) are printed with a point inside: relational inclusion and union. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*170·17} \,.\supset \vdash .\, P_{\mathrm{cl}} \mathrel{\dot{\subset}} J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*251·35} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, \alpha P_{\mathrm{cl}} \beta \,.\, \beta P_{\mathrm{cl}} \gamma \,.\supset :</mrow>
+                <mrow>\amp \qquad (\exists z, w) \,.\, z \in \alpha - \beta \,.\, w \in \beta - \gamma \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.\, \beta \cap \overrightarrow{P}\desc w = \gamma \cap \overrightarrow{P}\desc w \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, z \in \alpha - \beta \,.\, w \in \beta - \gamma \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.\, \beta \cap \overrightarrow{P}\desc w = \gamma \cap \overrightarrow{P}\desc w \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad zPw \,.\supset .\, z \in \alpha - \gamma \,.\, \alpha \cap \overrightarrow{P}\desc z = \gamma \cap \overrightarrow{P}\desc z \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·14} \,.\supset \vdash :.\, \mathrm{Hp}(3) \,.\supset :\, wPz \,.\supset .\, w \in \alpha - \gamma \,.\, \alpha \cap \overrightarrow{P}\desc w = \gamma \cap \overrightarrow{P}\desc w \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\, \text{*202·104} \,.\, \text{*251·35} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \alpha P_{\mathrm{cl}} \beta \,.\, \beta P_{\mathrm{cl}} \gamma \,.\supset .\, \alpha P_{\mathrm{cl}} \gamma \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·121} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha, \beta \in \mathrm{Cl}\desc C\desc P \,.\, \alpha \neq \beta \,.\supset .\, (\exists z) \,.\, z = \mathrm{min}_P\desc\{(\alpha - \beta) \cup (\beta - \alpha)\} \,.</mrow>
+                <!-- The first alpha in the next line is worn (it looks like an x); read as alpha. -->
+                <mrow>\amp [\text{*205·14}] \qquad \supset .\, (\exists z) \,.\, z \in \{(\alpha - \beta) \cup (\beta - \alpha)\} \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.</mrow>
+                <mrow>\amp [\text{*251·35}] \qquad \supset .\, \alpha (P_{\mathrm{cl}} \mathbin{\dot{\cup}} \breve{P}_{\mathrm{cl}}) \beta \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·361 -->
+    <paragraphs xml:id="star-251-361">
+        <title>*251·361</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \breve{P} \in \Omega \,.\supset .\, P_{\mathrm{lc}} \in \mathrm{Ser} \qquad [\text{*251·36} \,.\, \text{*170·101}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·37 -->
+    <paragraphs xml:id="star-251-37">
+        <title>*251·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_{\mathrm{cl}} = P_{\mathrm{df}} \qquad [\text{*251·35} \,.\, \text{*171·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·371 -->
+    <paragraphs xml:id="star-251-371">
+        <title>*251·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \breve{P} \in \Omega \,.\supset .\, P_{\mathrm{lc}} = P_{\mathrm{fd}} \qquad [\text{*251·37} \,.\, \text{*170·101} \,.\, \text{*171·101}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·4 -->
+    <paragraphs xml:id="star-251-4">
+        <title>*251·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \mathrm{Rel}^3\,\mathrm{arithm} \cap \mathrm{Bord} \,.\, C\desc P \subset \mathrm{Bord} \,.\, C\desc\Sigma\desc P \subset \mathrm{Bord} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \Sigma\desc\Sigma\desc P \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A dot stands above the P of the first line's Sigma'P; read as a speck. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·2} \,.\supset :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Bord} \,.\, C\desc\Sigma\desc P \subset \mathrm{Bord} \,.</mrow>
+                <mrow>\amp [\text{*251·2}] \qquad \supset .\, \Sigma\desc\Sigma\desc P \in \mathrm{Bord} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·41 -->
+    <paragraphs xml:id="star-251-41">
+        <title>*251·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \mathrm{Rel}^3\,\mathrm{arithm} \cap \Omega \,.\, C\desc P \subset \Omega \,.\, C\desc\Sigma\desc P \subset \Omega \,.\supset .\, \Sigma\desc\Sigma\desc P \in \Omega</mrow>
+                <mrow>\amp [\text{*204·54} \,.\, \text{*251·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·42 -->
+    <paragraphs xml:id="star-251-42">
+        <title>*251·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, Q \in \Omega \,.\supset .\, P^Q, (P \mathbin{\mathrm{exp}} Q) \in \mathrm{Ser} \qquad [\text{*204·59} \,.\, \text{*250·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·43 -->
+    <paragraphs xml:id="star-251-43">
+        <title>*251·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NR} \,.\, \alpha \subset \mathrm{Ser} \,.\, \beta \in \mathrm{NO} \,.\supset .\, (\alpha \mathbin{\mathrm{exp}_r} \beta) \in \mathrm{NR} \,.\, (\alpha \mathbin{\mathrm{exp}_r} \beta) \subset \mathrm{Ser}</mrow>
+                <mrow>\amp [\text{*186·13} \,.\, \text{*251·42}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·44 -->
+    <!-- A reader has underlined the statement and the proof in pencil; not transcribed. -->
+    <paragraphs xml:id="star-251-44">
+        <title>*251·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO} - \iota\desc 0_r \,.\, \beta \in \mathrm{NO} - \iota\desc 0_r \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \beta \neq 0_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- \pmdarrow: a downward arrow with a point and a comma under it, followed by the turned semicolon. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*165·27} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P \in \alpha \,.\, Q \in \beta \,.\supset .\, P \pmdarrow \pmsemi Q \in \Omega - \iota\desc\dot{\Lambda} \,.\, C\desc P \pmdarrow \pmsemi Q \subset \Omega - \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*251·33.*176·1}] \qquad \supset .\, \dot{\exists}!\,(P \mathbin{\mathrm{exp}} Q) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*186·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 24 (PDF 38) -->
+    <!-- Original: *251·5 -->
+    <paragraphs xml:id="star-251-5">
+        <title>*251·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, P \,.\, Q \in \mathrm{Bord} \,.\supset .\, P \pmdarrow \pmsemi Q \in \mathrm{Bord} \qquad [\text{*165·25} \,.\, \text{*251·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·51 -->
+    <paragraphs xml:id="star-251-51">
+        <title>*251·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, P \,.\, Q \in \Omega \,.\supset .\, P \pmdarrow \pmsemi Q \in \Omega \qquad [\text{*165·25} \,.\, \text{*204·21} \,.\, \text{*251·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·52 -->
+    <paragraphs xml:id="star-251-52">
+        <title>*251·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Bord} \,.\supset .\, C\desc P \pmdarrow \pmsemi Q \subset \mathrm{Bord} \qquad [\text{*165·26} \,.\, \text{*251·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·53 -->
+    <paragraphs xml:id="star-251-53">
+        <title>*251·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, C\desc P \pmdarrow \pmsemi Q \in \Omega \qquad [\text{*165·26} \,.\, \text{*204·22} \,.\, \text{*251·52}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·54 -->
+    <paragraphs xml:id="star-251-54">
+        <title>*251·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \mathrm{Bord} \,.\supset .\, P \times Q \in \mathrm{Bord}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*165·21} \,.\, \text{*251·5·52} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, Q \,.\supset .\, Q \pmdarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Bord} \,.\, C\desc Q \pmdarrow \pmsemi P \subset \mathrm{Bord} \,.</mrow>
+                <mrow>\amp [\text{*251·2.*166·1}] \supset .\, P \times Q \in \mathrm{Bord} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*166·13} \,.\, \text{*250·4} \,.\supset \vdash :\, Q = \dot{\Lambda} \,.\supset .\, P \times Q \in \mathrm{Bord} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·55 -->
+    <paragraphs xml:id="star-251-55">
+        <title>*251·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\supset .\, P \times Q \in \Omega \qquad [\text{*251·54} \,.\, \text{*204·55}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·56 -->
+    <paragraphs xml:id="star-251-56">
+        <title>*251·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO} \,.\supset .\, \alpha \mathbin{\dot{\times}} \beta \in \mathrm{NO} \qquad [\text{*184·13} \,.\, \text{*251·55·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·6 -->
+    <paragraphs xml:id="star-251-6">
+        <title>*251·6</title>
+        <p>
+            <!-- Both iotas of the last line carry breves, printed low, under the line above. -->
+            <md>
+                <mrow>\amp \vdash :\, P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \Omega \,.\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\desc\mathrm{smor} \,.</mrow>
+                <mrow>\amp \qquad\qquad \mu = \hat{\lambda}\{(\exists N) \,.\, N \in C\desc Q \,.\, \lambda = (S\desc N) \mathrel{\overline{\mathrm{smor}}} N\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \breve{\iota} \restriction \mu \in \epsilon_\Delta\desc\mu \,.\, \dot{s}\desc\breve{\iota}\pdesc\mu \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·6} \,.\, \text{*251·111} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \subset 1 \,.</mrow>
+                <mrow>\amp [\text{*83·43}] \qquad \supset .\, \breve{\iota} \restriction \mu \in \epsilon_\Delta\desc\mu \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*164·43}] \qquad \supset .\, \dot{s}\desc\breve{\iota}\pdesc\mu \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·61 -->
+    <paragraphs xml:id="star-251-61">
+        <title>*251·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, C\desc P \subset \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \exists!\,(P \mathrel{\overline{\mathrm{smor}}} Q) \cap \mathrm{Rl}\desc\mathrm{smor} \,.\equiv .\, P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\,(P \mathrel{\overline{\mathrm{smor}}} Q) \cap \mathrm{Rl}\desc\mathrm{smor} \,.\supset .\, P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*164·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·62 -->
+    <paragraphs xml:id="star-251-62">
+        <title>*251·62</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*251·61} \,.\, \exists!\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\desc\mathrm{smor} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\desc P \mathrel{\mathrm{smor}} \Sigma\desc Q \,.\, \Pi\desc P \mathrel{\mathrm{smor}} \Pi\desc Q \,.</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\,\mathrm{Nr}\desc P = \Sigma\,\mathrm{Nr}\desc Q \,.\, \Pi\,\mathrm{Nr}\desc P = \Pi\,\mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*164·151} \,.\, \text{*251·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \mathrel{\mathrm{smor}} \Sigma\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*172·44} \,.\, \text{*251·61} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Pi\desc P \mathrel{\mathrm{smor}} \Pi\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*183·13} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\,\mathrm{Nr}\desc P = \Sigma\,\mathrm{Nr}\desc Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*185·1} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Pi\,\mathrm{Nr}\desc P = \Pi\,\mathrm{Nr}\desc Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,. \qquad \supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 25 (PDF 39) -->
     <p>
-        Not yet transcribed (printed pages 18-26).
+        In the above proposition, the hypothesis <q><m>P, Q \in \mathrm{Rel}^2\,\mathrm{excl}</m></q> is unnecessary
+        for <m>\Sigma\,\mathrm{Nr}\desc P = \Sigma\,\mathrm{Nr}\desc Q</m> and <m>\Pi\,\mathrm{Nr}\desc P = \Pi\,\mathrm{Nr}\desc Q</m>, as appears from *183·14<!-- XREF: Volume II, *183·14, not in this book --> and
+        *185·12<!-- XREF: Volume II, *185·12, not in this book -->. Thus we have
     </p>
+
+    <!-- Original: *251·621 -->
+    <paragraphs xml:id="star-251-621">
+        <title>*251·621</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, C\desc P \subset \Omega \,.\, \exists!\,(P \mathrel{\overline{\mathrm{smor}}} Q) \cap \mathrm{Rl}\desc\mathrm{smor} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\,\mathrm{Nr}\desc P = \Sigma\,\mathrm{Nr}\desc Q \,.\, \Pi\,\mathrm{Nr}\desc P = \Pi\,\mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In (2) the closing brace is broken in the print (it looks like a parenthesis with a tail); the opening brace requires it. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*151·65} \,.\, \text{*182·05·162} \,. \qquad \supset \vdash .\, \pmarcarrow \restriction C\desc P \in (\pmarcarrow \pmsemi P) \mathrel{\overline{\mathrm{smor}}} P \cap \mathrm{Rl}\desc\mathrm{smor} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*151·162} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \{(\pmarcarrow \pmsemi P) \mathrel{\overline{\mathrm{smor}}} (\pmarcarrow \pmsemi Q)\} \cap \mathrm{Rl}\desc\mathrm{smor} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·111} \,.\, \text{*182·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc \pmarcarrow \pmsemi P \subset \Omega \,.\, \pmarcarrow \pmsemi P, \pmarcarrow \pmsemi Q \in \mathrm{Rel}^2\,\mathrm{excl} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*251·62} \,.\, \text{*183·14} \,.\, \text{*185·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·63 -->
+    <paragraphs xml:id="star-251-63">
+        <title>*251·63</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NO} - \iota\desc\Lambda \,.\, \beta \in \mathrm{NR} \,.\, P \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, P \in \beta \,.\, C\desc P \subset \alpha \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\desc P \in \beta \mathbin{\dot{\times}} \alpha \,.\, \Sigma\,\mathrm{Nr}\desc P = \beta \mathbin{\dot{\times}} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*164·47} \,.\, \text{*165·27·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in \alpha \,.\, \alpha \neq 0_r \,.\supset .\, Q \pmdarrow \pmsemi P \in \beta \,.\, C\desc Q \pmdarrow \pmsemi P \subset \alpha \,.\, P, Q \pmdarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \,.</mrow>
+                <mrow>\amp [\text{*164·47}] \qquad \supset .\, \exists!\,(Q \pmdarrow \pmsemi P) \mathrel{\overline{\mathrm{smor}}} P \cap \mathrm{Rl}\desc\mathrm{smor} \,.\, P, Q \pmdarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \,.</mrow>
+                <mrow>\amp [\text{*251·61}] \qquad \supset .\, (Q \pmdarrow \pmsemi P) \mathrel{\mathrm{smor}\,\mathrm{smor}} P \,.</mrow>
+                <mrow>\amp [\text{*164·151.*166·1}] \qquad \supset .\, (P \times Q) \mathrel{\mathrm{smor}} \Sigma\desc P \,.</mrow>
+                <mrow>\amp [\text{*184·13}] \qquad \supset .\, \Sigma\desc P \in \beta \mathbin{\dot{\times}} \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \neq 0_r \,.\supset .\, \Sigma\desc P \in \beta \mathbin{\dot{\times}} \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*162·42} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha = 0_r \,.\supset .\, \Sigma\desc P = \dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*184·16}] \qquad \supset .\, \Sigma\desc P \in \beta \mathbin{\dot{\times}} \alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\desc P \in \beta \mathbin{\dot{\times}} \alpha \tag{4}</mrow>
+                <mrow>\amp [\text{*183·13}] \qquad \supset .\, \Sigma\,\mathrm{Nr}\desc P = \beta \mathbin{\dot{\times}} \alpha \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·64 -->
+    <paragraphs xml:id="star-251-64">
+        <title>*251·64</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*251·63} \,.\supset .\, \Pi\desc P \in (\alpha \mathbin{\mathrm{exp}_r} \beta) \,.\, \Pi\,\mathrm{Nr}\desc P = \alpha \mathbin{\mathrm{exp}_r} \beta</mrow>
+                <mrow>\amp [\text{Proof as in *251·63}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·65 -->
+    <paragraphs xml:id="star-251-65">
+        <title>*251·65</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NO} - \iota\desc\Lambda \,.\, \beta \in \mathrm{NR} \,.\, P \in \beta \,.\, C\desc P \subset \alpha \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \Sigma\,\mathrm{Nr}\desc P = \beta \mathbin{\dot{\times}} \alpha \,.\, \Pi\,\mathrm{Nr}\desc P = \alpha \mathbin{\mathrm{exp}_r} \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*182·16} \,.\, \text{*183·231} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in \alpha \,.\supset .\, \pmarcarrow \pmsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, \pmarcarrow \pmsemi P \in \mathrm{Nr}\desc P \,.\, C\desc \pmarcarrow \pmsemi P \subset \mathrm{Nr}\desc Q \,. \tag{1}</mrow>
+                <!-- page 26 (PDF 40) -->
+                <mrow>\amp [\text{*251·63}] \qquad \supset .\, \Sigma\,\mathrm{Nr}\desc \pmarcarrow \pmsemi P = \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*183·14}] \qquad \supset .\, \Sigma\,\mathrm{Nr}\desc P = \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc Q</mrow>
+                <mrow>\amp [\text{*152·45}] \qquad\qquad = \beta \mathbin{\dot{\times}} \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*10·23} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Sigma\,\mathrm{Nr}\desc P = \beta \mathbin{\dot{\times}} \alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·64} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \alpha \,.\supset .\, \Pi\,\mathrm{Nr}\desc \pmarcarrow \pmsemi P = (\mathrm{Nr}\desc Q) \mathbin{\mathrm{exp}_r} (\mathrm{Nr}\desc P) \,.</mrow>
+                <mrow>\amp [\text{*185·1·12}] \qquad \supset .\, \Pi\,\mathrm{Nr}\desc P = (\mathrm{Nr}\desc Q) \mathbin{\mathrm{exp}_r} (\mathrm{Nr}\desc P)</mrow>
+                <mrow>\amp [\text{*152·45}] \qquad\qquad = \alpha \mathbin{\mathrm{exp}_r} \beta \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*10·23} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \Pi\,\mathrm{Nr}\desc P = \alpha \mathbin{\mathrm{exp}_r} \beta \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        In virtue of the above proposition, the usual relations of addition to
+        multiplication, and of multiplication to exponentiation, when the summands
+        or the factors are all equal, can be established without the multiplicative
+        axiom, provided the summands, or the factors, are <em>ordinal</em> numbers.
+    </p>
+
+    <!-- Original: *251·7 -->
+    <paragraphs xml:id="star-251-7">
+        <title>*251·7</title>
+        <p>
+            <!-- The subscript of the last 2 is the small glyph printed for the subscript alpha of the implication sign -->
+            <!-- (as on PDF 33); read as alpha, which is also the notation of *65·01 cited at the end of the proof. -->
+            <md>
+                <mrow>\vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.\equiv .\, \exists!\, 2_r \cap t_{00}\desc\alpha \,.\equiv .\, \exists!\, 2 \cap t\desc\alpha \,.\equiv .\, \exists!\, 2_\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*64·55} \,. \qquad \supset \vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.\equiv .\, (\exists P) \,.\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\, C\desc P \subset t_0\desc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*200·12} \,.\supset \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, (\exists x, y) \,.\, x, y \in C\desc P \,.\, x \neq y \,.</mrow>
+                <mrow>\amp [\text{*153·201.*55·3}] \qquad \supset .\, \exists!\, 2_r \cap \mathrm{Rl}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.\supset .\, (\exists P) \,.\, C\desc P \subset t_0\desc\alpha \,.\, \exists!\, 2_r \cap \mathrm{Rl}\desc P \,.</mrow>
+                <mrow>\amp [\text{*33·265}] \qquad \supset .\, (\exists Q) \,.\, Q \in 2_r \,.\, C\desc Q \subset t_0\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*64·55}] \qquad \supset .\, \exists!\, 2_r \cap t_{00}\desc\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*251·16·122} \,.\supset \vdash :\, \exists!\, 2_r \cap t_{00}\desc\alpha \,.\supset .\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad \supset \vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.\equiv .\, \exists!\, 2_r \cap t_{00}\desc\alpha \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*64·55} \,. \qquad \supset \vdash :\, \exists!\, 2_r \cap t_{00}\desc\alpha \,.\equiv .\, (\exists x, y) \,.\, x \neq y \,.\, x, y \in t_0\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*63·62}] \qquad\qquad \equiv .\, (\exists x, y) \,.\, x \neq y \,.\, \iota\desc x \cup \iota\desc y \in t\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*54·26}] \qquad\qquad \equiv .\, \exists!\, 2 \cap t\desc\alpha \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\, (\text{*65·01}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *251·71 -->
+    <paragraphs xml:id="star-251-71">
+        <title>*251·71</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash .\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\mathrm{Cls} \,.\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\mathrm{Rel}</mrow>
+                <mrow>\amp [\text{*251·7} \,.\, \text{*101·42·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
 </chapter>
