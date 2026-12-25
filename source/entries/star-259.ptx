@@ -2,7 +2,566 @@
 <!-- Original: *259. Inductively defined correlations -->
 <chapter xml:id="star-259" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Inductively defined correlations</title>
+    <!-- page 102 (PDF 116) -->
+    <!-- The scan prints the heading "*259. INDUCTIVELY DEFINED CORRELATIONS." in the upper part of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae are kept as printed text, without -->
+    <!-- links, as in star-258.  Signs: \mathrel{\dot{\subset}} is relational inclusion (a C with a point -->
+    <!-- inside), \subset class inclusion (a plain C), each read on a zoom; \fieldlim the hook with a barb at -->
+    <!-- top and foot (P ⫯ D'T, Q ⫯ beta), \restriction the hook with a barb at the top only (*259·17·171); -->
+    <!-- \pmsemi the sign of T;Q (*150); \mathbin{|} the relative product; (A_W \ast A) the transfinite -->
+    <!-- ancestral of *257; A\,(A_W, \dot{\Lambda}) the notation of *257·02. -->
+
+    <!-- Original: italic heading "Summary of *259." -->
+    <paragraphs xml:id="star-259-summary">
+        <title>Summary of *259</title>
+
+        <p>
+            In the theory of well-ordered relations, we often have occasion to define
+            a relation (which is generally of the nature of a correlation) by the following
+            process: Given a relation <m>S</m>, let <m>W\desc S</m> be a relation (generally a couple) which
+            is a function of <m>S</m>. Let us put
+            <md>
+                <mrow>\breve{A}_W\desc S = S \mathbin{\dot{\cup}} W\desc S.</mrow>
+            </md>
+            Then, starting from <m>\dot{\Lambda}</m>, we form the series
+            <md>
+                <mrow>\dot{\Lambda},\ \breve{A}_W\desc\dot{\Lambda},\ \breve{A}_W\desc\breve{A}_W\desc\dot{\Lambda},\ \text{etc.,}</mrow>
+            </md>
+            each of which contains all its predecessors. We proceed to the limit by
+            taking the sum of all these relations, <em>i.e.</em> <m>\dot{s}\desc\overleftarrow{(A_W)}_\ast\desc\dot{\Lambda}</m>; we then proceed to
+            <m>\breve{A}_W\desc\dot{s}\desc\overleftarrow{(A_W)}_\ast\desc\dot{\Lambda}</m>, and so on, as long as possible. The sum of all the relations
+            so obtained is a function of <m>W</m>, and is often important.
+        </p>
+
+        <p>
+            As an example, we may consider the correlation of two well-ordered
+            series <m>P</m>, <m>Q</m>, which is dealt with in <xref ref="star-259-2" text="custom">*259·2</xref><mdash/><xref ref="star-259-25" text="custom">·25</xref> below. In this case, we put
+            <md>
+                <mrow>W = \hat{X}\hat{T}\{X = \mathrm{seq}_P\desc\mathrm{D}\desc T \downarrow \mathrm{seq}_Q\desc\convdom\desc T\}.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\amp W\desc\dot{\Lambda} = \breve{A}_W\desc\dot{\Lambda} = B\desc P \downarrow B\desc Q = 1_P \downarrow 1_Q,</mrow>
+                <mrow>\amp \breve{A}_W\desc\breve{A}_W\desc\dot{\Lambda} = 1_P \downarrow 1_Q \mathbin{\dot{\cup}} 2_P \downarrow 2_Q,</mrow>
+            </md>
+            and so on.
+        </p>
+
+        <p>
+            Proceeding in this fashion, we can continue until one at least of the
+            two series <m>P</m>, <m>Q</m> is exhausted. We thus obtain a new proof that, of any two
+            well-ordered series, one must be similar to a section of the other.
+        </p>
+
+        <p>
+            For convenience of notation, let us put temporarily
+            <md>
+                <mrow>A = \hat{S}\hat{T}\,(S \mathrel{\dot{\subset}} T \,.\, S \neq T) \quad \mathrm{Dft}.</mrow>
+            </md>
+            We then have <m>A \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, A_W \in \mathrm{Rl}\desc A \cap \mathrm{Cls} \to 1</m>, which is part of the
+            hypothesis of *257·27<!-- XREF: star-257, *257·27 --> and following propositions. The rest of this hypothesis
+            follows by analogy from <xref ref="star-258-14" text="custom">*258·14</xref>. We now put
+            <!-- A speck to the left of the next display; not part of the text. -->
+            <md>
+                <mrow>W_A = \dot{s}\desc(A_W \ast A)\desc\dot{\Lambda} \quad \mathrm{Df}.</mrow>
+            </md>
+            Then <m>W_A</m> correlates the whole of <m>P</m> with part or the whole of <m>Q</m>, or vice
+            versa. This is proved in <xref ref="star-259-25" text="custom">*259·25</xref>, below.
+        </p>
+
+        <!-- page 103 (PDF 117) -->
+        <p>
+            For other values of <m>W</m>, we get other results, often of a useful kind; for
+            example we shall have occasion to use the methods of this number in <xref ref="star-273" text="custom">*273</xref>,
+            which deals with series similar to the series of rationals.
+        </p>
+
+        <p>
+            The present number gives, first, some elementary properties of <m>(A_W \ast A)\desc\dot{\Lambda}</m>
+            and <m>W_A</m> for a general relation <m>W</m>, concerning which we only assume that
+            <m>W\desc S</m> is never contained in <m>S</m>, <em>i.e.</em> <m>W \mathbin{\dot{\cap}} (\dot{\subset}) = \dot{\Lambda}</m> (except in <xref ref="star-259-121" text="custom">*259·121</xref><xref ref="star-259-13" text="custom">·13</xref>, where
+            we also assume <m>W \in 1 \to \mathrm{Cls}</m>). We then proceed to deal specially with the
+            case where
+            <!-- Specks above the "=" of the next display and over the e of "explained"; not part of the text. -->
+            <md>
+                <mrow>W = \hat{X}\hat{T}\{X = \mathrm{seq}_P\desc\mathrm{D}\desc T \downarrow \mathrm{seq}_Q\desc\convdom\desc T\}</mrow>
+            </md>
+            as explained above.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions. -->
+
+    <!-- Original: *259·01 -->
+    <paragraphs xml:id="star-259-01">
+        <title>*259·01</title>
+        <p>
+            <md>
+                <mrow>A = \hat{S}\hat{T}\,(S \mathrel{\dot{\subset}} T \,.\, S \neq T) \quad \mathrm{Dft}\ [\text{*259}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·02 -->
+    <paragraphs xml:id="star-259-02">
+        <title>*259·02</title>
+        <p>
+            <md>
+                <mrow>A_W = \hat{S}\hat{T}\,(T = S \mathbin{\dot{\cup}} W\desc S) \quad \mathrm{Dft}\ [\text{*259}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·03 -->
+    <paragraphs xml:id="star-259-03">
+        <title>*259·03</title>
+        <p>
+            <md>
+                <mrow>W_A = \dot{s}\desc(A_W \ast A)\desc\dot{\Lambda} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A speck over the i of "essential"; not part of the text. -->
     <p>
-        Not yet transcribed (printed pages 102-107).
+        In the following propositions, which result from those of <xref ref="star-258" text="custom">*258</xref>, it is
+        essential to have <m>A_W \mathrel{\dot{\subset}} A</m>. For this we require that <m>W\desc S</m>, when it exists,
+        shall not be contained in <m>S</m>. It will be observed that, according to the above
+        definition,
+        <md>
+            <mrow>A_\ast = \hat{S}\hat{T}\,(S \mathrel{\dot{\subset}} T).</mrow>
+        </md>
+        Hence instead of using <q><m>\dot{\subset}</m></q> as a relation, which is notationally awkward, we
+        shall use <m>A_\ast</m>. Thus the condition we wish to impose upon <m>W</m> is that we are
+        never to have <m>(W\desc S) A_\ast S</m>. This is insured by
+        <md>
+            <mrow>W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda},</mrow>
+        </md>
+        which accordingly appears as hypothesis in the following propositions.
+    </p>
+
+    <!-- Original: *259·1 -->
+    <paragraphs xml:id="star-259-1">
+        <title>*259·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, A \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, \mathrm{lt}_A \in 1 \to \mathrm{Cls} :</mrow>
+                <mrow>\amp \qquad\qquad W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} \,.\supset .\, A_W \in \mathrm{Rl}\desc A \cap \mathrm{Cls} \to 1 \,.\, A\,(A_W, \dot{\Lambda}) \in \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \text{As in *258·14,} \qquad \vdash .\, \mathrm{lt}_A \in 1 \to \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·18} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, M W S \,.\supset .\, \sim(M \mathrel{\dot{\subset}} S) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (\text{*259·02}) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, S A_W T \,.\supset .\, S \mathrel{\dot{\subset}} T \,.\, S \neq T \,.</mrow>
+                <mrow>\amp [(\text{*259·01})] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, S A T \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*258·202} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        In the following proposition, the notation <m>A\,(A_W, \dot{\Lambda})</m> is that defined in
+        *257·02<!-- XREF: star-257, *257·02 -->, adopted because <m>A_W</m> cannot conveniently be used as a suffix.
+    </p>
+
+    <!-- Original: *259·11 -->
+    <paragraphs xml:id="star-259-11">
+        <title>*259·11</title>
+        <p>
+            <!-- A speck under the B of B'Cnv; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{E}!\, W\desc\dot{\Lambda} \,.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad W_A = B\desc\mathrm{Cnv}\desc A\,(A_W, \dot{\Lambda}) \,.\, \dot{s}\pdesc\mathrm{Cl}\desc(A_W \ast A)\desc\dot{\Lambda} \subset (A_W \ast A)\desc\dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·242} \,.\, \text{*259·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \,.\supset .\, \dot{s}\desc\lambda \in (A_W \ast A)\desc\dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad\qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, W_A \in (A_W \ast A)\desc\dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*41·13} \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} - \iota\desc W_A \,.\supset .\, T A W_A \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 104 (PDF 118) -->
+    <!-- Original: *259·111 -->
+    <paragraphs xml:id="star-259-111">
+        <title>*259·111</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} \,.\, S, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset :\, S \mathrel{\dot{\subset}} T \,.\vee .\, T \mathrel{\dot{\subset}} S</mrow>
+                <mrow>\amp \qquad [\text{*259·1} \,.\, \text{*257·36}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·12 -->
+    <paragraphs xml:id="star-259-12">
+        <title>*259·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, S \in \mathrm{D}\desc A_W \,.\equiv .\, \mathrm{E}!\, W\desc S \qquad [(\text{*259·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·121 -->
+    <paragraphs xml:id="star-259-121">
+        <title>*259·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, W \in 1 \to \mathrm{Cls} \,.\supset .\, \mathrm{D}\desc A_W = \convdom\desc W \qquad [\text{*259·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·122 -->
+    <paragraphs xml:id="star-259-122">
+        <title>*259·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} \,.\, x W_A y \,.\, \lambda = (A_W \ast A)\desc\dot{\Lambda} \cap \hat{T}\{\sim(xTy)\} \,.\supset .\, x\,(W\desc\dot{s}\desc\lambda)\,y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the sign of implication in the third line, and a comma-like mark for the point after -->
+            <!-- "(3)" in the fifth; read as points. -->
+            <!-- As printed: A_W (without the breve) in the fifth to eighth lines, where the summary writes the -->
+            <!-- breve (600-dpi zoom). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*259·11} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\lambda \in (A_W \ast A)\desc\dot{\Lambda} \,. \tag{1}</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \dot{s}\desc\lambda \in \lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*257·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\lambda \in \mathrm{D}\desc A_W \,.</mrow>
+                <mrow>\amp [\text{*259·12}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{E}!\, W\desc\dot{s}\desc\lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\dot{s}\desc\lambda)\, A\, (A_W\desc\dot{s}\desc\lambda) \,.</mrow>
+                <mrow>\amp [\text{*257·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, A_W\desc\dot{s}\desc\lambda \in (A_W \ast A)\desc\dot{\Lambda} - \lambda \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim\{x\,(\dot{s}\desc\lambda)\,y\} \,.\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \,.</mrow>
+                <mrow>\amp [(\text{*259·02})] \qquad\qquad\qquad\qquad\qquad \supset .\, x\,(W\desc\dot{s}\desc\lambda)\,y :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·13 -->
+    <paragraphs xml:id="star-259-13">
+        <title>*259·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} \,.\, W \in 1 \to \mathrm{Cls} \,.\supset .\, W_A = \dot{s}\desc W\pdesc(A_W \ast A)\desc\dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*259·122} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, W_A \mathrel{\dot{\subset}} \dot{s}\desc W\pdesc(A_W \ast A)\desc\dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·123} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc W\pdesc(A_W \ast A)\desc\dot{\Lambda} \mathrel{\dot{\subset}} W_A \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·14 -->
+    <paragraphs xml:id="star-259-14">
+        <title>*259·14</title>
+        <p>
+            <!-- A speck after the last "Cls" of the second line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, S \in (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to \mathrm{Cls} \cap \convdom\desc W \,.\supset_S .</mrow>
+                <mrow>\amp \qquad\qquad W\desc S \in 1 \to \mathrm{Cls} \,.\, \convdom\desc S \cap \convdom\desc W\desc S = \Lambda :\supset .\, W_A \in 1 \to \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck before S at the start of the second line. -->
+            <!-- As printed: the breve over A_W in line (1). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*71·24} \,.\, (\text{*259·02}) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad S \in (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to \mathrm{Cls} \,.\supset .\, \breve{A}_W\desc S \in (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to \mathrm{Cls} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*259·111} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, S, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset :\, S \mathrel{\dot{\subset}} T \,.\vee .\, T \mathrel{\dot{\subset}} S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \,.\, x\,(\dot{s}\desc\lambda)\,z \,.\, y\,(\dot{s}\desc\lambda)\,z \,.\supset .\, (\exists T) \,.\, T \in \lambda \,.\, xTz \,.\, yTz \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to \mathrm{Cls} \,.\, x\,(\dot{s}\desc\lambda)\,z \,.\, y\,(\dot{s}\desc\lambda)\,z \,.\supset .\, x = y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to \mathrm{Cls} \,.\supset .\, \dot{s}\desc\lambda \in 1 \to \mathrm{Cls} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*258·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (A_W \ast A)\desc\dot{\Lambda} \subset 1 \to \mathrm{Cls} \,.</mrow>
+                <mrow>\amp [\text{*259·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, W_A \in 1 \to \mathrm{Cls} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·141 -->
+    <paragraphs xml:id="star-259-141">
+        <title>*259·141</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, S \in (A_W \ast A)\desc\dot{\Lambda} \cap \mathrm{Cls} \to 1 \cap \convdom\desc W \,.\supset_S .</mrow>
+                <mrow>\amp \qquad\qquad W\desc S \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc S \cap \mathrm{D}\desc W\desc S = \Lambda :\supset .\, W_A \in \mathrm{Cls} \to 1</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *259·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 105 (PDF 119) -->
+    <!-- Original: *259·15 -->
+    <paragraphs xml:id="star-259-15">
+        <title>*259·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, S \in (A_W \ast A)\desc\dot{\Lambda} \cap 1 \to 1 \cap \convdom\desc W \,.\supset_S .</mrow>
+                <mrow>\amp W\desc S \in 1 \to 1 \,.\, \mathrm{D}\desc S \cap \mathrm{D}\desc W\desc S = \Lambda \,.\, \convdom\desc S \cap \convdom\desc W\desc S = \Lambda :\supset .\, W_A \in 1 \to 1</mrow>
+                <mrow>\amp [\text{*259·14·141}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The following proposition is a lemma for *273·23<!-- XREF: star-273, *273·23 -->.
+    </p>
+
+    <!-- Original: *259·16 -->
+    <paragraphs xml:id="star-259-16">
+        <title>*259·16</title>
+        <p>
+            <!-- As printed: "P ⫯ (A_W'T)" (with the breve) in the second line, without D'. -->
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, T \in (A_W \ast A)\desc\dot{\Lambda} \cap \convdom\desc W \,.\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \,.\supset_T .</mrow>
+                <mrow>\amp \qquad\qquad P \fieldlim (\breve{A}_W\desc T) = (\breve{A}_W\desc T) \pmsemi Q :\supset :</mrow>
+                <mrow>\amp \qquad\qquad P \fieldlim \mathrm{D}\desc W_A = W_A \pmsemi Q :\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset_T .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck before the assertion sign of line (3). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*259·111} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad x\,(P \fieldlim \mathrm{D}\desc\dot{s}\desc\lambda)\,y \,.\equiv .\, (\exists T) \,.\, T \in \lambda \,.\, x\,(P \fieldlim \mathrm{D}\desc T)\,y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} :\, T \in \lambda \,.\supset_T .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q :\supset :</mrow>
+                <mrow>\amp \qquad\qquad x\,(P \fieldlim \mathrm{D}\desc\dot{s}\desc\lambda)\,y \,.\equiv .\, (\exists T) \,.\, T \in \lambda \,.\, x\,(T \pmsemi Q)\,y \,.</mrow>
+                <mrow>\amp [\text{*259·111}] \qquad\qquad\qquad\qquad\quad \equiv .\, (\exists S, T) \,.\, S, T \in \lambda \,.\, x\,(S \mathbin{|} Q \mathbin{|} \breve{T})\,y \,.</mrow>
+                <mrow>\amp [\text{*150·1}] \qquad\qquad\qquad\qquad\qquad \equiv .\, x\,\{(\dot{s}\desc\lambda) \pmsemi Q\}\,y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*258·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*259·11} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The two following propositions are lemmas for *273·22·212<!-- XREF: star-273, *273·22 and *273·212 -->.
+    </p>
+
+    <!-- Original: *259·17 -->
+    <paragraphs xml:id="star-259-17">
+        <title>*259·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, S \in (A_W \ast A)\desc\dot{\Lambda} \cap \convdom\desc W \,.\supset_S .</mrow>
+                <mrow>\amp \qquad\qquad \convdom\desc S \cap \convdom\desc W\desc S = \Lambda :\supset .\, \convdom \restriction (A_W \ast A)\desc\dot{\Lambda} \in 1 \to 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- First line: the reference is printed "*250·242" (500-dpi zoom), kept as printed; see the notes. -->
+            <!-- Second line: the mark over the first A_W is short and worn, read as the breve printed over the -->
+            <!-- second.  A speck before the bracket of the third line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·242} \,.\, \text{*257·35} \,.\, \text{*259·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, S, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\, S \neq T \,.\supset :\, \breve{A}_W\desc S \mathrel{\dot{\subset}} T \,.\vee .\, \breve{A}_W\desc T \mathrel{\dot{\subset}} S :</mrow>
+                <mrow>\amp [(\text{*259·02})] \qquad\qquad\qquad\qquad \supset :\, \convdom\desc W\desc S \subset \convdom\desc T \,.\vee .\, \convdom\desc W\desc T \subset \convdom\desc S :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\quad\; \supset :\, \convdom\desc S \neq \convdom\desc T :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·171 -->
+    <paragraphs xml:id="star-259-171">
+        <title>*259·171</title>
+        <p>
+            <!-- Specks over the sign of implication and beside the "=" of the second line. -->
+            <md>
+                <mrow>\amp \vdash :.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda} :\, S \in (A_W \ast A)\desc\dot{\Lambda} \cap \convdom\desc W \,.\supset_S .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{D}\desc S \cap \mathrm{D}\desc W\desc S = \Lambda :\supset .\, \mathrm{D} \restriction (A_W \ast A)\desc\dot{\Lambda} \in 1 \to 1</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *259·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·2 -->
+    <paragraphs xml:id="star-259-2">
+        <title>*259·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, W = \hat{X}\hat{T}\{X = \mathrm{seq}_P\desc\mathrm{D}\desc T \downarrow \mathrm{seq}_Q\desc\convdom\desc T\} \,.\supset .\, W_A \in 1 \to 1 \,.\, W \mathbin{\dot{\cap}} A_\ast = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the point between (1) and (2) in the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*72·182} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in \convdom\desc W \,.\supset .\, W\desc T \in 1 \to 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·2} \,. \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in \convdom\desc W \,.\supset .\, \mathrm{D}\desc T \cap \mathrm{D}\desc W\desc T = \Lambda \,.\, \convdom\desc T \cap \convdom\desc W\desc T = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*55·134} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in \convdom\desc W \,.\supset .\, \sim(W\desc T \mathrel{\dot{\subset}} T) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*259·15} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 106 (PDF 120) -->
+    <!-- Original: *259·21 -->
+    <paragraphs xml:id="star-259-21">
+        <title>*259·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, Q^2 \mathrel{\dot{\subset}} J \,.\supset .\, W_A \pmsemi Q \mathrel{\dot{\subset}} P \,.\, \mathrm{D}\desc W_A \subset C\desc P \,.\, \convdom\desc W_A \subset C\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·133} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in \convdom\desc W \,.\supset .\, (W\desc T) \pmsemi Q = \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·21} \,. \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{seq}_Q\desc\convdom\desc T \mathrel{\sim\in} Q\pdesc\convdom\desc T \,.</mrow>
+                <mrow>\amp [\text{*37·461}] \qquad\qquad\qquad\qquad\quad \supset .\, (W\desc T) \mathbin{|} Q \mathbin{|} \breve{T} = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·18} \,. \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{D}\desc A_W \subset C\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*41·43} \,.\, \text{*258·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc W_A \subset C\desc P \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad\qquad\qquad \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc W_A \subset C\desc Q \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*206·132} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .\, \mathrm{seq}_P\desc\mathrm{D}\desc T \in p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc T \,.</mrow>
+                <mrow>\amp [\text{*40·16}] \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{seq}_P\desc\mathrm{D}\desc T \in p\desc\overleftarrow{P}\pdesc T\pdesc\overrightarrow{Q}\desc\mathrm{seq}_Q\desc\convdom\desc T \,.</mrow>
+                <mrow>\amp [\text{*40·67}] \qquad\qquad\qquad\qquad\quad \supset .\, (T\pdesc\overrightarrow{Q}\desc\mathrm{seq}_Q\desc\convdom\desc T) \mathbin{\uparrow} \iota\desc\mathrm{seq}_P\desc\mathrm{D}\desc T \mathrel{\dot{\subset}} P \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (6) \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\, T \pmsemi Q \mathrel{\dot{\subset}} P \,.\supset .\, (\breve{A}_W\desc T) \pmsemi Q \mathrel{\dot{\subset}} P \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*259·111} \,. \supset \vdash ::\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} \,.\, x\,\{(\dot{s}\desc\lambda) \pmsemi Q\}\,y \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists T) \,.\, T \in \lambda \,.\, x\,(T \pmsemi Q)\,y :.</mrow>
+                <mrow>\amp [\text{*11·62.*10·23}] \qquad\qquad \supset :.\, T \in \lambda \,.\supset_T .\, T \pmsemi Q \mathrel{\dot{\subset}} P :\supset .\, xPy \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (8) \,.\, \mathrm{Comm} \,. \supset \vdash :.\, \lambda \subset (A_W \ast A)\desc\dot{\Lambda} :\, T \in \lambda \,.\supset_T .\, T \pmsemi Q \mathrel{\dot{\subset}} P :\supset .\, (\dot{s}\desc\lambda) \pmsemi Q \mathrel{\dot{\subset}} P \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (7) \,.\, (9) \,.\, \text{*258·242} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .\, T \pmsemi Q \mathrel{\dot{\subset}} P :</mrow>
+                <mrow>\amp [\text{*259·11}] \qquad\qquad\qquad\qquad\quad \supset :\, W_A \pmsemi Q \mathrel{\dot{\subset}} P \tag{10}</mrow>
+                <mrow>\amp \vdash .\, (10) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·211 -->
+    <paragraphs xml:id="star-259-211">
+        <title>*259·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, P^2 \mathrel{\dot{\subset}} J \,.\supset .\, \breve{W}_A \pmsemi P \mathrel{\dot{\subset}} Q \qquad [\text{Proof as in *259·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·22 -->
+    <paragraphs xml:id="star-259-22">
+        <title>*259·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, P \in \mathrm{connex} \,.\supset .\, \mathrm{D}\pdesc(A_W \ast A)\desc\dot{\Lambda} \subset \mathrm{sect}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Specks in the right margin beside "Dem." and under the last line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*211·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in \convdom\desc W \,.\, \mathrm{D}\desc T \in \mathrm{sect}\desc P \,.\supset .\, \mathrm{D}\desc\breve{A}_W\desc T \in \mathrm{sect}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*211·63} \,.\supset \vdash :\, \mathrm{D}\pdesc\lambda \subset \mathrm{sect}\desc P \,.\supset .\, \mathrm{D}\desc\dot{s}\desc\lambda \in \mathrm{sect}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*258·242} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·221 -->
+    <paragraphs xml:id="star-259-221">
+        <title>*259·221</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, Q \in \mathrm{connex} \,.\supset .\, \convdom\pdesc(A_W \ast A)\desc\dot{\Lambda} \subset \mathrm{sect}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·222 -->
+    <paragraphs xml:id="star-259-222">
+        <title>*259·222</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, P \in \mathrm{Ser} \,.\, \mathrm{E}!\, B\desc P \,.\, Q^2 \mathrel{\dot{\subset}} J \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad T \pmsemi Q \in C\desc P_\varsigma \qquad [\text{*259·21·22} \,.\, \text{*213·161}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·223 -->
+    <paragraphs xml:id="star-259-223">
+        <title>*259·223</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, Q \in \mathrm{Ser} \,.\, \mathrm{E}!\, B\desc Q \,.\, P^2 \mathrel{\dot{\subset}} J \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \breve{T} \pmsemi P \in C\desc Q_\varsigma</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·23 -->
+    <paragraphs xml:id="star-259-23">
+        <title>*259·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, P, Q \in \mathrm{Ser} \cap \convdom\desc B \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .</mrow>
+                <mrow>\amp \qquad (\exists M, N) \,.\, M \in C\desc P_\varsigma \,.\, N \in C\desc Q_\varsigma \,.\, T \in M \mathrel{\overline{\mathrm{smor}}} N \qquad [\text{*259·2·21·222·223}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 107 (PDF 121) -->
+    <!-- Original: *259·24 -->
+    <paragraphs xml:id="star-259-24">
+        <title>*259·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\ \text{*259·2} \,.\, P, Q \in \Omega \,.\supset :\, \mathrm{D}\desc W_A = C\desc P \,.\vee .\, \convdom\desc W_A = C\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P = \dot{\Lambda} \,.\supset .\, W_A = \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q = \dot{\Lambda} \,.\supset .\, W_A = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :.\, \mathrm{Hp} :\, P = \dot{\Lambda} \,.\vee .\, Q = \dot{\Lambda} :\supset :\, \mathrm{D}\desc W_A = C\desc P \,.\vee .\, \convdom\desc W_A = C\desc Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*259·11} \,.\, \text{*257·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, Q \,.\supset .\, W_A \mathrel{\sim\in} \mathrm{D}\desc A_W \,.</mrow>
+                <mrow>\amp [\text{*259·12}] \qquad\qquad\qquad\qquad\quad \supset .\, \sim(\mathrm{E}!\, \mathrm{seq}_P\desc\mathrm{D}\desc W_A \,.\, \mathrm{E}!\, \mathrm{seq}_Q\desc\convdom\desc W_A) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*252·1} \,.\, \text{*259·22·221} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, Q \,.\supset :\, \mathrm{D}\desc W_A = C\desc P \,.\vee .\, \convdom\desc W_A = C\desc Q \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *259·25 -->
+    <paragraphs xml:id="star-259-25">
+        <title>*259·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\ \text{*259·24} \,.\supset :\, (\exists\beta) \,.\, \beta \in \mathrm{sect}\desc Q \,.\, W_A \in P \mathrel{\overline{\mathrm{smor}}} (Q \fieldlim \beta) \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad (\exists\alpha) \,.\, \alpha \in \mathrm{sect}\desc P \,.\, W_A \in (P \fieldlim \alpha) \mathrel{\overline{\mathrm{smor}}} Q \qquad [\text{*259·23·24}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The above affords a new proof of <xref ref="star-254-37" text="custom">*254·37</xref>, which asserts that if <m>P</m> and <m>Q</m>
+        are well-ordered series, one must be similar to a section of the other. In
+        virtue of <xref ref="star-259-25" text="custom">*259·25</xref> (which has been proved without using the propositions of
+        <xref ref="star-254" text="custom">*254</xref>), <m>W_A</m> is the correlator which correlates the whole of one series with
+        part or the whole of the other.
+    </p>
+
+    <p>
+        It will be observed that the relations <m>(A_W \ast A)\desc\dot{\Lambda}</m> are the class of
+        correlators of sections of <m>P</m> with sections of <m>Q</m>, provided <m>P, Q \in \Omega - \iota\desc\dot{\Lambda}</m>; <em>i.e.</em>
+        <md>
+            <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*259·2} \,.\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad (A_W \ast A)\desc\dot{\Lambda} = \hat{T}\{(\exists M, N) \,.\, M \in C\desc P_\varsigma \,.\, N \in C\desc Q_\varsigma \,.\, T \in M \mathrel{\overline{\mathrm{smor}}} N\}.</mrow>
+        </md>
     </p>
 </chapter>
