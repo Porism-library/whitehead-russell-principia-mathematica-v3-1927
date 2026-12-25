@@ -2,7 +2,1077 @@
 <!-- Original: *300. Positive and negative integers, and numerical relations -->
 <chapter xml:id="star-300" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Positive and negative integers, and numerical relations</title>
-    <p>
-        Not yet transcribed (printed pages 235-243).
-    </p>
+    <!-- page 235 (PDF 249) -->
+    <!-- The scan prints the heading "*300. POSITIVE AND NEGATIVE INTEGERS, AND NUMERICAL RELATIONS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept as printed text. -->
+    <!-- Signs: the stroke with a barb at the top and one at the foot (limitation of the field, *36) is \fieldlim; the stroke -->
+    <!-- with one barb at the top (I ↾ C‘R) is \restriction.  The C with a dot inside (inclusion of relations) is a dotted -->
+    <!-- subset sign, as in star-250; the struck-through sign of identity is \neq.  The intervals R(x ⊢⊣ y) and Ŭ(0 ⊢ μ) are -->
+    <!-- \ivlboth and \ivlleft. -->
+
+    <!-- Original: italic heading "Summary of *300." -->
+    <paragraphs xml:id="star-300-summary">
+        <title>Summary of *300</title>
+
+        <p>
+            In this number, we introduce three definitions. We first define <q><m>U</m></q> as
+            meaning the relation which holds between <m>\mu +_{\mathrm{c}} \nu</m> and <m>\mu</m> whenever <m>\mu</m> and <m>\nu</m>
+            are existent inductive cardinals of the same type, and <m>\nu \neq 0</m>, and <m>\mu +_{\mathrm{c}} \nu</m> exists
+            in this type. Thus <m>U</m> is the relation <q>greater than</q> confined to existent
+            inductive cardinals of the same type. The definition is:
+            <md>
+                <mrow>\text{*300·01.}\quad U = (+_{\mathrm{c}} 1)_{\mathrm{po}} \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \quad \mathrm{Df}</mrow>
+            </md>
+            <!-- A speck after "Df" at the line end; not part of the text. -->
+        </p>
+
+        <p>
+            Then if <m>\mu</m> is an inductive cardinal which exists in the type in question,
+            <m>U_\mu</m> and <m>\breve{U}_\mu</m> are the corresponding positive and negative integers, where <q><m>U_\mu</m></q>
+            has the meaning defined in *121<!-- XREF: Volume II, *121, not in this book -->. It will be observed that <m>0 U_\mu \mu</m>, so that
+            <m>U_\mu</m> exists, when <m>\mu</m> exists in the type in question. We prove (<xref ref="star-300-15" text="custom">*300·15</xref>) that
+            <m>U</m> is a series, and (<xref ref="star-300-14" text="custom">*300·14</xref>) that its field consists of all existent inductive
+            cardinals of the type in question, its domain consists of all its field except 0,
+            and its converse domain of all its field except the greatest (if any). If the
+            axiom of infinity holds, <m>C\desc U</m> consists of all inductive cardinals.
+        </p>
+
+        <p>
+            It will be observed that <m>U</m> arranges the inductive cardinals in <em>descending</em>
+            order of magnitude. The reason for choosing this order instead of the
+            converse is that <m>U</m> is less required in its serial use than as leading to the
+            functional relations <m>U_\mu</m>. As explained at the end of Part I, Section D<!-- XREF: Volume I, Part I, Section D, not in this book -->, there
+            is a broad difference between functional and serial relations, and this
+            produces, where one relation (or its derivatives) is to have both uses, a
+            certain conflict of convenience as to the <em>sense</em> in which the relation is to be
+            taken. Considered as arranging the integers in a series, <m>U</m> would naturally
+            be defined so as to arrange them in <em>ascending</em> order of magnitude, as was
+            done with <q><m>N</m></q> in *123<!-- XREF: Volume II, *123, not in this book -->. But considered as functional relations, it is more
+            convenient and more natural to take (say) <m>+_{\mathrm{c}} 1</m> as the relation to start with,
+            and <m>-_{\mathrm{c}} 1</m> as its converse. Thus we want <m>\mu U_1 \nu</m> when <m>\mu = \nu +_{\mathrm{c}} 1</m>, <em>i.e.</em> we want
+            <m>U_1\desc\nu = \nu +_{\mathrm{c}} 1</m>; and this requires the definition of <m>U</m> given above.
+        </p>
+
+        <p>
+            We prove in this number (<xref ref="star-300-23" text="custom">*300·23</xref>) that <m>\breve{U}</m> is well-ordered, and (<xref ref="star-300-21" text="custom">*300·21</xref><xref ref="star-300-22" text="custom">·22</xref>)
+            is either finite or a progression. We also prove (<xref ref="star-300-17" text="custom">*300·17</xref><xref ref="star-300-18" text="custom">·18</xref>) that, if <m>\mu</m> is any
+            <!-- page 236 (PDF 250) -->
+            typically indefinite inductive cardinal, <m>\mu</m> and <m>\mu +_{\mathrm{c}} 1</m> will belong to <m>C\desc U</m> if <m>U</m>
+            is taken in a sufficiently high type.
+        </p>
+
+        <p>
+            Our other two definitions in this number define two classes of relations
+            which are of vital importance in the theory of ratio. We define <em>numerical
+            relations</em>, which are called <q>Rel num,</q> as one-one relations whose powers are
+            all contained in diversity, <em>i.e.</em> we put
+            <md>
+                <mrow>\text{*300·02.}\quad \mathrm{Rel\,num} = (1 \rightarrow 1) \cap \hat{R}\,(\mathrm{Pot}\desc R \subset \mathrm{Rl}\desc J) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We thus have (<xref ref="star-300-3" text="custom">*300·3</xref>)
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\equiv .\, R \in 1 \rightarrow 1 \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will be remembered that the hypothesis <m>R \in (\mathrm{Cls} \rightarrow 1) \cup (1 \rightarrow \mathrm{Cls}) \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>
+            played a great part in *121<!-- XREF: Volume II, *121, not in this book -->, and in all later work which depended upon *121<!-- XREF: Volume II, *121, not in this book -->.
+            <!-- A speck between "played" and "a"; not part of the text. -->
+            When both <m>R</m> and <m>\breve{R}</m> fulfil this hypothesis, we have <m>R \in \mathrm{Rel\,num}</m>, and
+            vice versa. We prove (<xref ref="star-300-44" text="custom">*300·44</xref>) that if <m>\sigma</m> is an inductive cardinal not zero,
+            and <m>P</m> is a series, then <m>P_\sigma</m> is a numerical relation, and so is <m>\breve{P}_\sigma</m>. If <m>P</m> is an
+            endless well-ordered series, <m>\mathrm{finid}\desc\breve{P}</m> (<em>i.e.</em> the class of relations <m>\breve{P}_\sigma</m>) is what
+            (in <xref ref="part-6-section-b" text="custom">Section B</xref>) we shall call a vector-family: <m>\breve{P}_\sigma</m> is the vector which carries
+            a term <m>\sigma</m> steps along the series.
+        </p>
+
+        <p>
+            In order to be able to deal with zero, we have to consider the application
+            of ratios, not only to such relations as are numerical in the above sense,
+            but also to relations contained in identity, because a relation contained
+            in identity may be regarded as a zero vector, so that (<em>e.g.</em>) if <m>P</m> is a
+            series, <m>I \restriction C\desc P</m> will have a zero ratio to <m>P_\sigma</m> if <m>\sigma</m> is an inductive cardinal
+            other than 0.
+            <!-- A speck after "cardinal" at the line end; not part of the text. -->
+        </p>
+
+        <p>
+            We therefore introduce a class <q>Rel num id</q> consisting of numerical
+            relations together with such as are contained in identity; these may be called
+            <em>numerical or identical relations</em>. They may be defined as one-one relations
+            whose powers, other than <m>R_0</m>, are contained in diversity, because, if <m>R \mathrel{\dot{\subset}} I</m>,
+            there are no powers other than <m>R_0</m>. Thus we put
+            <md>
+                <mrow>\text{*300·03.}\quad \mathrm{Rel\,num\,id} = (1 \rightarrow 1) \cap \hat{R}\,(\mathrm{Potid}\desc R - \iota\desc R_0 \subset \mathrm{Rl}\desc J) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            and we then prove
+            <md>
+                <mrow>\text{*300·33.}\quad \vdash .\, \mathrm{Rel\,num\,id} = \mathrm{Rl}\desc I \cup \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+
+        <p>
+            For the application of ratio, it is important to know under what circumstances
+            there exists a numerical relation <m>R</m> such that <m>R_\sigma</m> is not null. We
+            prove (<xref ref="star-300-45" text="custom">*300·45</xref>) that if <m>\sigma</m> is an inductive cardinal, and <m>P</m> is a series of
+            <m>\sigma +_{\mathrm{c}} 1</m> terms, then <m>(B\desc P)\, P_\sigma\, (B\desc\breve{P})</m>. Now we also prove (<xref ref="star-300-44" text="custom">*300·44</xref>) that if
+            <m>P</m> is a series, and <m>R = P_1</m>, <m>P_\sigma = R_\sigma</m> and <m>R</m> is a numerical relation. Hence
+            it follows, by *262·211<!-- XREF: star-262, *262·211 -->, that if <m>\sigma \neq 0</m> and <m>\alpha</m> is a class of <m>\sigma +_{\mathrm{c}} 1</m> terms, there is
+            <!-- page 237 (PDF 251) -->
+            a numerical relation <m>R</m> whose field is of the same type as <m>\alpha</m> and for which <m>R_\sigma</m>
+            exists. Remembering <xref ref="star-300-14" text="custom">*300·14</xref> (quoted above), this proposition is:
+            <md>
+                <mrow>\amp \text{*300·46.}\quad \vdash :\, \sigma \in \convdom\desc U - \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad (\exists P, R) \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\, R = P_1 \,.\, R \in \mathrm{Rel\,num} \,.\, t\desc C\desc R = t_0\desc\sigma \,.\, (B\desc R)\, R_\sigma\, (B\desc\breve{R})</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have conversely (<xref ref="star-300-47" text="custom">*300·47</xref>)
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, R_\sigma \,.\supset .\, \sigma \in \mathrm{NC\,ind} \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1) \cap t\desc C\desc R \,.\, \sigma \cap t\desc C\desc R \in \convdom\desc U,</mrow>
+            </md>
+            where <q>NC ind</q> has the meaning defined in *126<!-- XREF: Volume II, *126, not in this book -->, <em>i.e.</em> <q><m>\sigma \in \mathrm{NC\,ind}</m></q> means
+            that <m>\sigma</m> is a typically indefinite cardinal.
+        </p>
+
+        <p>
+            The number ends by propositions proving (<xref ref="star-300-52" text="custom">*300·52</xref>) that <m>U_\mu</m> is a
+            numerical relation, that (<xref ref="star-300-57" text="custom">*300·57</xref>)
+            <md>
+                <mrow>\dot{\exists}!\, (U_\xi)_\nu \mathbin{\dot{\cap}} (U_\eta)_\mu \,.\supset .\, \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu,</mrow>
+            </md>
+            and analogous theorems.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *300·01 -->
+    <paragraphs xml:id="star-300-01">
+        <title>*300·01</title>
+        <p>
+            <md>
+                <mrow>U = (+_{\mathrm{c}} 1)_{\mathrm{po}} \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·02 -->
+    <paragraphs xml:id="star-300-02">
+        <title>*300·02</title>
+        <p>
+            <!-- The label is followed by a stray point ("*300·02. ."); not part of the text. -->
+            <md>
+                <mrow>\mathrm{Rel\,num} = (1 \rightarrow 1) \cap \hat{R}\,(\mathrm{Pot}\desc R \subset \mathrm{Rl}\desc J) \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·03 -->
+    <paragraphs xml:id="star-300-03">
+        <title>*300·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rel\,num\,id} = (1 \rightarrow 1) \cap \hat{R}\,(\mathrm{Potid}\desc R - \iota\desc R_0 \subset \mathrm{Rl}\desc J) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·1 -->
+    <paragraphs xml:id="star-300-1">
+        <title>*300·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu U \nu \,.\equiv .\, \mu\, (+_{\mathrm{c}} 1)_{\mathrm{po}}\, \nu \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \qquad [(\text{*300·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·11 -->
+    <paragraphs xml:id="star-300-11">
+        <title>*300·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu U \nu \,.\equiv :</mrow>
+                <mrow>\amp \qquad\qquad \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda :\, (\exists \lambda) \,.\, \lambda \in \mathrm{NC\,induct} - \iota\desc 0 \,.\, \mu = \nu +_{\mathrm{c}} \lambda :</mrow>
+                <mrow>\amp \qquad \equiv :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda :\, (\exists \lambda) \,.\, \lambda \neq 0 \,.\, \mu = \nu +_{\mathrm{c}} \lambda :</mrow>
+                <mrow>\amp \qquad \equiv :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda :\, (\exists \lambda) \,.\, \lambda \in \mathrm{NC} - \iota\desc 0 \,.\, \mu = \nu +_{\mathrm{c}} \lambda</mrow>
+                <mrow>\amp [\text{*300·1} \,.\, \text{*120·42·428·462·452} \,.\, \text{*110·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·12 -->
+    <paragraphs xml:id="star-300-12">
+        <title>*300·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu U \nu \,.\equiv .\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \nu \lt \mu \,.</mrow>
+                <mrow>\amp \qquad\qquad\quad \equiv .\, \mu, \nu \in \mathrm{NC\,induct} \,.\, \nu \lt \mu \,.</mrow>
+                <mrow>\amp \qquad\qquad\quad \equiv .\, \mu \in \mathrm{NC\,induct} \,.\, \nu \lt \mu</mrow>
+                <mrow>\amp [\text{*300·11} \,.\, \text{*117·3} \,.\, \text{*120·42} \,.\, \text{*117·26} \,.\, \text{*110·6} \,.\, \text{*117·15} \,.\, \text{*120·48}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·13 -->
+    <paragraphs xml:id="star-300-13">
+        <title>*300·13</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, U \mathrel{\dot{\subset}} J \qquad [\text{*300·12} \,.\, \text{*117·42}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·14 -->
+    <paragraphs xml:id="star-300-14">
+        <title>*300·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash .\, C\desc U = \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \mathrm{D}\desc U = \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 0 \,.</mrow>
+                <mrow>\amp \quad \convdom\desc U = \mathrm{NC\,induct} \cap \hat{\nu}\,(\exists!\, \nu +_{\mathrm{c}} 1) = \hat{\nu}\,(\nu +_{\mathrm{c}} 1 \in \mathrm{NC\,induct} - \iota\desc\Lambda) \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad B\desc\breve{U} = 0</mrow>
+                <mrow>\amp [\text{*300·12} \,.\, \text{*117·511} \,.\, \text{*120·122} \,.\, \text{*101·241} \,.\, \text{*120·429·422}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·15 -->
+    <paragraphs xml:id="star-300-15">
+        <title>*300·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, U \in \mathrm{Ser} \qquad [\text{*300·13} \,.\, \text{*120·441}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·16 -->
+    <paragraphs xml:id="star-300-16">
+        <title>*300·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{Cls\,induct} \,.\supset .\, \mathrm{N}_0\mathrm{c}\desc\alpha \in C\desc U \cap t^2\desc\alpha \,.\, \mathrm{N}_0\mathrm{c}\desc\alpha \in C\desc(U \fieldlim t^2\desc\alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{N}_0\mathrm{c}\desc\alpha \in \mathrm{NC\,induct} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*103·13} \,.\supset \vdash .\, \mathrm{N}_0\mathrm{c}\desc\alpha \neq \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*103·11} \,.\supset \vdash .\, \mathrm{N}_0\mathrm{c}\desc\alpha \in t^2\desc\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*300·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 238 (PDF 252) -->
+    <!-- Original: *300·17 -->
+    <paragraphs xml:id="star-300-17">
+        <title>*300·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} \,.\supset .\, (\exists \alpha) \,.\, \mu \cap t\desc\alpha \in C\desc U \,.\, \mu \in C\desc(U \fieldlim t^2\desc\alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*126·1} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \mathrm{Cls\,induct} \,.\, \mu = \mathrm{Nc}\desc\alpha \,.\, \exists!\, \mu \,.</mrow>
+                <mrow>\amp [\text{*103·34}] \qquad\qquad\qquad\qquad\quad \supset .\, (\exists \alpha) \,.\, \alpha \in \mathrm{Cls\,induct} \,.\, \mu \cap t\desc\alpha = \mathrm{N}_0\mathrm{c}\desc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \alpha) \,.\, \mu \cap t\desc\alpha \in C\desc U \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*65·13}] \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists \alpha) \,.\, \mu \in C\desc U \,.\, \mu \subset t\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*63·5}] \qquad\qquad\qquad\qquad\qquad\ \ \supset .\, (\exists \alpha) \,.\, \mu \in C\desc U \,.\, \mu \in t^2\desc\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·18 -->
+    <paragraphs xml:id="star-300-18">
+        <title>*300·18</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,ind} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \sigma) \,.\, 2^\mu \in C\desc(U \fieldlim t^2\desc\sigma) \,.\, (\mu +_{\mathrm{c}} 1) \cap t\desc\sigma \in C\desc U \,.\, \mu \in \convdom\desc(U \fieldlim t^2\desc\sigma)</mrow>
+                <mrow>\amp \qquad [\text{*126·13·15} \,.\, \text{*300·17·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·181 -->
+    <!-- The first figure of the label is broken (it looks like "*800·181"); read as *300·181, its place in the run. -->
+    <paragraphs xml:id="star-300-181">
+        <title>*300·181</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,ind} \,.\, \mu \cap t\desc\alpha \in C\desc U \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad 2^\mu \cap t^2\desc\alpha \in C\desc U \,.\, (\mu +_{\mathrm{c}} 1) \cap t^2\desc\alpha \in C\desc U \,.\, \mu \cap t^2\desc\alpha \in \convdom\desc U</mrow>
+                <mrow>\amp \qquad [\text{*126·23} \,.\, \text{*300·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·2 -->
+    <paragraphs xml:id="star-300-2">
+        <title>*300·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \breve{U} = N_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>N</m> has the meaning defined in <xref ref="star-263-02" text="custom">*263·02</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·1} \,.\, \text{*125·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu U \nu \,.\equiv .\, \mu, \nu \in \mathrm{NC\,induct} \,.\, \mu\, (+_{\mathrm{c}} 1)_{\mathrm{po}}\, \nu \,.</mrow>
+                <mrow>\amp [\text{*120·1.*91·574}] \qquad\qquad\qquad\qquad \equiv .\, \nu\, (+_{\mathrm{c}} 1)_*\, 0 \,.\, \mu\, (+_{\mathrm{c}} 1)_{\mathrm{po}}\, \nu \,.</mrow>
+                <mrow>\amp [\text{*96·13}] \qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu\, \{(+_{\mathrm{c}} 1) \restriction \overrightarrow{(+_{\mathrm{c}} 1)_*}\desc 0\}_{\mathrm{po}}\, \nu \,.</mrow>
+                <mrow>\amp [(\text{*263·02.*120·01})] \qquad\qquad\quad\ \ \equiv .\, \nu N_{\mathrm{po}} \mu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·21 -->
+    <paragraphs xml:id="star-300-21">
+        <title>*300·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \breve{U} \in \omega \qquad [\text{*300·2} \,.\, \text{*263·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·22 -->
+    <paragraphs xml:id="star-300-22">
+        <title>*300·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim \mathrm{Infin\,ax} \,.\supset .\, \breve{U} \in \Omega\,\mathrm{induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*125·16·24} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc U \in \mathrm{Cls\,induct} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·15} \,.\, \text{*261·32} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·23 -->
+    <paragraphs xml:id="star-300-23">
+        <title>*300·23</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \breve{U} \in \Omega \qquad [\text{*300·21·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·231 -->
+    <paragraphs xml:id="star-300-231">
+        <title>*300·231</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu U_1 \nu \,.\equiv .\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \mu = \nu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp \qquad\qquad\quad \equiv .\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \mu = \nu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp \qquad\qquad\quad \equiv .\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 0 \,.\, \nu = \mu -_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp \qquad\qquad\quad \equiv .\, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \nu = \mu -_{\mathrm{c}} 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·15·12} \,.\, \text{*201·63} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mu U_1 \nu \,.\equiv :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \nu \lt \mu :\, \sim(\exists \lambda) \,.\, \nu \lt \lambda \,.\, \lambda \lt \mu :</mrow>
+                <mrow>\amp [\text{*120·429}] \equiv :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \nu \lt \mu :\, \nu +_{\mathrm{c}} 1 \geqslant \mu \,.\, \mu \geqslant \nu +_{\mathrm{c}} 1 :</mrow>
+                <mrow>\amp [\text{*117·25}] \ \equiv :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \mu = \nu +_{\mathrm{c}} 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*120·422·424·423} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 239 (PDF 253) -->
+    <!-- Original: *300·232 -->
+    <paragraphs xml:id="star-300-232">
+        <title>*300·232</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,induct} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad U_\mu = (+_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \,.\, \breve{U}_\mu = (-_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            For the definition of <m>U_\mu</m>, see *121·02<!-- XREF: Volume II, *121·02, not in this book -->.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·302} \,.\, \text{*300·15} \,.\supset \vdash :\, \rho U_0 \sigma \,.\equiv .\, \sigma \in C\desc U \,.\, \rho = \sigma \,.</mrow>
+                <mrow>\amp [\text{*300·14.*110·6}] \qquad\qquad\qquad\quad \equiv .\, \rho, \sigma \in \mathrm{NC\,induct} - \iota\desc\Lambda \,.\, \rho = \sigma +_{\mathrm{c}} 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·22·28} \,.\, \text{*121·332} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, U_\mu = (+_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \,.\supset .\, U_{\mu +_{\mathrm{c}} 1} = (+_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \mathbin{|} U_1</mrow>
+                <mrow>\amp [\text{*300·231}] \qquad\qquad\qquad\qquad = (+_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \mathbin{|} (+_{\mathrm{c}} 1) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</mrow>
+                <mrow>\amp [\text{*120·45·452}] \qquad\qquad\qquad\quad = \{+_{\mathrm{c}} (\mu +_{\mathrm{c}} 1)\} \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In line (2) the minus before ι‘Λ is printed short, like a hyphen ("NC induct -ι‘Λ"); read as the minus sign of the other lines. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·24 -->
+    <paragraphs xml:id="star-300-24">
+        <title>*300·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,induct} \,.\supset .\, \mathrm{D}\desc U_\mu = \overrightarrow{U_*}\desc\mu = \mathrm{NC\,induct} \cap \hat{\nu}\,(\nu \geqslant \mu)</mrow>
+                <mrow>\amp [\text{*300·232} \,.\, \text{*117·31} \,.\, \text{*120·45}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·25 -->
+    <paragraphs xml:id="star-300-25">
+        <title>*300·25</title>
+        <p>
+            <!-- A speck before the assertion sign, and a dot under the arrow over the U of "U‘μ"; neither read as part of the formula. -->
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,induct} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad \overrightarrow{B}\desc\breve{U}_\mu = \overleftarrow{U}\desc\mu = \mathrm{NC\,induct} \cap \hat{\nu}\,(\nu \lt \mu) = \breve{U}\,(0 \ivlleft \mu)</mrow>
+                <mrow>\amp [\text{*300·232·24·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·26 -->
+    <paragraphs xml:id="star-300-26">
+        <title>*300·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc U \,.\equiv .\, \mu U_\mu 0 \,.\equiv .\, \dot{\exists}!\, U_\mu \fieldlim (C\desc U) \qquad [\text{*300·232·14} \,.\, \text{*110·6}]</mrow>
+            </md>
+        </p>
+        <p>
+            Here the <m>\mu</m> in <q><m>U_\mu</m></q> is of higher type than the <m>\mu</m> in <q><m>\mu \in C\desc U</m>,</q> because
+            the interval <m>U\,(0 \ivlboth \mu)</m> is composed of members each of which is of the same
+            type as <m>\mu</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·3 -->
+    <paragraphs xml:id="star-300-3">
+        <title>*300·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R \in \mathrm{Rel\,num} \,.\equiv .\, R \in 1 \rightarrow 1 \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\equiv .\, R \in 1 \rightarrow 1 \,.\, \mathrm{Pot}\desc R \subset \mathrm{Rl}\desc J</mrow>
+                <mrow>\amp [(\text{*300·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·31 -->
+    <paragraphs xml:id="star-300-31">
+        <title>*300·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R \in \mathrm{Rel\,num\,id} \,.\equiv .\, R \in 1 \rightarrow 1 \,.\, \mathrm{Potid}\desc R - \iota\desc R_0 \subset \mathrm{Rl}\desc J</mrow>
+                <mrow>\amp [(\text{*300·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·311 -->
+    <paragraphs xml:id="star-300-311">
+        <title>*300·311</title>
+        <p>
+            <!-- A speck under the point after "R_0 = R"; not part of the formula. -->
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} I \,.\equiv .\, R_0 = R \,.\equiv .\, R = I \restriction C\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*201·13·18} \,. \quad \supset \vdash :.\, R \mathrel{\dot{\subset}} I \,.\supset :\, x \in C\desc R \,.\supset .\, \overleftarrow{R_*}\desc x \cap \overrightarrow{R_*}\desc x = \iota\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*121·11} \,.\supset \vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, I \restriction C\desc R \mathrel{\dot{\subset}} R_0 \,.</mrow>
+                <mrow>\amp [\text{*121·3}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, R_0 = I \restriction C\desc R \,.</mrow>
+                <mrow>\amp [\text{*72·92}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, R_0 = R = I \restriction C\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·3} \,. \qquad \supset \vdash :\, R_0 = R \,.\supset .\, R \mathrel{\dot{\subset}} I \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·312 -->
+    <paragraphs xml:id="star-300-312">
+        <title>*300·312</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, \mathrm{Potid}\desc R = \iota\desc R = \iota\desc R_0 \qquad [\text{*300·311} \,.\, \text{*50·72} \,.\, \mathrm{Induct}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·313 -->
+    <paragraphs xml:id="star-300-313">
+        <title>*300·313</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\supset .\, R_* \mathbin{\dot{-}} R_0 \mathrel{\dot{\subset}} J \qquad [\text{*300·31} \,.\, \text{*91·55}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 240 (PDF 254) -->
+    <!-- Original: *300·32 -->
+    <paragraphs xml:id="star-300-32">
+        <title>*300·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\supset .\, R_0 = I \restriction C\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*91·35} \,.\supset \vdash .\, I \restriction C\desc R \in \mathrm{Potid}\desc R - \mathrm{Rl\,ex}\desc J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·321 -->
+    <paragraphs xml:id="star-300-321">
+        <title>*300·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\, R \neq R_0 \,.\supset .\, R \mathrel{\dot{\subset}} J \,.\, \dot{\exists}!\, R \qquad [\text{*300·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·322 -->
+    <paragraphs xml:id="star-300-322">
+        <title>*300·322</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} J \,.\supset .\, R_{\mathrm{po}} \mathbin{\dot{\cap}} R_0 = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·3} \,.\supset \vdash :\, x R_{\mathrm{po}} y \,.\, x \neq y \,.\supset .\, \sim(x R_0 y) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*50·24} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \sim(xRx) : \tag{2}</mrow>
+                <mrow>\amp [\text{*91·57}] \qquad\qquad\qquad\quad \supset :\, x R_{\mathrm{po}} x \,.\supset .\, x\, (R_{\mathrm{po}} \mathbin{|} R)\, x \,.</mrow>
+                <mrow>\amp [\text{*121·103.(2)}] \qquad\qquad\qquad\qquad\qquad \supset .\, R\,(x \ivlboth x) \neq \iota\desc x \,.</mrow>
+                <mrow>\amp [\text{*121·11}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \sim(x R_0 x) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In the last line the opening bracket of "(1)" is malformed in the print. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·323 -->
+    <paragraphs xml:id="star-300-323">
+        <title>*300·323</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\, R \neq R_0 \,.\supset .\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·321·322} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R_{\mathrm{po}} \mathbin{\dot{\cap}} R_0 = \dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*300·32}] \qquad\qquad\qquad\qquad\quad \supset .\, R_{\mathrm{po}} \mathbin{\dot{\cap}} I \restriction C\desc R = \dot{\Lambda} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·324 -->
+    <paragraphs xml:id="star-300-324">
+        <title>*300·324</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, R \in \mathrm{Rel\,num\,id} \,.\supset :\, R \mathrel{\dot{\subset}} I \,.\vee .\, R \in \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·311·323} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \mathrel{\dot{\subset}} I \,.\vee .\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·32} \,. \qquad \supset \vdash :\, R \in \mathrm{Rel\,num\,id} \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset .\, \mathrm{Potid}\desc R - \iota\desc R_0 = \mathrm{Pot}\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*300·31} \,.\supset \vdash :\, R \in \mathrm{Rel\,num\,id} \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset .\, \mathrm{Pot}\desc R \subset \mathrm{Rl}\desc J \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*300·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·325 -->
+    <paragraphs xml:id="star-300-325">
+        <title>*300·325</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, R \in \mathrm{Rel\,num\,id}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·312} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Potid}\desc R - \iota\desc R_0 = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·326 -->
+    <paragraphs xml:id="star-300-326">
+        <title>*300·326</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\supset .\, R \in \mathrm{Rel\,num\,id}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·3} \,.\, \text{*300·3} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, R_0 \mathrel{\sim\in} \mathrm{Pot}\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·302} \,.\, \text{*300·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R_0 = I \restriction C\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*91·35} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Potid}\desc R - \iota\desc R_0 = \mathrm{Pot}\desc R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*300·3·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·33 -->
+    <paragraphs xml:id="star-300-33">
+        <title>*300·33</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Rel\,num\,id} = \mathrm{Rl}\desc I \cup \mathrm{Rel\,num} \qquad [\text{*300·324·325·326}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·34 -->
+    <paragraphs xml:id="star-300-34">
+        <title>*300·34</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \dot{\Lambda} \in \mathrm{Rel\,num} \qquad [\text{*300·3} \,.\, \text{*72·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·4 -->
+    <paragraphs xml:id="star-300-4">
+        <title>*300·4</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Rel\,num} = \mathrm{Cnv}\pdesc\mathrm{Rel\,num} \qquad [\text{*300·3} \,.\, \text{*91·522}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·41 -->
+    <paragraphs xml:id="star-300-41">
+        <title>*300·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Rel\,num\,id} = \mathrm{Cnv}\pdesc\mathrm{Rel\,num\,id} \qquad [\text{*300·31} \,.\, \text{*91·521}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 241 (PDF 255) -->
+    <!-- Original: *300·42 -->
+    <paragraphs xml:id="star-300-42">
+        <title>*300·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\supset .\, \mathrm{Pot}\desc R \subset \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*91·6} \,.\, \text{*92·102} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, R \in \mathrm{Rel\,num} \,.\, P \in \mathrm{Pot}\desc R \,.\supset .\, P \in 1 \rightarrow 1 \,.\, \mathrm{Pot}\desc P \subset \mathrm{Rl}\desc J \,.</mrow>
+                <mrow>\amp [\text{*300·3}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \in \mathrm{Rel\,num} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·43 -->
+    <paragraphs xml:id="star-300-43">
+        <title>*300·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\supset .\, \mathrm{Potid}\desc R \subset \mathrm{Rel\,num\,id}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·325·312} \,. \quad \supset \vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, \mathrm{Potid}\desc R \subset \mathrm{Rel\,num\,id} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·325} \,. \qquad\quad\ \supset \vdash .\, I \restriction C\desc R \in \mathrm{Rel\,num\,id} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*300·42·326} \,.\supset \vdash :\, R \in \mathrm{Rel\,num} \,.\supset .\, \mathrm{Potid}\desc R \subset \mathrm{Rel\,num\,id} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*300·33} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·44 -->
+    <paragraphs xml:id="star-300-44">
+        <title>*300·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \mathrm{Ser} \,.\, \sigma \in \mathrm{NC\,ind} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad P_\sigma, \breve{P}_\sigma \in \mathrm{Rel\,num\,id} :\, \sigma \neq 0 \,.\supset .\, P_\sigma = (P_1)_\sigma \,.\, P_\sigma, \breve{P}_\sigma \in \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·302} \,.\, \text{*300·325} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma = 0 \,.\supset .\, P_\sigma, \breve{P}_\sigma \in \mathrm{Rel\,num\,id} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·28} \,. \qquad\qquad\qquad\ \supset \vdash :\, \mathrm{Hp} \,.\, \sigma \neq 0 \,.\supset .\, P_\sigma = (P_1)_\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·3} \,.\, \text{*260·22} \,. \qquad\ \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P_1 \in \mathrm{Rel\,num} :</mrow>
+                <mrow>\amp [\text{*121·5.*300·42}] \qquad\qquad\qquad\qquad\quad \supset :\, \sigma \neq 0 \,.\supset .\, (P_1)_\sigma \in \mathrm{Rel\,num} \,.</mrow>
+                <mrow>\amp [\text{(2).*300·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P_\sigma, \breve{P}_\sigma \in \mathrm{Rel\,num} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·45 -->
+    <paragraphs xml:id="star-300-45">
+        <title>*300·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sigma \in \mathrm{NC\,ind} \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\supset .\, (B\desc P)\, P_\sigma\, (B\desc\breve{P})</mrow>
+            </md>
+        </p>
+        <p>
+            For the definition of <m>(\sigma +_{\mathrm{c}} 1)_r</m>, see <xref ref="star-262-03" text="custom">*262·03</xref>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The first line ends in a point followed by a comma-like speck (". ,"); read as the point alone. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \in \Omega \,.\, C\desc P \in \sigma +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*202·181.*261·24}] \quad \supset .\, (B\desc P)\, P_\sigma\, (B\desc\breve{P}) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·46 -->
+    <paragraphs xml:id="star-300-46">
+        <title>*300·46</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc U - \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \quad (\exists P, R) \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\, R = P_1 \,.\, R \in \mathrm{Rel\,num} \,.\, t\desc C\desc R = t_0\desc\sigma \,.\, (B\desc R)\, R_\sigma\, (B\desc\breve{R})</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \mathrm{Cls\,induct} \,.\, t\desc\alpha = t_0\desc\sigma \,.\, \alpha \in \sigma +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*262·211}] \qquad\qquad\qquad\quad \supset .\, (\exists P) \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\, t\desc C\desc P = t_0\desc\sigma \,.</mrow>
+                <mrow>\amp [\text{*300·45}] \qquad\qquad\qquad\qquad \supset .\, (\exists P) \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\, t\desc C\desc P = t_0\desc\sigma \,.\, (B\desc P)\, P_\sigma\, (B\desc\breve{P}) \,.</mrow>
+                <mrow>\amp [\text{*300·44.*261·22}] \qquad\quad\ \supset .\, (\exists P, R) \,.\, P \in (\sigma +_{\mathrm{c}} 1)_r \,.\, R = P_1 \,.\, R \in \mathrm{Rel\,num} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad t\desc C\desc R = t_0\desc\sigma \,.\, (B\desc R)\, R_\sigma\, (B\desc\breve{R}) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 242 (PDF 256) -->
+    <!-- Original: *300·47 -->
+    <paragraphs xml:id="star-300-47">
+        <title>*300·47</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, R_\sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \sigma \in \mathrm{NC\,ind} \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1) \cap t\desc C\desc R \,.\, \sigma \cap t\desc C\desc R \in \convdom\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Two specks before the last line; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists x, y) \,.\, R\,(x \ivlboth y) \in \sigma +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*121·46}] \qquad\qquad\quad\ \ \supset .\, \sigma +_{\mathrm{c}} 1 \in \mathrm{NC\,ind} \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1) \cap t\desc C\desc R \,.</mrow>
+                <mrow>\amp [\text{*120·422.*300·14}] \quad \supset .\, \sigma \in \mathrm{NC\,ind} \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1) \cap t\desc C\desc R \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \sigma \cap t\desc C\desc R \in \convdom\desc U :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·48 -->
+    <paragraphs xml:id="star-300-48">
+        <title>*300·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} I \,.\, \nu \neq 0 \,.\supset .\, R_\nu = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·312·311} \,.\, \text{*91·55} \,.\supset \vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, R_* = I \restriction C\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*121·103} \,.\supset \vdash :\, R \mathrel{\dot{\subset}} I \,.\supset .\, R\,(x \ivlboth y) = C\desc R \cap \iota\desc x \cap \iota\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*121·11} \,. \quad \supset \vdash :.\, R \mathrel{\dot{\subset}} I \,.\supset :\, x R_\nu y \,.\equiv .\, C\desc R \cap \iota\desc x \cap \iota\desc y \in \nu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*117·222}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \nu +_{\mathrm{c}} 1 \leqslant \mathrm{Nc}\desc\iota\desc x \,.</mrow>
+                <mrow>\amp [\text{*117·54.*120·124}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, \nu +_{\mathrm{c}} 1 = 1 \,.</mrow>
+                <mrow>\amp [\text{*110·641.*120·311}] \qquad\qquad\qquad\qquad\qquad\qquad\ \ \supset .\, \nu = 0 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·481 -->
+    <paragraphs xml:id="star-300-481">
+        <title>*300·481</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num\,id} \,.\, \nu \neq 0 \,.\supset .\, (R_0)_\nu = \dot{\Lambda} \,.\, (R_\nu)_0 \mathrel{\dot{\subset}} R_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·32·48} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R_0)_\nu = \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·43·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R_\nu)_0 = I \restriction C\desc R_\nu \,.</mrow>
+                <mrow>\amp [\text{*121·322.*300·32}] \qquad\quad \supset .\, (R_\nu)_0 \mathrel{\dot{\subset}} R_0 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·49 -->
+    <paragraphs xml:id="star-300-49">
+        <title>*300·49</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc R \,.\supset .\, C\desc R \mathrel{\sim\in} \mathrm{Cls\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The assertion sign at the head of the first line is broken in the print (it looks like an arrow); read as ⊢. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·5} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \nu \in \mathrm{NC\,induct} \,.\supset .\, \dot{\exists}!\, R_\nu \,.</mrow>
+                <mrow>\amp [\text{*121·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\, (\nu +_{\mathrm{c}} 1) \cap \mathrm{Cl}\desc C\desc R :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·491 -->
+    <paragraphs xml:id="star-300-491">
+        <title>*300·491</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\exists R) \,.\, R \in \mathrm{Rel\,num} \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc R \,.\supset .\, \mathrm{Infin\,ax} \qquad [\text{*300·49}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·5 -->
+    <paragraphs xml:id="star-300-5">
+        <title>*300·5</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, U_1 \in \mathrm{Rel\,num} \qquad [\text{*300·15·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·51 -->
+    <paragraphs xml:id="star-300-51">
+        <title>*300·51</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, U_0 \in \mathrm{Rel\,num\,id} \qquad [\text{*300·15·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·511 -->
+    <paragraphs xml:id="star-300-511">
+        <title>*300·511</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, U_\sigma = (U_1)_\sigma \qquad [\text{*300·21·22} \,.\, \text{*263·491}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·52 -->
+    <paragraphs xml:id="star-300-52">
+        <title>*300·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, U_\mu \in \mathrm{Rel\,num} \qquad [\text{*300·15·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·53 -->
+    <paragraphs xml:id="star-300-53">
+        <title>*300·53</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\times_{\mathrm{c}} 1) \fieldlim C\desc U \in \mathrm{Rel\,num\,id} \qquad [\text{*300·325} \,.\, \text{*113·621}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·54 -->
+    <paragraphs xml:id="star-300-54">
+        <title>*300·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mu \in \mathrm{D}\desc U - \iota\desc 1 \,.\supset .\, (\times_{\mathrm{c}} \mu) \fieldlim \mathrm{D}\desc U \in \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·51} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\times_{\mathrm{c}} \mu) \fieldlim \mathrm{D}\desc U \in 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*126·51} \,.\, \text{*113·621} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \rho\, \{(\times_{\mathrm{c}} \mu) \fieldlim \mathrm{D}\desc U\}\, \sigma \,.\supset .\, \rho \gt \sigma :</mrow>
+                <mrow>\amp [\text{*117·47·42}] \qquad\qquad\qquad\qquad\qquad \supset :\, \{(\times_{\mathrm{c}} \mu) \fieldlim \mathrm{D}\desc U\}_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*300·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 243 (PDF 257) -->
+    <!-- Original: *300·55 -->
+    <paragraphs xml:id="star-300-55">
+        <title>*300·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, R_\rho \mathbin{\dot{\cap}} R_\sigma \,.\supset .\, \exists!\, (\rho +_{\mathrm{c}} 1) \cap t\desc C\desc R \,.\, \rho = \sigma \qquad [\text{*121·11} \,.\, \text{*120·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·551 -->
+    <paragraphs xml:id="star-300-551">
+        <title>*300·551</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, R_\rho \mathbin{\dot{\cap}} R_\sigma \,.\equiv .\, \dot{\exists}!\, R_\rho \,.\, \rho = \sigma \qquad [\text{*300·55}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·552 -->
+    <paragraphs xml:id="star-300-552">
+        <title>*300·552</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\supset .\, (R_\xi)_\nu \mathrel{\dot{\subset}} R_{\xi \times_{\mathrm{c}} \nu}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·36} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \xi, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (R_\xi)_\nu = R_{\xi \times_{\mathrm{c}} \nu} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·481} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \xi = 0 \,.\, \nu \neq 0 \,.\supset .\, (R_\xi)_\nu = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·32·311} \,.\, \text{*113·602} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \xi = 0 \,.\, \nu = 0 \,.\supset .\, (R_\xi)_\nu = R_{\xi \times_{\mathrm{c}} \nu} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·481} \,.\, \text{*113·602} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \xi \neq 0 \,.\, \nu = 0 \,.\supset .\, (R_\xi)_\nu \mathrel{\dot{\subset}} R_{\xi \times_{\mathrm{c}} \nu} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·47} \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \sim(\xi, \nu \in \mathrm{NC\,ind}) \,.\supset .\, (R_\xi)_\nu = \dot{\Lambda} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·56 -->
+    <paragraphs xml:id="star-300-56">
+        <title>*300·56</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, (R_\xi)_\nu \mathbin{\dot{\cap}} (R_\eta)_\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\, (\xi \times_{\mathrm{c}} \nu) \cap t\desc C\desc R \in \convdom\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·552} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, R_{\xi \times_{\mathrm{c}} \nu} \mathbin{\dot{\cap}} R_{\eta \times_{\mathrm{c}} \mu} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·55} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·57 -->
+    <!-- The second figure of the label is worn (it looks like "*360·57"); read as *300·57, its place in the run. -->
+    <paragraphs xml:id="star-300-57">
+        <title>*300·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (U_\xi)_\nu \mathbin{\dot{\cap}} (U_\eta)_\mu \,.\supset .\, \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·5·511·56·552} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\, \dot{\exists}!\, U_{\xi \times_{\mathrm{c}} \nu} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·26} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            By <xref ref="star-300-56" text="custom">*300·56</xref>, we have, with the above hypothesis, <m>(\xi \times_{\mathrm{c}} \nu) \cap t\desc C\desc U \in \convdom\desc U</m>.
+            But here the <m>U</m> in <m>\convdom\desc U</m> is of higher type than the <m>U</m> in <m>(\xi \times_{\mathrm{c}} \nu) \cap t\desc C\desc U</m> or in
+            the hypothesis. In the type of the <m>U</m> in the hypothesis, we have <m>\xi \times_{\mathrm{c}} \nu \in C\desc U</m>,
+            not necessarily <m>\xi \times_{\mathrm{c}} \nu \in \convdom\desc U</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·571 -->
+    <paragraphs xml:id="star-300-571">
+        <title>*300·571</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \xi, \eta \in \mathrm{D}\desc U \,.\supset :\, \dot{\exists}!\, (U_\xi)_\nu \mathbin{\dot{\cap}} (U_\eta)_\mu \,.\equiv .\, \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·26} \,.\supset \vdash :\, \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\supset .\, (\xi \times_{\mathrm{c}} \nu)\, \{U_{\xi \times_{\mathrm{c}} \nu} \mathbin{\dot{\cap}} U_{\eta \times_{\mathrm{c}} \mu}\}\, 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}(1) \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\supset .\, U_{\xi \times_{\mathrm{c}} \nu} = (U_\xi)_\nu \,.\, U_{\eta \times_{\mathrm{c}} \mu} = (U_\eta)_\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}(1) \,.\, \nu = 0 \,.\supset .\, (U_\xi)_\nu = I \restriction C\desc U_\xi \,.</mrow>
+                <mrow>\amp [\text{*300·26}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, 0\, \{(U_\xi)_\nu\}\, 0 \tag{3}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}(1) \,.\, \mu = 0 \,.\supset .\, 0\, \{(U_\eta)_\mu\}\, 0 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·602} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}(1) \,.\, \nu = 0 \,.\supset .\, \mu = 0 \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}(1) \,.\supset .\, \dot{\exists}!\, (U_\xi)_\nu \mathbin{\dot{\cap}} (U_\eta)_\mu \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, \text{*300·57} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *300·572 -->
+    <paragraphs xml:id="star-300-572">
+        <title>*300·572</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \xi \in \mathrm{D}\desc U \,.\supset :\, \dot{\exists}!\, (U_\xi)_\nu \,.\equiv .\, \xi \times_{\mathrm{c}} \nu \in C\desc U \qquad \left[\text{*300·571}\, \dfrac{\xi, \nu}{\eta, \mu}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
