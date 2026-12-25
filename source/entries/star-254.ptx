@@ -2,7 +2,1443 @@
 <!-- Original: *254. Greater and less among well-ordered series -->
 <chapter xml:id="star-254" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Greater and less among well-ordered series</title>
-    <p>
-        Not yet transcribed (printed pages 44-57).
+    <!-- page 44 (PDF 58) -->
+    <!-- The scan prints the heading "*254. GREATER AND LESS AMONG WELL-ORDERED SERIES." in the lower half of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links. -->
+    <!-- Signs: \pmsemi is the turned semicolon of the relative product (P_sm ; Q_s); \fieldlim the bracket-like -->
+    <!-- sign with a barb at top and foot (P_s ... D'P_s, *36); \restriction the hook with a barb at the top only -->
+    <!-- (P_sm ... D'Q_s, *35); \upharpoonleft the hook before a relation ((D'P_s) ... smor, *35); \dot{\subset} -->
+    <!-- the inclusion sign with a point inside (R ... P, relational inclusion). P_\varsigma is the P with the -->
+    <!-- final-sigma subscript of *213 (as in part-5-section-d). -->
+
+    <!-- Original: italic heading "Summary of *254." -->
+    <paragraphs xml:id="star-254-summary">
+        <title>Summary of *254</title>
+
+        <p>
+            In the present number we have to prove that of any two well-ordered
+            series one must be similar to a sectional relation of the other. From this it
+            will follow that of any two unequal ordinals one must be the greater. The
+            propositions of the present number are due to Cantor<fn><pubtitle>Math. Annalen</pubtitle>, Vol. 49.</fn>.
+        </p>
+
+        <p>
+            Our procedure is as follows. We define a relation <q><m>RP_{\mathrm{sm}}Q</m>,</q> meaning
+            <q><m>R</m> is a proper section of <m>P</m>, and is similar to <m>Q</m>,</q> <em>i.e.</em>
+            <md>
+                <mrow>RP_{\mathrm{sm}}Q \,.\equiv .\, R \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\mathrm{smor}} Q.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In virtue of *253·46<!-- XREF: star-253, *253·46 -->, if <m>P, Q \in \Omega</m>, <m>P_{\mathrm{sm}} \in 1 \to \mathrm{Cls}</m> (<xref ref="star-254-22" text="custom">*254·22</xref>) and
+            <!-- The D of D'Q_s is printed italic here (a wrong fount); written as the roman D of the domain. -->
+            <m>P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma \in 1 \to 1</m> (<xref ref="star-254-222" text="custom">*254·222</xref>). Thus if <m>S</m> is any proper section of <m>Q</m> which
+            is similar to some proper section of <m>P_\varsigma</m>, the proper section of <m>P</m> to which
+            <!-- The mark after P_s looks like a point a little low; read as a comma, since a small letter follows. -->
+            it is similar is <m>P_{\mathrm{sm}}\desc S</m>. It is easy to prove that <m>P_{\mathrm{sm}} \pmsemi Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma</m> is a section of
+            <m>P</m>; and if <m>\mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}}</m>, <em>i.e.</em> if every proper section of <m>P</m> is similar to some
+            proper section of <m>Q</m>, we shall have (<xref ref="star-254-261" text="custom">*254·261</xref>)
+            <md>
+                <mrow>P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma = P_{\mathrm{sm}} \pmsemi Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma.</mrow>
+            </md>
+            Hence it follows (<xref ref="star-254-27" text="custom">*254·27</xref>) that if, further, <m>\mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}}</m>, we shall have
+            <!-- Specks over "smor" and after "have" on the page; not part of the text. -->
+            <md>
+                <mrow>P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma \mathrel{\mathrm{smor}} Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma,</mrow>
+            </md>
+            <em>i.e.</em> by *253·25<!-- XREF: star-253, *253·25 -->,
+            <md>
+                <mrow>P \mathrel{\mathrm{smor}} Q \qquad (\text{*254·31}).</mrow>
+            </md>
+            Thus (A) if every proper section of <m>P</m> is similar to some proper section of <m>Q</m>,
+            and vice versa, then <m>P</m> is similar to <m>Q</m>.
+        </p>
+
+        <p>
+            Consider next the case in which every proper section of <m>P</m> is similar
+            to a proper section of <m>Q</m> (<em>i.e.</em> <m>\mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}}</m>), but not vice versa, so that
+            <m>\exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}</m>. It is easy to prove that, under this hypothesis, if
+            <m>S \in \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}</m>, then <m>\mathrm{D}\desc P_\varsigma \subset \convdom\desc S_{\mathrm{sm}}</m> (<xref ref="star-254-32" text="custom">*254·32</xref>). But if <m>S</m> is the minimum
+            (in the order <m>Q_\varsigma</m>) of the class <m>\mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}</m>, then <m>\mathrm{D}\desc S_\varsigma \subset \convdom\desc P_{\mathrm{sm}}</m>. Hence,
+            by (A),
+            <md>
+                <mrow>S \mathrel{\mathrm{smor}} P \qquad (\text{*254·321}).</mrow>
+            </md>
+            Thus (B) if every proper section of <m>P</m> is similar to a proper section of <m>Q</m>, but
+            not vice versa, then <m>P</m> is similar to a proper section of <m>Q</m> (<xref ref="star-254-33" text="custom">*254·33</xref>).
+        </p>
+
+        <!-- page 45 (PDF 59) -->
+        <p>
+            From (B), by transposition, we find that if every proper section of <m>P</m> is
+            similar to a proper section of <m>Q</m>, but <m>P</m> itself is not similar to any proper
+            section of <m>Q</m>, then every proper section of <m>Q</m> is similar to a proper section
+            of <m>P</m>, whence, by (A), <m>P</m> is similar to <m>Q</m> (<xref ref="star-254-34" text="custom">*254·34</xref>). Hence, if there are
+            proper sections of <m>P</m> which are not similar to any proper section of <m>Q</m>, the
+            smallest of such sections (say <m>P'</m>) must be similar to <m>Q</m>, since it is not itself
+            similar to any proper section of <m>Q</m>, but all its proper sections are similar to
+            proper sections of <m>Q</m>. Hence (C) if there are proper sections of <m>P</m> which are
+            not similar to any proper section of <m>Q</m>, then there is a proper section of <m>P</m>
+            <!-- A speck after "to" on the page. -->
+            which is similar to <m>Q</m>, <em>i.e.</em>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc P_\varsigma - \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, Q \in \convdom\desc P_{\mathrm{sm}} \qquad (\text{*254·35}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus either (1) <m>\exists!\, \mathrm{D}\desc P_\varsigma - \convdom\desc Q_{\mathrm{sm}}</m>, in which case <m>Q \in \convdom\desc P_{\mathrm{sm}}</m>, or
+            (2) <m>\exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}</m>, in which case <m>P \in \convdom\desc Q_{\mathrm{sm}}</m>, or (3) <m>\mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}}</m> and
+            <m>\mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}}</m>, in which case, by (A), <m>P \mathrel{\mathrm{smor}} Q</m>. Thus (D) if <m>P</m> and <m>Q</m> are
+            any two well-ordered series, either they are similar or one is similar to a
+            proper section of the other (<xref ref="star-254-37" text="custom">*254·37</xref>).
+        </p>
+
+        <p>
+            We now proceed to define one well-ordered series <m>P</m> as <em>less than</em> another
+            well-ordered series <m>Q</m> if <m>P</m> is similar to a part of <m>Q</m>, but not to <m>Q</m>, <em>i.e.</em> we put
+            <md>
+                <mrow>\mathrm{less} = \hat{P}\hat{Q}\,\{P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q)\} \quad \mathrm{Df}.</mrow>
+            </md>
+            (Observe that we have <m>\mathrm{Rl}\desc Q</m> in this definition, not <m>\mathrm{D}\desc Q_\varsigma</m>.)
+        </p>
+
+        <p>
+            It follows from (D) that, <m>P</m> and <m>Q</m> being well-ordered series, if <m>P</m> and <m>Q</m> are
+            not similar, one must be less than the other (<xref ref="star-254-4" text="custom">*254·4</xref>). It follows also from
+            <xref ref="star-250-65" text="custom">*250·65</xref> that if <m>P</m> is similar to a proper section of <m>Q</m> <m>Q</m> cannot be less than
+            <m>P</m> (<xref ref="star-254-181" text="custom">*254·181</xref>). Hence <m>P</m> is less than <m>Q</m> when, and only when, <m>P</m> is similar to
+            a proper section of <m>Q</m>, <em>i.e.</em>
+            <!-- A speck over the Omega; not part of the formula. -->
+            <md>
+                <mrow>P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \qquad (\text{*254·41}).</mrow>
+            </md>
+            Hence if each of two well-ordered series is similar to a part of the other, the
+            two series are similar (<xref ref="star-254-45" text="custom">*254·45</xref>); and in any other case, one of them is similar
+            to a proper section of the other.
+        </p>
+
+        <p>
+            From the above results we easily obtain the following propositions, which
+            are useful in the ordinal theory of finite and infinite.
+            <md>
+                <mrow>\text{*254·51.}\quad \vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> one well-ordered series is less than another when, and only when, no
+            part of it is similar to the other.
+            <md>
+                <mrow>\text{*254·52.}\quad \vdash :\, P \in \Omega \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\supset .\, P \fieldlim \alpha \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> any part of a well-ordered series which stops short of the end is less
+            than the whole series.
+            <!-- page 46 (PDF 60) -->
+            <md>
+                <mrow>\text{*254·55.}\quad \vdash :.\, Q \mathrel{\mathrm{less}} P \,.\equiv :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> one well-ordered series is less than another when, and only when, it is
+            similar to a part of the other which stops short of the end.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *254·01 -->
+    <paragraphs xml:id="star-254-01">
+        <title>*254·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{less} = \hat{P}\hat{Q}\,\{P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q)\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·02 -->
+    <paragraphs xml:id="star-254-02">
+        <title>*254·02</title>
+        <p>
+            <md>
+                <mrow>P_{\mathrm{sm}} = (\mathrm{D}\desc P_\varsigma) \mathbin{\upharpoonleft} \mathrm{smor} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·1 -->
+    <paragraphs xml:id="star-254-1">
+        <title>*254·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q) \qquad [(\text{*254·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·101 -->
+    <paragraphs xml:id="star-254-101">
+        <title>*254·101</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, P \mathrel{\dot{\subset}} Q \,.\, \sim(P \mathrel{\mathrm{smor}} Q) \,.\supset .\, P \mathrel{\mathrm{less}} Q \qquad [\text{*254·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·11 -->
+    <paragraphs xml:id="star-254-11">
+        <title>*254·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, RP_{\mathrm{sm}}Q \,.\equiv .\, R \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\mathrm{smor}} Q \qquad [(\text{*254·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·111 -->
+    <paragraphs xml:id="star-254-111">
+        <title>*254·111</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \overrightarrow{P}_{\mathrm{sm}}\desc Q = \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q \qquad [\text{*254·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·12 -->
+    <paragraphs xml:id="star-254-12">
+        <title>*254·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, \exists!\, \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q \qquad [\text{*254·111}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·121 -->
+    <paragraphs xml:id="star-254-121">
+        <title>*254·121</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \qquad [\text{*254·12} \,.\, \text{*152·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·13 -->
+    <paragraphs xml:id="star-254-13">
+        <title>*254·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \mathrel{\mathrm{smor}} P' \,.\, Q \mathrel{\mathrm{smor}} Q' \,.\supset :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P' \mathrel{\mathrm{less}} Q'</mrow>
+                <mrow>\amp [\text{*151·15} \,.\, \text{*152·321} \,.\, \text{*254·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·14 -->
+    <paragraphs xml:id="star-254-14">
+        <title>*254·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, S \in \mathrm{D}\desc Q_\varsigma \,.\, T \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The bracket of (5) is broken on the page. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*213·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\beta) \,.\, \beta \in \mathrm{sect}\desc Q - \iota\desc\Lambda - \iota\desc C\desc Q \,.\, S = Q \fieldlim \beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*150·37} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, S = Q \fieldlim \beta \,.\supset .\, T \pmsemi S = (T \pmsemi Q) \fieldlim T\pdesc\beta</mrow>
+                <mrow>\amp [\text{*151·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = P \fieldlim T\pdesc\beta \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*212·7} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \beta \in \mathrm{sect}\desc Q \,.\supset .\, T\pdesc\beta \in \mathrm{sect}\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·43} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \beta \in \mathrm{sect}\desc Q - \iota\desc\Lambda \,.\supset .\, \exists!\, T\pdesc\beta \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*150·22} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, T\pdesc\beta = C\desc P \,.\supset .\, T\pdesc\beta = T\pdesc C\desc Q :</mrow>
+                <mrow>\amp [\text{*72·481}] \qquad \supset \vdash :\, \mathrm{Hp} \,.\, T\pdesc\beta = C\desc P \,.\, \beta \in \mathrm{sect}\desc Q \,.\supset .\, \beta = C\desc Q :</mrow>
+                <mrow>\amp [\mathrm{Transp}] \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \beta \in \mathrm{sect}\desc Q - \iota\desc C\desc Q \,.\supset .\, T\pdesc\beta \neq C\desc P \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (5) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \beta \in \mathrm{sect}\desc Q - \iota\desc\Lambda - \iota\desc C\desc Q \,.\supset .\, T\pdesc\beta \in \mathrm{sect}\desc P - \iota\desc\Lambda - \iota\desc C\desc P \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (6) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha) \,.\, \alpha \in \mathrm{sect}\desc P - \iota\desc\Lambda - \iota\desc C\desc P \,.\, T \pmsemi S = P \fieldlim \alpha \,.</mrow>
+                <mrow>\amp [\text{*213·141}] \qquad\qquad\qquad\quad \supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*151·21} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (T \pmsemi S) \mathrel{\mathrm{smor}} S \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·141 -->
+    <paragraphs xml:id="star-254-141">
+        <title>*254·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·12·14} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, S \in \mathrm{D}\desc Q_\varsigma \,.\supset .\, S \in \convdom\desc P_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*151·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·142 -->
+    <paragraphs xml:id="star-254-142">
+        <title>*254·142</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in C\desc P_\varsigma \,.\supset .\, R_{\mathrm{sm}} \mathrel{\dot{\subset}} P_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*213·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc R_\varsigma \subset \mathrm{D}\desc P_\varsigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*254·11} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 47 (PDF 61) -->
+    <!-- Original: *254·143 -->
+    <paragraphs xml:id="star-254-143">
+        <title>*254·143</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists R) \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\mathrm{smor}} Q \,.</mrow>
+                <mrow>\amp [\text{*254·141}] \qquad\qquad\quad \supset .\, (\exists R) \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc R_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·142}] \qquad\qquad\quad \supset .\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*213·16.Hp}] \qquad\quad \supset .\, Q \fieldlim \pdesc(\mathrm{sect}\desc Q - \iota\desc\Lambda) \subset \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*213·1}] \qquad\qquad\quad\;\; \supset .\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·144 -->
+    <paragraphs xml:id="star-254-144">
+        <title>*254·144</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P = \dot{\Lambda} \,.\supset .\, P_{\mathrm{sm}} = \dot{\Lambda} \qquad [\text{*213·3} \,.\, \text{*254·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·15 -->
+    <paragraphs xml:id="star-254-15">
+        <title>*254·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, Q_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\, \exists!\, \overrightarrow{B}\desc P \,.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·143} \,. \qquad\qquad\quad \supset \vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*213·142} \,.\, \text{*211·26} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \dot{\exists}!\, Q \,.\supset :\, Q \in C\desc Q_\varsigma :</mrow>
+                <mrow>\amp [\text{*22·441}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .\, Q \in \convdom\desc P_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*211·18} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{sect}\desc P \cap 1 \,.</mrow>
+                <mrow>\amp [\text{*200·35}] \qquad\qquad\qquad\qquad\qquad \supset .\, \dot{\Lambda} \in P \fieldlim \pdesc(\mathrm{sect}\desc P - \iota\desc\Lambda) \,.</mrow>
+                <mrow>\amp [\text{*213·16}] \qquad\qquad\qquad\qquad\qquad \supset .\, \dot{\Lambda} \in \mathrm{D}\desc P_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·121}] \qquad\qquad\qquad\qquad\quad \supset .\, \dot{\Lambda} \in \convdom\desc P_{\mathrm{sm}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\qquad\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, C\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .\, Q \in \convdom\desc P_{\mathrm{sm}} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·16 -->
+    <paragraphs xml:id="star-254-16">
+        <title>*254·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, Q \mathrel{\mathrm{smor}} Q' \,.\supset :\, \overrightarrow{P}_{\mathrm{sm}}\desc Q = \overrightarrow{P}_{\mathrm{sm}}\desc Q' :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, Q' \in \convdom\desc P_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The 4 of the reference *33·41 is broken on the page; read as 4. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·111} \,.\, \text{*152·321} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \overrightarrow{P}_{\mathrm{sm}}\desc Q = \overrightarrow{P}_{\mathrm{sm}}\desc Q' : \tag{1}</mrow>
+                <mrow>\amp [\text{*13·12}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, \exists!\, \overrightarrow{P}_{\mathrm{sm}}\desc Q \,.\equiv .\, \exists!\, \overrightarrow{P}_{\mathrm{sm}}\desc Q' :</mrow>
+                <mrow>\amp [\text{*33·41}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, Q' \in \convdom\desc P_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·161 -->
+    <paragraphs xml:id="star-254-161">
+        <title>*254·161</title>
+        <p>
+            <!-- The statement: the sign after the implication is printed as a colon (two points), kept as printed. -->
+            <!-- The subscript of the last P' shows only "m", with a gap where the s should be (a dropped letter); -->
+            <!-- written sm, as in line (1) of the proof.  A speck over the sign of equality. -->
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{smor}} P' \,.\supset :\, \convdom\desc P_{\mathrm{sm}} = \convdom\desc P'_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·14} \,. \qquad \supset \vdash :\, T \in P \mathrel{\overline{\mathrm{smor}}} P' \,.\, S \in \mathrm{D}\desc P'_\varsigma \cap \mathrm{Nr}\desc Q \,.\supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q :</mrow>
+                <mrow>\amp [\text{*254·12}] \qquad\quad \supset \vdash :\, T \in P \mathrel{\overline{\mathrm{smor}}} P' \,.\, Q \in \convdom\desc P'_{\mathrm{sm}} \,.\supset .\, Q \in \convdom\desc P_{\mathrm{sm}} :</mrow>
+                <mrow>\amp [\text{*151·12}] \qquad\quad \supset \vdash :\, P \mathrel{\mathrm{smor}} P' \,.\supset .\, \convdom\desc P'_{\mathrm{sm}} \subset \convdom\desc P_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*151·14} \,.\supset \vdash :\, P \mathrel{\mathrm{smor}} P' \,.\supset .\, \convdom\desc P_{\mathrm{sm}} \subset \convdom\desc P'_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·162 -->
+    <paragraphs xml:id="star-254-162">
+        <title>*254·162</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \mathrel{\mathrm{smor}} P' \,.\, Q \mathrel{\mathrm{smor}} Q' \,.\supset :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, Q' \in \convdom\desc P'_{\mathrm{sm}}</mrow>
+                <mrow>\amp \qquad [\text{*254·16·161}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·163 -->
+    <paragraphs xml:id="star-254-163">
+        <title>*254·163</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, \convdom\desc R_{\mathrm{sm}} \subset \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists S) \,.\, R \mathrel{\mathrm{smor}} S \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·161·142}] \qquad \supset .\, (\exists S) \,.\, \convdom\desc R_{\mathrm{sm}} = \convdom\desc S_{\mathrm{sm}} \,.\, \convdom\desc S_{\mathrm{sm}} \subset \convdom\desc Q_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad\quad \supset .\, \convdom\desc R_{\mathrm{sm}} \subset \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 48 (PDF 62) -->
+    <!-- Original: *254·164 -->
+    <paragraphs xml:id="star-254-164">
+        <title>*254·164</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, \mathrm{D}\desc P_\varsigma = P_{\mathrm{sm}}\pdesc(\mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}}) = P_{\mathrm{sm}}\pdesc\mathrm{D}\desc Q_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, R \mathrel{\mathrm{smor}} S \,.</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, RP_{\mathrm{sm}}S \,.</mrow>
+                <mrow>\amp [\text{*37·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R \in P_{\mathrm{sm}}\pdesc\mathrm{D}\desc Q_\varsigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash .\, P_{\mathrm{sm}}\pdesc\mathrm{D}\desc Q_\varsigma \subset \mathrm{D}\desc P_\varsigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P_\varsigma = P_{\mathrm{sm}}\pdesc\mathrm{D}\desc Q_\varsigma</mrow>
+                <mrow>\amp [\text{*37·26}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = P_{\mathrm{sm}}\pdesc(\mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}}) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·17 -->
+    <paragraphs xml:id="star-254-17">
+        <title>*254·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, Q \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \sim(R \mathrel{\mathrm{smor}} P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*204·21} \,.\supset \vdash :\, P \in \Omega \,.\, R \mathrel{\dot{\subset}} P \,.\, R \mathrel{\mathrm{smor}} P \,.\supset .\, R \in \mathrm{Ser} \,.</mrow>
+                <mrow>\amp [\text{*204·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, R = P \fieldlim C\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·65} \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, R \mathrel{\mathrm{smor}} P \,.\, R = P \fieldlim C\desc R \,.\supset .\, \sim(\exists\alpha) \,.\, \alpha \in \mathrm{sect}\desc P - \iota\desc C\desc P \,.\, C\desc R \subset \alpha \,.</mrow>
+                <mrow>\amp [\text{*211·133·44}] \supset .\, \sim(\exists Q) \,.\, Q \in P \fieldlim \pdesc(\mathrm{sect}\desc P - \iota\desc C\desc P) \,.\, R \mathrel{\dot{\subset}} Q \,.</mrow>
+                <mrow>\amp [\text{*213·141}] \quad \supset .\, \sim(\exists Q) \,.\, Q \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\dot{\subset}} Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, P \in \Omega \,.\, R \mathrel{\mathrm{smor}} P \,.\, R \mathrel{\dot{\subset}} P \,.\supset .\, \sim(\exists Q) \,.\, Q \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\dot{\subset}} Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·18 -->
+    <paragraphs xml:id="star-254-18">
+        <title>*254·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \mathrm{D}\desc P_\varsigma \,.\supset .\, \sim(P \mathrel{\mathrm{less}} Q) \qquad [\text{*254·17·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·181 -->
+    <paragraphs xml:id="star-254-181">
+        <title>*254·181</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{less}} Q)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·18·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, \sim(P \mathrel{\mathrm{less}} R) \,.</mrow>
+                <mrow>\amp [\text{*254·13}] \qquad\qquad\qquad\qquad\quad \supset .\, \sim(P \mathrel{\mathrm{less}} Q) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·182 (the point of the number is faint on the page: "*254 182"; a speck after the P) -->
+    <paragraphs xml:id="star-254-182">
+        <title>*254·182</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, Q \in \mathrm{D}\desc P_\varsigma \,.\supset .\, Q \mathrel{\mathrm{less}} P \qquad [\text{*254·101} \,.\, \text{*253·421·18}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·2 -->
+    <paragraphs xml:id="star-254-2">
+        <title>*254·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, Q \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists R) \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\mathrm{smor}} Q \,.</mrow>
+                <mrow>\amp [\text{*254·182}] \qquad\qquad\quad \supset .\, (\exists R) \,.\, R \mathrel{\mathrm{less}} P \,.\, R \mathrel{\mathrm{smor}} Q \,.</mrow>
+                <mrow>\amp [\text{*254·13}] \qquad\qquad\quad\; \supset .\, Q \mathrel{\mathrm{less}} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·21 -->
+    <paragraphs xml:id="star-254-21">
+        <title>*254·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\, R \mathrel{\dot{\subset}} Q \,.\, R \in \Omega \,.\supset .\, R \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists S, T) \,.\, S \in \mathrm{D}\desc P_\varsigma \,.\, T \in S \mathrel{\overline{\mathrm{smor}}} Q \,.</mrow>
+                <mrow>\amp [\text{*151·21.*150·31}] \quad \supset .\, (\exists S, T) \,.\, S \in \mathrm{D}\desc P_\varsigma \,.\, T \in S \mathrel{\overline{\mathrm{smor}}} Q \,.\, T \pmsemi R \mathrel{\mathrm{smor}} R \,.\, T \pmsemi R \mathrel{\dot{\subset}} S \,.</mrow>
+                <mrow>\amp [\text{*254·17}] \qquad\qquad\quad \supset .\, (\exists T) \,.\, T \pmsemi R \mathrel{\mathrm{smor}} R \,.\, T \pmsemi R \mathrel{\dot{\subset}} P \,.\, \sim(T \pmsemi R \mathrel{\mathrm{smor}} P) \,.</mrow>
+                <mrow>\amp [\text{*151·17}] \qquad\qquad\quad \supset .\, (\exists T) \,.\, T \pmsemi R \mathrel{\mathrm{smor}} R \,.\, T \pmsemi R \mathrel{\dot{\subset}} P \,.\, \sim(R \mathrel{\mathrm{smor}} P) \,.</mrow>
+                <mrow>\amp [\text{*254·1}] \qquad\qquad\qquad \supset .\, R \mathrel{\mathrm{less}} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 49 (PDF 63) -->
+    <!-- Original: *254·22 -->
+    <paragraphs xml:id="star-254-22">
+        <title>*254·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_{\mathrm{sm}} \in 1 \to \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash :.\, RP_{\mathrm{sm}}Q \,.\, SP_{\mathrm{sm}}Q \,.\supset :\, R, S \in \mathrm{D}\desc P_\varsigma \,.\, R \mathrel{\mathrm{smor}} S :</mrow>
+                <mrow>\amp [\text{*253·46}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, P \in \Omega \,.\supset .\, R = S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Comm} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·221 -->
+    <paragraphs xml:id="star-254-221">
+        <title>*254·221</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \convdom\desc P_{\mathrm{sm}} \subset \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·12} \,.\, \text{*253·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, (\exists R, \alpha) \,.\, R = P \fieldlim \alpha \,.\, R \mathrel{\mathrm{smor}} Q \,.</mrow>
+                <mrow>\amp [\text{*250·141.*251·111}] \supset .\, Q \in \Omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·222 -->
+    <paragraphs xml:id="star-254-222">
+        <title>*254·222</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\supset .\, P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma \in 1 \to 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- After the first assertion sign the page shows a point with a fainter speck above it (like a colon); read as a point. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash :.\, R\,(P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma)\,S \,.\, R\,(P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma)\,S' \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad S, S' \in \mathrm{D}\desc Q_\varsigma \,.\, R \mathrel{\mathrm{smor}} S \,.\, R \mathrel{\mathrm{smor}} S' :</mrow>
+                <mrow>\amp [\text{*253·46}] \qquad\qquad\qquad\qquad \supset :\, Q \in \Omega \,.\supset .\, S = S' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Comm} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma \in \mathrm{Cls} \to 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*254·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·223 -->
+    <paragraphs xml:id="star-254-223">
+        <title>*254·223</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Cnv}\desc(P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma) = Q_{\mathrm{sm}} \restriction \mathrm{D}\desc P_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·11} \,.\supset \vdash :\, R\,(P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma)\,S \,.\equiv .\, R \in \mathrm{D}\desc P_\varsigma \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, R \mathrel{\mathrm{smor}} S \,.</mrow>
+                <mrow>\amp [\text{*151·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, S \in \mathrm{D}\desc Q_\varsigma \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, S \mathrel{\mathrm{smor}} R \,.</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, S\,(Q_{\mathrm{sm}} \restriction \mathrm{D}\desc P_\varsigma)\,R :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·224 -->
+    <paragraphs xml:id="star-254-224">
+        <title>*254·224</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \Omega \,.\, \mathrm{E}!\, P_{\mathrm{sm}}\desc S \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\supset .\, S = Q_{\mathrm{sm}}\desc P_{\mathrm{sm}}\desc S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·223} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, SQ_{\mathrm{sm}}\,(P_{\mathrm{sm}}\desc S) \,.\equiv .\, (P_{\mathrm{sm}}\desc S)\,P_{\mathrm{sm}}S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*30·32} \,.\, \text{*254·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·23 -->
+    <paragraphs xml:id="star-254-23">
+        <title>*254·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P_{\mathrm{sm}}\desc Q = \breve{\iota}\desc(\mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q) \qquad [\text{*254·22·111}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·24 -->
+    <paragraphs xml:id="star-254-24">
+        <title>*254·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, R \in \mathrm{D}\desc P_\varsigma \cap \convdom\desc Q_{\mathrm{sm}} \,.\, S \in \mathrm{Rl}\desc R \cap \mathrm{D}\desc P_\varsigma \,.\supset .\, S \in \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*213·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, S \in \mathrm{D}\desc R_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·143.Hp}] \qquad\quad \supset .\, S \in \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 50 (PDF 64) -->
+    <!-- Original: *254·241 -->
+    <paragraphs xml:id="star-254-241">
+        <title>*254·241</title>
+        <p>
+            <!-- A speck after the Omega of the statement. -->
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\, Q, R \in C\desc P_\varsigma \,.\supset :\, R \in \convdom\desc Q_{\mathrm{sm}} \,.\equiv .\, R \in \mathrm{D}\desc Q_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·121} \,.\supset \vdash :\, R \in \mathrm{D}\desc Q_\varsigma \,.\supset .\, R \in \convdom\desc Q_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·142} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in C\desc R_\varsigma \,.\supset .\, Q_{\mathrm{sm}} \mathrel{\dot{\subset}} R_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*253·42} \,. \quad \supset \vdash :\, R \in \Omega \,.\supset .\, R \mathrel{\sim\in} \convdom\desc R_{\mathrm{sm}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, Q \in C\desc R_\varsigma \,.\supset .\, R \mathrel{\sim\in} \convdom\desc Q_{\mathrm{sm}} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \mathrm{Transp} \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, Q \mathrel{\sim\in} C\desc R_\varsigma \,.\, Q \neq R \,.</mrow>
+                <mrow>\amp [\text{*213·245}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \sim(QP_\varsigma R) \,.\, Q \neq R \,.</mrow>
+                <mrow>\amp [\text{*213·153.Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, RP_\varsigma Q \,.</mrow>
+                <mrow>\amp [\text{*213·245}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R \in \mathrm{D}\desc Q_\varsigma \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·242 -->
+    <paragraphs xml:id="star-254-242">
+        <title>*254·242</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \Omega \,.\, T \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\supset .\, T \pmsemi S = P_{\mathrm{sm}}\desc S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc S \,.</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\qquad \supset .\, (T \pmsemi S)\, P_{\mathrm{sm}} S \,.</mrow>
+                <mrow>\amp [\text{*254·22.*251·111}] \quad \supset .\, T \pmsemi S = P_{\mathrm{sm}}\desc S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·243 -->
+    <paragraphs xml:id="star-254-243">
+        <title>*254·243</title>
+        <p>
+            <!-- "T ∈ P smor S": printed without the bar over smor (600-dpi zoom), unlike *254·242 and ·244; kept as printed. -->
+            <md>
+                <mrow>\vdash :\, Q \in \Omega \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, T \in P \mathrel{\mathrm{smor}} S \,.\, S'Q_\varsigma S \,.\supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*213·245} \,.\, \text{*253·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, S \in \Omega \,.\, S' \in \mathrm{D}\desc S_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·242}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S' :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·244 -->
+    <paragraphs xml:id="star-254-244">
+        <title>*254·244</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, S \in \mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}} \,.\, T \in (P_{\mathrm{sm}}\desc S) \mathrel{\overline{\mathrm{smor}}} S \,.\, S'Q_\varsigma S \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad T \pmsemi S = P_{\mathrm{sm}}\desc S \,.\, T \pmsemi S' = P_{\mathrm{sm}}\desc S' \,.\, (T \pmsemi S')\, P_\varsigma\, (T \pmsemi S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (7): printed "D'(T;S)" with no subscript after the bracket (600-dpi zoom); kept as printed. -->
+            <!-- Line (9): the s of the subscript sm is broken (it looks like "am"); read sm. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·243} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = P_{\mathrm{sm}}\desc S \,.\supset .\, T \pmsemi S' = R_{\mathrm{sm}}\desc S' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·11} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, R \in \mathrm{D}\desc P_\varsigma \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*254·142}] \qquad\qquad\qquad\quad \supset .\, R_{\mathrm{sm}} \mathrel{\dot{\subset}} P_{\mathrm{sm}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*254·22} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S' \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*151·11} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, R = T \pmsemi S \,. \tag{5}</mrow>
+                <mrow>\amp [(2)] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*254·11} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, T \pmsemi S' \in \mathrm{D}\desc(T \pmsemi S) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, \text{*213·244} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, (T \pmsemi S')\, P_\varsigma\, (T \pmsemi S) \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (5) \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, T \pmsemi S = P_{\mathrm{sm}}\desc S \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (9) \,.\, (4) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·245 -->
+    <paragraphs xml:id="star-254-245">
+        <title>*254·245</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, S \in \mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}} \,.\, S'Q_\varsigma S \,.\supset .\, (P_{\mathrm{sm}}\desc S')\, P_\varsigma\, (P_{\mathrm{sm}}\desc S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·22·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (P_{\mathrm{sm}}\desc S) \mathrel{\mathrm{smor}} S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*254·244} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 51 (PDF 65) -->
+    <!-- Original: *254·25 -->
+    <paragraphs xml:id="star-254-25">
+        <title>*254·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega \,.\, S, S' \in \mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}} \,.\supset :\, S'Q_\varsigma S \,.\equiv .\, (P_{\mathrm{sm}}\desc S')\, P_\varsigma\, (P_{\mathrm{sm}}\desc S)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·245} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, S'Q_\varsigma S \,.\supset .\, (P_{\mathrm{sm}}\desc S')\, P_\varsigma\, (P_{\mathrm{sm}}\desc S) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1)\, \frac{P_{\mathrm{sm}}\desc S,\; P_{\mathrm{sm}}\desc S',\; P,\; Q}{S,\; S',\; Q,\; P} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (P_{\mathrm{sm}}\desc S')\, P_\varsigma\, (P_{\mathrm{sm}}\desc S) \,.\supset .\, (Q_{\mathrm{sm}}\desc P_{\mathrm{sm}}\desc S')\, Q_\varsigma\, (Q_{\mathrm{sm}}\desc P_{\mathrm{sm}}\desc S) \,.</mrow>
+                <mrow>\amp [\text{*254·224}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, S'Q_\varsigma S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·26 -->
+    <paragraphs xml:id="star-254-26">
+        <title>*254·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\supset .\, Q_\varsigma \fieldlim (\mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}}) = Q_{\mathrm{sm}} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Second line: the closing bracket of (P_sm'S') is broken on the page. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·25} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, S'\,\{Q_\varsigma \fieldlim (\mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}})\}\,S \,.\equiv :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad S, S' \in \mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}} \,.\, (P_{\mathrm{sm}}\desc S')\, P_\varsigma\, (P_{\mathrm{sm}}\desc S) :</mrow>
+                <mrow>\amp [\text{*254·22}] \quad \equiv :\, S, S' \in \mathrm{D}\desc Q_\varsigma :\, (\exists R, R') \,.\, RP_{\mathrm{sm}}S \,.\, R'P_{\mathrm{sm}}S' \,.\, R'P_\varsigma R :</mrow>
+                <mrow>\amp [\text{*254·223}] \equiv :\, (\exists R, R') \,.\, SQ_{\mathrm{sm}}R \,.\, S'Q_{\mathrm{sm}}R' \,.\, R, R' \in \mathrm{D}\desc P_\varsigma \,.\, R'P_\varsigma R :</mrow>
+                <mrow>\amp [\text{*150·11}] \quad \equiv :\, S'\,\{Q_{\mathrm{sm}} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)\}\,S ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·261 -->
+    <paragraphs xml:id="star-254-261">
+        <title>*254·261</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .\, Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma = Q_{\mathrm{sm}} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)</mrow>
+                <mrow>\amp \qquad [\text{*254·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·27 -->
+    <paragraphs xml:id="star-254-27">
+        <title>*254·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad Q_{\mathrm{sm}} \restriction C\desc(P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \in (Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma) \mathrel{\overline{\mathrm{smor}}} (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Last line: the point between *254·261 and *151·22 has a tail like a comma; read as a point. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·222} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q_{\mathrm{sm}} \restriction C\desc(P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \in 1 \to 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·41} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc(P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \subset \convdom\desc Q_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*254·261} \,.\, \text{*151·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose after *254·27, not part of a proposition. -->
+    <p xml:id="star-254-after-27">
+        In virtue of the above proposition, we have, when its hypothesis is
+        realized,
+        <md>
+            <mrow>(Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma) \mathrel{\mathrm{smor}} (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma),</mrow>
+        </md>
+        whence, by *253·25<!-- XREF: star-253, *253·25 -->,
+        <md>
+            <mrow>Q \mathrel{\mathrm{smor}} P.</mrow>
+        </md>
+        This proposition is the converse of <xref ref="star-254-141" text="custom">*254·141</xref>.
     </p>
+
+    <p>
+        In the above proposition we take <m>Q_{\mathrm{sm}} \restriction C\desc(P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)</m> as the correlator,
+        rather than <m>Q_{\mathrm{sm}} \restriction \mathrm{D}\desc P_\varsigma</m>, so as not to have to make an exception for the case
+        when <m>P \in 2_r</m>. For if <m>P \in 2_r</m>, <m>\mathrm{D}\desc P_\varsigma \in 1</m>, but <m>P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma = \dot{\Lambda}</m>. Thus <m>Q_{\mathrm{sm}} \restriction \mathrm{D}\desc P_\varsigma</m> is
+        not a correlator in this case.
+    </p>
+
+    <p>
+        The following propositions, down to the end of the present number, are
+        important, and give the foundations of the theory of inequality between well-ordered
+        series and between ordinals.
+    </p>
+
+    <!-- page 52 (PDF 66) -->
+    <!-- Original: *254·31 -->
+    <paragraphs xml:id="star-254-31">
+        <title>*254·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·27} \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \mathrel{\mathrm{smor}} (Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma) :</mrow>
+                <mrow>\amp [\text{*253·25}] \qquad\qquad\qquad\qquad\quad \supset :\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, Q \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·144} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P = \dot{\Lambda} \,.\supset .\, \mathrm{D}\desc Q_\varsigma = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*213·302}] \qquad\qquad\qquad\qquad\quad \supset .\, Q = \dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*153·101}] \qquad\qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{smor}} Q \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, Q = \dot{\Lambda} \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·311 -->
+    <paragraphs xml:id="star-254-311">
+        <title>*254·311</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\equiv .\, P \mathrel{\mathrm{smor}} Q</mrow>
+                <mrow>\amp \qquad [\text{*254·31·141}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·32 -->
+    <paragraphs xml:id="star-254-32">
+        <title>*254·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, S \in \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc S_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·24} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R, S' \in \mathrm{D}\desc Q_\varsigma \,.\, S' \mathrel{\dot{\subset}} R \,.\, R \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, S' \in \convdom\desc P_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(S \mathrel{\dot{\subset}} R) \,.</mrow>
+                <mrow>\amp [\text{*213·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, RQ_\varsigma S \,.</mrow>
+                <mrow>\amp [\text{*254·22·11.*213·245}] \supset .\, (P_{\mathrm{sm}}\desc R) \mathrel{\mathrm{smor}} R \,.\, R \in \mathrm{D}\desc S_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·12}] \qquad\qquad\quad \supset .\, (P_{\mathrm{sm}}\desc R) \in \convdom\desc S_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*37·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{sm}}\pdesc(\mathrm{D}\desc Q_\varsigma \cap \convdom\desc P_{\mathrm{sm}}) \subset \convdom\desc S_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·164}] \qquad\qquad\quad \supset .\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc S_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·321 -->
+    <paragraphs xml:id="star-254-321">
+        <title>*254·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, S = \mathrm{min}\,(Q_\varsigma)\desc(\mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}) \,.\supset .\, S \mathrel{\mathrm{smor}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck at the end of the first line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*205·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{Q_\varsigma}\desc S \subset \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*213·246}] \qquad\qquad\quad \supset .\, \mathrm{D}\desc S_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc S_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*254·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·33 -->
+    <paragraphs xml:id="star-254-33">
+        <title>*254·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, \exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \in \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \mathrm{min}\,(Q_\varsigma)\desc(\mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}) \,.</mrow>
+                <mrow>\amp [\text{*254·321}] \qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, S \mathrel{\mathrm{smor}} P \,.</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\quad\; \supset .\, P \in \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·34 -->
+    <paragraphs xml:id="star-254-34">
+        <title>*254·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, P \mathrel{\sim\in} \convdom\desc Q_{\mathrm{sm}} \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·33} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·31}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{smor}} Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 53 (PDF 67) -->
+    <!-- Original: *254·35 -->
+    <paragraphs xml:id="star-254-35">
+        <title>*254·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \in \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \mathrm{min}\,(Q_\varsigma)\desc(\mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}}) \,.</mrow>
+                <mrow>\amp [\text{*205·14}] \qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\, \overrightarrow{Q_\varsigma}\desc S \subset \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*213·246}] \qquad\qquad \supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\, \mathrm{D}\desc S_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·34}] \qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, S \mathrel{\mathrm{smor}} P \,.</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\quad\; \supset .\, P \in \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·36 -->
+    <paragraphs xml:id="star-254-36">
+        <title>*254·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\supset .\, C\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \qquad [\text{*254·35·143}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·37 -->
+    <paragraphs xml:id="star-254-37">
+        <title>*254·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega \,.\supset :\, P \mathrel{\mathrm{smor}} Q \,.\vee .\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\vee .\, Q \in \convdom\desc P_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·31} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{D}\desc P_\varsigma \subset \convdom\desc Q_{\mathrm{sm}} \,.\, \mathrm{D}\desc Q_\varsigma \subset \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mathrm{D}\desc Q_\varsigma - \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \in \convdom\desc Q_{\mathrm{sm}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mathrm{D}\desc P_\varsigma - \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, Q \in \convdom\desc P_{\mathrm{sm}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose after *254·37, not part of a proposition. -->
+    <p>
+        This proposition is the most important on the relations of two well-ordered
+        series to each other's segments. It shows that of every two
+        well-ordered series which are not similar, one must be similar to a segment
+        of the other.
+    </p>
+
+    <!-- Original: *254·4 -->
+    <paragraphs xml:id="star-254-4">
+        <title>*254·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega \,.\supset :\, P \mathrel{\mathrm{less}} Q \,.\vee .\, P \mathrel{\mathrm{smor}} Q \,.\vee .\, Q \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·2} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·2} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, Q \mathrel{\mathrm{less}} P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·37} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \mathrel{\sim\in} \convdom\desc Q_{\mathrm{sm}} \,.\, Q \mathrel{\sim\in} \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·401 -->
+    <paragraphs xml:id="star-254-401">
+        <title>*254·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega \,.\supset :\, \overrightarrow{\mathrm{less}}\desc P = \overrightarrow{\mathrm{less}}\desc Q \,.\equiv .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·1} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \overrightarrow{\mathrm{less}}\desc P = \overrightarrow{\mathrm{less}}\desc Q \,.\supset .\, \sim(P \mathrel{\mathrm{less}} Q) \,.\, \sim(Q \mathrel{\mathrm{less}} P) \,.</mrow>
+                <mrow>\amp [\text{*254·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \mathrel{\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, \overrightarrow{\mathrm{less}}\desc P = \overrightarrow{\mathrm{less}}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·41 -->
+    <paragraphs xml:id="star-254-41">
+        <title>*254·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\equiv .\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Lines (3) and (4): printed "P ∈ ꓷ'P_sm" (600-dpi zoom), kept as printed; see the notes. -->
+            <!-- Last line: a speck beside the point after the final assertion sign. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·2} \,. \qquad\qquad\quad \supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·181} \,. \qquad\quad\;\; \supset \vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{less}} Q) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*253·421} \,. \qquad\quad\;\; \supset \vdash :\, Q \in \Omega \,.\, R \in \mathrm{D}\desc Q_\varsigma \,.\, P \mathrel{\mathrm{smor}} R \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) :</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\quad\; \supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*254·4} \,.\supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,. \qquad\quad\;\; \supset \vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\; \equiv .\, P, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 54 (PDF 68) -->
+    <!-- Original: *254·42 -->
+    <paragraphs xml:id="star-254-42">
+        <title>*254·42</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{less} \mathrel{\dot{\subset}} J \,.\, \mathrm{less}^2 \mathrel{\dot{\subset}} \mathrm{less}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·1} \,. \quad \supset \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) \,.</mrow>
+                <mrow>\amp [\text{*151·13}] \qquad\qquad\qquad\qquad\quad \supset .\, P \neq Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·163} \,.\supset \vdash :\, R \in \convdom\desc Q_{\mathrm{sm}} \,.\, S \in \convdom\desc R_{\mathrm{sm}} \,.\supset .\, S \in \convdom\desc Q_{\mathrm{sm}} :</mrow>
+                <mrow>\amp [\text{*254·41}] \qquad \supset \vdash :\, R \mathrel{\mathrm{less}} Q \,.\, S \mathrel{\mathrm{less}} R \,.\supset .\, S \mathrel{\mathrm{less}} Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose after *254·42, not part of a proposition. -->
+    <p>
+        The relation <q>less</q> fails to generate a series, because it is not connected,
+        two similar well-ordered series being neither greater nor less than each other.
+        On the other hand, the relation <m>\mathrm{Nr} \pmsemi \mathrm{less}</m> is serial, since two similar well-ordered
+        <!-- Specks over the h of "both" and the o of "of". -->
+        series both contribute the same term to the field of <m>\mathrm{Nr} \pmsemi \mathrm{less}</m>, and
+        therefore connection does not fail. The relation <m>\mathrm{Nr} \pmsemi \mathrm{less}</m> will be dealt with in
+        the next number.
+    </p>
+
+    <!-- Original: *254·43 -->
+    <paragraphs xml:id="star-254-43">
+        <title>*254·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \dot{\Lambda} \mathrel{\mathrm{less}} Q \qquad [\text{*254·1} \,.\, \text{*250·4} \,.\, \text{*152·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·431 -->
+    <paragraphs xml:id="star-254-431">
+        <title>*254·431</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \convdom\desc\mathrm{less} = \Omega - \iota\desc\dot{\Lambda} \,.\, C\desc\mathrm{less} \subset \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·43} \,. \qquad\qquad\quad \supset \vdash :\, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \dot{\Lambda} \mathrel{\mathrm{less}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·1} \,.\, \text{*25·13} \,.\supset \vdash :\, Q = \dot{\Lambda} \,.\supset .\, Q \mathrel{\sim\in} \convdom\desc\mathrm{less} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·1} \,. \qquad\qquad\quad\;\, \supset \vdash .\, C\desc\mathrm{less} \subset \Omega \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \convdom\desc\mathrm{less} \subset \Omega - \iota\desc\dot{\Lambda} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,. \qquad\qquad\quad\;\, \supset \vdash .\, \convdom\desc\mathrm{less} = \Omega - \iota\desc\dot{\Lambda} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose after *254·431, not part of a proposition. -->
+    <p>
+        In order to obtain <m>C\desc\mathrm{less} = \Omega</m>, we need, as appears from (1) in the above
+        proof, <m>\exists!\, \Omega - \iota\desc\dot{\Lambda}</m>. In virtue of <xref ref="star-251-7" text="custom">*251·7</xref>, this requires <m>\exists!\, 2</m>. By *101·42·43<!-- XREF: Volume II, not in this book -->,
+        <!-- A speck under the 2 of "42". -->
+        this holds if <q>less</q> has its field defined as belonging to a class-type or a
+        relation-type. If, however, <q>less</q> has its field defined as composed of
+        individuals, the primitive propositions assumed in the present work do not
+        enable us to prove <m>\exists!\, 2</m>, nor therefore to prove <m>\dot{\exists}!\, \mathrm{less}</m>.
+    </p>
+
+    <p>
+        It should be observed that <q>less,</q> like <q>sm</q> and <q>smor,</q> is significant when
+        it is not homogeneous; but <q><m>C\desc\mathrm{less}</m></q> is only significant for homogeneous typical
+        determinations of <q>less,</q> because only homogeneous relations have fields.
+    </p>
+
+    <!-- Original: *254·432 -->
+    <paragraphs xml:id="star-254-432">
+        <title>*254·432</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, 2_\alpha \,.\equiv .\, \dot{\exists}!\, \mathrm{less} \mathbin{\dot{\cap}} t_{00}\desc\alpha \uparrow t_{00}\desc\alpha \,.\equiv .\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*251·7} \,.\supset \vdash :\, \exists!\, 2_\alpha \,.\equiv .\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*254·43}] \qquad\qquad\qquad \equiv .\, (\exists Q) \,.\, Q \in \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.\, \dot{\Lambda} \mathrel{\mathrm{less}} Q \,.</mrow>
+                <mrow>\amp [\text{*55·37}] \qquad\qquad\qquad \supset .\, (\exists Q) \,.\, \dot{\Lambda} \mathrel{\mathrm{less}} Q \,.\, \dot{\Lambda} \downarrow Q \mathrel{\dot{\subset}} t_{00}\desc\alpha \uparrow t_{00}\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*55·3}] \qquad\qquad\qquad\;\; \supset .\, \dot{\exists}!\, \mathrm{less} \mathbin{\dot{\cap}} t_{00}\desc\alpha \uparrow t_{00}\desc\alpha \tag{2}</mrow>
+                <!-- page 55 (PDF 69) -->
+                <mrow>\amp \vdash .\, \text{*35·103} \,.\supset \vdash :\, \dot{\exists}!\, \mathrm{less} \mathbin{\dot{\cap}} t_{00}\desc\alpha \uparrow t_{00}\desc\alpha \,.\supset .\, (\exists P, Q) \,.\, P \mathrel{\mathrm{less}} Q \,.\, P, Q \in t_{00}\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*254·431}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \cap t_{00}\desc\alpha \,.</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\, 2_\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·433 -->
+    <paragraphs xml:id="star-254-433">
+        <title>*254·433</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash .\, \dot{\exists}!\, \mathrm{less} \mathbin{\dot{\cap}} t_{00}\desc\mathrm{Cls} \uparrow t_{00}\desc\mathrm{Cls} \,.\, \dot{\exists}!\, \mathrm{less} \mathbin{\dot{\cap}} t_{00}\desc\mathrm{Rel} \uparrow t_{00}\desc\mathrm{Rel}</mrow>
+                <mrow>\amp \qquad [\text{*254·432} \,.\, \text{*101·42·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·434 -->
+    <paragraphs xml:id="star-254-434">
+        <title>*254·434</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, \mathrm{less} \,.\equiv .\, C\desc\mathrm{less} = \Omega \,.\equiv .\, B\desc\mathrm{less} = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (4): the l of "less" is blotted on the page. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·4} \,.\, \text{*33·24} \,. \quad \supset \vdash :\, C\desc\mathrm{less} = \Omega \,.\supset .\, \dot{\exists}!\, \mathrm{less} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*93·102} \,.\, \text{*33·24} \,.\supset \vdash :\, B\desc\mathrm{less} = \dot{\Lambda} \,.\supset .\, \dot{\exists}!\, \mathrm{less} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·43} \,. \qquad\qquad\quad \supset \vdash :\, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \dot{\Lambda} \mathrel{\mathrm{less}} Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,. \qquad\qquad\qquad\qquad \supset \vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \dot{\Lambda} \in \mathrm{D}\desc\mathrm{less} \,.</mrow>
+                <mrow>\amp [\text{*254·431}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \dot{\Lambda} = B\desc\mathrm{less} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*254·431} \,. \quad \supset \vdash :\, \exists!\, \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, C\desc\mathrm{less} = \Omega \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·44 -->
+    <paragraphs xml:id="star-254-44">
+        <title>*254·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in C\desc\mathrm{less} \,.\supset .\, C\desc\mathrm{less} = \overrightarrow{\mathrm{less}}\desc P \cup \mathrm{Nr}\desc P \cup \overleftarrow{\mathrm{less}}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·13} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P \subset C\desc\mathrm{less} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*33·152} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{less}}\desc P \cup \mathrm{Nr}\desc P \cup \overleftarrow{\mathrm{less}}\desc P \subset C\desc\mathrm{less} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·1} \,. \qquad \supset \vdash .\, C\desc\mathrm{less} \subset \Omega \,.</mrow>
+                <mrow>\amp [\text{*254·4}] \supset \vdash :.\, P \in C\desc\mathrm{less} \,.\supset :\, Q \in C\desc\mathrm{less} \,.\supset .\, Q \in \overrightarrow{\mathrm{less}}\desc P \cup \mathrm{Nr}\desc P \cup \overleftarrow{\mathrm{less}}\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·45 -->
+    <paragraphs xml:id="star-254-45">
+        <title>*254·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·42} \,.\supset \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \sim(Q \mathrel{\mathrm{less}} P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·1} \,. \quad \supset \vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q) \,.\supset .\, P \mathrel{\mathrm{less}} Q \,.</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \sim(Q \mathrel{\mathrm{less}} P) \,.</mrow>
+                <mrow>\amp [\text{*254·1.Transp}] \qquad\qquad \supset .\, \sim\exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose after *254·45, not part of a proposition. -->
+    <p>
+        This proposition is the analogue, for ordinals, of the Schröder-Bernstein
+        theorem.
+    </p>
+
+    <!-- page 56 (PDF 70) -->
+    <!-- Original: *254·46 -->
+    <paragraphs xml:id="star-254-46">
+        <title>*254·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim\exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*152·11} \,.\, \text{*61·34} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim\exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q) \,.</mrow>
+                <mrow>\amp [\text{*254·1}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{less}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·1·45} \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim\exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·47 -->
+    <paragraphs xml:id="star-254-47">
+        <title>*254·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_\varsigma = \mathrm{less} \fieldlim C\desc P_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*213·245} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, RP_\varsigma Q \,.\equiv .\, R \in \mathrm{D}\desc Q_\varsigma \,.\, Q \in C\desc P_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*254·121}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, R \in \convdom\desc Q_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·41}] \qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, R \mathrel{\mathrm{less}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·181} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q, R \in C\desc P_\varsigma \,.\, R \mathrel{\mathrm{less}} Q \,.\supset .\, Q \mathrel{\sim\in} \convdom\desc R_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp [\text{*254·121}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Q \mathrel{\sim\in} \mathrm{D}\desc R_\varsigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*213·25} \,.\, \text{*254·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q, R \in C\desc P_\varsigma \,.\, R \mathrel{\mathrm{less}} Q \,.\supset .\, R \in \mathrm{D}\desc Q_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*213·245}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, RP_\varsigma Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·5 -->
+    <paragraphs xml:id="star-254-5">
+        <title>*254·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \,.\equiv .\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q) \,.\equiv .\, P \mathrel{\mathrm{less}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck after the label (2). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·46} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \,.\supset .\, \sim(Q \mathrel{\mathrm{less}} P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*61·34} \,.\, \text{*152·11} \,.\supset \vdash :\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, P \in \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,. \qquad\quad\; \supset \vdash :\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*254·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·46} \,. \qquad\qquad\quad \supset \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,. \qquad\qquad\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \,.\equiv .\, P \mathrel{\mathrm{less}} Q \,.</mrow>
+                <mrow>\amp [\text{*254·1}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\, \sim(P \mathrel{\mathrm{smor}} Q) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·51 -->
+    <paragraphs xml:id="star-254-51">
+        <title>*254·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, P, Q \in \Omega \,.\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \qquad [\text{*254·5·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·52 -->
+    <paragraphs xml:id="star-254-52">
+        <title>*254·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\supset .\, P \fieldlim \alpha \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \alpha \in \Omega \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·653} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(P \fieldlim \alpha \mathrel{\mathrm{smor}} P) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*254·101} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 57 (PDF 71) -->
+    <!-- Original: *254·53 -->
+    <paragraphs xml:id="star-254-53">
+        <title>*254·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, Q \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc Q \,.\supset .\, Q \mathrel{\mathrm{less}} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·652} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(Q \mathrel{\mathrm{smor}} P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*254·101} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·54 -->
+    <paragraphs xml:id="star-254-54">
+        <title>*254·54</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R \,.\supset .\, Q \mathrel{\mathrm{less}} P</mrow>
+                <mrow>\amp \qquad [\text{*254·53·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *254·55 -->
+    <paragraphs xml:id="star-254-55">
+        <title>*254·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, Q \mathrel{\mathrm{less}} P \,.\equiv :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- First line: printed "R ∈ D'R_s" (600-dpi zoom), kept as printed; see the notes. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·41} \,.\supset \vdash :.\, Q \mathrel{\mathrm{less}} P \,.\supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc R_\varsigma :</mrow>
+                <mrow>\amp [\text{*213·18}] \supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*254·54} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
 </chapter>
