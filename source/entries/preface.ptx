@@ -1,7 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface to Volume III</title>
-    <p>
-        Not yet transcribed (printed pages v-vi).
+    <!-- page [v] (PDF 11): the page carries no printed number -->
+    <!-- The scan prints the heading in capitals: "PREFACE TO VOLUME III". The first word -->
+    <!-- of the text, "THE", opens with a two-line initial; transcribed in ordinary case.   -->
+
+    <p xml:id="preface-p-1">
+        The present volume continues the theory of series begun in Volume II<!-- XREF: Volume II, not in this book -->,
+        and then proceeds to the theory of measurement. Geometry we have
+        found it necessary to reserve for a separate final volume.
+    </p>
+
+    <p xml:id="preface-p-2">
+        In the theory of well-ordered series and compact series, we have followed
+        Cantor closely, except in dealing with Zermelo's theorem
+        (<xref ref="star-257" text="custom">*257</xref><ndash/><xref ref="star-258" text="custom">8</xref>), and in
+        cases where Cantor's work tacitly assumes the multiplicative axiom. Thus
+        what novelty there is, is in the main negative. In particular, the
+        multiplicative axiom is required in all known proofs of the fundamental proposition
+        that the limit of a progression of ordinals of the second class (<em>i.e.</em> applicable
+        to series whose fields have <m>\aleph_0</m> terms) is an ordinal of the second class
+        (cf. <xref ref="star-265" text="custom">*265</xref>).
+        In consequence of this fact, a very large part of the recognized theory of
+        transfinite ordinals must be considered doubtful.
+    </p>
+
+    <p xml:id="preface-p-3">
+        <xref ref="part-6" text="custom">Part VI</xref>, on the theory of ratio and measurement, on the other hand,
+        is new, though it is a development of the method initiated in Euclid Book V
+        and continued by Burali-Forti<fn xml:id="preface-fn-1">Cf. Peano's <pubtitle>Formulaire</pubtitle>, I. (1895), pp. 28<ndash/>57.</fn>
+        <!-- As printed: no full stop after "Burali-Forti" before the footnote mark (PDF 11, checked at 600 dpi). -->
+        Among other points in our treatment of
+        quantity to which we wish to draw attention we may mention the following.
+        <!-- PDF 11: an ink blot over the "r" of "draw" and a speck over the "a" of "quantities"; the words are clear. -->
+        (1) We regard our quantities as in a generalized sense <q>vectors,</q> and
+        therefore we regard ratios as holding between <em>relations</em>. (2) The hypothesis
+        that the vectors concerned in any context form a <em>group</em>, which has generally
+        been made prominent in such investigations, sinks with us into a very
+        subordinate position, being sometimes not verified at all, and at other times
+        a consequence of other more fruitful hypotheses. (3) We have developed
+        a theory of ratios and real numbers which is prior to our theory of
+        measurement, and yet is not purely arithmetical, <em>i.e.</em> does not treat ratios as mere
+        couples of integers, but as relations between actual quantities such as two
+        distances or two periods of time. (4) In our theory of <q>vector families,</q>
+        which are families of the kind to which some form of measurement is
+        <!-- page vi (PDF 12) -->
+        applicable, we have been able to develop a very large part of their properties
+        before introducing numbers; thus the theory of measurement results from
+        the combination of two other theories, one a pure arithmetic of ratios and
+        real numbers without reference to vectors, the other a pure theory of vectors
+        without reference to ratios or real numbers. (5) With a view to geometrical
+        applications, we have devoted a special Section to cyclic families, such as the
+        angles about a given point in a given plane.
+    </p>
+
+    <p xml:id="preface-p-4">
+        The theory of measurement developed in <xref ref="part-6" text="custom">Part VI</xref> will be required in the
+        next volume for the introduction of coordinates in Geometry.
+    </p>
+
+    <p xml:id="preface-p-5">
+        We have to thank various friends for their kindness in bringing to our
+        notice mistakes and misprints noted in the Errata<!-- XREF: Errata, not in this book (no errata leaf in this scan) -->, both in this and in
+        previous volumes.
+    </p>
+
+    <!-- The scan sets the initials flush right on two lines, and the date below them at the left. -->
+    <p xml:id="preface-signature">
+        A. N. W.<nbsp/><nbsp/>B. R.
+    </p>
+
+    <p xml:id="preface-date">
+        15 <em>February</em> 1913
     </p>
 </preface>

@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 12
+    where: "signature at the end of the preface (p. vi)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does set 'A. N. W.' above 'B. R.' flush right, but a PreTeXt p has no line break, and two separate p elements would make each initial set its own paragraph. The words are complete, and the XML comment already records the printed layout."
+summary: "The single finding (the two-line signature set on one line) is typographic only and PreTeXt cannot express it, so it is rejected. The file is unchanged and matches the scan otherwise."
