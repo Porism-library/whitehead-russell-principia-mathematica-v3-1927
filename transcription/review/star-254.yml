@@ -1,0 +1,9 @@
+entry: star-254
+decisions:
+  - pdf_page: 58
+    where: "Summary, paragraph 'In virtue of *253·46 ...', D'Q_s in P_sm ↾ D'Q_s ∈ 1 → 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The zoom confirms the D is set in italic, a wrong-fount slip for the roman domain D (the same line and the rest of the page use upright D). This is a typographic accident, not a misprint of sense: an italic D would read as a variable and mislead. The transcription keeps the intended roman D, and the XML comment already on line 37 records what the page shows. No change."
+summary: "One finding from one reviewer: an italic wrong-fount D on PDF 58. It is real on the page but changes nothing in the sense, and the file already notes it in a comment, so it was rejected and the file was left as it was."
