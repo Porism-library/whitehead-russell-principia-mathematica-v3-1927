@@ -1,7 +1,178 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-5-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section D: Well-ordered series</title>
-    <p>
-        Not yet transcribed (printed pages 1-3).
-    </p>
+    <!-- page 1 (PDF 15) -->
+    <!-- The scan prints the heading on two lines: "SECTION D." and "WELL-ORDERED SERIES." -->
+
+    <!-- Original: italic heading "Summary of Section D." -->
+    <paragraphs xml:id="part-5-section-d-summary">
+        <title>Summary of Section D</title>
+
+        <p>
+            A <q>well-ordered</q> series is one which is such that every existent class
+            contained in it has a first term, or, what comes to the same thing, one which
+            is such that every class which has successors has a sequent. We will call a
+            relation in general well-ordered if every existent class contained in its field
+            has one or more minima. Then a well-ordered series is a series which is a
+            well-ordered relation.
+        </p>
+
+        <p>
+            Well-ordered series have many important properties not possessed by
+            series in general. A well-ordered series is Dedekindian, except for the fact
+            that it may have no last term; <em>i.e.</em> every section having a last term is
+            Dedekindian. A well-ordered series which is not null has a first term, and
+            every term of the series (except the last, if there is one) has an immediate
+            successor. A very important property of well-ordered series is that they
+            obey an extended form of mathematical induction, which we shall call
+            <q>transfinite induction,</q> namely the following: If <m>\sigma</m> is a class such that the
+            sequent (if any) of any class contained in <m>\sigma</m> and in the series is a member of
+            <m>\sigma</m>, then the whole series is contained in <m>\sigma</m>. (It will be observed that <m>\Lambda</m> is
+            contained in <m>\sigma</m>, and therefore, by *206·14<!-- XREF: Volume II, *206·14, not in this book -->, <m>B\desc P</m> is a member of <m>\sigma</m>.) This
+            differs from ordinary mathematical induction by the fact that, instead of
+            dealing with the successors of single terms, it deals with the successors
+            of classes. A closely analogous property, which holds for all well-ordered
+            relations, whether serial or not, is the following: If <m>\sigma</m> is a class such that,
+            whenever <m>\overrightarrow{P}\desc x \subset \sigma</m>, where <m>x</m> is any member of <m>C\desc P</m>, <m>x</m> itself belongs to <m>\sigma</m>, then
+            <m>C\desc P \subset \sigma</m>. If <m>P</m> is well-ordered, this property holds for all <m>\sigma</m>'s; and conversely,
+            if this property holds for all <m>\sigma</m>'s, <m>P</m> is well-ordered. Hence this property
+            is equivalent to well-orderedness.
+        </p>
+
+        <p>
+            If <m>P</m> is a well-ordered series, <m>\mathrm{min}_P</m> selects one term out of each member
+            of <m>\mathrm{Cl\,ex}\desc C\desc P</m>. Hence <m>C\desc P</m>, which is <m>\mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P</m>, is a member of the
+            multiplicative class of <m>\mathrm{Cl\,ex}\desc C\desc P</m>; hence the multiplicative class of <m>\mathrm{Cl\,ex}\desc C\desc P</m>
+            exists, and therefore the multiplicative class of any class contained in
+            <m>\mathrm{Cl\,ex}\desc C\desc P</m> exists (by *88·22<!-- XREF: Volume I, *88·22, not in this book -->). It follows that if <m>s\desc\kappa</m> can be well-ordered, and
+            <m>\Lambda \mathrel{\sim\in} \kappa</m>, the multiplicative class of <m>\kappa</m> exists; and that, if every class can be
+            <!-- page 2 (PDF 16) -->
+            well-ordered, the multiplicative axiom holds. The converse of this latter
+            proposition also holds, as has been proved by Zermelo (cf. <xref ref="star-258" text="custom">*258</xref>).
+        </p>
+
+        <p>
+            Another important set of properties of well-ordered series results from
+            *208·41<!-- XREF: Volume II, *208·41, not in this book --> ff. Two ordinally similar well-ordered series can only be correlated
+            in one way; and no proper section of a well-ordered series is ordinally
+            similar to the whole series. (A <q>proper</q> section is a section not the
+            whole.)
+        </p>
+
+        <p>
+            From the uniqueness of the correlator of two similar well-ordered series,
+            it follows that all the uses of the multiplicative axiom in *164<!-- XREF: Volume II, *164, not in this book --> can be avoided
+            if the fields of the relations concerned consist of well-ordered series. <em>I.e.</em>
+            taking *164·45<!-- XREF: Volume II, *164·45, not in this book -->, which is the fundamental proposition in this subject, we
+            have, without assuming the multiplicative axiom,
+            <md>
+                <mrow>P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.\supset :\, \exists!\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\desc\mathrm{smor} \,.\equiv .\, P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q,</mrow>
+            </md>
+            whenever <m>C\desc P</m> and <m>C\desc Q</m> consist of well-ordered series. Hence, under this
+            hypothesis, the multiplicative axiom disappears from the hypotheses of all
+            the consequences of *164·45<!-- XREF: Volume II, *164·45, not in this book -->.
+        </p>
+
+        <p>
+            <em>Ordinal numbers</em> (<xref ref="star-251" text="custom">*251</xref>) are defined as the relation-numbers of well-ordered
+            series. (This definition is in accordance with usage: otherwise, there
+            would be no special reason against defining <q>ordinal numbers</q> as the
+            relation-numbers of series in general. The relation-numbers of series will
+            be called <em>serial numbers</em>.) Sums of an ordinal number of ordinal numbers
+            are ordinal numbers, but products of an ordinal number of ordinal numbers
+            are not in general ordinal numbers. The product of an ordinal number of
+            serial numbers is a serial number, and the product of an ordinal number (not
+            zero) of ordinal numbers other than zero is not zero, <em>i.e.</em> a product of ordinal
+            numbers, in which the number of factors is an ordinal number, does not
+            vanish unless one of the factors vanishes. (For relations in general, the
+            corresponding proposition requires the multiplicative axiom.) If <m>\nu</m> is an
+            ordinal number, and <m>\mu</m> is any serial number, <m>\mu \mathbin{\mathrm{exp}_r} \nu</m> (<em>i.e.</em> <m>\mu^\nu</m> as it would
+            naturally be called) is a serial number; but if <m>\mu \gt 1</m>, <m>\mu \mathbin{\mathrm{exp}_r} \nu</m> is not an
+            <em>ordinal</em> number unless <m>\nu</m> is finite.
+        </p>
+
+        <p>
+            The theory of sections and segments (<xref ref="star-252" text="custom">*252</xref>, <xref ref="star-253" text="custom">*253</xref>) is much simplified for
+            well-ordered series, owing to the fact that every proper section has a sequent.
+            Proper sections are identical with proper segments, and both are identical
+            with <m>\overrightarrow{P}\pdesc C\desc P</m>. The series of sections, <m>\varsigma\desc P_*</m>, is <m>\overrightarrow{P};P \addterm C\desc P</m>. The series of
+            segments, <m>\varsigma\desc P</m>, is <m>\overrightarrow{P};P</m> or <m>\overrightarrow{P};P \addterm C\desc P</m> according as there is or is not a last
+            term of <m>C\desc P</m>. The series of sectional relations, <m>P_\varsigma</m>, is <m>P \restriction ; \overrightarrow{P} ; P \restriction \convdom\desc P \addterm P</m>;
+            its domain is <m>P \restriction \pdesc \overrightarrow{P}\pdesc C\desc P</m>, and its field is <m>P \restriction \pdesc \overrightarrow{P}\pdesc C\desc P \cup \iota\desc P</m>. If
+            <m>x \in C\desc P</m>, <m>P \restriction \overrightarrow{P}\desc x</m> is never similar to <m>P</m>.
+        </p>
+
+        <!-- page 3 (PDF 17) -->
+        <p>
+            The theory of greater and less among well-ordered series and ordinal
+            numbers is dealt with in <xref ref="star-254" text="custom">*254</xref> and <xref ref="star-255" text="custom">*255</xref>. Cantor has proved, by means of
+            segments, that of any two different ordinal numbers one must be the greater.
+            This is proved by showing that of any two well-ordered series which are not
+            similar, one must be similar to a segment of the other. We define an
+            ordinal number <m>\alpha</m> as <em>less than</em> another <m>\beta</m> if series <m>P</m> and <m>Q</m> can be found such
+            that <m>P</m> is an <m>\alpha</m> and <m>Q</m> is a <m>\beta</m> and <m>P</m> is similar to some relation contained in <m>Q</m>,
+            but not to <m>Q</m>. It can be proved that all the ordinals less than <m>\mathrm{Nr}\desc Q</m> belong,
+            one each, to the proper segments of <m>Q</m>. Hence to say that the ordinal
+            number of <m>P</m> is less than that of <m>Q</m> is equivalent to saying that there is a
+            proper segment of <m>Q</m> to which <m>P</m> is similar.
+        </p>
+
+        <p>
+            When two series have the same ordinal, they also have the same cardinal,
+            in virtue of *151·18<!-- XREF: Volume II, *151·18, not in this book -->, but the converse does not hold. When the cardinal
+            number of one series is greater than that of the other, so is the ordinal
+            number. When two classes can be well-ordered, any well-ordering will make
+            the one class similar to a part of the other, or the other similar to a part of
+            the one, in virtue of the properties of segments of well-ordered series. Hence
+            of two different cardinals each of which is applicable to classes which can be
+            well-ordered, one must be the greater<mdash/>a property which cannot be proved
+            concerning cardinals in general.
+        </p>
+
+        <p>
+            In <xref ref="star-256" text="custom">*256</xref> we deal with the series of ordinals in order of magnitude. We
+            show that this is a well-ordered series.<!-- Misprint kept as printed: the page has a full stop before the lowercase "and"; a comma is meant. --> and that the series of all ordinals of
+            a given type has an ordinal number which is greater than any of the ordinals
+            of the given type. This constitutes the solution of Burali-Forti's paradox
+            concerning the greatest ordinal: there is no greatest ordinal in any one
+            type, and all the ordinals of a given type are surpassed by ordinals of higher
+            types.
+        </p>
+
+        <p>
+            <xref ref="star-257" text="custom">*257</xref>, <xref ref="star-258" text="custom">*258</xref> and <xref ref="star-259" text="custom">*259</xref> deal with <q>transfinite induction</q> and its
+            applications, of which the most important is Zermelo's theorem, namely,
+            <!-- XREF: star-258, *258·34 -->
+            <md>
+                <mrow>\text{*258·34.}\quad \vdash :.\, \mu \mathrel{\sim\in} 1 \,.\supset :\, S \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \,.\equiv .</mrow>
+                <mrow>\qquad\qquad (\exists P) \,.\, P \in \Omega \,.\, C\desc P = \mu \,.\, S = \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc\mu</mrow>
+            </md>
+            where <m>\Omega</m> is the class of well-ordered series. This proposition leads to the
+            following:
+            <!-- XREF: star-258, *258·36 -->
+            <!-- The inverted comma in "ex‘μ" is damaged in the print (it looks like a small y); read as ‘. -->
+            <md>
+                <mrow>\text{*258·36.}\quad \vdash :\, \mu \in C\pdesc\Omega \cup 1 \,.\equiv .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> a class can be well-ordered or is a unit class when, and only when, a
+            selection can be made from its existent sub-classes. Hence we arrive at
+            <!-- XREF: star-258, *258·37 -->
+            <md>
+                <mrow>\text{*258·37.}\quad \vdash :\, \mathrm{Mult\,ax} \,.\equiv .\, C\pdesc\Omega \cup 1 = \mathrm{Cls}</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> the multiplicative axiom is equivalent to the assumption that every class
+            can be well-ordered or consists of a single member.
+        </p>
+
+        <p>
+            The proof of Zermelo's theorem uses an extension to transfinite induction
+            of the ideas of *90<!-- XREF: Volume I, *90, not in this book --> and *91<!-- XREF: Volume I, *91, not in this book -->, which is explained in <xref ref="star-257" text="custom">*257</xref>.
+        </p>
+    </paragraphs>
 </chapter>
