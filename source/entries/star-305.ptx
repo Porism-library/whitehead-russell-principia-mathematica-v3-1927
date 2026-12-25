@@ -2,7 +2,690 @@
 <!-- Original: *305. Multiplication of simple ratios -->
 <chapter xml:id="star-305" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Multiplication of simple ratios</title>
-    <p>
-        Not yet transcribed (printed pages 283-288).
-    </p>
+    <!-- page 283 (PDF 297) -->
+    <!-- The scan prints the heading "*305. MULTIPLICATION OF SIMPLE RATIOS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-302 and star-304.  References inside the formulae (the brackets of a proof, -->
+    <!-- "[Proof as in ...]") are kept as text. -->
+    <!-- Signs: the product of simple ratios is \times_s (italic s); cardinal product \times_{\mathrm{c}}, sum +_{\mathrm{c}}, -->
+    <!-- as in star-302 and star-304; the struck sign of identity is \neq; "less than" among ratios is \lt_r, as in star-304; -->
+    <!-- the existence sign with a dot over it (existence of a relation) is \dot{\exists}!, as in star-304. -->
+
+    <!-- Original: italic heading "Summary of *305." -->
+    <paragraphs xml:id="star-305-summary">
+        <title>Summary of *305</title>
+
+        <p>
+            The ratios hitherto considered are called <q>simple</q> ratios in opposition
+            to <q>generalized</q> ratios (introduced in <xref ref="star-307" text="custom">*307</xref>), which include negative ratios.
+            We deal with multiplication and addition first for simple ratios, and then
+            for generalized ratios. In this number we are only concerned with the
+            multiplication of simple ratios.
+        </p>
+
+        <p>
+            In defining multiplication of ratios, we naturally frame our definition so
+            as to secure that the product of <m>\mu/\nu</m> and <m>\rho/\sigma</m> shall be <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</m>. This
+            is effected by the following definition (where <q><m>s</m></q> stands for <q>simple</q>):
+            <md>
+                <mrow>\amp \text{*305·01.}\quad X \times_s Y = \hat{R}\hat{S}\,[(\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+            which gives us
+            <md>
+                <mrow>\text{*305·142.}\quad \vdash :\, \mu, \rho \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\text{*305·144.}\quad \vdash :\, \dot{\exists}!\, (\mu/\nu \times_s \rho/\sigma) \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+            </md>
+        </p>
+
+        <p>
+            The reason for the hypotheses in these propositions is that, if <m>\mu</m> is a
+            cardinal which is not inductive, while <m>\rho = 0</m> and <m>\nu</m>, <m>\sigma</m> are inductive and
+            not 0, <m>\mu/\nu = \dot{\Lambda}</m> and <m>\mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</m>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>.
+        </p>
+
+        <p>
+            For the applications of the multiplication of ratios, it is essential that we
+            should have, if <m>R</m>, <m>S</m>, <m>T</m> belong to a suitable vector family,
+            <md>
+                <mrow>R\,(\mu/\nu)\, S \,.\, S\,(\rho/\sigma)\, T \,.\supset .\, R\,(\mu/\nu \times_s \rho/\sigma)\, T,</mrow>
+            </md>
+            <em>e.g.</em> we want two-thirds of five-sevenths of <m>T</m> to be <m>(2/3 \times_s 5/7)</m> of <m>T</m>. It will
+            be shown in <xref ref="part-6-section-c" text="custom">Section C</xref> that our definition satisfies this requirement.
+        </p>
+
+        <p>
+            We prove in this number
+            <md>
+                <mrow>\text{*305·3.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\equiv .\, X \times_s Y \in \mathrm{Rat}</mrow>
+            </md>
+            <!-- The number is printed "*305·22" with the 3 broken (only a fragment of it prints); read as *305·22, the number below. -->
+            <md>
+                <mrow>\text{*305·22.}\quad \vdash :.\, X \times_s Y = 0_q \,.\equiv :\, X, Y \in \mathrm{Rat} :\, X = 0_q \,.\vee .\, Y = 0_q</mrow>
+            </md>
+            <em>i.e.</em> a product only vanishes when one of its factors vanishes;
+            <md>
+                <mrow>\text{*305·301.}\quad \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\equiv .\, X \times_s Y \in \mathrm{Rat} - \iota\desc 0_q</mrow>
+            </md>
+            <!-- page 284 (PDF 298) -->
+            <md>
+                <mrow>\text{*305·25.}\quad \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus a product of two ratios which both exist in a given type exists in
+            the next type, <em>i.e.</em>
+            <md>
+                <mrow>\text{*305·26.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+            </md>
+        </p>
+
+        <p>
+            The <em>formal</em> laws offer no difficulty. We prove the commutative law
+            (<xref ref="star-305-11" text="custom">*305·11</xref>) and the associative law (<xref ref="star-305-41" text="custom">*305·41</xref>); we prove that <m>X \times_s 1/1 = X</m>
+            (<xref ref="star-305-51" text="custom">*305·51</xref>) and that <m>X \times_s \breve{X} = 1/1</m> (<xref ref="star-305-52" text="custom">*305·52</xref>). Division results from
+            <md>
+                <mrow>\text{*305·61.}\quad \vdash :.\, A \in \mathrm{Rat} - \iota\desc 0_q \,.\, A' \in \mathrm{Rat} \,.\supset :\, A \times_s X = A' \,.\equiv .\, X = A' \times_s \breve{A}</mrow>
+            </md>
+            and the axiom of Archimedes is given by
+            <md>
+                <mrow>\text{*305·7.}\quad \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \mathrm{NC\,ind} \,.\, Y \lt_r (\alpha/1 \times_s X)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *305·01 -->
+    <paragraphs xml:id="star-305-01">
+        <title>*305·01</title>
+        <p>
+            <md>
+                <mrow>\amp X \times_s Y = \hat{R}\hat{S}\,[(\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·1 -->
+    <paragraphs xml:id="star-305-1">
+        <title>*305·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R\,(X \times_s Y)\, S \,.\equiv .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S \quad [(\text{*305·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·11 -->
+    <paragraphs xml:id="star-305-11">
+        <title>*305·11</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \times_s Y = Y \times_s X \qquad [\text{*305·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·12 -->
+    <paragraphs xml:id="star-305-12">
+        <title>*305·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \mathrel{\sim\in} \iota\desc 0_q \cup \iota\desc \infty_q \,.\, \mathrm{Cnv}\desc(X \times_s Y) = \breve{X} \times_s \breve{Y} \quad [\text{*305·1} \,.\, \text{*303·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·13 -->
+    <paragraphs xml:id="star-305-13">
+        <title>*305·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu/\nu = \mu'/\nu' \,.\, \rho/\sigma = \rho'/\sigma' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = (\mu' \times_{\mathrm{c}} \rho')/(\nu' \times_{\mathrm{c}} \sigma')</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \times_{\mathrm{c}} \nu' = \nu \times_{\mathrm{c}} \mu' \,.\, \rho \times_{\mathrm{c}} \sigma' = \rho' \times_{\mathrm{c}} \sigma \,.</mrow>
+                <mrow>\amp [\text{*120·51}] \qquad\qquad\qquad \supset .\, \mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \nu' \times_{\mathrm{c}} \sigma' = \mu' \times_{\mathrm{c}} \rho' \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \sigma \,.</mrow>
+                <mrow>\amp [\text{*303·39}] \qquad\qquad\qquad \supset .\, (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = (\mu' \times_{\mathrm{c}} \rho')/(\nu' \times_{\mathrm{c}} \sigma') :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·131 -->
+    <paragraphs xml:id="star-305-131">
+        <title>*305·131</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, 0/\nu = \mu'/\nu' \,.\, \rho/\sigma = \rho'/\sigma' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (0 \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = (\mu' \times_{\mathrm{c}} \rho')/(\nu' \times_{\mathrm{c}} \sigma')</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·66} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu' = 0 \,.\, \nu' \in \mathrm{NC\,ind} - \iota\desc 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (0 \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q = (\mu' \times_{\mathrm{c}} \rho')/(\nu' \times_{\mathrm{c}} \sigma') :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·132 -->
+    <paragraphs xml:id="star-305-132">
+        <title>*305·132</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, \mu/\nu = \mu'/\nu' \,.\, \rho/\sigma = \rho'/\sigma' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = (\mu' \times_{\mathrm{c}} \rho')/(\nu' \times_{\mathrm{c}} \sigma')</mrow>
+                <mrow>\amp [\text{*305·13·131}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 285 (PDF 299) -->
+    <!-- Original: *305·14 -->
+    <paragraphs xml:id="star-305-14">
+        <title>*305·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the second line has "μ/ν ×_c ρ/σ", with the subscript c of the cardinal product, not the s of -->
+            <!-- the product of ratios (600 dpi).  A speck by the σ of that line is not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·1·132} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, R\,(\mu/\nu \times_{\mathrm{c}} \rho/\sigma)\, S \,.\equiv :</mrow>
+                <mrow>\amp \qquad (\exists \mu', \nu', \rho', \sigma') \,.\, \mu', \nu', \rho', \sigma' \in \mathrm{NC\,ind} \,.\, \mu/\nu = \mu'/\nu' \,.\, \rho/\sigma = \rho'/\sigma' \,.\, \nu' \neq 0 \,.\, \sigma' \neq 0 :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·181} \,.\, \text{*302·36} \,.\, \text{*120·512} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S \,.\supset .\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The condition <m>\mu \neq 0 \,.\, \rho \neq 0</m> is required in the above proposition because if,
+            <em>e.g.</em> <m>\mu = 0 \,.\, \rho \in \mathrm{NC\,infin}</m>, we shall have (if <m>\nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0</m>) <m>\mu/\nu = 0_q \,.\, \rho/\sigma = \dot{\Lambda}</m>,
+            <!-- As printed: "μ/ν ×_c ρ/σ", with the subscript c, not s (600 dpi). -->
+            whence <m>\mu/\nu \times_{\mathrm{c}} \rho/\sigma = \dot{\Lambda}</m>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>. If we assume <m>\mu, \rho \in \mathrm{NC\,ind}</m>,
+            it is not necessary to assume <m>\mu \neq 0 \,.\, \rho \neq 0</m>. This is stated in <xref ref="star-305-142" text="custom">*305·142</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·141 -->
+    <paragraphs xml:id="star-305-141">
+        <title>*305·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \nu = 0 \,.\vee .\, \sigma = 0 :\supset .\, \mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·67·11} \,.\supset \vdash :\, \nu = 0 \,.\, \mu', \nu' \in \mathrm{NC\,ind} \,.\, \mu/\nu = \mu'/\nu' \,.\supset .\, \nu' = 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*305·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·142 -->
+    <paragraphs xml:id="star-305-142">
+        <title>*305·142</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \rho \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+                <mrow>\amp [\text{Proof as in *305·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·143 -->
+    <paragraphs xml:id="star-305-143">
+        <title>*305·143</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (\mu/\nu \times_s \rho/\sigma) \,.\supset .\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·1} \,.\supset \vdash :\, \dot{\exists}!\, (\mu/\nu \times_s \rho/\sigma) \,.\supset .\, (\exists \mu', \nu') \,.\, \mu', \nu' \in \mathrm{NC\,ind} \,.\, \nu' \neq 0 \,.\, \mu/\nu = \mu'/\nu' \,.</mrow>
+                <mrow>\amp [\text{*303·182·67}] \qquad\qquad\qquad\qquad \supset .\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \quad \vdash :\, \dot{\exists}!\, (\mu/\nu \times_s \rho/\sigma) \,.\supset .\, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \sigma \neq 0 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·144 -->
+    <paragraphs xml:id="star-305-144">
+        <title>*305·144</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (\mu/\nu \times_s \rho/\sigma) \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) \quad [\text{*305·143·142}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·15 -->
+    <paragraphs xml:id="star-305-15">
+        <title>*305·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \sim(\mu, \nu, \rho, \sigma \in \mathrm{NC\,ind}) \,.\vee .\, \nu = 0 \,.\vee .\, \sigma = 0 :\supset .\, \mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</mrow>
+                <mrow>\amp [\text{*305·143} \,.\, \mathrm{Transp}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·16 -->
+    <paragraphs xml:id="star-305-16">
+        <title>*305·16</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} :\, \mu = 0 \,.\vee .\, \rho = 0 :\, \nu \neq 0 \,.\, \sigma \neq 0 :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu/\nu \times_s \rho/\sigma = 0_q \quad [\text{*305·142} \,.\, \text{*303·6}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·17 -->
+    <paragraphs xml:id="star-305-17">
+        <title>*305·17</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \times_s \infty_q = \dot{\Lambda} \quad [\text{*305·141} \,.\, \text{*303·67}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·2 -->
+    <paragraphs xml:id="star-305-2">
+        <title>*305·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, X \times_s Y \,.\supset .\, X, Y \in \mathrm{Rat}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.</mrow>
+                <mrow>\amp [\text{*303·7}] \supset .\, X, Y \in \mathrm{Rat} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 286 (PDF 300) -->
+    <!-- Original: *305·21 -->
+    <paragraphs xml:id="star-305-21">
+        <title>*305·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \times_s Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, X, Y \in \mathrm{Rat} - \iota\desc 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·72} \,.\, \text{*305·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, X, Y \in \mathrm{Rat} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·16} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, X \neq 0_q \,.\, Y \neq 0_q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·22 -->
+    <paragraphs xml:id="star-305-22">
+        <title>*305·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X \times_s Y = 0_q \,.\equiv :\, X, Y \in \mathrm{Rat} :\, X = 0_q \,.\vee .\, Y = 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·1·2·142} \,.\, \text{*303·66} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \times_s Y = 0_q \,.\equiv :\, (\exists \mu, \nu, \rho, \sigma) \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \times_{\mathrm{c}} \rho = 0 \,.\, \nu \times_{\mathrm{c}} \sigma \neq 0 :</mrow>
+                <mrow>\amp [\text{*303·66}] \qquad\qquad \equiv :\, (\exists \mu, \nu, \rho, \sigma) :\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \nu \neq 0 \,.\, \sigma \neq 0 :\, \mu/\nu = 0_q \,.\vee .\, \rho/\sigma = 0_q :</mrow>
+                <mrow>\amp [\text{*303·7}] \qquad\qquad \equiv :\, X, Y \in \mathrm{Rat} :\, X = 0_q \,.\vee .\, Y = 0_q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·222 -->
+    <paragraphs xml:id="star-305-222">
+        <title>*305·222</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \times_s Y \in \mathrm{Rat} \,.\supset .\, X, Y \in \mathrm{Rat} \quad [\text{*305·21·22}]</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are lemmas designed to show that if <m>X</m>, <m>Y</m> are
+            ratios which exist in a given type, <m>X \times_s Y</m> exists in the next type.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·23 -->
+    <paragraphs xml:id="star-305-23">
+        <title>*305·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} \,.\supset .\, (2 \times_{\mathrm{c}} \mu) +_{\mathrm{c}} 1 \lt 2^{\mu +_{\mathrm{c}} 1} \quad [\text{*117·652} \,.\, \text{*120·429}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·231 -->
+    <paragraphs xml:id="star-305-231">
+        <title>*305·231</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\mu +_{\mathrm{c}} 1)^2 = \mu^2 +_{\mathrm{c}} (2 \times_{\mathrm{c}} \mu) +_{\mathrm{c}} 1 \qquad [\text{*116·34} \,.\, \text{*113·43·66}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·232 -->
+    <paragraphs xml:id="star-305-232">
+        <title>*305·232</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} \,.\supset .\, \mu^2 \lt 2^{\mu +_{\mathrm{c}} 1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*116·311·321} \,.\supset \vdash .\, 0^2 \lt 2^{0 +_{\mathrm{c}} 1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·231} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \mu^2 \lt 2^{\mu +_{\mathrm{c}} 1} \,.\supset .\, (\mu +_{\mathrm{c}} 1)^2 \lt 2^{\mu +_{\mathrm{c}} 1} +_{\mathrm{c}} (2 \times_{\mathrm{c}} \mu) +_{\mathrm{c}} 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*305·23} \,. \quad \supset \vdash :\, \mu \in \mathrm{NC\,ind} \,.\, \mu^2 \lt 2^{\mu +_{\mathrm{c}} 1} \,.\supset .\, (\mu +_{\mathrm{c}} 1)^2 \lt 2^{\mu +_{\mathrm{c}} 1} +_{\mathrm{c}} 2^{\mu +_{\mathrm{c}} 1} \,.</mrow>
+                <mrow>\amp [\text{*113·66} \,.\, \text{*116·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\mu +_{\mathrm{c}} 1)^2 \lt 2^{\mu +_{\mathrm{c}} 2} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·24 -->
+    <paragraphs xml:id="star-305-24">
+        <title>*305·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\mu \times_{\mathrm{c}} \rho) \cap t\desc\mu, (\nu \times_{\mathrm{c}} \sigma) \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*116·72} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (2^{\mu +_{\mathrm{c}} 1} \cap t\desc\mu) \in C\desc U \,.</mrow>
+                <mrow>\amp [\text{*305·232}] \qquad\qquad\qquad \supset .\, \mu^2 \cap t\desc\mu \in \convdom\desc U \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*116·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu^2 \cap t\desc\mu \in \mathrm{D}\desc U \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\, \nu^2 \cap t\desc\mu, \rho^2 \cap t\desc\mu, \sigma^2 \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·571} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \times_{\mathrm{c}} \rho \leqslant \mu^2 \,.\vee .\, \mu \times_{\mathrm{c}} \rho \leqslant \rho^2 :\, \nu \times_{\mathrm{c}} \sigma \leqslant \nu^2 \,.\vee .\, \nu \times_{\mathrm{c}} \sigma \leqslant \sigma^2 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 287 (PDF 301) -->
+    <!-- Original: *305·25 -->
+    <paragraphs xml:id="star-305-25">
+        <title>*305·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu \times_s \rho/\sigma = (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*304·28} \,.\, \text{*305·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·26 -->
+    <paragraphs xml:id="star-305-26">
+        <title>*305·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\amp [\text{*305·25} \,.\, \text{*304·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·27 -->
+    <paragraphs xml:id="star-305-27">
+        <title>*305·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\amp [\text{*305·26} \,.\, \text{*303·721}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·28 -->
+    <paragraphs xml:id="star-305-28">
+        <title>*305·28</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H' \quad [\text{*305·27·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·3 -->
+    <paragraphs xml:id="star-305-3">
+        <title>*305·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\equiv .\, X \times_s Y \in \mathrm{Rat}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·142} \,.\, \text{*303·7} \,.\supset \vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, X \times_s Y \in \mathrm{Rat} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*305·222} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·301 -->
+    <paragraphs xml:id="star-305-301">
+        <title>*305·301</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\equiv .\, X \times_s Y \in \mathrm{Rat} - \iota\desc 0_q</mrow>
+                <mrow>\amp [\text{*305·142} \,.\, \text{*303·7} \,.\, \text{*305·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·31 -->
+    <paragraphs xml:id="star-305-31">
+        <title>*305·31</title>
+        <p>
+            <!-- A speck before the bracket of the second line; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \restriction t_{11}\desc\nu \in C\desc H</mrow>
+                <mrow>\amp [\text{*305·301} \,.\, \text{*304·53}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·32 -->
+    <paragraphs xml:id="star-305-32">
+        <title>*305·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H' \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \restriction t_{11}\desc\nu \in C\desc H'</mrow>
+                <mrow>\amp [\text{*305·3} \,.\, \text{*304·52}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·4 -->
+    <paragraphs xml:id="star-305-4">
+        <title>*305·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda, \nu, \sigma \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, \tau \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \quad (\lambda/\mu \times_s \nu/\rho) \times_s (\sigma/\tau) = (\lambda \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \sigma)/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) = \lambda/\mu \times_s (\nu/\rho \times_s \sigma/\tau) \quad [\text{*305·142}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·41 -->
+    <paragraphs xml:id="star-305-41">
+        <title>*305·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (X \times_s Y) \times_s Z = X \times_s (Y \times_s Z) \quad [\text{*305·4·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·5 -->
+    <paragraphs xml:id="star-305-5">
+        <title>*305·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \neq 0 \,.\supset .\, (\lambda/\mu) \times_s (1/1) = \lambda/\mu \quad [\text{*305·14·142·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·51 -->
+    <paragraphs xml:id="star-305-51">
+        <title>*305·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, X \times_s (1/1) = X \qquad [\text{*305·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·52 -->
+    <paragraphs xml:id="star-305-52">
+        <title>*305·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, X \times_s \breve{X} = 1/1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·14} \,.\, \text{*303·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, X \times_s \breve{X} = (\mu \times_{\mathrm{c}} \nu)/(\nu \times_{\mathrm{c}} \mu) \,.</mrow>
+                <mrow>\amp [\text{*303·23}] \supset .\, X \times_s \breve{X} = 1/1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·6 -->
+    <paragraphs xml:id="star-305-6">
+        <title>*305·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, A \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \in \mathrm{Rat} \,.\supset :\, A \times_s X = A' \,.\equiv .\, X = A' \times_s \breve{A}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck after the comma that follows ν in the second line, and one over the 5 of "*305·142" at the head of PDF 302; -->
+            <!-- neither is part of the formula. -->
+            <!-- As printed: line (2) has "ξ/η ×_c Cnv‘(μ/ν)", with the subscript c, not s (600 dpi). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*304·1·4} \,.\, \text{*305·32·222} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu, \nu, \rho, \sigma, \xi, \eta) \,.\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho, \xi, \eta \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad A = \mu/\nu \,.\, X = \rho/\sigma \,.\, A' = \xi/\eta \tag{1}</mrow>
+                <!-- page 288 (PDF 302) -->
+                <mrow>\amp \vdash .\, \text{*305·142} \,.\supset \vdash :.\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho, \xi, \eta \in \mathrm{NC\,ind} \,.\supset :</mrow>
+                <mrow>\amp \qquad \mu/\nu \times_s \rho/\sigma = \xi/\eta \,.\equiv .\, (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = \xi/\eta \,.</mrow>
+                <mrow>\amp [\text{*303·38}] \qquad\qquad\qquad \equiv .\, \mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \xi \,.</mrow>
+                <mrow>\amp [\text{*303·38}] \qquad\qquad\qquad \equiv .\, \rho/\sigma = (\nu \times_{\mathrm{c}} \xi)/(\mu \times_{\mathrm{c}} \eta)</mrow>
+                <mrow>\amp [\text{*305·142} \,.\, \text{*303·13}] \qquad\qquad = \xi/\eta \times_{\mathrm{c}} \mathrm{Cnv}\desc(\mu/\nu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·61 -->
+    <paragraphs xml:id="star-305-61">
+        <title>*305·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, A \in \mathrm{Rat} - \iota\desc 0_q \,.\, A' \in \mathrm{Rat} \,.\supset :\, A \times_s X = A' \,.\equiv .\, X = A' \times_s \breve{A}</mrow>
+                <mrow>\amp [\text{*305·6·222·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·7 -->
+    <paragraphs xml:id="star-305-7">
+        <title>*305·7</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \mathrm{NC\,ind} \,.\, Y \lt_r (\alpha/1 \times_s X)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*117·571} \,.\, \text{*120·511} \,.\, \text{*117·62} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \xi \gt \nu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \xi \times_{\mathrm{c}} \sigma \gt \nu \times_{\mathrm{c}} \rho \,.</mrow>
+                <mrow>\amp [\text{*304·1}] \quad \supset .\, (\rho/\sigma) \lt_r (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \xi)/\nu \,.</mrow>
+                <mrow>\amp [\text{*305·14}] \supset .\, (\rho/\sigma) \lt_r \{\mu/\nu \times_s (\rho \times_{\mathrm{c}} \xi)/1\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*304·1} \,.\, \text{*120·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *305·71 -->
+    <paragraphs xml:id="star-305-71">
+        <title>*305·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\supset :\, X \lt_r Y \,.\equiv .\, X \times_s Z \lt_r Y \times_s Z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·142} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \lt_r Y \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu, \rho, \sigma, \xi, \eta) \,.\, \mu, \nu, \rho, \sigma, \xi, \eta \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, \xi \neq 0 \,.\, \eta \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, Z = \xi/\eta \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad X \times_s Z = (\mu \times_{\mathrm{c}} \xi)/(\nu \times_{\mathrm{c}} \eta) \,.\, Y \times_s Z = (\rho \times_{\mathrm{c}} \xi)/(\sigma \times_{\mathrm{c}} \eta) \,.</mrow>
+                <mrow>\amp [\text{*304·1} \,.\, \text{*126·51}] \supset .\, X \times_s Z \lt_r Y \times_s Z \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \times_s Z \lt_r Y \times_s Z \,.\supset .\, X \times_s Z \times_s \breve{Z} \lt_r Y \times_s Z \times_s \breve{Z} \,.</mrow>
+                <mrow>\amp [\text{*305·51·52}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, X \lt_r Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
