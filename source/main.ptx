@@ -20,6 +20,7 @@
             \newcommand{\relsum}{\mathbin{{+}\mkern-11.5mu{\uparrow}\mkern2.5mu}}
             \newcommand{\pmdarrow}{\mathbin{\underset{.,}{\downarrow}}}
             \newcommand{\pmarcarrow}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
+            \newcommand{\lesseqdot}{\mathrel{\underline{\lessdot}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
