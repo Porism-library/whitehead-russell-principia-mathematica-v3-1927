@@ -2,7 +2,411 @@
 <!-- Original: *310. The series of real numbers -->
 <chapter xml:id="star-310" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The series of real numbers</title>
-    <p>
-        Not yet transcribed (printed pages 316-319).
-    </p>
+    <!-- page 316 (PDF 330) -->
+    <!-- The scan prints the heading "*310. THE SERIES OF REAL NUMBERS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-309.  References inside the formulae (the brackets of a proof) are kept as text. -->
+    <!-- Signs: the bold Theta of the real numbers is \Theta (theta, the relation-number of the continuum, is \theta); the segment -->
+    <!-- sign is \varsigma, as elsewhere in the book; the relational sum is \dot{s}, the sum of a class (*310·13) the italic s; -->
+    <!-- the hook of limitation is \restriction; the signs of *310·011, ·021, ·15 are \addterm (+ then arrowhead) and \addtermleft -->
+    <!-- (arrowhead then +); the sign of *310·03 is \relsum; the struck sign of identity is \neq; "|Cnv" is \mathbin{|}\mathrm{Cnv}. -->
+
+    <!-- Original: italic heading "Summary of *310." -->
+    <paragraphs xml:id="star-310-summary">
+        <title>Summary of *310</title>
+
+        <p>
+            Real numbers, as opposed to ratios, are required primarily in order to
+            obtain a Dedekindian series, so as to secure limits to sets of rationals having
+            no <em>rational</em> limit. If rationals and irrationals are to form one series, it is
+            necessary to give some definition of <q>rationals</q> other than <q>ratios,</q> since
+            the series of ratios (assuming the axiom of infinity) is not Dedekindian, and
+            is not part of any arithmetically definable Dedekindian series. But in virtue
+            of the propositions of *212<!-- XREF: Volume II, *212, not in this book -->, the series of segments of the series of ratios,
+            <em>i.e.</em> the series <m>\varsigma\desc H</m>, is Dedekindian, and this series contains a series, namely
+            <m>\overrightarrow{H}\pmsemi H</m>, which is ordinally similar to <m>H</m>. Thus the properties which we desire
+            real numbers to have will result if we identify them<fn xml:id="star-310-fn-1">On this definition of real numbers, cf. <pubtitle>Principles of Mathematics</pubtitle>, Chap. XXXIII.<!-- The numeral is printed in small capitals. --></fn> with segments of <m>H</m>,
+            and give the name <q>rational real numbers</q> to segments of the form <m>\overrightarrow{H}\desc X</m>,
+            <em>i.e.</em> to segments which have ratios as limits. Thus <m>\overrightarrow{H}\desc X</m> is the rational real
+            number corresponding to the ratio <m>X</m>, and a real number in general is of the
+            form <m>H\pdesc\lambda</m>, where <m>\lambda</m> is a class of ratios. <m>H\pdesc\lambda</m> will be <em>irrational</em> when <m>\lambda</m> has
+            no limit or maximum in <m>H</m>.
+        </p>
+
+        <p>
+            Since real numbers involve <em>classes</em> of ratios, the ratios concerned must be
+            of some one type, and cannot be typically indefinite. Thus, as might be
+            expected, hardly any of the properties of real numbers can be proved without
+            assuming the axiom of infinity. In the present number, however, we shall
+            be mainly concerned with just those few simple properties which are independent
+            of the axiom of infinity.
+        </p>
+
+        <p>
+            The series <m>\varsigma\desc H</m>, by which real numbers are to be defined, has both a
+            beginning and an end, namely <m>\Lambda</m> and <m>\mathrm{D}\desc H</m> (which <m>= C\desc H</m> if the axiom of
+            infinity holds). <m>\mathrm{D}\desc H</m> will be infinity among real numbers. It is not convenient
+            to include it in the series of real numbers as defined, just as it was
+            not convenient to include <m>\infty_q</m> in the series <m>H</m> or <m>H'</m>. Again <m>\Lambda</m> is not
+            naturally to be taken as the zero of real numbers, which should rather be
+            taken as being <m>\iota\desc 0_q</m>. Thus we are led to the two following definitions, in
+            which <m>\Theta</m> is the series of positive real numbers other than zero and infinity,
+            <!-- page 317 (PDF 331) -->
+            while <m>\Theta'</m> is the series of zero and the positive real numbers other than
+            infinity:
+            <md>
+                <mrow>\amp \text{*310·01.}\quad \Theta = (\varsigma\desc H) \restriction (-\iota\desc\Lambda - \iota\desc\mathrm{D}\desc H) \quad \mathrm{Df}</mrow>
+                <mrow>\amp \text{*310·011.}\quad \Theta' = \iota\desc 0_q \addtermleft \Theta \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            These notations are framed on the analogy of <m>H</m> and <m>H'</m>, the letter <m>\Theta</m>
+            being chosen to suggest <m>\theta</m>, the relation-number of the continuum. Although
+            we do not have <m>\mathrm{Nr}\desc\Theta = \theta</m>, we have <m>\mathrm{Nr}\desc\varsigma\desc H = \theta</m>, and therefore (<xref ref="star-310-15" text="custom">*310·15</xref>)
+            <m>\dot{1} \dot{+} \mathrm{Nr}\desc\Theta \dot{+} \dot{1} = \theta</m>, and <m>\mathrm{Nr}\desc\Theta' \dot{+} \dot{1} = \theta</m> (assuming the axiom of infinity). Thus
+            the relation-number of <m>\Theta</m> is simply that of a <m>\theta</m> with the ends cut off.
+        </p>
+
+        <p>
+            We put further, on the analogy of <m>H_n</m>, <m>H_g</m>,
+            <md>
+                <mrow>\amp \text{*310·02.}\quad \Theta_n = (\varsigma\desc H_n) \restriction (-\iota\desc\Lambda - \iota\desc\mathrm{D}\desc H_n) \quad \mathrm{Df}</mrow>
+                <mrow>\amp \text{*310·021.}\quad \Theta'_n = \iota\desc 0_q \addtermleft \Theta_n \quad \mathrm{Df}</mrow>
+                <mrow>\amp \text{*310·03.}\quad \Theta_g = \breve{\Theta}_n \relsum \Theta' \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus <m>\Theta_n</m> is the series of negative real numbers, <m>\Theta'_n</m> the series of zero and
+            the negative real numbers, <m>\Theta_g</m> the series of negative and positive real numbers
+            including zero (infinity always excluded). The <em>class</em> of positive real numbers
+            is <m>C\desc\Theta</m>, of negative real numbers <m>C\desc\Theta_n</m>, of all real numbers (excluding infinity)
+            <m>C\desc\Theta \cup \iota\desc\iota\desc 0_q \cup C\desc\Theta_n</m>. If <m>\nu</m> is a positive real number, <m>\mathbin{|}\mathrm{Cnv}\pdesc\nu</m> is the corresponding
+            negative real number (<xref ref="star-310-16" text="custom">*310·16</xref>). The properties of <m>\Theta</m>, <m>\Theta_n</m>, <m>\Theta_g</m> in
+            respect of limits, continuity, etc., result from the properties of <m>\theta</m> as proved in
+            <xref ref="star-275" text="custom">*275</xref>, and from the properties of series of segments as proved in *212<!-- XREF: Volume II, *212, not in this book -->.
+        </p>
+
+        <p>
+            Instead of taking the series of segments as constituting the real numbers,
+            it is possible to take the series of their relational sums, <em>i.e.</em> <m>\dot{s}\pmsemi\Theta</m>. This
+            depends on the fact that <m>\dot{s}\pmsemi\Theta \mathrel{\mathrm{smor}} \Theta</m> (<xref ref="star-310-33" text="custom">*310·33</xref>). The chief advantage of
+            <m>\dot{s}\pmsemi\Theta</m> is that it is of the same type as the series of ratios. We shall show in
+            <xref ref="star-314" text="custom">*314</xref> how to construct the arithmetic of real numbers defined as the relational
+            sums of segments; until then, we shall regard real numbers as segments of
+            the series of ratios.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *310·01 -->
+    <paragraphs xml:id="star-310-01">
+        <title>*310·01</title>
+        <p>
+            <md>
+                <mrow>\Theta = (\varsigma\desc H) \restriction (-\iota\desc\Lambda - \iota\desc\mathrm{D}\desc H) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·011 -->
+    <paragraphs xml:id="star-310-011">
+        <title>*310·011</title>
+        <p>
+            <md>
+                <mrow>\Theta' = \iota\desc 0_q \addtermleft \Theta \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·02 -->
+    <paragraphs xml:id="star-310-02">
+        <title>*310·02</title>
+        <p>
+            <md>
+                <mrow>\Theta_n = (\varsigma\desc H_n) \restriction (-\iota\desc\Lambda - \iota\desc\mathrm{D}\desc H_n) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·021 -->
+    <paragraphs xml:id="star-310-021">
+        <title>*310·021</title>
+        <p>
+            <md>
+                <mrow>\Theta'_n = \iota\desc 0_q \addtermleft \Theta_n \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·03 -->
+    <paragraphs xml:id="star-310-03">
+        <title>*310·03</title>
+        <p>
+            <md>
+                <mrow>\Theta_g = \breve{\Theta}_n \relsum \Theta' \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·1 -->
+    <paragraphs xml:id="star-310-1">
+        <title>*310·1</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \Theta, \Theta', \Theta_n, \Theta'_n, \Theta_g \in \mathrm{Ser} \qquad [\text{*304·23} \,.\, \text{*307·41·25} \,.\, \text{*204·5} \,.\, \text{*212·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·11 -->
+    <paragraphs xml:id="star-310-11">
+        <title>*310·11</title>
+        <p>
+            <!-- A speck stands raised after "*310·11" (it looks like an asterisk); no footnote belongs to it. -->
+            <md>
+                <mrow>\amp \vdash :\, \mu \Theta \nu \,.\equiv .\, \mu, \nu \in \mathrm{D}\desc H_\epsilon - \iota\desc\Lambda - \iota\desc\mathrm{D}\desc H \,.\, \mu \subset \nu \,.\, \mu \neq \nu \,.</mrow>
+                <mrow>\amp \qquad\qquad \equiv .\, \mu, \nu \in \mathrm{D}\desc H_\epsilon \,.\, \exists!\, \mu \,.\, \exists!\, \mathrm{D}\desc H - \nu \,.\, \exists!\, \nu - \mu \,.</mrow>
+                <mrow>\amp \qquad\qquad \equiv .\, \mu, \nu \in \mathrm{D}\desc\varsigma\desc H \cap \convdom\desc\varsigma\desc H \,.\, \mu \subset \nu \,.\, \mu \neq \nu</mrow>
+                <mrow>\amp [\text{*212·23·132} \,.\, \text{*211·61} \,.\, (\text{*310·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 318 (PDF 332) -->
+    <!-- Original: *310·111 -->
+    <paragraphs xml:id="star-310-111">
+        <title>*310·111</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \Theta_n \nu \,.\equiv .\, \mu, \nu \in \mathrm{D}\desc(H_n)_\epsilon - \iota\desc\Lambda - \iota\desc\mathrm{D}\desc H_n \,.\, \mu \subset \nu \,.\, \mu \neq \nu \,.</mrow>
+                <mrow>\amp \qquad\qquad \equiv .\, \mu, \nu \in \mathrm{D}\desc(H_n)_\epsilon \,.\, \exists!\, \mu \,.\, \exists!\, \mathrm{D}\desc H_n - \nu \,.\, \exists!\, \nu - \mu \,.</mrow>
+                <mrow>\amp \qquad\qquad \equiv .\, \mu, \nu \in \mathrm{D}\desc\varsigma\desc H_n \cap \convdom\desc\varsigma\desc H_n \,.\, \mu \subset \nu \,.\, \mu \neq \nu \qquad [(\text{*310·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·112 -->
+    <paragraphs xml:id="star-310-112">
+        <title>*310·112</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \Theta_g \nu \,.\equiv :\, \mu \breve{\Theta}_n \nu \,.\vee .\, \mu \Theta \nu \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad \mu \in C\desc\Theta_n \,.\, \nu \in \iota\desc\iota\desc 0_q \cup C\desc\Theta \,.\vee .\, \mu = \iota\desc 0_q \,.\, \nu \in C\desc\Theta \qquad [(\text{*310·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·113 -->
+    <paragraphs xml:id="star-310-113">
+        <title>*310·113</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu \Theta' \nu \,.\equiv :\, \mu = \iota\desc 0_q \,.\, \nu \in C\desc\Theta \,.\vee .\, \mu \Theta \nu \qquad [(\text{*310·011})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·114 -->
+    <paragraphs xml:id="star-310-114">
+        <title>*310·114</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu \Theta'_n \nu \,.\equiv :\, \mu = \iota\desc 0_q \,.\, \nu \in C\desc\Theta_n \,.\vee .\, \mu \Theta_n \nu \qquad [(\text{*310·021})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·12 -->
+    <paragraphs xml:id="star-310-12">
+        <title>*310·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash .\, C\desc\Theta = \mathrm{D}\desc\varsigma\desc H \cap \convdom\desc\varsigma\desc H = \mathrm{D}\desc H_\epsilon - \iota\desc\Lambda - \iota\desc\mathrm{D}\desc H \,.</mrow>
+                <mrow>\amp \qquad\quad C\desc\Theta_n = \mathrm{D}\desc\varsigma\desc H_n \cap \convdom\desc\varsigma\desc H_n = \mathrm{D}\desc(H_n)_\epsilon - \iota\desc\Lambda - \iota\desc\mathrm{D}\desc H_n \qquad [\text{*212·132}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·121 -->
+    <paragraphs xml:id="star-310-121">
+        <title>*310·121</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, C\desc\Theta \subset \mathrm{Cl\,ex}\desc\mathrm{D}\desc H \,.\, C\desc\Theta_n \subset \mathrm{Cl\,ex}\desc\mathrm{D}\desc H_n \qquad [\text{*310·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·122 -->
+    <paragraphs xml:id="star-310-122">
+        <title>*310·122</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \exists!\, 3 \,.\equiv .\, \dot{\exists}!\, \Theta \,.\equiv .\, \dot{\exists}!\, \Theta' \,.\equiv .\, \dot{\exists}!\, \Theta_n \,.\equiv .\, \dot{\exists}!\, \Theta'_n \,.\equiv .\, \dot{\exists}!\, \Theta_g</mrow>
+                <mrow>\amp [\text{*212·14} \,.\, \text{*161·13} \,.\, \text{*304·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·123 -->
+    <paragraphs xml:id="star-310-123">
+        <title>*310·123</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \exists!\, 3 \,.\supset .\, C\desc\Theta' = \iota\desc\iota\desc 0_q \cup C\desc\Theta \,.\, C\desc\Theta'_n = \iota\desc\iota\desc 0_q \cup C\desc\Theta_n \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad C\desc\Theta_g = C\desc\Theta_n \cup \iota\desc\iota\desc 0_q \cup C\desc\Theta \qquad [\text{*310·122} \,.\, \text{*161·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·13 -->
+    <paragraphs xml:id="star-310-13">
+        <title>*310·13</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, C\desc\Theta \cap C\desc\Theta_n = \Lambda \,.\, s\desc C\desc\Theta \cap s\desc C\desc\Theta_n = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*310·11·111} \,.\supset \vdash :\, \mu \in C\desc\Theta \,.\, \nu \in C\desc\Theta_n \,.\supset .\, \mu \subset \mathrm{D}\desc H \,.\, \nu \subset \mathrm{D}\desc H_n \,.\, \exists!\, \mu \,.\, \exists!\, \nu \,.</mrow>
+                <mrow>\amp [\text{*307·25}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mu \neq \nu \,.\, \mu \cap \nu = \Lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·131 -->
+    <paragraphs xml:id="star-310-131">
+        <title>*310·131</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \iota\desc 0_q \mathrel{\sim\in} C\desc\Theta \cup C\desc\Theta_n \qquad [\text{*304·282}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·14 -->
+    <paragraphs xml:id="star-310-14">
+        <title>*310·14</title>
+        <p>
+            <!-- A speck stands below the assertion sign. -->
+            <md>
+                <mrow>\vdash .\, \Theta_n \mathrel{\mathrm{smor}} \Theta \qquad [\text{*212·72} \,.\, \text{*307·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·15 -->
+    <paragraphs xml:id="star-310-15">
+        <title>*310·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \Theta' \addterm C\desc H, \Theta'_n \addterm C\desc H_n, C\desc H_n \addtermleft \Theta_g \addterm C\desc H \in \theta</mrow>
+                <mrow>\amp [\text{*304·33} \,.\, \text{*310·14} \,.\, \text{*275·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·151 -->
+    <paragraphs xml:id="star-310-151">
+        <title>*310·151</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \Theta', \Theta'_n \in \mathrm{Ser} \cap \mathrm{comp} \cap \mathrm{semi\,Ded}</mrow>
+                <mrow>\amp [\text{*310·15} \,.\, \text{*275·1} \,.\, \text{*271·18} \,.\, \text{*214·74}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·16 -->
+    <paragraphs xml:id="star-310-16">
+        <title>*310·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in C\desc\Theta \,.\equiv .\, \mathbin{|}\mathrm{Cnv}\pdesc\nu \in C\desc\Theta_n \qquad [\text{*310·12} \,.\, (\text{*307·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·17 -->
+    <paragraphs xml:id="star-310-17">
+        <title>*310·17</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathbin{|}\mathrm{Cnv}\pdesc\mathbin{|}\mathrm{Cnv}\pdesc\nu = \nu \qquad [\text{*307·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·18 -->
+    <paragraphs xml:id="star-310-18">
+        <title>*310·18</title>
+        <p>
+            <!-- A speck stands between "nu" and the dot before the sign of equivalence. -->
+            <md>
+                <mrow>\vdash :\, \mu = \mathbin{|}\mathrm{Cnv}\pdesc\nu \,.\equiv .\, \nu = \mathbin{|}\mathrm{Cnv}\pdesc\mu \qquad [\text{*310·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·19 -->
+    <paragraphs xml:id="star-310-19">
+        <title>*310·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu = \nu \,.\equiv .\, \mathbin{|}\mathrm{Cnv}\pdesc\mu = \mathbin{|}\mathrm{Cnv}\pdesc\nu \qquad [\text{*310·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·31 -->
+    <paragraphs xml:id="star-310-31">
+        <title>*310·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc\Theta \cup C\desc\Theta_n \,.\supset .\, \dot{\exists}!\, (\dot{s}\desc\mu) \restriction \mathrm{Rel\,num} \qquad [\text{*304·5} \,.\, \text{*310·121}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 319 (PDF 333) -->
+    <!-- Original: *310·32 -->
+    <paragraphs xml:id="star-310-32">
+        <title>*310·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu, \nu \in C\desc\Theta_g \,.\supset :\, \dot{s}\desc\mu = \dot{s}\desc\nu \,.\equiv .\, \mu = \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*310·31} \,.\, \text{*303·62} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu \in C\desc\Theta \cup C\desc\Theta_n \,.\, \nu = \iota\desc 0_q \,.\supset .\, \dot{\exists}!\, (\dot{s}\desc\mu) \restriction \mathrm{Rel\,num} \,.\sim \dot{\exists}!\, (\dot{s}\desc\nu) \restriction \mathrm{Rel\,num} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \dot{s}\desc\mu \neq \dot{s}\desc\nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*310·12·31} \,.\, \text{*307·25} \,.\supset \vdash :\, \mu \in C\desc\Theta \,.\, \nu \in C\desc\Theta_n \,.\supset .\, \dot{s}\desc\mu \neq \dot{s}\desc\nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*310·11} \,.\supset \vdash :.\, \mu \Theta \nu \,.\supset :\, \exists!\, \nu - \mu :</mrow>
+                <mrow>\amp [\text{*310·121}] \supset :\, (\exists \rho, \sigma) :\, \rho/\sigma \in \nu :\, \xi/\eta \in \mu \,.\supset_{\xi, \eta} .\, \xi/\eta \neq \rho/\sigma :</mrow>
+                <mrow>\amp [\text{*303·52}] \quad \supset :\, (\exists \rho, \sigma, R, S) :\, \rho/\sigma \in \nu \,.\, R\, (\rho/\sigma)\, S :\, \xi/\eta \in \mu \,.\supset_{\xi, \eta} .\sim \{R\, (\xi/\eta)\, S\} :</mrow>
+                <mrow>\amp [\text{*41·11}] \quad\;\; \supset :\, \dot{\exists}!\, \dot{s}\desc\nu \mathbin{\dot{-}} \dot{s}\desc\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*310·1} \,.\supset \vdash :\, \mu, \nu \in C\desc\Theta \,.\, \mu \neq \nu \,.\supset .\, \dot{s}\desc\mu \neq \dot{s}\desc\nu \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mu, \nu \in C\desc\Theta_n \,.\, \mu \neq \nu \,.\supset .\, \dot{s}\desc\mu \neq \dot{s}\desc\nu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, (5) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \neq \nu \,.\supset .\, \dot{s}\desc\mu \neq \dot{s}\desc\nu \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *310·33 -->
+    <paragraphs xml:id="star-310-33">
+        <title>*310·33</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \dot{s}\pmsemi\Theta \mathrel{\mathrm{smor}} \Theta \,.\, \dot{s}\pmsemi\Theta_n \mathrel{\mathrm{smor}} \Theta_n \,.\, \dot{s}\pmsemi\Theta_g \mathrel{\mathrm{smor}} \Theta_g \qquad [\text{*310·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
