@@ -2,7 +2,1845 @@
 <!-- Original: *255. Greater and less among ordinal numbers -->
 <chapter xml:id="star-255" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Greater and less among ordinal numbers</title>
-    <p>
-        Not yet transcribed (printed pages 58-72).
-    </p>
+    <!-- page 58 (PDF 72) -->
+    <!-- The scan prints the heading "*255. GREATER AND LESS AMONG ORDINAL NUMBERS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept as printed text. -->
+    <!-- Signs: the ordinal "less" and "greater" (a < or > with a dot in its opening) are \lessdot and \gtrdot; the ordinal -->
+    <!-- "less than or equal" (slanted-bar sign with a dot in its opening) is \ordleq, its converse \ordgeq (book macros); -->
+    <!-- the cardinal signs, printed without the dot, are \lt, \gt, \leqslant. -->
+
+    <!-- Original: italic heading "Summary of *255." -->
+    <paragraphs xml:id="star-255-summary">
+        <title>Summary of *255</title>
+
+        <p>
+            If <m>P</m> and <m>Q</m> are well-ordered series, we say that <m>\mathrm{Nr}\desc P</m> is less than <m>\mathrm{Nr}\desc Q</m> if
+            <m>P</m> is less than <m>Q</m>. Thus if <m>\mu</m> and <m>\nu</m> are ordinal numbers, we say that <m>\mu</m> is less
+            than <m>\nu</m> if there are well-ordered series <m>P</m>, <m>Q</m>, such that <m>\mu = \mathrm{Nr}\desc P</m> and <m>\nu = \mathrm{Nr}\desc Q</m>
+            and <m>P</m> is less than <m>Q</m>. In order to exclude the case where, in the type
+            concerned, we have <m>\mathrm{Nr}\desc P = \Lambda</m> or <m>\mathrm{Nr}\desc Q = \Lambda</m>, we assume <m>\mu = \mathrm{N}_0\mathrm{r}\desc P</m> and
+            <m>\nu = \mathrm{N}_0\mathrm{r}\desc Q</m>. Thus we put
+            <!-- The page shows a speck after "P" in "P, is less" and a speck over the sign of identity in "μ = N0r'P". -->
+            <md>
+                <mrow>\mu \lessdot \nu \,.\equiv .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, P \mathrel{\mathrm{less}} Q,</mrow>
+            </md>
+            <em>i.e.</em> we put
+            <md>
+                <mrow>\lessdot = \mathrm{N}_0\mathrm{r} \pmsemi \mathrm{less} \quad \mathrm{Df}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order to be able to speak of <m>\mathrm{Nr}\desc P</m> (where the type of <q>Nr</q> is left
+            ambiguous) as greater or less than <m>\mathrm{Nr}\desc Q</m>, we put
+            <md>
+                <mrow>\mu \lessdot \mathrm{Nr}\desc P \,.=.\, \mu \lessdot \mathrm{N}_0\mathrm{r}\desc P \quad \mathrm{Df},</mrow>
+                <mrow>\mathrm{Nr}\desc P \lessdot \mu \,.=.\, \mathrm{N}_0\mathrm{r}\desc P \lessdot \mu \quad \mathrm{Df}.</mrow>
+            </md>
+            The treatment of types proceeds, mutatis mutandis, as in *117<!-- XREF: Volume II, *117, not in this book -->, to which,
+            together with the prefatory statement in Vol. II<!-- XREF: Volume II, prefatory statement, not in this book -->, the reader is referred for
+            explanations.
+            <!-- "mutatis mutandis" is printed in roman type; "II" in small capitals.  A stray mark in the right margin after "explanations." -->
+        </p>
+
+        <p>
+            In virtue of *254·46<!-- XREF: star-254, *254·46 --> and *117·1<!-- XREF: Volume II, *117·1, not in this book -->, there is a close analogy between cardinal
+            and ordinal inequality. That is to say, most of the properties of cardinal
+            inequality have exact analogues for ordinal inequality, and these analogues
+            have analogous proofs. (In the present number, when a proposition is
+            analogous to the proposition with the same decimal part in *117<!-- XREF: Volume II, *117, not in this book -->, and has
+            an analogous proof, we shall omit the proof.) But ordinal inequality has a
+            good many properties which have no analogues for cardinal inequality. The
+            chief of these, upon which most of the rest depend, is
+            <md>
+                <mrow>\text{*255·112.}\quad \vdash :.\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \mu \lessdot \nu \,.\vee .\, \mu = \mathrm{smor}\pdesc\nu \,.\vee .\, \nu \lessdot \mu</mrow>
+            </md>
+            where <q><m>\mathrm{N}_0\mathrm{O}</m></q> stands for <q>homogeneous ordinals,</q> <em>i.e.</em> <m>\mathrm{NO} \cap \mathrm{N}_0\mathrm{R}</m>. We have
+            also, what is often important,
+            <md>
+                <mrow>\amp \text{*255·17.}\quad \vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, Q \mathrel{\mathrm{less}} P \,.\equiv .\, P, Q \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q</mrow>
+            </md>
+            <!-- page 59 (PDF 73) -->
+            so that
+            <md>
+                <mrow>\text{*255·171.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \mu \lessdot \mathrm{Nr}\desc P \,.\equiv .\, \mu \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma - \iota\desc\Lambda</mrow>
+            </md>
+            and more generally,
+            <md>
+                <mrow>\amp \text{*255·172.}\quad \vdash :.\, P \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mu \lessdot \mathrm{Nr}\desc P \,.\equiv .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, \mu = \mathrm{Nr}\desc P \fieldlim \alpha \,.\, \exists!\, \mu</mrow>
+            </md>
+        </p>
+
+        <p>
+            As in cardinals, <m>\mu</m> is greater than <m>\nu</m> if (and only if) <m>\mu</m> is the sum of <m>\nu</m> and
+            an ordinal other than zero, including <m>\dot{1}</m> except when <m>\nu = 0_r</m> (<xref ref="star-255-33" text="custom">*255·33</xref>). But it
+            is necessary to the truth of this proposition that the addendum should come
+            after <m>\nu</m>, not before it; <em>i.e.</em> <m>\nu \dot{+} \varpi \gtrdot \nu</m> unless <m>\varpi = 0_r</m> (<xref ref="star-255-32" text="custom">*255·32</xref><xref ref="star-255-321" text="custom">·321</xref>), but <m>\varpi \dot{+} \nu</m> is
+            often equal to <m>\nu</m>.
+        </p>
+
+        <p>
+            If <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are ordinals, and <m>\alpha \gtrdot \beta</m>, we shall have
+            <!-- The page shows a speck after the sign in "α > β" of this sentence, and a stray point at the left of the third display line. -->
+            <md>
+                <mrow>\gamma \dot{+} \alpha \gtrdot \gamma \dot{+} \beta \quad (\text{*255·561}),</mrow>
+                <mrow>\alpha \mathbin{\dot{\times}} \beta \gtrdot \beta \text{ if } \alpha \neq 0_r \,.\, \beta \neq 0_r \quad (\text{*255·571}),</mrow>
+                <mrow>\alpha \mathbin{\dot{\times}} \gamma \gtrdot \beta \mathbin{\dot{\times}} \gamma \text{ if } \gamma \neq 0_r \quad (\text{*255·58}),</mrow>
+                <mrow>\gamma \mathbin{\dot{\times}} \beta \gtrdot \gamma \text{ if } \gamma \text{ is of the form } \delta \dot{+} \dot{1} \quad (\text{*255·573}),</mrow>
+                <mrow>\gamma \mathbin{\dot{\times}} \alpha \gtrdot \gamma \mathbin{\dot{\times}} \beta \text{ if } \gamma \text{ is of the form } \delta \dot{+} \dot{1} \quad (\text{*255·582}).</mrow>
+            </md>
+            <!-- Last line: the page prints the dot of the dotted plus a little to the right of the sign ("δ +.1̇"); read δ +̇ 1̇. -->
+        </p>
+
+        <p>
+            From the above propositions it follows that if <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are ordinals,
+            <md>
+                <mrow>\gamma \dot{+} \alpha = \gamma \dot{+} \beta \,.\supset .\, \alpha = \beta</mrow>
+            </md>
+            (<xref ref="star-255-565" text="custom">*255·565</xref>, where <m>\beta</m> may be substituted for <m>\mathrm{smor}\pdesc\beta</m> whenever significance
+            permits; cf. note to *120·51<!-- XREF: Volume II, *120·51, not in this book -->), which gives the uniqueness of subtraction
+            from the end (subtraction from the beginning is not unique);
+            <md>
+                <mrow>\alpha \mathbin{\dot{\times}} \gamma = \beta \mathbin{\dot{\times}} \gamma \,.\supset .\, \alpha = \beta \text{ unless } \gamma = 0_r \quad (\text{*255·59}),</mrow>
+            </md>
+            which gives the uniqueness of division by an end-factor;
+            <md>
+                <mrow>\gamma \mathbin{\dot{\times}} \alpha = \gamma \mathbin{\dot{\times}} \beta \,.\supset .\, \alpha = \beta \text{ if } \gamma = \delta \dot{+} \dot{1} \quad (\text{*255·591}),</mrow>
+            </md>
+            which gives the uniqueness of division by a beginning-factor of the form
+            <m>\delta \dot{+} \dot{1}</m>.
+        </p>
+
+        <p>
+            We do not have generally
+            <md>
+                <mrow>\alpha, \beta, \gamma \in \mathrm{N}_0\mathrm{O} \,.\, \alpha \lessdot \beta \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \lessdot \beta \mathbin{\mathrm{exp}_r} \gamma,</mrow>
+            </md>
+            because <m>\alpha \mathbin{\mathrm{exp}_r} \gamma</m> and <m>\beta \mathbin{\mathrm{exp}_r} \gamma</m> are in general not <em>ordinal</em> numbers, since series
+            having these numbers are in general not well-ordered. Thus the theory of
+            ordinal inequality has only a restricted application to exponentiation. This
+            subject cannot be adequately dealt with until we have considered finite and
+            infinite series.
+        </p>
+
+        <p>
+            If <m>\alpha</m> is an ordinal, <m>C\pdesc\alpha</m> is the corresponding cardinal, <em>i.e.</em> the cardinal
+            number of terms in a series whose ordinal number is <m>\alpha</m>. Thus the cardinal
+            numbers of classes which can be well-ordered are <m>C\tdesc\mathrm{NO}</m>, <em>i.e.</em>
+            <md>
+                <mrow>\text{*255·7.}\quad \vdash .\, \mathrm{Nc}\pdesc C\pdesc\Omega = C\tdesc\mathrm{NO}</mrow>
+            </md>
+        </p>
+
+        <!-- page 60 (PDF 74) -->
+        <p>
+            It is evident that
+            <md>
+                <mrow>\text{*255·71.}\quad \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q</mrow>
+            </md>
+            whence, by *254·4<!-- XREF: star-254, *254·4 -->,
+            <md>
+                <mrow>\amp \text{*255·73.}\quad \vdash :.\, P, Q \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{Nc}\desc C\desc P \lt \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P \gt \mathrm{Nc}\desc C\desc Q</mrow>
+            </md>
+            whence also
+            <md>
+                <mrow>\text{*255·74.}\quad \vdash :.\, \alpha, \beta \in C\tdesc\mathrm{NO} - \iota\desc\Lambda \,.\supset :\, \alpha \leqslant \beta \,.\vee .\, \alpha \gt \beta</mrow>
+            </md>
+            Thus if two classes can both be well-ordered, they either have the same
+            cardinal, or the cardinal of one is less than that of the other.
+        </p>
+
+        <p>
+            We have
+            <!-- *255·75: the page prints a point between P and Q ("P. Q ∈ Ω"); read as a comma, as in *255·75 itself (PDF 86). -->
+            <md>
+                <mrow>\text{*255·75.}\quad \vdash :\, P, Q \in \Omega \,.\, \mathrm{Nc}\desc C\desc P \lt \mathrm{Nc}\desc C\desc Q \,.\supset .\, P \mathrel{\mathrm{less}} Q</mrow>
+            </md>
+            or, what comes to the same thing,
+            <md>
+                <mrow>\text{*255·76.}\quad \vdash :\, \alpha, \beta \in \mathrm{NO} \,.\, C\pdesc\alpha \lt C\pdesc\beta \,.\supset .\, \alpha \lessdot \beta</mrow>
+            </md>
+            The converse of this proposition only holds for finite ordinals. If <m>\alpha</m> is an
+            infinite ordinal, <m>\alpha \dot{+} \dot{1}</m> always exists and is greater than <m>\alpha</m>, but <m>C\pdesc\alpha = C\pdesc(\alpha \dot{+} \dot{1})</m>.
+            (The existence of <m>\alpha \dot{+} \dot{1}</m> is deduced from that of <m>\alpha</m> by taking a member of <m>\alpha</m>,
+            and removing its first term to the end. The result is a series whose number
+            is <m>\alpha \dot{+} \dot{1}</m>, in virtue of *253·503<!-- XREF: star-253, *253·503 -->·54<!-- XREF: star-253, *253·54 -->.)
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the definitions. -->
+
+    <!-- Original: *255·01 -->
+    <paragraphs xml:id="star-255-01">
+        <title>*255·01</title>
+        <p>
+            <md>
+                <mrow>\lessdot = \mathrm{N}_0\mathrm{r} \pmsemi \mathrm{less} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·02 -->
+    <paragraphs xml:id="star-255-02">
+        <title>*255·02</title>
+        <p>
+            <md>
+                <mrow>\gtrdot = \mathrm{Cnv}\desc{\lessdot} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·03 -->
+    <paragraphs xml:id="star-255-03">
+        <title>*255·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{N}_0\mathrm{O} = \mathrm{NO} \cap \mathrm{N}_0\mathrm{R} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <q><m>\mathrm{N}_0\mathrm{O}</m></q> means <q>homogeneous ordinals.</q> In virtue of *155·34<!-- XREF: Volume II, *155·34, not in this book -->·22<!-- XREF: Volume II, *155·22, not in this book -->,
+            this is the same as <q>ordinals other than <m>\Lambda</m>.</q> It is not, however, strictly
+            correct to put <m>\mathrm{N}_0\mathrm{O} = \mathrm{NO} - \iota\desc\Lambda</m>, because if the <q>NO</q> on the right is derived
+            from an ascending Nr, it will not contain all the ordinals in the type to which
+            it takes us, but only those which are not too big to be derived from the lower
+            type from which <q>Nr</q> starts. Thus in this case <m>\mathrm{N}_0\mathrm{O}</m> will be a larger class
+            than <m>\mathrm{NO} - \iota\desc\Lambda</m>. If, however, the <q>Nr</q> from which the <q>NO</q> on the right
+            is derived is homogeneous or descending, we shall have
+            <md>
+                <mrow>\mathrm{N}_0\mathrm{O} = \mathrm{NO} - \iota\desc\Lambda.</mrow>
+            </md>
+            <!-- "derived": the v is damaged in the print (like γ); "which" in the line below has a damaged c. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·04 -->
+    <paragraphs xml:id="star-255-04">
+        <title>*255·04</title>
+        <p>
+            <md>
+                <mrow>\ordleq = \lessdot \mathbin{\dot{\cup}} \mathrm{smor}_\epsilon \fieldlim \mathrm{N}_0\mathrm{O} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition leads to the usual meaning of <q>less than or equal to.</q> We
+            want the relation <q>less than or equal to</q> to hold only between numbers of
+            the sort in question (cardinal or ordinal), and we want <q>equal to</q> to hold
+            between two numbers which are merely different typical determinations of a
+            given number, provided neither of these typical determinations is <m>\Lambda</m>. That
+            is, if <m>\mu</m> is an ordinal which is not <m>\Lambda</m>, <m>\mathrm{smor}\pdesc\mu</m> is to be reckoned equal to <m>\mu</m> in
+            every type in which it is not <m>\Lambda</m>. Thus if <m>\nu = \mathrm{smor}\pdesc\mu</m>, <em>i.e.</em> if <m>\nu = \mathrm{smor}_\epsilon\desc\mu</m>, we
+            <!-- page 61 (PDF 75) -->
+            shall reckon <m>\nu</m> equal to <m>\mu</m> if both are ordinals and neither is <m>\Lambda</m>, <em>i.e.</em> in virtue of
+            *155·34<!-- XREF: Volume II, *155·34, not in this book -->·22<!-- XREF: Volume II, *155·22, not in this book -->, if <m>\mu, \nu \in \mathrm{N}_0\mathrm{O}</m>. This leads to the above definition.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·05 -->
+    <paragraphs xml:id="star-255-05">
+        <title>*255·05</title>
+        <p>
+            <md>
+                <mrow>\ordgeq = \mathrm{Cnv}\desc{\ordleq} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·06 -->
+    <paragraphs xml:id="star-255-06">
+        <title>*255·06</title>
+        <p>
+            <!-- The page shows a point over the sign of identity (". ≐ ."); read as a speck, since *255·07 and the same -->
+            <!-- definition in the summary (PDF 72) print ". = ." without it. -->
+            <md>
+                <mrow>\mu \lessdot \mathrm{Nr}\desc P \,.=.\, \mu \lessdot \mathrm{N}_0\mathrm{r}\desc P \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            On this definition, compare the remarks on *117·02<!-- XREF: Volume II, *117·02, not in this book -->.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·07 -->
+    <paragraphs xml:id="star-255-07">
+        <title>*255·07</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Nr}\desc P \lessdot \mu \,.=.\, \mathrm{N}_0\mathrm{r}\desc P \lessdot \mu \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions (down to <xref ref="star-255-108" text="custom">*255·108</xref>) merely re-state the above
+            definitions.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·1 -->
+    <paragraphs xml:id="star-255-1">
+        <title>*255·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \lessdot \nu \,.\equiv .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, P \mathrel{\mathrm{less}} Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·101 -->
+    <paragraphs xml:id="star-255-101">
+        <title>*255·101</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \lessdot \mathrm{Nr}\desc Q \,.\equiv .\, \mu \lessdot \mathrm{N}_0\mathrm{r}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·102 -->
+    <paragraphs xml:id="star-255-102">
+        <title>*255·102</title>
+        <p>
+            <!-- The page shows a speck over the second P ("N0r'Ṗ"). -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \lessdot \nu \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \lessdot \nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·103 -->
+    <paragraphs xml:id="star-255-103">
+        <title>*255·103</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\equiv .\, \nu \lessdot \mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·104 -->
+    <paragraphs xml:id="star-255-104">
+        <title>*255·104</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu \ordleq \nu \,.\equiv :\, \mu \lessdot \nu \,.\vee .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\, \mu = \mathrm{smor}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·105 -->
+    <paragraphs xml:id="star-255-105">
+        <title>*255·105</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \ordgeq \nu \,.\equiv :\, \nu \ordleq \mu :\equiv :\, \nu \lessdot \mu \,.\vee .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\, \mu = \mathrm{smor}\pdesc\nu</mrow>
+                <mrow>\amp \qquad [\text{*255·104} \,.\, (\text{*255·05}) \,.\, \text{*155·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·106 -->
+    <paragraphs xml:id="star-255-106">
+        <title>*255·106</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \lessdot \mathrm{N}_0\mathrm{r}\desc Q \qquad [\text{*255·101·102}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·107 -->
+    <paragraphs xml:id="star-255-107">
+        <title>*255·107</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \ordleq \mathrm{N}_0\mathrm{r}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·108 -->
+    <paragraphs xml:id="star-255-108">
+        <title>*255·108</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\equiv :\, \mathrm{N}_0\mathrm{r}\desc P \lessdot \mathrm{N}_0\mathrm{r}\desc Q \,.\vee .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\, P \in \Omega</mrow>
+                <mrow>\amp [\text{*255·107·104} \,.\, \text{*155·16} \,.\, \text{*152·53}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·11 -->
+    <paragraphs xml:id="star-255-11">
+        <title>*255·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \lessdot \nu \,.\equiv .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\sim\exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \qquad [\text{*255·1} \,.\, \text{*254·46}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·111 -->
+    <paragraphs xml:id="star-255-111">
+        <title>*255·111</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \gtrdot \nu \,.\equiv .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\sim\exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \qquad [\text{*255·11·103}]</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is exactly analogous to *117·1<!-- XREF: Volume II, *117·1, not in this book -->, except for the addition
+            <m>P, Q \in \Omega</m>. Hence except where this addition is relevant, the analogues of the
+            propositions of *117<!-- XREF: Volume II, *117, not in this book --> follow by analogous proofs. Such analogues will be
+            given without proof in what follows, and will have the same decimal part
+            as the corresponding propositions in *117<!-- XREF: Volume II, *117, not in this book -->. Where proofs are given, there
+            are no analogues in *117<!-- XREF: Volume II, *117, not in this book -->, or else the method of proof is not analogous.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·112 -->
+    <paragraphs xml:id="star-255-112">
+        <title>*255·112</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \mu \lessdot \nu \,.\vee .\, \mu = \mathrm{smor}\pdesc\nu \,.\vee .\, \nu \lessdot \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Second line: the subscript 0 of the first N0r is broken on the page ("N.r'P"). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·1} \,.\, \text{*254·4} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :</mrow>
+                <mrow>\amp \qquad \mu \lessdot \nu \,.\vee .\, \nu \lessdot \mu \,.\vee .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, P \mathrel{\mathrm{smor}} Q :</mrow>
+                <mrow>\amp [\text{*155·4} \,.\, \text{*152·321}]</mrow>
+                <mrow>\amp \supset :\, \mu \lessdot \nu \,.\vee .\, \nu \lessdot \mu \,.\vee .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\, \mathrm{Nr}\desc Q = \mathrm{smor}\pdesc\nu :</mrow>
+                <mrow>\amp [\text{*155·16}]</mrow>
+                <mrow>\amp \supset :\, \mu \lessdot \nu \,.\vee .\, \nu \lessdot \mu \,.\vee .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \mathrm{N}_0\mathrm{r}\desc P = \mathrm{Nr}\desc Q \,.\, \mathrm{Nr}\desc Q = \mathrm{smor}\pdesc\nu :</mrow>
+                <mrow>\amp [\text{*13·17}] \supset :\, \mu \lessdot \nu \,.\vee .\, \nu \lessdot \mu \,.\vee .\, \mu = \mathrm{smor}\pdesc\nu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 62 (PDF 76) -->
+    <!-- Original: *255·113 -->
+    <paragraphs xml:id="star-255-113">
+        <title>*255·113</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega \,.\supset :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·112·106} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{N}_0\mathrm{r}\desc P = \mathrm{smor}\pdesc\mathrm{N}_0\mathrm{r}\desc Q \,.\vee .\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [\text{*155·4·16}] \supset :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·114 -->
+    <paragraphs xml:id="star-255-114">
+        <title>*255·114</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \mu \ordleq \nu \,.\vee .\, \nu \lessdot \mu :\, \mu \ordgeq \nu \,.\vee .\, \nu \gtrdot \mu</mrow>
+                <mrow>\amp \qquad [\text{*255·112·104·105·103}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·115 -->
+    <paragraphs xml:id="star-255-115">
+        <title>*255·115</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc Q \gtrdot \mathrm{Nr}\desc P \qquad [\text{*255·113·108}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·12 -->
+    <paragraphs xml:id="star-255-12">
+        <title>*255·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \gtrdot \nu \,.\equiv :\, \mu, \nu \in \mathrm{N}_0\mathrm{O} :</mrow>
+                <mrow>\amp \qquad\qquad P \in \mu \,.\, Q \in \nu \,.\supset_{P, Q} .\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\sim\exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·121 -->
+    <paragraphs xml:id="star-255-121">
+        <title>*255·121</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \gtrdot \nu \,.\equiv :\, \mu, \nu \in \mathrm{N}_0\mathrm{O} :</mrow>
+                <mrow>\amp \qquad\qquad P \in \mu \,.\supset_P .\, (\exists Q) \,.\, Q \in \nu \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\sim\exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·13 -->
+    <paragraphs xml:id="star-255-13">
+        <title>*255·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\sim\exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·131 -->
+    <paragraphs xml:id="star-255-131">
+        <title>*255·131</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\, \mathrm{Nr}\desc P \neq \mathrm{Nr}\desc Q</mrow>
+                <mrow>\amp [\text{*255·13} \,.\, \text{*254·45}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·14 -->
+    <paragraphs xml:id="star-255-14">
+        <title>*255·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\equiv .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·141 -->
+    <paragraphs xml:id="star-255-141">
+        <title>*255·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\equiv .\, \mu \ordgeq \nu \,.\, \mu \neq \mathrm{smor}\pdesc\nu \qquad [\text{*255·131·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·15 -->
+    <paragraphs xml:id="star-255-15">
+        <title>*255·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\, \exists!\, s\desc\mathrm{Rl}\pdesc\mu \cap \mathrm{smor}\pdesc\nu \,.\sim\exists!\, s\desc\mathrm{Rl}\pdesc\nu \cap \mathrm{smor}\pdesc\mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·16 -->
+    <paragraphs xml:id="star-255-16">
+        <title>*255·16</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mu \gtrdot \nu \,.\equiv .\, \mathrm{smor}\pdesc\mu \gtrdot \nu \,.\equiv .\, \mu \gtrdot \mathrm{smor}\pdesc\nu \,.\equiv .\, \mathrm{smor}\pdesc\mu \gtrdot \mathrm{smor}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·17 -->
+    <paragraphs xml:id="star-255-17">
+        <title>*255·17</title>
+        <p>
+            <!-- A stray mark in the right margin beside the first line. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, Q \mathrel{\mathrm{less}} P \,.\equiv .\, P, Q \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·13} \,.\, \text{*254·46} \,.\supset \vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, Q \mathrel{\mathrm{less}} P \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*254·41}] \qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\, Q \in \convdom\desc P_{\mathrm{sm}} \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*254·12}] \qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·171 -->
+    <paragraphs xml:id="star-255-171">
+        <title>*255·171</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, \mu \lessdot \mathrm{Nr}\desc P \,.\equiv .\, \mu \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma - \iota\desc\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·14} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \lessdot \mathrm{Nr}\desc P \,.\equiv .\, (\exists Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.</mrow>
+                <mrow>\amp [\text{*255·17}] \qquad \equiv .\, (\exists Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, Q \in \Omega \,.\, \exists!\, \mathrm{D}\desc P_\varsigma \cap \mathrm{Nr}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*152·1}] \qquad \equiv .\, (\exists Q, R) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, Q \in \Omega \,.\, Q \mathrel{\mathrm{smor}} R \,.\, R \in \mathrm{D}\desc P_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*152·35} \,.\, \text{*155·16}] \equiv .\, (\exists R) \,.\, \mu = \mathrm{Nr}\desc R \,.\, R \in \Omega \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, \exists!\, \mu \,.</mrow>
+                <mrow>\amp [\text{*253·18} \,.\, \text{*37·6}] \quad \equiv .\, \mu \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma - \iota\desc\Lambda :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 63 (PDF 77) -->
+    <!-- Original: *255·172 -->
+    <paragraphs xml:id="star-255-172">
+        <title>*255·172</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mu \lessdot \mathrm{Nr}\desc P \,.\equiv .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, \mu = \mathrm{Nr}\desc P \fieldlim \alpha \,.\, \exists!\, \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*211·703} \,.\, \text{*213·141} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, Q \in \mathrm{D}\desc P_\varsigma \,.\supset .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, Q = P \fieldlim \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·171} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \lessdot \mathrm{Nr}\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, \mu = \mathrm{Nr}\desc P \fieldlim \alpha \,.\, \exists!\, \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·653} \,.\, \text{*254·47} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\supset .\, P \fieldlim \alpha \mathrel{\mathrm{less}} P \,.</mrow>
+                <mrow>\amp [\text{*255·17}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc P \fieldlim \alpha \lessdot \mathrm{Nr}\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·173 -->
+    <paragraphs xml:id="star-255-173">
+        <title>*255·173</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.\equiv .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, Q \mathrel{\mathrm{smor}} (P \fieldlim \alpha)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Specks under "Dem." and before the colon of the second line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·172·102} \,.\, \text{*155·22} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.\equiv .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, \mathrm{N}_0\mathrm{r}\desc Q = \mathrm{Nr}\desc P \fieldlim \alpha \,.</mrow>
+                <mrow>\amp [\text{*152·35} \,.\, \text{*155·22}] \equiv .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\alpha \,.\, Q \mathrel{\mathrm{smor}} (P \fieldlim \alpha) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·174 -->
+    <paragraphs xml:id="star-255-174">
+        <title>*255·174</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.\equiv .\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Second line: the inverted comma of the first "Nr'Q" is damaged (like an asterisk); read Nr'Q. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·171·102·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.\equiv :\, P \in \Omega \,.\, \mathrm{N}_0\mathrm{r}\desc Q \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma - \iota\desc\Lambda :</mrow>
+                <mrow>\amp [\text{*37·6} \,.\, \text{*155·22}] \qquad \equiv :\, P \in \Omega :\, (\exists R) \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, \mathrm{N}_0\mathrm{r}\desc Q = \mathrm{Nr}\desc R :</mrow>
+                <mrow>\amp [\text{*155·16}] \qquad\qquad\qquad \equiv :\, P \in \Omega :\, (\exists R) \,.\, R \in \mathrm{D}\desc P_\varsigma \,.\, \mathrm{Nr}\desc Q = \mathrm{Nr}\desc R :</mrow>
+                <mrow>\amp [\text{*37·6}] \qquad\qquad\qquad\quad \equiv :\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·175 -->
+    <paragraphs xml:id="star-255-175">
+        <title>*255·175</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P \,.\equiv .\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\pdesc(\mathrm{D}\desc P_\varsigma \cup \iota\desc P) \qquad [\text{*255·174·108}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·176 -->
+    <paragraphs xml:id="star-255-176">
+        <title>*255·176</title>
+        <p>
+            <!-- The page prints "Nr'C'P_s" at the end, with a single inverted comma after Nr (600 dpi); kept as printed. -->
+            <md>
+                <mrow>\amp \vdash :.\, \dot{\exists}!\, P \,.\supset :\, \mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P \,.\equiv .\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\desc C\desc P_\varsigma</mrow>
+                <mrow>\amp [\text{*213·158} \,.\, \text{*255·175}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·21 -->
+    <paragraphs xml:id="star-255-21">
+        <title>*255·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\equiv .\, P, Q \in \Omega \,.\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q = \Lambda \qquad [\text{*254·51} \,.\, \text{*255·17}]</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- The page prints a dot over the sign of existence in "∃̇! Cl'β ∩ Nc'α" (600 dpi); kept as printed. -->
+            This proposition has no analogue in cardinals, because it depends upon
+            *254·4<!-- XREF: star-254, *254·4 -->. In cardinals, if <m>\mathrm{Cl}\desc\alpha \cap \mathrm{Nc}\desc\beta = \Lambda</m>, it does not follow that <m>\dot{\exists}!\, \mathrm{Cl}\desc\beta \cap \mathrm{Nc}\desc\alpha</m>,
+            so that <m>\mathrm{Nc}\desc\alpha</m> may be neither less than, nor equal to, nor greater than <m>\mathrm{Nc}\desc\beta</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·211 -->
+    <paragraphs xml:id="star-255-211">
+        <title>*255·211</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.\equiv .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q</mrow>
+                <mrow>\amp [\text{*254·45}]</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition is the ordinal analogue of the Schröder-Bernstein theorem.
+            If <m>P</m> and <m>Q</m> are series which may be not well-ordered, the proposition fails.
+            Thus <em>e.g.</em> the series of rationals is like the series of proper fractions, which is
+            <!-- page 64 (PDF 78) -->
+            a part of the series of rationals <m>\gt 0</m> and <m>\leqslant 1</m>, and this latter series is part of
+            the series of rationals, but is not similar to the series of rationals, since it has
+            a last term, which the series of rationals has not.
+        </p>
+    </paragraphs>
+
+    <!-- Inclusion between relations is printed as the inclusion sign with a dot inside; written \dot{\subset} (conventions: dotted signs). -->
+    <!-- Original: *255·22 -->
+    <paragraphs xml:id="star-255-22">
+        <title>*255·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·221 -->
+    <paragraphs xml:id="star-255-221">
+        <title>*255·221</title>
+        <p>
+            <!-- A blot (like a small curl) under the sign ≥ ; read as a speck. -->
+            <md>
+                <mrow>\vdash :.\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\equiv :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\dot{\subset}} P \,.\, R \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·222 -->
+    <paragraphs xml:id="star-255-222">
+        <title>*255·222</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q \mathrel{\dot{\subset}} P \,.\, P, Q \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·23 -->
+    <paragraphs xml:id="star-255-23">
+        <title>*255·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\, \mathrm{Nr}\desc Q \ordgeq \mathrm{Nr}\desc P \,.\equiv .\, P, Q \in \Omega \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·24 -->
+    <paragraphs xml:id="star-255-24">
+        <title>*255·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\equiv .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·241 -->
+    <paragraphs xml:id="star-255-241">
+        <title>*255·241</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\equiv .\, (\exists P, Q) \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q \,.\, P, Q \in \Omega \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·242 -->
+    <paragraphs xml:id="star-255-242">
+        <title>*255·242</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu, \nu \in \mathrm{NO} \,.\supset :\, \mu \ordgeq \nu \,.\equiv .\, (\exists P, Q) \,.\, P \in \mu \,.\, Q \in \nu \,.\, \exists!\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·243 -->
+    <paragraphs xml:id="star-255-243">
+        <title>*255·243</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \ordgeq \nu \,.\equiv :</mrow>
+                <mrow>\amp \qquad (\exists P, Q) :\, P, Q \in \Omega \,.\, \mu = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu = \mathrm{N}_0\mathrm{r}\desc Q :\, (\exists R) \,.\, R \mathrel{\dot{\subset}} P \,.\, R \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·244 -->
+    <paragraphs xml:id="star-255-244">
+        <title>*255·244</title>
+        <p>
+            <!-- A speck under the last "smor". -->
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :</mrow>
+                <mrow>\amp \qquad \mu \ordgeq \nu \,.\equiv .\, \mathrm{smor}\pdesc\mu \ordgeq \nu \,.\equiv .\, \mu \ordgeq \mathrm{smor}\pdesc\nu \,.\equiv .\, \mathrm{smor}\pdesc\mu \ordgeq \mathrm{smor}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·25 -->
+    <paragraphs xml:id="star-255-25">
+        <title>*255·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\, \nu \ordgeq \mu \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\, \mathrm{smor}\pdesc\mu = \mathrm{smor}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·27 -->
+    <paragraphs xml:id="star-255-27">
+        <title>*255·27</title>
+        <p>
+            <!-- Specks after the colon of the assertion sign and before ". ≡". -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\, \mathrm{Nr}\desc P \neq \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·28 -->
+    <paragraphs xml:id="star-255-28">
+        <title>*255·28</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\sim(\mathrm{Nr}\desc Q \ordgeq \mathrm{Nr}\desc P) \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\sim(\mathrm{Nr}\desc Q \ordgeq \mathrm{Nr}\desc P) \qquad [\text{*255·13·22·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·281 -->
+    <paragraphs xml:id="star-255-281">
+        <title>*255·281</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\equiv .\, \mu \ordgeq \nu \,.\sim(\nu \ordgeq \mu) \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\sim(\nu \ordgeq \mu) \qquad [\text{*255·114}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·29 -->
+    <paragraphs xml:id="star-255-29">
+        <title>*255·29</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\sim(\mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P) \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \equiv .\, P, Q \in \Omega \,.\sim(\mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P) \qquad [\text{*255·115}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·291 -->
+    <paragraphs xml:id="star-255-291">
+        <title>*255·291</title>
+        <p>
+            <!-- A stray mark over the 1 of "*255·114" in the reference. -->
+            <md>
+                <mrow>\vdash :\, \mu \lessdot \nu \,.\equiv .\, \mu \ordleq \nu \,.\sim(\nu \ordleq \mu) \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\sim(\nu \ordleq \mu) \qquad [\text{*255·114}]</mrow>
+            </md>
+        </p>
+        <p>
+            In the following proposition, we employ an abbreviation which is justified
+            by its convenience, namely we put
+            <md>
+                <mrow>(\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi</mrow>
+            </md>
+            instead of
+            <!-- The dot of the last dotted plus is printed below the sign. -->
+            <md>
+                <mrow>(\exists \varpi) \,.\, \varpi \in \mathrm{NO} \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi \,.\vee .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \dot{1}.</mrow>
+            </md>
+            In virtue of *51·239<!-- XREF: Volume I, *51·239, not in this book -->, these two expressions would be equivalent if <m>\dot{1}</m> had any
+            independent meaning; but as <m>\dot{1}</m> is only significant as an addendum, *51·239<!-- XREF: Volume I, *51·239, not in this book -->
+            cannot be applied. We will, however, adopt the following definitions:
+            <!-- "independent": a speck over the second e; "applied": the e is worn. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·298 -->
+    <paragraphs xml:id="star-255-298">
+        <title>*255·298</title>
+        <p>
+            <md>
+                <mrow>(\exists \varpi) \,.\, \varpi \in \kappa \cup \iota\desc\dot{1} \,.\, f(\mu \dot{+} \varpi) \,.=:\, (\exists \varpi) \,.\, \varpi \in \kappa \,.\, f(\mu \dot{+} \varpi) \,.\vee .\, f(\mu \dot{+} \dot{1}) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·299 -->
+    <paragraphs xml:id="star-255-299">
+        <title>*255·299</title>
+        <p>
+            <md>
+                <mrow>\varpi \in \kappa \cup \iota\desc\dot{1} \,.\supset_\varpi .\, f(\mu \dot{+} \varpi) \,.=:\, \varpi \in \kappa \,.\supset_\varpi .\, f(\mu \dot{+} \varpi) :\, f(\mu \dot{+} \dot{1}) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            These definitions enable us to state many propositions, in which <m>\dot{1}</m> occurs,
+            as though <m>\dot{1}</m> were an ordinal number.
+            <!-- A stray mark in the right margin after "occurs,". -->
+        </p>
+    </paragraphs>
+
+    <!-- page 65 (PDF 79) -->
+    <!-- Original: *255·3 -->
+    <paragraphs xml:id="star-255-3">
+        <title>*255·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\equiv :\, P, Q \in \Omega :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·175} \,.\, \text{*253·471} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\equiv :\, P \in \Omega :\, (\exists \varpi) \,.\, \mathrm{Nr}\desc Q \dot{+} \varpi = \mathrm{Nr}\desc P \,.\vee .\, \mathrm{Nr}\desc Q \dot{+} \dot{1} = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [\text{*251·132·26}] \equiv :\, P \in \Omega :\, (\exists \varpi) \,.\, \mathrm{Nr}\desc Q, \varpi \in \mathrm{NO} \,.\, \mathrm{Nr}\desc Q \dot{+} \varpi = \mathrm{Nr}\desc P \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc Q \in \mathrm{NO} \,.\, \mathrm{Nr}\desc Q \dot{+} \dot{1} = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [\text{*251·1·111}] \quad \equiv :\, P, Q \in \Omega :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \,.\, \mathrm{Nr}\desc Q \dot{+} \varpi = \mathrm{Nr}\desc P \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc Q \dot{+} \dot{1} = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [(\text{*255·298})] \quad \equiv :\, P, Q \in \Omega :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·31 -->
+    <paragraphs xml:id="star-255-31">
+        <title>*255·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \ordgeq \nu \,.\equiv :\, \mu, \nu \in \mathrm{N}_0\mathrm{O} :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mu = \nu \dot{+} \varpi</mrow>
+                <mrow>\amp [\text{*255·3·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·32 -->
+    <paragraphs xml:id="star-255-32">
+        <title>*255·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \nu, \varpi \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \nu \dot{+} \varpi \gtrdot \nu \,.\equiv .\, \varpi \neq 0_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (1): the page prints "ν +̇ 1̇ ≠ ν" (600 dpi), where ν +̇ ϖ might be expected; kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·44} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \dot{1} \neq \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \nu \dot{+} \varpi \ordgeq \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \varpi \gtrdot \nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·141} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \dot{+} \varpi \gtrdot \nu \,.\supset .\, \nu \dot{+} \varpi \neq \mathrm{smor}\pdesc\nu \,.</mrow>
+                <mrow>\amp [\text{*180·6}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \varpi \neq 0_r \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·321 -->
+    <paragraphs xml:id="star-255-321">
+        <title>*255·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \nu \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \nu \neq 0_r \,.\equiv .\, \nu \dot{+} \dot{1} \gtrdot \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·45} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \neq 0_r \,.\supset .\, \nu \dot{+} \dot{1} \neq \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \nu \dot{+} \dot{1} \ordgeq \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \neq 0_r \,.\supset .\, \nu \dot{+} \dot{1} \gtrdot \nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·141} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \dot{+} \dot{1} \gtrdot \nu \,.\supset .\, \nu \dot{+} \dot{1} \neq \mathrm{smor}\pdesc\nu \,.</mrow>
+                <mrow>\amp [\text{*161·2}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \nu \neq 0_r \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·33 -->
+    <paragraphs xml:id="star-255-33">
+        <title>*255·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \gtrdot \nu \,.\equiv :</mrow>
+                <mrow>\amp \qquad\qquad \mu, \nu \in \mathrm{N}_0\mathrm{O} :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \mu = \nu \dot{+} \varpi \,.\vee .\, \nu \neq 0_r \,.\, \mu = \nu \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mu \gtrdot \nu \,.\equiv :\, \mu, \nu \in \mathrm{N}_0\mathrm{O} :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \,.\, \mu = \nu \dot{+} \varpi \,.\, \mu \gtrdot \nu \,.\vee .\, \mu = \nu \dot{+} \dot{1} \,.\, \mu \gtrdot \nu :</mrow>
+                <mrow>\amp [\text{*255·32·321}]</mrow>
+                <mrow>\amp \equiv :\, \mu, \nu \in \mathrm{N}_0\mathrm{O} :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \mu = \nu \dot{+} \varpi \,.\vee .\, \nu \neq 0_r \,.\, \mu = \nu \dot{+} \dot{1} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 66 (PDF 80) -->
+    <!-- Original: *255·4 -->
+    <paragraphs xml:id="star-255-4">
+        <title>*255·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\, \nu \ordgeq \varpi \,.\supset .\, \mu \ordgeq \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·41 -->
+    <paragraphs xml:id="star-255-41">
+        <title>*255·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordleq \nu \,.\, \nu \ordleq \varpi \,.\supset .\, \mu \ordleq \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·42 -->
+    <paragraphs xml:id="star-255-42">
+        <title>*255·42</title>
+        <p>
+            <md>
+                <mrow>\vdash .\sim(\mu \gtrdot \mu) \,.\sim(\mu \lessdot \mu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·43 -->
+    <paragraphs xml:id="star-255-43">
+        <title>*255·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\sim(\mu \ordgeq \varpi) \,.\supset .\sim(\nu \ordgeq \varpi)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·431 -->
+    <paragraphs xml:id="star-255-431">
+        <title>*255·431</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\, \varpi \in \mathrm{N}_0\mathrm{O} \,.\sim(\mu \ordgeq \varpi) \,.\supset .\, \varpi \gtrdot \nu \qquad [\text{*255·43·114}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·44 -->
+    <paragraphs xml:id="star-255-44">
+        <title>*255·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \ordgeq \varpi \,.\sim(\mu \ordgeq \varpi) \,.\supset .\sim(\mu \ordgeq \nu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·441 -->
+    <paragraphs xml:id="star-255-441">
+        <title>*255·441</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \ordgeq \varpi \,.\, \mu \in \mathrm{N}_0\mathrm{O} \,.\sim(\mu \ordgeq \varpi) \,.\supset .\, \nu \gtrdot \mu \qquad [\text{*255·44·114}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·45 -->
+    <paragraphs xml:id="star-255-45">
+        <title>*255·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\, \nu \gtrdot \varpi \,.\supset .\, \mu \gtrdot \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·46 -->
+    <paragraphs xml:id="star-255-46">
+        <title>*255·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\, \nu \ordgeq \varpi \,.\supset .\, \mu \gtrdot \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·47 -->
+    <paragraphs xml:id="star-255-47">
+        <title>*255·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot \nu \,.\, \nu \gtrdot \varpi \,.\supset .\, \mu \gtrdot \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·471 -->
+    <paragraphs xml:id="star-255-471">
+        <title>*255·471</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \lessdot \nu \,.\, \nu \lessdot \varpi \,.\supset .\, \mu \lessdot \varpi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·482 -->
+    <paragraphs xml:id="star-255-482">
+        <title>*255·482</title>
+        <p>
+            <!-- A speck over the membership sign ("ν έ N0O"). -->
+            <md>
+                <mrow>\vdash :\, \mu \ordgeq \nu \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\sim(\nu \gtrdot \mu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·483 -->
+    <paragraphs xml:id="star-255-483">
+        <title>*255·483</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \ordleq \nu \,.\equiv .\, \mu, \nu \in \mathrm{N}_0\mathrm{O} \,.\sim(\nu \lessdot \mu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·5 -->
+    <paragraphs xml:id="star-255-5">
+        <title>*255·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{N}_0\mathrm{O} \,.\equiv .\, \mu \ordgeq 0_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·31} \,.\supset \vdash :.\, \mu \ordgeq 0_r \,.\equiv :\, \mu \in \mathrm{N}_0\mathrm{O} :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mu = 0_r \dot{+} \varpi :</mrow>
+                <mrow>\amp [\text{*180·61}] \qquad\qquad\qquad\qquad \equiv :\, \mu \in \mathrm{N}_0\mathrm{O} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·51 -->
+    <paragraphs xml:id="star-255-51">
+        <title>*255·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\equiv .\, \mu \gtrdot 0_r \qquad [\text{*255·141·5} \,.\, \text{*153·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·52 -->
+    <paragraphs xml:id="star-255-52">
+        <title>*255·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\equiv .\, \mathrm{Nr}\desc P \ordgeq 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark in the right margin beside the [*93·101] line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·13} \,.\supset \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{E}!\, B\desc P \,.</mrow>
+                <mrow>\amp [\text{*93·101}] \qquad\qquad\qquad\qquad \supset .\, (\exists y) \,.\, (B\desc P)\, P y \,.\, B\desc P \neq y \,.</mrow>
+                <mrow>\amp [\text{*56·11} \,.\, \text{*55·3}] \qquad\qquad\quad \supset .\, (\exists y) \,.\, (B\desc P) \downarrow y \in 2_r \cap \mathrm{Rl}\desc P \,.</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad\qquad\qquad \supset .\, \exists!\, 2_r \cap \mathrm{Rl}\desc P \,.</mrow>
+                <mrow>\amp [\text{*255·22}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc P \ordgeq 2_r \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·22} \,.\supset \vdash :\, \mathrm{Nr}\desc P \ordgeq 2_r \,.\supset .\, P \in \Omega \,.\, \exists!\, 2_r \cap \mathrm{Rl}\desc P \,.</mrow>
+                <mrow>\amp [\text{*61·361}] \qquad\qquad\qquad\qquad \supset .\, P \in \Omega - \iota\desc\dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·53 -->
+    <paragraphs xml:id="star-255-53">
+        <title>*255·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\equiv .\, \mu \ordgeq 2_r \qquad [\text{*255·52}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·54 -->
+    <paragraphs xml:id="star-255-54">
+        <title>*255·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, 2_r \ordgeq \mu \,.\equiv :\, \mu = 0_r \,.\vee .\, \mu = 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (1): the page prints "μ = 0" without the subscript r (600 dpi); kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·53} \,.\, \mathrm{Transp} \,.\, \text{*255·281} \,.\supset \vdash :\, 2_r \gtrdot \mu \,.\equiv .\, \mu = 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·105} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 67 (PDF 81) -->
+    <!-- Original: *255·55 -->
+    <paragraphs xml:id="star-255-55">
+        <title>*255·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \gtrdot 2_r \,.\equiv .\, \mu \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r - \iota\desc 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck after "Dem.". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·54} \,.\, \mathrm{Transp} \,.\, \text{*255·281} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu \gtrdot 2_r \,.\equiv .\, \mu \in \mathrm{N}_0\mathrm{O} \,.\, \mu \neq 0_r \,.\, \mu \neq 2_r :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·56 -->
+    <paragraphs xml:id="star-255-56">
+        <title>*255·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \Omega \,.\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·3} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P, Q, R \in \Omega :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi :</mrow>
+                <mrow>\amp [\text{*180·56}]</mrow>
+                <mrow>\amp \quad \supset :\, P, Q, R \in \Omega :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P = (\mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q) \dot{+} \varpi :</mrow>
+                <mrow>\amp [\text{*255·31} \,.\, \text{*251·26}] \supset :\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·561 -->
+    <paragraphs xml:id="star-255-561">
+        <title>*255·561</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \gamma \in \mathrm{N}_0\mathrm{O} \,.\, \alpha \gtrdot \beta \,.\supset .\, \gamma \dot{+} \alpha \gtrdot \gamma \dot{+} \beta \qquad [\text{*255·56}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·562 -->
+    <paragraphs xml:id="star-255-562">
+        <title>*255·562</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \Omega \,.\, \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark at the left margin of the second line (beside the assertion sign). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*180·3} \,.\supset \vdash :\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P = \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·108·56} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q \,.\vee .\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P = \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q :</mrow>
+                <mrow>\amp [\text{*255·108}] \supset :\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \ordgeq \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·563 -->
+    <paragraphs xml:id="star-255-563">
+        <title>*255·563</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \gamma \in \mathrm{N}_0\mathrm{O} \,.\, \alpha \ordgeq \beta \,.\supset .\, \gamma \dot{+} \alpha \ordgeq \gamma \dot{+} \beta \qquad [\text{*255·562}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·564 -->
+    <paragraphs xml:id="star-255-564">
+        <title>*255·564</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q, R \in \Omega \,.\, \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P = \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\sim(\mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc R \dot{+} \mathrm{Nr}\desc Q) \,.</mrow>
+                <mrow>\amp [\text{*255·56} \,.\, \mathrm{Transp}] \qquad \supset .\sim(\mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q) \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\sim(\mathrm{Nr}\desc Q \gtrdot \mathrm{Nr}\desc P) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·113} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition establishes the uniqueness of subtraction from the end.
+            Owing to the fact that ordinal addition is not commutative, we have to
+            distinguish <q>subtraction from the end</q> from <q>subtraction from the
+            beginning.</q> They may be called <em>terminal</em> and <em>initial</em> subtraction respectively.
+            Thus by the above proposition, <em>terminal</em> subtraction among
+            ordinals is unique. This does not hold in general for <em>initial</em> subtraction
+            among ordinals.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·565 -->
+    <paragraphs xml:id="star-255-565">
+        <title>*255·565</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta, \gamma \in \mathrm{N}_0\mathrm{O} \,.\, \gamma \dot{+} \alpha = \gamma \dot{+} \beta \,.\supset .\, \alpha = \mathrm{smor}\pdesc\beta \qquad [\text{*255·564}]</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is still true if we put <m>\alpha = \beta</m> instead of <m>\alpha = \mathrm{smor}\pdesc\beta</m>
+            in the conclusion, but in that case it is only significant when <m>\alpha</m> and <m>\beta</m> are of
+            the same type, whereas in the above form it is free from this limitation.
+        </p>
+    </paragraphs>
+
+    <!-- page 68 (PDF 82) -->
+    <!-- Original: *255·57 -->
+    <paragraphs xml:id="star-255-57">
+        <title>*255·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, Q \mathrel{\mathrm{less}} (P \times Q) \,.\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- \pmdarrow: the downward arrow with a point and a comma under it.  Line (5): the reference "*166·113" has a damaged first 1 of 113. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·13} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, B\desc P \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*165·251}] \qquad\qquad\qquad\quad \supset .\, Q \mathrel{\mathrm{smor}} Q \pmdarrow (B\desc P) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*166·1} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q \pmdarrow (B\desc P) \mathrel{\dot{\subset}} P \times Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*93·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists x) \,.\, (B\desc P)\, P x \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*166·113} \,.\supset \vdash :\, (B\desc P)\, P x \,.\, R \in C\desc Q \pmdarrow (B\desc P) \,.\, y \in C\desc Q \,.\supset .\, R\, (P \times Q)\, (y \downarrow x) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (4) \,.\, \text{*33·24} \,.\, \text{*166·12} \,.\, \text{*113·106} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists x, y) :\, R \in C\desc Q \pmdarrow (B\desc P) \,.\supset_R .\, R\, (P \times Q)\, (y \downarrow x) :\, y \downarrow x \in C\desc(P \times Q) \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (6) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .</mrow>
+                <mrow>\amp \quad Q \pmdarrow (B\desc P) \mathrel{\mathrm{smor}} Q \,.\, Q \pmdarrow (B\desc P) \mathrel{\dot{\subset}} P \times Q \,.\, \exists!\, C\desc(P \times Q) \cap p\desc\overleftarrow{P \times Q}\pdesc C\desc Q \pmdarrow (B\desc P) \,.</mrow>
+                <mrow>\amp [\text{*254·54}] \supset .\, Q \mathrel{\mathrm{less}} (P \times Q) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (7) \,.\, \text{*255·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·571 -->
+    <paragraphs xml:id="star-255-571">
+        <title>*255·571</title>
+        <p>
+            <!-- A speck under the sign of implication. -->
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\supset .\, \beta \lessdot \alpha \mathbin{\dot{\times}} \beta \qquad [\text{*255·57}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·572 -->
+    <paragraphs xml:id="star-255-572">
+        <title>*255·572</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, P \mathrel{\mathrm{less}} (P \times Q) \,.\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark above the number (4) in the margin. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·13} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, B\desc Q \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*166·111}] \qquad\qquad\qquad\quad \supset .\, (B\desc Q){\downarrow} \pmsemi P \mathrel{\dot{\subset}} P \times Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*151·64} \,.\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (B\desc Q){\downarrow} \pmsemi P \mathrel{\mathrm{smor}} P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*202·511} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, B\desc\breve{P} \in p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc P :</mrow>
+                <mrow>\amp [\text{*166·111}] \qquad \supset :\, x \in \mathrm{D}\desc P \,.\, y \in \convdom\desc Q \,.\supset .\, \{(B\desc Q) \downarrow x\}\, (P \times Q)\, \{y \downarrow (B\desc\breve{P})\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*202·511} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, B\desc Q \in p\desc\overrightarrow{Q}\pdesc\convdom\desc Q :</mrow>
+                <mrow>\amp [\text{*166·111}] \qquad \supset :\, x = B\desc\breve{P} \,.\, y \in \convdom\desc Q \,.\supset .\, \{(B\desc Q) \downarrow x\}\, (P \times Q)\, \{y \downarrow (B\desc\breve{P})\} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc P \,.\, y \in \convdom\desc Q \,.\supset .\, \{(B\desc Q) \downarrow x\}\, (P \times Q)\, \{y \downarrow (B\desc\breve{P})\} :</mrow>
+                <mrow>\amp [\text{*150·22}] \qquad \supset :\, M \in C\desc(B\desc Q){\downarrow} \pmsemi P \,.\, y \in \convdom\desc Q \,.\supset .\, M\, (P \times Q)\, \{y \downarrow (B\desc\breve{P})\} :</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*33·24} \,.\, \text{*166·111}]</mrow>
+                <mrow>\amp \qquad\qquad \supset :\, (\exists N) :\, N \in C\desc(P \times Q) :\, M \in C\desc(B\desc Q){\downarrow} \pmsemi P \,.\supset_M .\, M\, (P \times Q)\, N \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (6) \,.\, \text{*254·54} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathrel{\mathrm{less}} (P \times Q) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (7) \,.\, \text{*255·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·573 -->
+    <paragraphs xml:id="star-255-573">
+        <title>*255·573</title>
+        <p>
+            <!-- A speck over the second 0 ("ι'0̇_r"). -->
+            <md>
+                <mrow>\vdash :.\, \alpha, \beta \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r :\, (\exists \gamma) \,.\, \gamma \in \mathrm{NO} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha = \gamma \dot{+} \dot{1} :\supset .\, \alpha \lessdot \alpha \mathbin{\dot{\times}} \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (1): the page prints the turned E (∃!) before B'P̆ (600 dpi), where *255·572 has E!; kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*204·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \exists!\, B\desc\breve{P} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·572} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 69 (PDF 83) -->
+    <!-- Original: *255·58 -->
+    <paragraphs xml:id="star-255-58">
+        <title>*255·58</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \gamma \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\, \alpha \gtrdot \beta \,.\supset .\, \alpha \mathbin{\dot{\times}} \gamma \gtrdot \beta \mathbin{\dot{\times}} \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \alpha = \beta \dot{+} \varpi \,.\vee .\, \beta \neq 0_r \,.\, \alpha = \beta \dot{+} \dot{1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*184·35} \,. \qquad\quad \supset \vdash :\, \alpha = \beta \dot{+} \varpi \,.\supset .\, \alpha \mathbin{\dot{\times}} \gamma = (\beta \mathbin{\dot{\times}} \gamma) \dot{+} (\varpi \mathbin{\dot{\times}} \gamma) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*184·16} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \varpi \mathbin{\dot{\times}} \gamma \neq 0_r \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*255·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \alpha = \beta \dot{+} \varpi \,.\supset .\, \alpha \mathbin{\dot{\times}} \gamma \gtrdot \beta \mathbin{\dot{\times}} \gamma \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*184·41} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \alpha = \beta \dot{+} \dot{1} \,.\supset .\, \alpha \mathbin{\dot{\times}} \gamma = (\beta \mathbin{\dot{\times}} \gamma) \dot{+} \gamma \,.</mrow>
+                <mrow>\amp [\text{*255·32}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \alpha \mathbin{\dot{\times}} \gamma \gtrdot \beta \mathbin{\dot{\times}} \gamma \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·581 -->
+    <paragraphs xml:id="star-255-581">
+        <title>*255·581</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\, Q \mathrel{\mathrm{less}} R \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad P \times Q \mathrel{\mathrm{less}} P \times R \,.\, \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \mathbin{\dot{\times}} \mathrm{Nr}\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck before "Dem.". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists S) \,.\, S \mathrel{\mathrm{smor}} Q \,.\, S \mathrel{\dot{\subset}} R \,.\, \exists!\, C\desc R \cap p\desc\overleftarrow{R}\pdesc C\desc S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*166·11} \,.\supset \vdash :\, S \mathrel{\dot{\subset}} R \,.\supset .\, P \times S \mathrel{\dot{\subset}} P \times R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*166·23} \,.\supset \vdash :\, S \mathrel{\mathrm{smor}} Q \,.\supset .\, P \times S \mathrel{\mathrm{smor}} P \times Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*202·524} \,.\, \text{*40·53} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, z \in C\desc P \,.\, w \in C\desc S \,.\, y \in C\desc R \cap p\desc\overleftarrow{R}\pdesc C\desc S \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad z P (B\desc\breve{P}) \,.\vee .\, z = B\desc\breve{P} :\, w R y :</mrow>
+                <mrow>\amp [\text{*166·113}] \qquad\qquad\qquad\qquad\qquad \supset :\, (w \downarrow z)\, (P \times R)\, \{y \downarrow (B\desc\breve{P})\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*166·111} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, y \in C\desc R \cap p\desc\overleftarrow{R}\pdesc C\desc S \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad M \in C\desc(P \times S) \,.\supset_M .\, M\, (P \times R)\, \{y \downarrow (B\desc\breve{P})\} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*10·28} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \exists!\, C\desc R \cap p\desc\overleftarrow{R}\pdesc C\desc S \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\exists N) :\, N \in C\desc(P \times R) :\, M \in C\desc(P \times S) \,.\supset_M .\, M\, (P \times R)\, N \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (6) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, S \mathrel{\mathrm{smor}} Q \,.\, S \mathrel{\dot{\subset}} R \,.\, \exists!\, C\desc R \cap p\desc\overleftarrow{R}\pdesc C\desc S \,.\supset :</mrow>
+                <mrow>\amp \quad (P \times S) \mathrel{\mathrm{smor}} (P \times Q) \,.\, P \times S \mathrel{\dot{\subset}} P \times R \,.\, \exists!\, C\desc(P \times R) \cap p\desc\overleftarrow{P \times R}\pdesc C\desc(P \times S) :</mrow>
+                <mrow>\amp [\text{*254·54}] \qquad\qquad \supset .\, P \times Q \mathrel{\mathrm{less}} P \times R \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (7) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \times Q \mathrel{\mathrm{less}} P \times R \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (8) \,.\, \text{*255·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·582 -->
+    <paragraphs xml:id="star-255-582">
+        <title>*255·582</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha \in \mathrm{N}_0\mathrm{O} :\, (\exists \delta) \,.\, \delta \in \mathrm{NO} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha = \delta \dot{+} \dot{1} :\, \beta \lessdot \gamma :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \alpha \mathbin{\dot{\times}} \beta \lessdot \alpha \mathbin{\dot{\times}} \gamma \qquad [\text{*255·581} \,.\, \text{*204·483}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·59 -->
+    <paragraphs xml:id="star-255-59">
+        <title>*255·59</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta, \gamma \in \mathrm{N}_0\mathrm{O} \,.\, \gamma \neq 0_r \,.\, \alpha \mathbin{\dot{\times}} \gamma = \beta \mathbin{\dot{\times}} \gamma \,.\supset .\, \alpha = \mathrm{smor}\pdesc\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·58} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\sim(\alpha \gtrdot \beta) \,.\sim(\alpha \lessdot \beta) \,.</mrow>
+                <mrow>\amp [\text{*255·112}] \qquad\qquad\qquad\qquad\qquad \supset .\, \alpha = \mathrm{smor}\pdesc\beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 70 (PDF 84) -->
+            This proposition establishes the uniqueness of <em>terminal</em> division, <em>i.e.</em>
+            division by an end-factor. <em>Initial</em> division (<em>i.e.</em> division by a beginning-factor)
+            is only unique if the divisor is of the form <m>\delta \dot{+} \dot{1}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·591 -->
+    <paragraphs xml:id="star-255-591">
+        <title>*255·591</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta, \gamma \in \mathrm{N}_0\mathrm{O} :\, (\exists \delta) \,.\, \delta \in \mathrm{NO} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha = \delta \dot{+} \dot{1} :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \alpha \mathbin{\dot{\times}} \beta = \alpha \mathbin{\dot{\times}} \gamma :\supset .\, \beta = \mathrm{smor}\pdesc\gamma \qquad [\text{*255·582·112}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·6 -->
+    <paragraphs xml:id="star-255-6">
+        <title>*255·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \gtrdot \dot{1} \dot{+} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Second and fourth lines: the page prints "Nr'P ≠ 0_r" (600 dpi), where *255·33 gives the hypothesis on -->
+            <!-- the smaller number (Nr'Q); kept as printed.  Third line: a speck over ϖ in "(1̇ +̇ Nr'Q) +̇ ϖ". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·33} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \varpi \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \neq 0_r \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \dot{1} :</mrow>
+                <mrow>\amp [\text{*181·55}] \supset :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \dot{1} \dot{+} \mathrm{Nr}\desc P = (\dot{1} \dot{+} \mathrm{Nr}\desc Q) \dot{+} \varpi \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \neq 0_r \,.\, \dot{1} \dot{+} \mathrm{Nr}\desc P = (\dot{1} \dot{+} \mathrm{Nr}\desc Q) \dot{+} \dot{1} :</mrow>
+                <mrow>\amp [\text{*255·33}] \supset :\, \dot{1} \dot{+} \mathrm{Nr}\desc P \gtrdot \dot{1} \dot{+} \mathrm{Nr}\desc Q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·601 -->
+    <paragraphs xml:id="star-255-601">
+        <title>*255·601</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \gtrdot \dot{1} \dot{+} \mathrm{Nr}\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The substitution "Q, P over P, Q" after *255·6 is written as a fraction.  Line (2): the second 1 is printed -->
+            <!-- without its dot (600 dpi; "1 +̇ Nr'Q"); kept as printed.  A stray mark in the right margin beside the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·6} \frac{Q, P}{P, Q} \,.\, \text{*255·103} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \lessdot \dot{1} \dot{+} \mathrm{Nr}\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·108} \,.\supset \vdash :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \ordleq 1 \dot{+} \mathrm{Nr}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,.\, \text{*251·142} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \dot{1} \dot{+} \mathrm{Nr}\desc P, \dot{1} \dot{+} \mathrm{Nr}\desc Q \in \mathrm{NO} \,.\sim(\dot{1} \dot{+} \mathrm{Nr}\desc P \ordleq \dot{1} \dot{+} \mathrm{Nr}\desc Q) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P, \mathrm{Nr}\desc Q \in \mathrm{NO} \,.\sim(\mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*255·281} \,.\supset \vdash :\, \dot{1} \dot{+} \mathrm{Nr}\desc P \gtrdot \dot{1} \dot{+} \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*255·6} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·61 -->
+    <paragraphs xml:id="star-255-61">
+        <title>*255·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, Q, R \in \Omega \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \mathrm{Nr}\desc R \,.\, \convdom\desc R_1 = \convdom\desc R \,.\, \mathrm{E}!\, B\desc\breve{R} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·57} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} = \mathrm{Nr}\desc Q \dot{+} \dot{1} \dot{+} \mathrm{Nr}\desc R \,.</mrow>
+                <mrow>\amp [\text{*255·32}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·62 -->
+    <paragraphs xml:id="star-255-62">
+        <title>*255·62</title>
+        <p>
+            <!-- A speck over the 0 of "0_r". -->
+            <md>
+                <mrow>\amp \vdash :\, Q, R \in \Omega \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \mathrm{Nr}\desc R \,.\, \mathrm{Nr}\desc R \neq 0_r \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \sim(\convdom\desc R_1 = \convdom\desc R \,.\, \mathrm{E}!\, B\desc\breve{R}) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1} \,.\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*253·571} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \dot{1} \dot{+} \mathrm{Nr}\desc R \,.</mrow>
+                <mrow>\amp [\text{*255·32}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1} \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*255·321}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 71 (PDF 85) -->
+    <!-- Original: *255·63 -->
+    <paragraphs xml:id="star-255-63">
+        <title>*255·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·33} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists R) \,.\, \mathrm{Nr}\desc R \neq 0_r \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \mathrm{Nr}\desc R \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc Q \neq 0_r \,.\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \dot{+} \dot{1} :</mrow>
+                <mrow>\amp [\text{*255·62·321}] \qquad\qquad \supset :\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·64 -->
+    <paragraphs xml:id="star-255-64">
+        <title>*255·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (5): the first P is printed in upright type ("Nr'P"); read as the italic P. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·63·103} \,. \qquad \supset \vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \lessdot \mathrm{Nr}\desc Q \dot{+} \dot{1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*181·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nr}\desc P \dot{+} \dot{1} = \mathrm{Nr}\desc Q \dot{+} \dot{1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·113} \,.\supset \vdash :\, P, Q \in \Omega \,.\sim(\mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P \dot{+} \dot{1} \ordleq \mathrm{Nr}\desc Q \dot{+} \dot{1} \,.</mrow>
+                <mrow>\amp [\text{*255·483}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\sim(\mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*251·132} \,. \qquad\quad \supset \vdash :\sim(P, Q \in \Omega) \,.\supset .\sim(\mathrm{Nr}\desc P \dot{+} \dot{1}, \mathrm{Nr}\desc Q \dot{+} \dot{1} \in \mathrm{NR}) \,.</mrow>
+                <mrow>\amp [\text{*255·12}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\sim(\mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad \supset \vdash :\sim(\mathrm{Nr}\desc P \gtrdot \mathrm{Nr}\desc Q) \,.\supset .\sim(\mathrm{Nr}\desc P \dot{+} \dot{1} \gtrdot \mathrm{Nr}\desc Q \dot{+} \dot{1}) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*255·63} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·65 -->
+    <paragraphs xml:id="star-255-65">
+        <title>*255·65</title>
+        <p>
+            <!-- A speck under the left point of ". ≡ .". -->
+            <md>
+                <mrow>\vdash :.\, \mu \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\supset :\, \nu \gtrdot \mu \,.\equiv .\, \nu \ordgeq \mu \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·33} \,.\supset \vdash :.\, \nu \gtrdot \mu \,.\supset :\, (\exists \varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \nu = \mu \dot{+} \varpi \,.\vee .\, \nu = \mu \dot{+} \dot{1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·53·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \nu = \mu \dot{+} \varpi \,.\supset :\, (\exists \rho) \,.\, \rho \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \nu = \mu \dot{+} \dot{2} \dot{+} \rho :</mrow>
+                <mrow>\amp [\text{*181·56}] \qquad\qquad\qquad\qquad\qquad \supset :\, (\exists \rho) \,.\, \rho \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \nu = \mu \dot{+} \dot{1} \dot{+} \dot{1} \dot{+} \rho :</mrow>
+                <mrow>\amp [(\text{*255·298})] \qquad\qquad\qquad\qquad \supset :\, \nu = \mu \dot{+} \dot{1} \dot{+} \dot{1} \,.\vee .\, \nu = \mu \dot{+} \dot{1} \dot{+} \dot{1} \dot{+} \dot{1} \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho) \,.\, \rho \in \mathrm{NO} - \iota\desc 0_r \,.\, \nu = \mu \dot{+} \dot{1} \dot{+} \dot{1} \dot{+} \rho :</mrow>
+                <mrow>\amp [\text{*255·33}] \qquad\qquad\qquad\qquad\qquad \supset :\, \nu \gtrdot \mu \dot{+} \dot{1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :\, \nu \gtrdot \mu \,.\supset .\, \nu \ordgeq \mu \dot{+} \dot{1} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·45·321} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \ordgeq \mu \dot{+} \dot{1} \,.\supset .\, \nu \gtrdot \mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are concerned with the relations of ordinals to
+            the corresponding cardinals, <em>i.e.</em> to the cardinals of the fields of well-ordered
+            series having the given ordinals. If <m>P</m> is a well-ordered series whose ordinal
+            is <m>\alpha</m>, <m>C\pdesc\alpha = \mathrm{Nc}\desc C\desc P</m>, so that <m>C\pdesc\alpha</m> is a cardinal whose members can be well-ordered.
+            Such cardinals have the property that of any two which are not
+            equal, one must be the greater.
+        </p>
+        <p>
+            If the cardinal number of one series is greater than that of another, so
+            is the ordinal number; but the converse does not hold except for finite
+            numbers.
+        </p>
+    </paragraphs>
+
+    <!-- page 72 (PDF 86) -->
+    <!-- Original: *255·7 -->
+    <paragraphs xml:id="star-255-7">
+        <title>*255·7</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Nc}\pdesc C\pdesc\Omega = C\tdesc\mathrm{NO} \qquad [\text{*152·7} \,.\, (\text{*251·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·701 -->
+    <paragraphs xml:id="star-255-701">
+        <title>*255·701</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Nc}\pdesc C\pdesc\Omega - \iota\desc\Lambda = C\tdesc(\mathrm{NO} - \iota\desc\Lambda) = C\tdesc\mathrm{NO} - \iota\desc\Lambda \qquad [\text{*255·7} \,.\, \text{*37·45}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·71 -->
+    <paragraphs xml:id="star-255-71">
+        <title>*255·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*254·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{Rl}\desc Q \cap \mathrm{Nr}\desc P \,.</mrow>
+                <mrow>\amp [\text{*154·1}] \qquad\qquad\qquad\quad \supset .\, \exists!\, \mathrm{Cl}\desc C\desc Q \cap \mathrm{Nc}\desc C\desc P \,.</mrow>
+                <mrow>\amp [\text{*117·22}] \qquad\qquad\qquad\quad \supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·711 -->
+    <paragraphs xml:id="star-255-711">
+        <title>*255·711</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q</mrow>
+                <mrow>\amp \qquad [\text{Proof as in } \text{*255·71}, \text{ using } \text{*255·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·72 -->
+    <paragraphs xml:id="star-255-72">
+        <title>*255·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \ordleq \beta \,.\supset .\, C\pdesc\alpha \leqslant C\pdesc\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- First line: a stray mark under the P of "Nr'P".  Second line: the sign between Nc'C'P and Nc'C'Q is printed -->
+            <!-- with the dot of the ordinal sign (600 dpi), where *255·711 has the plain cardinal sign; kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*255·711}] \qquad \supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nc}\desc C\desc P \ordleq \mathrm{Nc}\desc C\desc Q \,.</mrow>
+                <mrow>\amp [\text{*152·7}] \qquad\quad \supset .\, C\pdesc\alpha \leqslant C\pdesc\beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·73 -->
+    <paragraphs xml:id="star-255-73">
+        <title>*255·73</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{Nc}\desc C\desc P \lt \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P \gt \mathrm{Nc}\desc C\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (1): the assertion sign after the implication is broken ("⊃ r"); read ⊢. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·711} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·71} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Nr}\desc Q \lessdot \mathrm{Nr}\desc P \,.\supset .\, \mathrm{Nc}\desc C\desc Q \lt \mathrm{Nc}\desc C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·115} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·74 -->
+    <paragraphs xml:id="star-255-74">
+        <title>*255·74</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \alpha, \beta \in C\tdesc\mathrm{NO} - \iota\desc\Lambda \,.\supset :\, \alpha \leqslant \beta \,.\vee .\, \alpha \gt \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark in the right margin beside "Dem."; the Q of "(∃P, Q)" in the second line is damaged. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·701} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha, \beta \in C\tdesc(\mathrm{NO} - \iota\desc\Lambda) \,.</mrow>
+                <mrow>\amp [\text{*155·34}] \qquad\qquad \supset .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \alpha = C\pdesc\mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = C\pdesc\mathrm{N}_0\mathrm{r}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*152·7}] \qquad\qquad\; \supset .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, \alpha = \mathrm{N}_0\mathrm{c}\desc C\desc P \,.\, \beta = \mathrm{N}_0\mathrm{c}\desc C\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·73} \,.\, \text{*117·106·107·108} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, P, Q \in \Omega \,.\supset :\, \mathrm{N}_0\mathrm{c}\desc C\desc P \leqslant \mathrm{N}_0\mathrm{c}\desc C\desc Q \,.\vee .\, \mathrm{N}_0\mathrm{c}\desc C\desc P \gt \mathrm{N}_0\mathrm{c}\desc C\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·75 -->
+    <paragraphs xml:id="star-255-75">
+        <title>*255·75</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P, Q \in \Omega \,.\, \mathrm{Nc}\desc C\desc P \lt \mathrm{Nc}\desc C\desc Q \,.\supset .\, P \mathrel{\mathrm{less}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*117·291} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\sim(\mathrm{Nc}\desc C\desc Q \leqslant \mathrm{Nc}\desc C\desc P) \,.</mrow>
+                <mrow>\amp [\text{*255·711} \,.\, \mathrm{Transp}] \qquad \supset .\sim(\mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P) \,.</mrow>
+                <mrow>\amp [\text{*255·29}] \qquad\qquad\qquad\quad \supset .\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*255·17}] \qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{less}} Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *255·76 -->
+    <paragraphs xml:id="star-255-76">
+        <title>*255·76</title>
+        <p>
+            <!-- The first α is damaged in the print (like "z"). -->
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO} \,.\, C\pdesc\alpha \lt C\pdesc\beta \,.\supset .\, \alpha \lessdot \beta \qquad [\text{*255·75} \,.\, \text{*152·7}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
