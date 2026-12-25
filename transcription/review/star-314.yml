@@ -1,0 +1,12 @@
+entry: star-314
+decisions:
+  - pdf_page: 350
+    pdf_pages: [350, 351, 352]
+    where: "Summary, last paragraph ((ς'H_g) ... (−ι'Λ − ι'C'H_g)); *314·2 (R ... Rel num); *314·4 ((ς'H_g) ... (−ι'Λ − ι'C'H_g))"
+    reviewers: []
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\restriction", "\\fieldlim"]
+    note: "In these three places the page prints the field-limiting sign of *36 (an upright stroke with a barb at the top and at the foot). It is visibly different from the hook ↾ in 'ṡ ↾ C'Θ_g', *314·03 and *314·41, and conventions.md says to write it as \\fieldlim. The header comment (PDF 350) now names the sign. star-310 has the same sign transcribed as \\restriction in *310·01·02 (PDF 331) and in its 'Rel num' propositions; that entry should be checked separately."
+summary: "The reviewer reported no findings, and the scan agrees with the transcription everywhere except one sign. On PDF 350–352 the field-limiting sign (\\fieldlim) had been written as the hook \\restriction in three places; this is now fixed. The same mistake seems to appear in star-310, which is outside this entry."

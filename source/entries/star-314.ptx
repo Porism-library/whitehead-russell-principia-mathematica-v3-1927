@@ -7,7 +7,8 @@
     <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
     <!-- PreTeXt numbers none of them), as in star-305 to star-313.  References inside the formulae (the hints of a proof) -->
     <!-- are kept as text. -->
-    <!-- Signs: the relational sum is \dot{s}, the segment sign \varsigma, the hook of limitation \restriction, as in star-310; -->
+    <!-- Signs: the relational sum is \dot{s}, the segment sign \varsigma, the hook of limitation \restriction, as in star-310;
+    the upright stroke with a barb at the top and at the foot (field limitation, *36) \fieldlim (conventions); -->
     <!-- the sum of relational real numbers is +_r, their product \times_r; the signs of *314·04·05 are +_\sigma, \times_\sigma; -->
     <!-- the sign defined in *314·03, printed as the Mars sign, is the macro \msign; the dotted cup is \mathbin{\dot{\cup}}; -->
     <!-- the dotted Lambda (null relation) \dot{\Lambda}; "smor" with a bar over it is \overline{\mathrm{smor}}; -->
@@ -61,7 +62,7 @@
             For some purposes, a somewhat different definition of real numbers as
             relations is more convenient. Instead of deriving our relations from <m>\Theta_g</m>, we
             may derive them from <m>\varsigma\desc H_g</m>, <em>i.e.</em> we may consider the relations <m>\dot{s}\pdesc C\desc\varsigma\desc H_g</m>
-            instead of the relations <m>\dot{s}\pdesc C\desc\Theta_g</m>. In virtue of *217·43<!-- XREF: Volume II, *217·43, not in this book -->, <m>(\varsigma\desc H_g) \restriction (-\iota\desc\Lambda - \iota\desc C\desc H_g)</m>
+            instead of the relations <m>\dot{s}\pdesc C\desc\Theta_g</m>. In virtue of *217·43<!-- XREF: Volume II, *217·43, not in this book -->, <m>(\varsigma\desc H_g) \fieldlim (-\iota\desc\Lambda - \iota\desc C\desc H_g)</m>
             is ordinally similar to <m>\Theta_g</m>; hence the requisite properties of <m>\dot{s}\pdesc C\desc\varsigma\desc H_g</m> follow
             at once.
         </p>
@@ -186,7 +187,7 @@
         <title>*314·2</title>
         <p>
             <md>
-                <mrow>\vdash :\, R \in \dot{s}\pdesc(C\desc\Theta_g - \iota\desc\iota\desc 0_q) \,.\supset .\, \dot{\exists}!\, R \restriction \mathrm{Rel\,num} \quad [\text{*310·31}]</mrow>
+                <mrow>\vdash :\, R \in \dot{s}\pdesc(C\desc\Theta_g - \iota\desc\iota\desc 0_q) \,.\supset .\, \dot{\exists}!\, R \fieldlim \mathrm{Rel\,num} \quad [\text{*310·31}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -336,7 +337,7 @@
         <title>*314·4</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \msign \in \{(\varsigma\desc H_g) \restriction (-\iota\desc\Lambda - \iota\desc C\desc H_g)\} \mathrel{\overline{\mathrm{smor}}} \Theta_g</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \msign \in \{(\varsigma\desc H_g) \fieldlim (-\iota\desc\Lambda - \iota\desc C\desc H_g)\} \mathrel{\overline{\mathrm{smor}}} \Theta_g</mrow>
                 <mrow>\amp \qquad [\text{*217·43} \,.\, \text{*304·31·282·23} \,.\, \text{*307·41·44·46·25} \,.\, (\text{*310·01·011·02·03})]</mrow>
             </md>
         </p>
