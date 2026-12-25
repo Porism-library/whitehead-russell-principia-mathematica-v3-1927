@@ -1,0 +1,9 @@
+entry: star-311
+decisions:
+  - pdf_page: 337
+    where: "*311·31, number and enunciation at the top of the page"
+    reviewers: []
+    severity: minor
+    verdict: question
+    note: "The scan masks the top of PDF 337: only 'SEC', '*31' and a few dots show; the enunciation and 'Dem.' of *311·31 are lost. The transcription supplies the number *311·31 (needed by the citations in *311·32 and *311·33) and documents the loss in UNREADABLE comments, without inventing the enunciation. From the proof it is presumably '⊢ . |Cnv‘‘(μ +_p ν) = (|Cnv‘‘μ) +_p (|Cnv‘‘ν)', but this is not visible on the page. Someone with a better copy of the scan should restore the enunciation and 'Dem.'. The file is unchanged."
+summary: "The single reviewer found no discrepancies, and I added none. The only open point is the top of PDF 337, where the scan has lost the enunciation of *311·31. That is left as a question for someone with a better copy, and the transcription is unchanged."

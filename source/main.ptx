@@ -29,6 +29,7 @@
             \newcommand{\pmcc}{\mathbin{\vdash\mkern-10mu\dashv}}
             \newcommand{\addtermdot}{\mathbin{\dot{+}\mkern-14mu\rightarrow}}
             \newcommand{\tiota}{\mathord{\text{℩}}}
+            \newcommand{\dblop}[1]{\mathbin{\underset{,,}{#1}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
