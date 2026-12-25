@@ -1,0 +1,10 @@
+entry: star-303
+decisions:
+  - pdf_page: 282
+    where: "*303·252, commentary after the Dem., the display after \"is a convenient abbreviation for\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page sets the formula as a centred display between “ and .”; PreTeXt allows no q around an md, so the marks kept as \\text{“} … \\text{”} inside the display are the faithful rendering. Setting it inline would break the display."
+summary: "One minor markup finding (quotation marks inside a displayed formula on PDF 282), rejected: the page prints a quoted display and PreTeXt cannot wrap an md in q. No changes to the transcription."

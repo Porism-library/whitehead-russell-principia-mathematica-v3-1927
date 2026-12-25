@@ -2,7 +2,1785 @@
 <!-- Original: *303. Ratios -->
 <chapter xml:id="star-303" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ratios</title>
-    <p>
-        Not yet transcribed (printed pages 260-277).
-    </p>
+    <!-- page 260 (PDF 274) -->
+    <!-- The scan prints the heading "*303. RATIOS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-302.  References inside the formulae (the brackets of a proof) are kept as text. -->
+    <!-- Signs: dotted existence, dotted product and dotted inclusion (relations) are \dot{\exists}!, \dot{\cap}, \dot{\subset}; -->
+    <!-- the null relation is \dot{\Lambda}; cardinal product and sum are \times_{\mathrm{c}} and +_{\mathrm{c}}; the hook with barbs -->
+    <!-- at top and foot (as in U ⥏ t^3‘R of *300) is \fieldlim, the plain hook (limitation of the converse domain) \restriction; -->
+    <!-- the struck sign of identity is \neq; the slanted signs are \geqslant, \leqslant. -->
+
+    <!-- Original: italic heading "Summary of *303." -->
+    <paragraphs xml:id="star-303-summary">
+        <title>Summary of *303</title>
+
+        <p>
+            In this number, we give the definition and elementary properties of the
+            ratio <m>\mu/\nu</m>. Most of the important applications of ratios are to numerical or
+            identical relations, <em>i.e.</em> to relations which may, in a certain sense, be called
+            <em>vectors</em>. Neglecting identical relations for the moment, let us consider
+            numerical relations, and to fix our ideas, let us take distances on a line.
+            A distance on a line is a one-one relation whose converse domain (and its
+            domain too) is the whole line. If we call two such distances <m>R</m> and <m>S</m>, we
+            may say that they have the ratio <m>\mu/\nu</m> if, starting from some point <m>x</m>,
+            <m>\nu</m> repetitions of <m>R</m> take us to the same point <m>y</m> as we reach by <m>\mu</m> repetitions
+            of <m>S</m>, <em>i.e.</em> if <m>xR^\nu y \,.\, xS^\mu y</m>. Thus <m>R</m> and <m>S</m> will have the ratio <m>\mu/\nu</m> if <m>\dot{\exists}!\, R^\nu \mathbin{\dot{\cap}} S^\mu</m>.
+            In order, however, to insure that <m>\mu/\nu = \rho/\sigma</m> if <m>(\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</m>, it is necessary,
+            in general, to substitute <m>\dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho</m> for <m>\dot{\exists}!\, R^\nu \mathbin{\dot{\cap}} S^\mu</m>. (In the above case
+            of distances on a line, the two are equivalent.) Thus we shall say that <m>R</m> has
+            the ratio <m>\mu/\nu</m> to <m>S</m> if <m>(\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho</m>.
+            <!-- A speck over the first x of "xR^ν y" and a dot over the R of the first "R^σ"; not part of the formulae. -->
+        </p>
+
+        <p>
+            If we apply the above definition to identical relations, we find that,
+            if <m>R \mathrel{\dot{\subset}} I \,.\, S \mathrel{\dot{\subset}} I</m>, <m>R</m> has the ratio <m>\mu/\nu</m> to <m>S</m> provided <m>\dot{\exists}!\, R \mathbin{\dot{\cap}} S</m>, <em>i.e.</em> provided
+            <m>\exists!\, C\desc R \cap C\desc S</m>. This application is required for dealing with zero quantities
+            and zero ratios.
+        </p>
+
+        <p>
+            Thus we are led to the following definition of ratios:
+            <md>
+                <mrow>\text{*303·01.}\quad \mu/\nu = \hat{R}\hat{S}\,\{(\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            This definition, as it stands, requires justification in two respects: (1) we
+            commonly think of ratios as applying to magnitudes other than relations,
+            (2) we should not commonly include as examples of ratio certain cases included
+            in the above definition. These two points must now be considered.
+        </p>
+
+        <p>
+            (1) In applying our theory to (say) the ratio of two masses, we note that
+            the idea of quantity (say, of mass) in any usage depends upon a comparison
+            of different quantities. The <q>vector quantity</q> <m>R</m>, which relates a quantity <m>m_1</m>
+            with a quantity <m>m_2</m>, is the relation arising from the existence of some definite
+            physical process of addition by which a body of mass <m>m_1</m> will be transformed
+            into another body of mass <m>m_2</m>. Thus <m>\sigma</m> such steps, symbolized by <m>R^\sigma</m>,
+            <!-- A speck after "mass" (it looks like "mast"); read as "mass". -->
+            <!-- page 261 (PDF 275) -->
+            represents the addition of the mass <m>\sigma\,(m_2 - m_1)</m>. Similarly if <m>S</m> is the relation
+            between <m>M_2</m> and <m>M_1</m> which arises from the process of addition turning a body
+            of mass <m>M_1</m> into another body of mass <m>M_2</m>, then <m>S^\rho</m> symbolizes the addition of
+            the mass <m>\rho\,(M_2 - M_1)</m>. Now <m>\dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho</m> means that there are a pair of masses
+            <m>m</m> and <m>m'</m>, such that <m>mR^\sigma m'</m> and <m>mS^\rho m'</m>. In other words, if we take a body <m>A</m>
+            of mass <m>m</m> and transform it so as to turn it into another of mass <m>m + \sigma\,(m_2 - m_1)</m>,
+            we obtain a body of the same mass <m>m'</m> as if we proceeded to transform <m>A</m> into
+            a body of mass <m>m + \rho\,(M_2 - M_1)</m>. Hence <m>\sigma\,(m_2 - m_1) = \rho\,(M_2 - M_1)</m>; that is
+            <m>(m_2 - m_1)/(M_2 - M_1) = \rho/\sigma</m>. But in our symbolism the addition of <m>m_2 - m_1</m> is
+            represented by the vector quantity <m>R</m>, and that of <m>M_2 - M_1</m> by the vector
+            quantity <m>S</m>; so in our symbolism <m>R</m> has to <m>S</m> the ratio of <m>\rho</m> to <m>\sigma</m>.
+            <!-- The subscript 2 is worn in several places on this page; read as 2 throughout. -->
+        </p>
+
+        <p>
+            Thus to say that an entity possesses <m>\mu</m> units of quantity means that, taking
+            <m>U</m> to represent the unit vector quantity, <m>U^\mu</m> relates the zero of quantity<mdash/>whatever
+            that may mean in reference to that kind of quantity<mdash/>with the
+            quantity possessed by that entity.
+        </p>
+
+        <p>
+            It can be claimed for this method of symbolizing the ideas of quantity
+            (<m>\alpha</m>) that it is always a possible method of procedure whatever view be taken
+            of it as a representation of first principles, and (<m>\beta</m>) that it directly represents
+            the principle <q>No <em>quantity</em> of any kind without a comparison of different
+            quantities of that kind.</q>
+        </p>
+
+        <p>
+            Furthermore analogously to our treatment of cardinal and ordinal numbers,
+            we can define any definite quantity of some kind, say any definite quantity of
+            mass, as being merely the class of all <q>bodies of equal mass</q> with some given
+            body. The zero mass will be the class of all bodies of zero mass; and if there
+            are no bodies with the properties that a body of zero mass should have, this
+            class reduces to <m>\Lambda</m> in the appropriate type.
+        </p>
+
+        <p>
+            Thus the application of our symbolism to concrete cases demands the
+            existence of a determinate test of <q>equality of quantity</q> of different entities,
+            and a determinate process of <q>addition of quantity.</q> The formal properties
+            which the process of addition must possess are discussed in the numbers
+            concerned with vector families.
+        </p>
+
+        <p>
+            (2) Having now shown that cases apparently excluded by our definition
+            of ratio can be included, we have to show that no harm is done by our inclusion
+            of cases which would naturally be excluded. In order that ratio may agree
+            with our expectations it is necessary that the two relations <m>R</m> and <m>S</m>, whose
+            ratio we are considering, should have the same converse domain. Otherwise
+            we get such cases as the following: Let <m>P</m>, <m>Q</m> be two series, and suppose<fn>For notation, cf. *121<!-- XREF: Volume II, *121, not in this book -->.</fn>
+            <m>B\desc P = B\desc Q</m>, <m>5_P = 6_Q</m>, <m>11_P = 9_Q</m>, <m>13_P = 25_Q</m>, but that <m>P</m> and <m>Q</m> have no other
+            terms in common. Then we shall have, if <m>R = P_1 \,.\, S = Q_1</m>,
+            <md>
+                <mrow>(B\desc P)\, R^4\, 5_P \,.\, (B\desc P)\, S^5\, 5_P,</mrow>
+            </md>
+            <!-- page 262 (PDF 276) -->
+            whence it follows that <m>R</m> has to <m>S</m> the ratio <m>5/4</m>, <em>i.e.</em> we have <m>R\,(5/4)\,S</m>. But
+            we shall also have <m>R\,(8/10)\,S</m> and <m>R\,(24/12)\,S</m>, <em>i.e.</em> <m>R\,(4/5)\,S</m> and <m>R\,(2/1)\,S</m>.
+            Thus our definition does not make different ratios incompatible. In practical
+            applications, however, when <m>R</m> and <m>S</m> are confined to one vector-family,
+            different ratios do become incompatible, as will be proved at the beginning
+            of Section C. And so long as we are not concerned with the applications
+            which constitute measurement, the important thing about our definition of
+            ratio is that it should yield the usual arithmetical properties, in particular the
+            fundamental property
+            <md>
+                <mrow>\mu/\nu = \rho/\sigma \,.\equiv .\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho,</mrow>
+            </md>
+            which is proved, with our definition, in <xref ref="star-303-39" text="custom">*303·39</xref>. Thus any further restriction
+            in the definition would constitute an unnecessary complication.
+            <!-- "Section C": Section C of Part VI (vector-families); left as printed. -->
+        </p>
+
+        <p>
+            In virtue of our definition of <m>\mu/\nu</m>, <m>\mu/\nu = \dot{\Lambda}</m> if <m>\mu</m> and <m>\nu</m> are not both inductive
+            cardinals, or if <m>\mu = \nu = 0</m> (<xref ref="star-303-11" text="custom">*303·11</xref>·<xref ref="star-303-14" text="custom">14</xref>). We have (<xref ref="star-303-13" text="custom">*303·13</xref>) <m>\vdash .\, \mu/\nu = \mathrm{Cnv}\desc(\nu/\mu)</m>,
+            <em>i.e.</em> the converse of a ratio is its reciprocal. If <m>\mu = 0</m>, and <m>R\,(\mu/\nu)\,S</m>, <m>R</m> must
+            have a part in common with identity (which we may express by saying that
+            <m>R</m> is a zero vector), and <m>S</m> may be any numerical or identical relation whose
+            field has a member which has the relation <m>R</m> to itself (<xref ref="star-303-15" text="custom">*303·15</xref>). Thus if <m>\nu</m>, <m>\sigma</m>
+            are inductive cardinals other than 0, <m>0/\nu = 0/\sigma</m>. The common value of ratios
+            whose numerator is 0 is the zero ratio, which we call <m>0_q</m> (where <q><m>q</m></q> is intended
+            to suggest <q>quantity</q>). The definition of <m>0_q</m> is
+            <md>
+                <mrow>\text{*303·02.}\quad 0_q = \dot{s}\desc 0/\pdesc\mathrm{NC\,induct} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In like manner, if <m>\mu</m> and <m>\rho</m> are inductive cardinals other than 0, we have
+            <m>\mu/0 = \rho/0</m>. The common value of such ratios we call <m>\infty_q</m>, putting
+            <md>
+                <mrow>\text{*303·03.}\quad \infty_q = \dot{s}\desc /0\pdesc\mathrm{NC\,induct} \quad \mathrm{Df}</mrow>
+            </md>
+            <!-- A speck on the "=" of *303·03 here; the same definition on PDF 279 has a plain "=". -->
+        </p>
+
+        <p>
+            The properties of ratios require various existence-theorems, and in establishing
+            existence-theorems without assuming the axiom of infinity, the question
+            of types requires considerable care. We have
+            <md>
+                <mrow>\text{*303·211.}\quad \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \mu/\nu = \rho/\sigma</mrow>
+            </md>
+            so that the existence of <m>\mu/\nu</m> does not depend upon <m>\mu</m> and <m>\nu</m>, but upon <m>\rho</m>
+            and <m>\sigma</m>, where <m>\rho/\sigma</m> is <m>\mu/\nu</m> in its lowest terms. We may, therefore, in considering
+            existence-theorems, confine ourselves, in the first instance, to <em>prime</em>
+            ratios.
+        </p>
+
+        <p>
+            To prove the existence of <m>(\rho/\sigma) \fieldlim t\desc R</m>, when <m>\rho\, \mathrm{Prm}\, \sigma</m>, we take two relations
+            <m>R</m> and <m>S</m> both contained in identity. These have the ratio <m>\rho/\sigma</m> provided their
+            fields have a member in common and <m>\mathrm{E}!\, R^\sigma \,.\, \mathrm{E}!\, S^\rho</m>. By <xref ref="star-301-16" text="custom">*301·16</xref>, this requires
+            <m>\rho, \sigma \in C\desc(U \fieldlim t^3\desc R)</m>. Thus we have
+            <md>
+                <mrow>\amp \text{*303·25.}\quad \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \dot{\exists}!\, (\rho/\sigma) \fieldlim t\desc R \,.\equiv .\, \rho, \sigma \in C\desc(U \fieldlim t^3\desc R) \,.\equiv .\, \rho\,(R), \sigma\,(R) \in C\desc U</mrow>
+            </md>
+            <!-- The S of "R and S both contained" is damaged in the print; read as S. -->
+        </p>
+
+        <p>
+            <!-- page 263 (PDF 277) -->
+            But this existence-theorem, which is obtained by supposing <m>R</m> and <m>S</m>
+            contained in identity, is not much use in practice: what we require is the
+            existence of a ratio between <em>numerical</em> relations. For this purpose, assuming
+            <m>\rho \geqslant \sigma</m> and <m>\sigma \neq 0</m>, let <m>\lambda</m> be a class of such a type that <m>\mathrm{Nc}\desc t\desc\lambda \geqslant \rho +_{\mathrm{c}} 1</m>. (Such
+            a class can always be found in some type, by <xref ref="star-300-18" text="custom">*300·18</xref>.) Then we have
+            <m>\rho_\lambda \in \convdom\desc U</m>, and we can construct a series <m>Q</m> such that <m>C\desc Q</m> is of the same type
+            as <m>\lambda</m> and <m>\mathrm{Nc}\desc C\desc Q = \rho +_{\mathrm{c}} 1</m>. (This is proved in <xref ref="star-262-211" text="custom">*262·211</xref>.) We can then choose
+            out of <m>Q</m> a series <m>P</m> having the same beginning and end, and consisting of
+            <m>\sigma +_{\mathrm{c}} 1</m> terms. We then have
+            <md>
+                <mrow>(B\desc Q)\, (Q_1)^\rho\, (B\desc\breve{Q}) \,.\, (B\desc Q)\, (P_1)^\sigma\, (B\desc\breve{Q}).</mrow>
+            </md>
+            Hence <m>P_1</m> and <m>Q_1</m> have the ratio <m>\rho/\sigma</m>. A similar argument applies if <m>\sigma \geqslant \rho</m>
+            and <m>\rho \neq 0</m>. Thus we arrive at the proposition:
+            <!-- The 0 of "ρ ≠ 0" is broken in the print (it looks like "υ"); read as 0. -->
+            <md>
+                <mrow>\text{*303·322.}\quad \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> if <m>\rho</m> is prime to <m>\sigma</m> and neither is 0, and <m>\rho +_{\mathrm{c}} 1</m>, <m>\sigma +_{\mathrm{c}} 1</m> both exist in the
+            type of <m>\lambda</m>, then there are numerical relations having the ratio <m>\rho/\sigma</m> and having
+            their fields of the same type as <m>\lambda</m>.
+        </p>
+
+        <p>
+            The case when either <m>\rho</m> or <m>\sigma</m> is 0 requires separate treatment. If <m>R</m> has
+            to <m>S</m> the ratio <m>0/\sigma</m>, <m>R</m> must be partly contained in identity (<xref ref="star-303-15" text="custom">*303·15</xref>); hence
+            we have to find a hypothesis for <m>\dot{\exists}!\, (0/\sigma) \restriction \mathrm{Rel\,num}</m>, since <m>\dot{\exists}!\, (0/\sigma) \fieldlim \mathrm{Rel\,num}</m>
+            is impossible. Since <m>0/\sigma = 0/1</m>, we only require the existence of 2 in the
+            appropriate type, <em>i.e.</em> we have
+            <md>
+                <mrow>\text{*303·63.}\quad \vdash :\, \exists!\, 2_\lambda \,.\supset .\, \dot{\exists}!\, 0_q \restriction (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+            </md>
+            <!-- Here and in *303·63 the hook has a barb at the top only (limitation of the converse domain), -->
+            <!-- unlike the hook with barbs at top and foot of "(0/σ) ⥏ Rel num" in the same sentence. -->
+        </p>
+
+        <p>
+            It will be remembered that <m>\exists!\, 2_\lambda</m> is demonstrable except in the lowest
+            type.
+        </p>
+
+        <p>
+            In the above propositions, <m>\mu</m> and <m>\nu</m> and <m>\rho</m> and <m>\sigma</m> have been typically indefinite.
+            Ratios of typically definite inductive cardinals are dealt with by
+            means of <xref ref="star-302-15" text="custom">*302·15</xref>, which gives at once
+            <md>
+                <mrow>\text{*303·27.}\quad \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu_\lambda, \nu_\lambda \in C\desc U \,.\supset .\, \mu/\nu = \mu_\lambda/\nu_\lambda</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> a ratio may, without changing its value, have its numerator and
+            denominator specified as belonging to any type in which both exist. This
+            enables us to take <m>\rho</m> and <m>\sigma</m> as typically definite cardinals in <xref ref="star-303-322" text="custom">*303·322</xref>, thus
+            obtaining the proposition
+            <md>
+                <mrow>\text{*303·332.}\quad \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{11}\desc\rho) \,.\equiv .\, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+            </md>
+        </p>
+
+        <p>
+            The above existence-theorems are useful in proving
+            <md>
+                <mrow>\alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma.</mrow>
+            </md>
+            We proceed as follows: We first show (<xref ref="star-303-34" text="custom">*303·34</xref>) that, if <m>\rho, \sigma</m> are inductive
+            cardinals other than 0, and <m>\rho +_{\mathrm{c}} 1</m>, <m>\sigma +_{\mathrm{c}} 1</m> exist in the type of <m>\lambda</m>, we can find
+            numerical relations <m>R</m> and <m>S</m> such that <m>\dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho</m>, but <m>\eta \gt \sigma \,.\supset .\, \sim\dot{\exists}!\, R^\eta</m>.
+            <!-- page 264 (PDF 278) -->
+            This is done by taking two series <m>P</m> and <m>Q</m> having the same beginning
+            and end, and having <m>C\desc P \in \sigma +_{\mathrm{c}} 1 \,.\, C\desc Q \in \rho +_{\mathrm{c}} 1</m>. Then if <m>R = P_1</m> and <m>S = Q_1</m>,
+            we have
+            <md>
+                <mrow>(B\desc P)\, R^\sigma\, (B\desc\breve{P}) \,.\, (B\desc P)\, S^\rho\, (B\desc\breve{P}) :\, \eta \gt \sigma \,.\supset .\, R^\eta = \Lambda,</mrow>
+            </md>
+            whence the result. From this proposition it follows immediately that if
+            <m>\rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, \eta \gt \sigma</m>, and if <m>\rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U</m>, we can find an <m>R</m> and
+            an <m>S</m> such that <m>R\,(\rho/\sigma)\,S \,.\sim\{R\,(\xi/\eta)\,S\}</m>. A similar argument applies if <m>\eta \lt \sigma</m>
+            or <m>\xi \gt \rho</m> or <m>\xi \lt \rho</m>. Hence we find, by transposition,
+            <!-- "R^η = Λ": the Λ is printed without a dot here (checked at 600 dpi); kept as printed. -->
+            <md>
+                <mrow>\amp \text{*303·341.}\quad \vdash :\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, (\rho/\sigma) \fieldlim t_{00}\desc\lambda = (\xi/\eta) \fieldlim t_{00}\desc\lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \rho = \xi \,.\, \sigma = \eta</mrow>
+            </md>
+        </p>
+
+        <p>
+            From this point on, the argument offers no difficulty. For if we have
+            <md>
+                <mrow>\alpha/\beta = \gamma/\delta \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\alpha, \beta) \,.\, (\xi, \eta)\, \mathrm{Prm}\, (\gamma, \delta),</mrow>
+            </md>
+            we have, by <xref ref="star-303-341" text="custom">*303·341</xref>·<xref ref="star-303-211" text="custom">211</xref>, <m>\rho = \xi \,.\, \sigma = \eta</m>. Hence, by <xref ref="star-302-32" text="custom">*302·32</xref>, we have
+            <m>\alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</m>. What is approximately the converse, <em>i.e.</em>
+            <md>
+                <mrow>\amp \text{*303·23.}\quad \vdash :\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \sim(\mu = \nu = 0) \,.\sim(\xi = \eta = 0) \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .\, \mu/\nu = \xi/\eta</mrow>
+            </md>
+            follows at once from <xref ref="star-303-211" text="custom">*303·211</xref> and <xref ref="star-302-3" text="custom">*302·3</xref>. Hence, after dealing with
+            special cases, we find
+            <md>
+                <mrow>\amp \text{*303·38.}\quad \vdash :.\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} :</mrow>
+                <mrow>\amp \qquad\qquad \alpha_\lambda, \beta_\lambda \in \convdom\desc U \,.\vee .\, \gamma_\lambda, \delta_\lambda \in \convdom\desc U :\sim(\alpha = \beta = 0) \,.\sim(\gamma = \delta = 0) :\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will be observed that <m>\alpha/\beta</m> is typically indefinite, like <m>\mathrm{Nc}\desc\xi</m>. But in
+            order to insure that <m>\alpha/\beta = \gamma/\delta</m> however the type may be determined, it is only
+            necessary to insure that this equation holds in a type in which <m>(\alpha/\beta) \fieldlim \mathrm{Rel\,num}</m>
+            exists. When we write simply <q><m>\alpha/\beta = \gamma/\delta</m>,</q> we shall mean that this equation
+            holds however the type may be determined; in other words, that it holds in
+            a type in which <m>(\alpha/\beta) \fieldlim \mathrm{Rel\,num}</m> exists. (There always is such a type, if
+            <m>\alpha, \beta \in \mathrm{NC\,ind} - \iota\desc 0</m>, in virtue of <xref ref="star-303-322" text="custom">*303·322</xref> and <xref ref="star-300-18" text="custom">*300·18</xref>.) Thus we have
+            <md>
+                <mrow>\amp \text{*303·391.}\quad \vdash :.\, \alpha, \beta \in \mathrm{NC\,ind} \,.\, \alpha_\lambda, \beta_\lambda \in \convdom\desc U \,.\sim(\alpha = \beta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+            </md>
+            and, in virtue of <xref ref="star-303-38" text="custom">*303·38</xref>, we have
+            <md>
+                <mrow>\amp \text{*303·39.}\quad \vdash :.\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} \,.\sim(\alpha = \beta = 0) \,.\sim(\gamma = \delta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+            </md>
+        </p>
+
+        <p>
+            This proposition is, of course, essential to the justification of our definition
+            of ratios.
+        </p>
+
+        <p>
+            The remaining propositions of <xref ref="star-303" text="custom">*303</xref> consist (1) of applications of the
+            theory of ratio to powers of a given numerical relation, (2) of properties
+            of <m>0_q</m> and <m>\infty_q</m>, (3) of a few properties of the class of ratios. This last set
+            of propositions depends upon two new definitions, which must be briefly
+            explained.
+        </p>
+
+        <p>
+            <!-- page 265 (PDF 279) -->
+            We have already explained that <m>\mu/\nu</m> is typically indefinite. Thus if we call
+            <m>\mu/\nu</m> a <q>ratio,</q> ratios are, like <q>NC ind,</q> not strictly a class, because every
+            class must be confined within some one type. Nevertheless it is convenient,
+            just as in the case of NC ind, to treat ratios as if they formed a class; and,
+            with similar precautions, we can avoid the errors into which we might be led
+            by treating them as a proper class. We therefore put
+            <md>
+                <mrow>\text{*303·04.}\quad \mathrm{Rat} = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, X = \mu/\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            (The condition <m>\nu \neq 0</m> is only introduced because it is usually convenient
+            to exclude <m>\infty_q</m>.) It will be observed that <m>\mu/\nu</m> is still typically indefinite if <m>\mu</m>
+            and <m>\nu</m> are typically definite. This results from <xref ref="star-303-27" text="custom">*303·27</xref>. But we often want
+            typically definite ratios. We want these defined in types in which there are
+            numerical relations having the ratios in question. Hence we put
+            <md>
+                <mrow>\text{*303·05.}\quad \mathrm{Rat\,def} = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Here <q>def</q> stands for <q>definite,</q> and <m>\mu</m>, <m>\nu</m> are typically definite inductive
+            cardinals. The desired properties of <q><m>\mathrm{Rat\,def}</m></q> result from <xref ref="star-303-322" text="custom">*303·322</xref>. It
+            should be observed that, besides consisting of typically definite ratios,
+            <q><m>\mathrm{Rat\,def}</m></q> differs from <q><m>\mathrm{Rat}</m></q> by the exclusion of <m>0_q</m>. This is merely for
+            reasons of convenience.
+        </p>
+
+        <p>
+            The properties of <q><m>\mathrm{Rat}</m></q> and <q><m>\mathrm{Rat\,def}</m></q> follow immediately from previous
+            propositions. We have
+            <md>
+                <mrow>\text{*303·721.}\quad \vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*303·73.}\quad \vdash :\, X \in \mathrm{Rat\,def} \,.\supset .\, \dot{\exists}!\, X \fieldlim \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+
+        <p>
+            By <xref ref="star-303-322" text="custom">*303·322</xref>; and by <xref ref="star-303-391" text="custom">*303·391</xref>,
+            <md>
+                <mrow>\text{*303·76.}\quad \vdash :.\, X, Y \in \mathrm{Rat} \,.\, X \fieldlim t_{11}\desc\rho \in \mathrm{Rat\,def} \,.\supset :\, X \fieldlim t_{11}\desc\rho = Y \fieldlim t_{11}\desc\rho \,.\equiv .\, X = Y</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the axiom of infinity holds, every member of <q><m>\mathrm{Rat}</m></q> except <m>0_q</m> becomes
+            a member of <q><m>\mathrm{Rat\,def}</m></q> as soon as it is made typically definite. Hence
+            <md>
+                <mrow>\text{*303·78.}\quad \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \mathrm{Rat\,def} = \mathrm{Rat} - \iota\desc 0_q</mrow>
+            </md>
+        </p>
+
+        <p>
+            The uses of <q><m>\mathrm{Rat}</m></q> and <q><m>\mathrm{Rat\,def}</m></q> differ just as the uses of <q>NC ind</q> and
+            <q>NC induct</q> differ. The distinction is only important so long as the axiom
+            of infinity is not assumed.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *303·01 -->
+    <paragraphs xml:id="star-303-01">
+        <title>*303·01</title>
+        <p>
+            <!-- A speck over the first 3 of the number; not part of it. -->
+            <md>
+                <mrow>\mu/\nu = \hat{R}\hat{S}\,\{(\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above definition, <m>\rho</m>, <m>\sigma</m>, <m>\mu</m>, <m>\nu</m> are typically ambiguous, but <m>\rho</m>, <m>\sigma</m> must
+            (by <xref ref="star-301-16" text="custom">*301·16</xref>) exist in the type of <m>t\desc R</m>, while <m>\mu</m>, <m>\nu</m> need not do so; <m>\mu</m>, <m>\nu</m> cannot,
+            however, be null in <em>all</em> types, by <xref ref="star-300-17" text="custom">*300·17</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·02 -->
+    <paragraphs xml:id="star-303-02">
+        <title>*303·02</title>
+        <p>
+            <md>
+                <mrow>0_q = \dot{s}\desc 0/\pdesc\mathrm{NC\,induct} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·03 -->
+    <paragraphs xml:id="star-303-03">
+        <title>*303·03</title>
+        <p>
+            <md>
+                <mrow>\infty_q = \dot{s}\desc /0\pdesc\mathrm{NC\,induct} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 266 (PDF 280) -->
+    <!-- Original: *303·04 -->
+    <paragraphs xml:id="star-303-04">
+        <title>*303·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rat} = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, X = \mu/\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·05 -->
+    <paragraphs xml:id="star-303-05">
+        <title>*303·05</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rat\,def} = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·1 -->
+    <paragraphs xml:id="star-303-1">
+        <title>*303·1</title>
+        <p>
+            <!-- The colon after the assertion sign is printed like a broken colon; read as ":". -->
+            <md>
+                <mrow>\vdash :\, R\,(\mu/\nu)\,S \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \qquad [(\text{*303·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·11 -->
+    <paragraphs xml:id="star-303-11">
+        <title>*303·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim(\mu, \nu \in \mathrm{NC\,ind}) \,.\supset .\, \mu/\nu = \dot{\Lambda} \qquad [\text{*303·1} \,.\, \text{*302·36}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·13 -->
+    <paragraphs xml:id="star-303-13">
+        <title>*303·13</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu/\nu = \mathrm{Cnv}\desc(\nu/\mu) \qquad [\text{*303·1} \,.\, \text{*302·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·14 -->
+    <paragraphs xml:id="star-303-14">
+        <title>*303·14</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 0/0 = \dot{\Lambda} \qquad [\text{*303·1} \,.\, \text{*302·36}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·15 -->
+    <paragraphs xml:id="star-303-15">
+        <title>*303·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R\,(0/\nu)\,S \,.\equiv .\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R \mathbin{\dot{\cap}} I \restriction C\desc S \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \equiv .\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \exists!\, C\desc S \cap \hat{x}\,(xRx)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·14·38} \,.\, \text{*303·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, R\,(0/\nu)\,S \,.\equiv .\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R^1 \mathbin{\dot{\cap}} S^0 \,.</mrow>
+                <mrow>\amp [\text{*301·2}] \qquad \equiv .\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R \mathbin{\dot{\cap}} I \restriction C\desc S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·151 -->
+    <paragraphs xml:id="star-303-151">
+        <title>*303·151</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, R, S \in \mathrm{Rel\,num\,id} \,.\supset :\, R\,(0/\nu)\,S \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R \in \mathrm{Rl}\desc I \,.\, S \in \mathrm{Rel\,num\,id} \,.\, \exists!\, C\desc R \cap C\desc S</mrow>
+                <mrow>\amp \qquad [\text{*303·15} \,.\, \text{*300·324·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·16 -->
+    <paragraphs xml:id="star-303-16">
+        <title>*303·16</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R\,(\mu/0)\,S \,.\equiv .\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, S \mathbin{\dot{\cap}} I \restriction C\desc R \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \equiv .\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \exists!\, C\desc R \cap \hat{x}\,(xSx) \qquad [\text{*303·15·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·161 -->
+    <paragraphs xml:id="star-303-161">
+        <title>*303·161</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, R, S \in \mathrm{Rel\,num\,id} \,.\supset :\, R\,(\mu/0)\,S \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R \in \mathrm{Rel\,num\,id} \,.\, S \in \mathrm{Rl}\desc I \,.\, \exists!\, C\desc R \cap C\desc S</mrow>
+                <mrow>\amp \qquad [\text{*303·151·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·17 -->
+    <paragraphs xml:id="star-303-17">
+        <title>*303·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R, S \in \mathrm{Rel\,num\,id} \,.\, R\,(\mu/\nu)\,S \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R, S \in \mathrm{Rl}\desc I \,.\vee .\, R, S \in \mathrm{Rel\,num}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·1} \,.\, \text{*113·602} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, R, S \in \mathrm{Rel\,num\,id} :\, (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho :.</mrow>
+                <mrow>\amp [\text{*300·33.*301·3}]</mrow>
+                <mrow>\amp \quad \supset :.\, S \in \mathrm{Rel\,num\,id} :.\, R \in \mathrm{Rl}\desc I :\, (\exists \rho) \,.\, \rho \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R \mathbin{\dot{\cap}} S^\rho :\vee :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad R \in \mathrm{Rel\,num} :\, (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho :.</mrow>
+                <mrow>\amp [\text{*300·3}] \supset :.\, S \in \mathrm{Rel\,num\,id} :.\, R \in \mathrm{Rl}\desc I \,.\, \dot{\exists}!\, I \mathbin{\dot{\cap}} S_{\mathrm{po}} \,.\vee .\, R \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, J \mathbin{\dot{\cap}} S_{\mathrm{po}} :.</mrow>
+                <mrow>\amp [\text{*300·3·33}] \supset :.\, R, S \in \mathrm{Rl}\desc I \,.\vee .\, R, S \in \mathrm{Rel\,num} ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 267 (PDF 281) -->
+    <!-- Original: *303·18 -->
+    <paragraphs xml:id="star-303-18">
+        <title>*303·18</title>
+        <p>
+            <!-- A stray dot in the left margin of the second line; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{D}\desc U \fieldlim t^3\desc R \,.\, R, S \in \mathrm{Rl}\desc I \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad R\,(\mu/\nu)\,S \,.\equiv .\, R\,(0/\nu)\,S \,.\equiv .\, R\,(\mu/0)\,S \,.\equiv .\, \exists!\, C\desc R \cap C\desc S</mrow>
+                <mrow>\amp \qquad [\text{*303·1·151·16} \,.\, \text{*301·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·181 -->
+    <paragraphs xml:id="star-303-181">
+        <title>*303·181</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (\mu/\nu) \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·1} \,.\supset \vdash :\, \dot{\exists}!\, (\mu/\nu) \,.\supset .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·3.*300·325·17} \,.\supset \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, (\exists x) \,.\, (x \downarrow x)\, (\mu/\nu)\, (x \downarrow x) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition, if <m>\mu/\nu</m> is typically indefinite, so that <q><m>\dot{\exists}!\, \mu/\nu</m></q>
+            only asserts existence in a sufficiently high type, <m>\rho</m>, <m>\sigma</m> may also be typically
+            indefinite. But if <m>\mu/\nu</m> is to be taken in a definite type, <m>\rho</m> and <m>\sigma</m> must be taken
+            in the corresponding type, and must not be null in that type. This is proved
+            later.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·182 -->
+    <paragraphs xml:id="star-303-182">
+        <title>*303·182</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, 0/0 = \mu/\nu \,.\equiv :\sim(\mu, \nu \in \mathrm{NC\,ind}) \,.\vee .\, \mu = \nu = 0</mrow>
+            </md>
+        </p>
+        <p>
+            Here the equation <m>0/0 = \mu/\nu</m> is assumed to hold in a sufficiently high type.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·14} \,.\supset \vdash :.\, 0/0 = \mu/\nu \,.\supset :\, \mu/\nu = \dot{\Lambda} :</mrow>
+                <mrow>\amp [\text{*303·181.*302·36}] \supset :\sim(\mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0) \,.\vee .\, \mu = \nu = 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·11·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·19 -->
+    <paragraphs xml:id="star-303-19">
+        <title>*303·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R\,(\mu/\nu)\,S \,.\equiv .\, \breve{R}\,(\mu/\nu)\,\breve{S} \qquad [\text{*303·1} \,.\, \text{*121·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·2 -->
+    <paragraphs xml:id="star-303-2">
+        <title>*303·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset :\, R\,(\mu/\nu)\,S \,.\equiv .\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·1} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \,.\supset .\, R\,(\mu/\nu)\,S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·38} \,.\, \text{*303·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\,(\mu/\nu)\,S \,.\supset .\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·21 -->
+    <paragraphs xml:id="star-303-21">
+        <title>*303·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, R\,(\rho/\sigma)\,S \,.\equiv .\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \qquad [\text{*302·31} \,.\, \text{*303·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·211 -->
+    <paragraphs xml:id="star-303-211">
+        <title>*303·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \mu/\nu = \rho/\sigma \qquad [\text{*303·2·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·22 -->
+    <paragraphs xml:id="star-303-22">
+        <title>*303·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\supset .\, \mu/\nu = \rho/\sigma</mrow>
+                <mrow>\amp [\text{*302·37} \,.\, \text{*303·211}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·23 -->
+    <paragraphs xml:id="star-303-23">
+        <title>*303·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\sim(\xi = \eta = 0) \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu/\nu = \xi/\eta \qquad [\text{*302·3} \,.\, \text{*303·211}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·24 -->
+    <paragraphs xml:id="star-303-24">
+        <title>*303·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\supset .\, (\exists \rho, \sigma) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \mu/\nu = \rho/\sigma</mrow>
+                <mrow>\amp [\text{*303·211} \,.\, \text{*302·22}]</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions give typically definite existence-theorems for
+            ratios.
+        </p>
+    </paragraphs>
+
+    <!-- page 268 (PDF 282) -->
+    <!-- Original: *303·25 -->
+    <paragraphs xml:id="star-303-25">
+        <title>*303·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \dot{\exists}!\, (\rho/\sigma) \fieldlim t\desc R \,.\equiv .\, \rho, \sigma \in C\desc(U \fieldlim t^3\desc R) \,.\equiv .\, \rho\,(R), \sigma\,(R) \in C\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>\rho\, \mathrm{Prm}\, \sigma</m>, there are relations of the same type as <m>R</m> and having the
+            ratio <m>\rho/\sigma</m> when, and only when, the number of relations of the same type as <m>R</m>
+            is at least as great as <m>\rho</m> and at least as great as <m>\sigma</m>.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·21} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, (\rho/\sigma) \fieldlim t\desc R \,.\supset .\, (\exists S, T) \,.\, \mathrm{E}!\, S^\sigma \,.\, \mathrm{E}!\, T^\rho \,.\, S, T \in t\desc R \,.</mrow>
+                <mrow>\amp [\text{*301·16}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \rho, \sigma \in C\desc U \fieldlim t^3\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·16·3} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \rho, \sigma \in C\desc U \fieldlim t^3\desc R \,.\, x \in t_0\desc C\desc R \,.\supset .\, (x \downarrow x)^\rho = (x \downarrow x)^\sigma = x \downarrow x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*303·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \rho, \sigma \in C\desc U \fieldlim t^3\desc R \,.\, x \in t_0\desc C\desc R \,.\supset .\, (x \downarrow x)\, (\rho/\sigma)\, (x \downarrow x) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*63·18} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In the Dem., "C‘U ⥏ t³‘R" is printed without the brackets of the enunciation's "C‘(U ⥏ t³‘R)"; kept as printed. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·251 -->
+    <paragraphs xml:id="star-303-251">
+        <title>*303·251</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc U \fieldlim t^3\desc R \,.\sim(\mu = \nu = 0) \,.\supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim t\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·36·39} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \mu \geqslant \rho \,.\, \nu \geqslant \sigma \,.</mrow>
+                <mrow>\amp [\text{*117·32}] \qquad\qquad\qquad\qquad \supset .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho, \sigma \in C\desc U \fieldlim t^3\desc R \,.</mrow>
+                <mrow>\amp [\text{*303·211·25}] \qquad\qquad\qquad \supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim t\desc R :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck before the last "⊃"; not part of the formula. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·252 -->
+    <paragraphs xml:id="star-303-252">
+        <title>*303·252</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,ind} \cap C\desc U \fieldlim t^2\desc C\desc R \,.\sim(\mu = \nu = 0) \,.\supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim t\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*64·51·55} \,.\supset \vdash :\, \mu = \mathrm{Nc}\desc\alpha \,.\, \alpha \in t\desc C\desc R \,.\, x \in t_0\desc C\desc R \,.\supset .\, \downarrow x\pdesc\alpha \in \mu \cap t^2\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu, \nu \in C\desc U \fieldlim t^3\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*303·251} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proof, <m>\mu</m>, <m>\nu</m> are assumed to be typically indefinite. If they
+            are typically definite, <m>\mathrm{sm}\pdesc\mu</m> and <m>\mathrm{sm}\pdesc\nu</m> must be substituted for <m>\mu</m> and <m>\nu</m> on the
+            right-hand side of (1) and (2). The hypothesis <q><m>\mu, \nu \in \mathrm{NC\,ind} \cap C\desc U \fieldlim t^2\desc C\desc R</m></q>
+            is a convenient abbreviation for
+            <md>
+                <mrow>\text{“}\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu \cap t\desc C\desc R, \nu \cap t\desc C\desc R \in C\desc U \fieldlim t^2\desc C\desc R \,.\text{”}</mrow>
+            </md>
+            By *65·13<!-- XREF: Volume I, *65·13, not in this book -->,
+            <md>
+                <mrow>\mu \cap t\desc C\desc R \in C\desc U \fieldlim t^2\desc C\desc R \,.\equiv .\, \mu \subset t\desc C\desc R \,.\, \mu \in C\desc U \fieldlim t^2\desc C\desc R \,.\equiv .\, \mu \in C\desc U \fieldlim t^2\desc C\desc R.</mrow>
+            </md>
+            But <q><m>\mu \in C\desc U \fieldlim t^2\desc C\desc R</m></q> requires that <m>\mu</m> should be typically definite, whereas
+            <q><m>\mu \in \mathrm{NC\,ind}</m></q> requires that <m>\mu</m> should be typically indefinite. Hence the
+            hypothesis of <xref ref="star-303-252" text="custom">*303·252</xref> is only defensible as an abbreviation, meaning
+            <q><m>\mu, \nu \in \mathrm{NC\,ind}</m>, and if <m>\mu</m>, <m>\nu</m> are given the suitable typical definition, they
+            become members of <m>C\desc U \fieldlim t^2\desc C\desc R</m>.</q>
+            <!-- The display after "abbreviation for" is set between quotation marks on the page; they are kept inside the formula as text. -->
+            <!-- Specks over "indefinite" and "membèrs"; not accents. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·253 -->
+    <paragraphs xml:id="star-303-253">
+        <title>*303·253</title>
+        <p>
+            <!-- The superscript of "t²‘λ" is small and worn; read as 2 (it may be taken for 3). -->
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \cap C\desc U \fieldlim t^2\desc\lambda \,.\sim(\mu = \nu = 0) \,.\supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim t_{00}\desc\lambda</mrow>
+                <mrow>\amp \qquad [\text{*303·252}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·254 -->
+    <paragraphs xml:id="star-303-254">
+        <title>*303·254</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu_\lambda, \nu_\lambda \in C\desc U \,.\sim(\mu = \nu = 0) \,.\supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim t_{00}\desc\lambda</mrow>
+                <mrow>\amp \qquad [\text{*303·253} \,.\, (\text{*65·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 269 (PDF 283) -->
+    <!-- Original: *303·26 -->
+    <paragraphs xml:id="star-303-26">
+        <title>*303·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\supset .\, (\exists \lambda) \,.\, \dot{\exists}!\, (\mu/\nu) \fieldlim t_{00}\desc\lambda</mrow>
+                <mrow>\amp [\text{*303·254} \,.\, \text{*300·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·27 -->
+    <paragraphs xml:id="star-303-27">
+        <title>*303·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu_\lambda, \nu_\lambda \in C\desc U \,.\supset .\, \mu/\nu = \mu_\lambda/\nu_\lambda \qquad [\text{*302·15} \,.\, \text{*303·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·3 -->
+    <paragraphs xml:id="star-303-3">
+        <title>*303·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \dot{\exists}!\, P^{\rho \times_{\mathrm{c}} \sigma} \,.\supset .\, P^\rho\, (\rho/\sigma)\, P^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (1) prints "t³‘R" although the proposition is about P; kept as printed (checked at 400 dpi). -->
+            <!-- A speck between "=" and "0" in the line after (3); not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·16} \,.\, \text{*14·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho \times_{\mathrm{c}} \sigma \in C\desc U \cap t^3\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*301·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, (P^\rho)^\sigma = P^{\rho \times_{\mathrm{c}} \sigma} = (P^\sigma)^\rho \,.</mrow>
+                <mrow>\amp [\text{*303·21}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^\rho\, (\rho/\sigma)\, P^\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·2} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \rho = 0 \,.\supset .\, P^\rho = I \restriction C\desc P = P^{\rho \times_{\mathrm{c}} \sigma} \,.\, \dot{\exists}!\, I \restriction C\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho = 0 \,.\supset .\, \sigma = 1 \,.</mrow>
+                <mrow>\amp [\text{*301·2}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^\sigma = P \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho = 0 \,.\supset .\, \dot{\exists}!\, (P^\rho)^\sigma \mathbin{\dot{\cap}} (P^\sigma)^\rho \,.</mrow>
+                <mrow>\amp [\text{*303·21}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^\rho\, (\rho/\sigma)\, P^\sigma \tag{5}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, \sigma = 0 \,.\supset .\, P^\rho\, (\rho/\sigma)\, P^\sigma \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·31 -->
+    <paragraphs xml:id="star-303-31">
+        <title>*303·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, (\rho \times_{\mathrm{c}} \sigma) \cap t\desc\lambda \in \convdom\desc U \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists P) \,.\, P \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, P^\rho\, (\rho/\sigma)\, P^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·46} \,.\, \text{*301·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P) \,.\, P \in \mathrm{Rel\,num} \,.\, (B\desc P)\, P^{\rho \times_{\mathrm{c}} \sigma}\, (B\desc\breve{P}) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·311 -->
+    <paragraphs xml:id="star-303-311">
+        <title>*303·311</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho_\lambda, \sigma_\lambda \in \convdom\desc U - \iota\desc 0 \,.\, \rho \geqslant \sigma \,.\supset .\, (\exists P, Q) \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad P, Q \in t_{00}\desc\lambda \,.\, Q \mathrel{\dot{\subset}} P \,.\, B\desc P = B\desc Q \,.\, B\desc\breve{P} = B\desc\breve{Q}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, (\rho +_{\mathrm{c}} 1)_r \cap t_{00}\desc\lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\supset .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \,.\, \alpha \in \sigma +_{\mathrm{c}} 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*261·26} \,.\, \text{*205·732} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, \alpha \subset C\desc P \,.\, \alpha \in \sigma +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp \qquad \beta = (\alpha - \iota\desc\mathrm{min}_P\desc\alpha - \iota\desc\mathrm{max}_P\desc\alpha) \cup \iota\desc B\desc P \cup \iota\desc B\desc\breve{P} \,.\supset .\, \beta \in \sigma +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*250·141.*202·55}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \fieldlim \beta \in (\sigma +_{\mathrm{c}} 1)_r \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*205·55} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·32 -->
+    <paragraphs xml:id="star-303-32">
+        <title>*303·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \geqslant \sigma \,.\, \sigma \neq 0 \,.\, \rho_\lambda \in \convdom\desc U \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \mathbin{\dot{\cap}} \hat{R}\hat{S}\,(R_{\mathrm{po}} \mathrel{\dot{\subset}} S_{\mathrm{po}})</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·311} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.\, P, Q \in t_{00}\desc\lambda \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad Q \mathrel{\dot{\subset}} P \,.\, B\desc P = B\desc Q \,.\, B\desc\breve{P} = B\desc\breve{Q} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·44·45} \,.\, \text{*301·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, S = P_1 \,.\supset .\, S \in \mathrm{Rel\,num} \,.\, (B\desc P)\, S^\rho\, (B\desc\breve{P}) \tag{2}</mrow>
+                <!-- page 270 (PDF 284) -->
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.\, R = Q_1 \,.\supset .\, R \in \mathrm{Rel\,num} \,.\, (B\desc Q)\, R^\sigma\, (B\desc\breve{Q}) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*261·35·212} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists R, S) \,.\, R, S \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} S_{\mathrm{po}} \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*303·21} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In (1), the point between "B‘Q" and "B‘P̆" is printed low and doubled (".."); read as one point. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·321 -->
+    <paragraphs xml:id="star-303-321">
+        <title>*303·321</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, \rho_\lambda, \sigma_\lambda \in \convdom\desc U \,.\supset .\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+                <mrow>\amp \qquad [\text{*303·32·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·322 -->
+    <paragraphs xml:id="star-303-322">
+        <title>*303·322</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+                <mrow>\amp \qquad [\text{*303·321}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·323 -->
+    <paragraphs xml:id="star-303-323">
+        <title>*303·323</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\exists \lambda) \,.\, \dot{\exists}!\, (\mu/\nu) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+                <mrow>\amp \qquad [\text{*303·322}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·324 -->
+    <paragraphs xml:id="star-303-324">
+        <title>*303·324</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu_\lambda, \nu_\lambda \in \mathrm{D}\desc U \,.\sim(\mu\, \mathrm{Prm}\, \nu) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, (\mu/\nu) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck in "*302·22" (it looks like "*302·2,2") and one before the "∈" of the enunciation; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .</mrow>
+                <mrow>\amp (\exists \rho, \sigma, \tau) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, \tau \neq 0 \,.\, \tau \neq 1 \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\, \exists!\, \mu_\lambda \,.\, \exists!\, \nu_\lambda \,.</mrow>
+                <mrow>\amp [\text{*303·2·21}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists \rho, \sigma) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, \mu/\nu = \rho/\sigma \,.\, \exists!\, (\rho +_{\mathrm{c}} 1)_\lambda \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1)_\lambda \,.</mrow>
+                <mrow>\amp [\text{*303·321}] \supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim \mathrm{Rel\,num} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In order to the existence of <m>(\mu/\nu) \fieldlim \mathrm{Rel\,num}</m> in any given type, it is
+            by no means <em>necessary</em> to have <m>\mu, \nu \in \mathrm{D}\desc U</m> in the corresponding type. If
+            <m>\rho\, \mathrm{Prm}\, \sigma \,.\, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U</m>, <m>(\rho \times_{\mathrm{c}} \tau)/(\sigma \times_{\mathrm{c}} \tau)</m> will exist, however great <m>\tau</m> may
+            be, because <m>(\rho \times_{\mathrm{c}} \tau)/(\sigma \times_{\mathrm{c}} \tau) = \rho/\sigma</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·33 -->
+    <paragraphs xml:id="star-303-33">
+        <title>*303·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \dot{\exists}!\, (\mu/\nu) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·322·211} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, \dot{\exists}!\, (\mu/\nu) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·181·15·16·211} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \dot{\exists}!\, (\mu/\nu) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \,.\supset :\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) :</mrow>
+                <mrow>\amp [\text{*303·21}] \supset :\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho \neq 0 \,.\, \sigma \neq 0 :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (\exists R, S) \,.\, R, S \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho :</mrow>
+                <mrow>\amp [\text{*301·41}] \supset :\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \exists!\, (\rho +_{\mathrm{c}} 1) \cap t_0\desc\lambda \,.\, \exists!\, (\sigma +_{\mathrm{c}} 1) \cap t_0\desc\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·331 -->
+    <paragraphs xml:id="star-303-331">
+        <title>*303·331</title>
+        <p>
+            <!-- A speck before the reference bracket; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \,.\equiv .\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·33} \,.\, \text{*302·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 271 (PDF 285) -->
+    <!-- Original: *303·332 -->
+    <paragraphs xml:id="star-303-332">
+        <title>*303·332</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \dot{\exists}!\, (\rho/\sigma) \fieldlim (\mathrm{Rel\,num} \cap t_{11}\desc\rho) \,.\equiv .\, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·331}]</mrow>
+            </md>
+        </p>
+        <p>
+            In this proposition, <m>\rho</m>, <m>\sigma</m> are typically definite cardinals, whereas in
+            <xref ref="star-303-331" text="custom">*303·331</xref> they are typically indefinite.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·34 -->
+    <paragraphs xml:id="star-303-34">
+        <title>*303·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \eta \gt \sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists R, S) \,.\, R, S \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \,.\sim\{\dot{\exists}!\, R^\eta \mathbin{\dot{\cap}} S^\xi\}</mrow>
+            </md>
+        </p>
+        <p>
+            Note that <m>\sim\{\dot{\exists}!\, R^\eta \mathbin{\dot{\cap}} S^\xi\}</m> does not imply <m>\mathrm{E}!\, R^\eta</m> or <m>\mathrm{E}!\, S^\xi</m>.
+            <!-- A speck below "that"; not part of the text. -->
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·311} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q, R, S) \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad P, Q \in t_{00}\desc\lambda \,.\, B\desc P = B\desc Q \,.\, B\desc\breve{P} = B\desc\breve{Q} \,.\, R = P_1 \,.\, S = Q_1 \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            As in <xref ref="star-303-32" text="custom">*303·32</xref> Dem,
+            <md>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q, R, S) \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.\, S = P_1 \,.\, R = Q_1 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad R, S \in \mathrm{Rel\,num} \,.\, (B\desc P)\, (R^\sigma \mathbin{\dot{\cap}} S^\rho)\, (B\desc\breve{P}) \,.</mrow>
+                <mrow>\amp [\text{*121·48.*202·181.*301·4.*300·44}]</mrow>
+                <mrow>\amp \qquad \supset .\, (\exists R, S) \,.\, R, S \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \,.\sim(\dot{\exists}!\, R^\eta) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- (1) has "R = P_1 . S = Q_1" and the next step "S = P_1 . R = Q_1"; both kept as printed. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·341 -->
+    <paragraphs xml:id="star-303-341">
+        <title>*303·341</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, (\rho/\sigma) \fieldlim t_{00}\desc\lambda = (\xi/\eta) \fieldlim t_{00}\desc\lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \rho = \xi \,.\, \sigma = \eta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·34·21} \,.\supset \vdash :\, \rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, \eta \gt \sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\rho/\sigma) \fieldlim t_{00}\desc\lambda \neq (\xi/\eta) \fieldlim t_{00}\desc\lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\, \text{*302·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \eta \leqslant \sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*303·13} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \xi \leqslant \rho \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*117·32} \,. \quad\ \ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \xi_\lambda, \sigma_\lambda \in \convdom\desc U \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·322} \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, (\xi/\eta) \fieldlim \mathrm{Rel\,num} \,.</mrow>
+                <mrow>\amp [\text{*303·11·15·16}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \xi \neq 0 \,.\, \eta \neq 0 \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\, (5) \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \xi_\lambda, \eta_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U \,.</mrow>
+                <mrow>\amp \left[(2) \,.\, (3) \,.\, \frac{\xi, \eta, \rho, \sigma}{\rho, \sigma, \xi, \eta}\right] \qquad\qquad\qquad\quad \supset .\, \sigma \leqslant \eta \,.\, \rho \leqslant \xi \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·35 -->
+    <paragraphs xml:id="star-303-35">
+        <title>*303·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, 1_\lambda \in \convdom\desc U \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, (0/1) \fieldlim t_{00}\desc\lambda = (\xi/\eta) \fieldlim t_{00}\desc\lambda \,.\supset .\, \xi = 0 \,.\, \eta = 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists x, y) \,.\, x \neq y \,.\, x, y \in t_0\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*303·15}] \qquad\qquad\quad \supset .\, (\exists x, y) \,.\, x \neq y \,.\, (x \downarrow x)\, (0/1)\, (x \downarrow y) \,.\, x \downarrow x, x \downarrow y \in t_{00}\desc\lambda \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\quad\ \ \supset .\, (\exists x, y) \,.\, x \neq y \,.\, (x \downarrow x)\, (\xi/\eta)\, (x \downarrow y) \,.</mrow>
+                <mrow>\amp [\text{*303·16·17.Transp}] \supset .\, \xi = 0 \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*302·14}] \qquad\qquad\quad \supset .\, \eta = 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 272 (PDF 286) -->
+    <!-- Original: *303·36 -->
+    <paragraphs xml:id="star-303-36">
+        <title>*303·36</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho_\lambda, \sigma_\lambda \in \convdom\desc U \,.\vee .\, \xi_\lambda, \eta_\lambda \in \convdom\desc U :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (\rho/\sigma) \fieldlim t_{00}\desc\lambda = (\xi/\eta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \rho = \xi \,.\, \sigma = \eta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·14} \,.\, \text{*302·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \rho_\lambda, \sigma_\lambda \in \convdom\desc U \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\sim(\rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U) \,.\supset :\, \rho = 0 \,.\, \sigma = 1 \,.\vee .\, \rho = 1 \,.\, \sigma = 0 :</mrow>
+                <mrow>\amp [\text{*303·35·13}] \supset :\, \xi\, \mathrm{Prm}\, \eta \,.\, (\rho/\sigma) \fieldlim t_{00}\desc\lambda = (\xi/\eta) \fieldlim t_{00}\desc\lambda \,.\supset .\, \rho = \xi \,.\, \sigma = \eta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·341} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·37 -->
+    <paragraphs xml:id="star-303-37">
+        <title>*303·37</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta \in \mathrm{NC\,ind} \cap \convdom\desc(U \fieldlim t^2\desc\lambda) \,.\sim(\alpha = \beta = 0) \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad \gamma, \delta \in \mathrm{NC\,ind} \cap \convdom\desc(U \fieldlim t^2\desc\lambda) \,.\sim(\gamma = \delta = 0) :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\supset .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the 2 of the first "*302·36"; not part of the reference. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·36} \,.\, \text{*303·211} \,.\supset \vdash :\, \alpha, \beta \in \mathrm{NC\,ind} \,.\, \alpha_\lambda, \beta_\lambda \in \convdom\desc U \,.\sim(\alpha = \beta = 0) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\alpha, \beta) \,.\, \rho/\sigma = \alpha/\beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·254·181} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists \xi, \eta) \,.\, (\xi, \eta)\, \mathrm{Prm}\, (\gamma, \delta) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*302·21·22} \,.\, \text{*303·211} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, (\exists \rho, \sigma, \xi, \eta) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\alpha, \beta) \,.\, (\xi, \eta)\, \mathrm{Prm}\, (\gamma, \delta) \,.\, \rho, \sigma \in \convdom\desc U \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \rho/\sigma = \alpha/\beta = \gamma/\delta = \xi/\eta \,.</mrow>
+                <mrow>\amp [\text{*303·36}] \supset .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\alpha, \beta) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\gamma, \delta) \,.</mrow>
+                <mrow>\amp [\text{*302·34}] \supset .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \tag{3}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :\, \gamma, \delta \in \mathrm{NC\,ind} \,.\, \gamma_\lambda, \delta_\lambda \in \convdom\desc U \,.\sim(\gamma = \delta = 0) \,.\, (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·371 -->
+    <paragraphs xml:id="star-303-371">
+        <title>*303·371</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} \,.\, \alpha_\lambda, \beta_\lambda, \gamma_\lambda, \delta_\lambda \in C\desc U \,.\sim(\alpha\, \mathrm{Prm}\, \beta \,.\, \gamma\, \mathrm{Prm}\, \delta) \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\supset .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *303·37}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·38 -->
+    <paragraphs xml:id="star-303-38">
+        <title>*303·38</title>
+        <p>
+            <!-- The point between "∼(α = β = 0)" and "∼(γ = δ = 0)" is printed as a broken mark; read as ".", as in the summary (PDF 278). -->
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} :\, \alpha_\lambda, \beta_\lambda \in \convdom\desc U \,.\vee .\, \gamma_\lambda, \delta_\lambda \in \convdom\desc U :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \sim(\alpha = \beta = 0) \,.\sim(\gamma = \delta = 0) :\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \qquad [\text{*303·37·23}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·381 -->
+    <paragraphs xml:id="star-303-381">
+        <title>*303·381</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} \,.\, \alpha_\lambda, \beta_\lambda, \gamma_\lambda, \delta_\lambda \in C\desc U \,.\sim(\alpha\, \mathrm{Prm}\, \beta \,.\, \gamma\, \mathrm{Prm}\, \delta) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \qquad [\text{*303·371·23}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·39 -->
+    <paragraphs xml:id="star-303-39">
+        <title>*303·39</title>
+        <p>
+            <!-- The point of "*300·18" in the reference is not visible on the page ("*300 18"); read as *300·18. -->
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta, \gamma, \delta \in \mathrm{NC\,ind} \,.\sim(\alpha = \beta = 0) \,.\sim(\gamma = \delta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \qquad [\text{*303·38} \,.\, \text{*300·18}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·391 -->
+    <paragraphs xml:id="star-303-391">
+        <title>*303·391</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta \in \mathrm{NC\,ind} \,.\, \alpha_\lambda, \beta_\lambda \in \convdom\desc U \,.\sim(\alpha = \beta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad (\alpha/\beta) \fieldlim t_{00}\desc\lambda = (\gamma/\delta) \fieldlim t_{00}\desc\lambda \,.\equiv .\, \alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma</mrow>
+                <mrow>\amp [\text{*303·38·254·11·14}]</mrow>
+            </md>
+        </p>
+        <!-- page 273 (PDF 287) -->
+        <p>
+            Thus when <m>\alpha/\beta</m> is used as a typically indefinite symbol, we obtain the
+            same results as if we supposed it defined as of a type <m>t_{00}\desc\lambda</m>, where <m>\alpha +_{\mathrm{c}} 1</m> and
+            <m>\beta +_{\mathrm{c}} 1</m> both exist in the type of <m>\lambda</m>, <em>i.e.</em> <m>\mathrm{Nc}\desc t_0\desc\lambda \gt \alpha \,.\, \mathrm{Nc}\desc t_0\desc\lambda \gt \beta</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·392 -->
+    <paragraphs xml:id="star-303-392">
+        <title>*303·392</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha, \beta \in \convdom\desc U \,.\sim(\alpha = \beta = 0) \,.\supset :\, (\alpha/\beta) \fieldlim t_{11}\desc\alpha = (\gamma/\delta) \fieldlim t_{11}\desc\alpha \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \alpha/\beta = \gamma/\delta \,.\equiv .\, \alpha \times_{\mathrm{c}} \delta = \beta \times_{\mathrm{c}} \gamma \qquad [\text{*303·391·27}]</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition differs from <xref ref="star-303-391" text="custom">*303·391</xref> by the fact that <m>\alpha</m>, <m>\beta</m> have become
+            typically definite. It will be observed that even when <m>\alpha</m> and <m>\beta</m> are typically
+            definite, <m>\alpha/\beta</m>, like <m>\alpha \times_{\mathrm{c}} \beta</m>, remains typically indefinite.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·4 -->
+    <paragraphs xml:id="star-303-4">
+        <title>*303·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\, R \in \mathrm{Rel\,num} \,.\supset :\, R_\rho\, (\rho/\sigma)\, R_\sigma \,.\equiv .\, \dot{\exists}!\, R_{\rho \times_{\mathrm{c}} \sigma}</mrow>
+                <mrow>\amp \qquad [\text{*303·3·21} \,.\, \text{*301·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·41 -->
+    <paragraphs xml:id="star-303-41">
+        <title>*303·41</title>
+        <p>
+            <!-- Specks after "lcm (μ, ν)" and over the last R; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash ::\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = 0 \,.\, \nu = 0) \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad R \in \mathrm{Rel\,num} \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_\xi</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·2} \,.\, \text{*300·44} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, R \in \mathrm{Rel\,num} \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_{\mu \times_{\mathrm{c}} \sigma} \mathbin{\dot{\cap}} R_{\nu \times_{\mathrm{c}} \rho} \,.</mrow>
+                <mrow>\amp [\text{*302·37}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \dot{\exists}!\, R_{\mu \times_{\mathrm{c}} \sigma} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·44} \,.\supset \vdash :.\, \mathrm{Hp}\,(1) \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_\xi \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*302·22} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, R \in \mathrm{Rel\,num} \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_\xi \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·44} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \mu = 0 \,.\, R \in \mathrm{Rel\,num} \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, \xi = 0 :</mrow>
+                <mrow>\amp [\text{*303·15}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset :\, R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_\xi \tag{4}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \nu = 0 \,.\, R \in \mathrm{Rel\,num} \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, R_\mu\, (\mu/\nu)\, R_\nu \,.\equiv .\, \dot{\exists}!\, R_\xi \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the 3 of "*302·37"; not part of the reference. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·42 -->
+    <paragraphs xml:id="star-303-42">
+        <title>*303·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\, \text{*303·41} \,.\, \xi = \mathrm{lcm}\, (\mu, \nu) \,.\supset :\, U_\mu\, (\mu/\nu)\, U_\nu \,.\equiv .\, \mathrm{lcm}\, (\mu, \nu) \in C\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·41} \,.\, \text{*300·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·43 -->
+    <paragraphs xml:id="star-303-43">
+        <title>*303·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\supset :\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\supset_{\mu, \nu} .\, U_\mu\, (\mu/\nu)\, U_\nu</mrow>
+                <mrow>\amp \qquad [\text{*303·42} \,.\, \text{*300·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·44 -->
+    <paragraphs xml:id="star-303-44">
+        <title>*303·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\, \text{*303·42} \,.\, P \in \mathrm{Ser} \,.\supset :\, P_\mu\, (\mu/\nu)\, P_\nu \,.\equiv .\, \dot{\exists}!\, P_\xi</mrow>
+                <mrow>\amp \qquad [\text{*303·41} \,.\, \text{*300·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·45 -->
+    <paragraphs xml:id="star-303-45">
+        <title>*303·45</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega\, \mathrm{infin} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\sim(\mu = 0 \,.\, \nu = 0) \,.\supset .\, P_\mu\, (\mu/\nu)\, P_\nu</mrow>
+                <mrow>\amp \qquad [\text{*300·44} \,.\, \text{*303·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·46 -->
+    <paragraphs xml:id="star-303-46">
+        <title>*303·46</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \xi, \eta \in \mathrm{NC\,ind} \,.\, R \in \mathrm{Rel\,num} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad R_\xi\, (\mu/\nu)\, R_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho \,.\, \dot{\exists}!\, R_{\xi \times_{\mathrm{c}} \sigma}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·211} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, R_\xi\, (\mu/\nu)\, R_\eta \,.\equiv .\, R_\xi\, (\rho/\sigma)\, R_\eta \,.</mrow>
+                <mrow>\amp [\text{*303·21}] \qquad\qquad\qquad\quad \equiv .\, \dot{\exists}!\, R_{\xi \times_{\mathrm{c}} \sigma} \mathbin{\dot{\cap}} R_{\eta \times_{\mathrm{c}} \rho} \,.</mrow>
+                <mrow>\amp [\text{*300·55}] \qquad\qquad\qquad\quad \equiv .\, \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho \,.\, \dot{\exists}!\, R_{\xi \times_{\mathrm{c}} \sigma} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 274 (PDF 288) -->
+    <!-- Original: *303·461 -->
+    <paragraphs xml:id="star-303-461">
+        <title>*303·461</title>
+        <p>
+            <!-- A speck before "(ξ = η = 0)"; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\sim(\xi = \eta = 0) \,.\, R \in \mathrm{Rel\,num} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad R_\xi\, (\mu/\nu)\, R_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\, \dot{\exists}!\, R_{\mathrm{lcm}\, (\xi, \eta)}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·45} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \,.\supset .\, \xi \times_{\mathrm{c}} \sigma = \mathrm{lcm}\, (\xi, \eta) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·35} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho \,.\supset .\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*302·34}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·35·37} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\supset .\, \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, \text{*303·42} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·47 -->
+    <paragraphs xml:id="star-303-47">
+        <title>*303·47</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\, \text{*303·461} \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc R \,.\supset :\, R_\xi\, (\mu/\nu)\, R_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+                <mrow>\amp \qquad [\text{*303·461}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·471 -->
+    <paragraphs xml:id="star-303-471">
+        <title>*303·471</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\sim(\xi = \eta = 0) \,.\, P \in \Omega\, \mathrm{infin} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P_\xi\, (\mu/\nu)\, P_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+                <mrow>\amp \qquad [\text{*303·47} \,.\, \text{*300·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·48 -->
+    <paragraphs xml:id="star-303-48">
+        <title>*303·48</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\sim(\xi = \eta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad U_\xi\, (\mu/\nu)\, U_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\, \mathrm{lcm}\, (\xi, \eta) \in C\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·461} \,.\, \text{*300·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·49 -->
+    <paragraphs xml:id="star-303-49">
+        <title>*303·49</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \mathrm{Infin\,ax} \,.\supset :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\sim(\mu = \nu = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad U_\xi\, (\mu/\nu)\, U_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·15} \,.\supset \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\, \mu = 0 \,.\, \nu \neq 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad U_\xi\, (\mu/\nu)\, U_\eta \,.\equiv .\, U_\xi \in \mathrm{Rl}\desc I \,.\, U_\eta \in \mathrm{Rel\,num\,id} \,.</mrow>
+                <mrow>\amp [\text{*120·42}] \qquad\qquad \equiv .\, \xi = 0 \,.</mrow>
+                <mrow>\amp [\text{*113·602}] \qquad\quad \equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \tag{1}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \nu = 0 \,.\supset :\, U_\xi\, (\mu/\nu)\, U_\eta \,.\equiv .\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*303·48} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·5 -->
+    <paragraphs xml:id="star-303-5">
+        <title>*303·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \exists!\, (\rho +_{\mathrm{c}} \sigma)_\lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists P, Q) \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.\, P, Q \in t_{00}\desc\lambda \,.</mrow>
+                <mrow>\amp \qquad\qquad B\desc P = B\desc Q \,.\, B\desc\breve{P} = B\desc\breve{Q} \,.\, C\desc P \cap C\desc Q = \iota\desc B\desc P \cup \iota\desc B\desc\breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*110·202} \,.\, \text{*120·417} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \alpha, \beta) \,.\, \alpha, \beta \in t_0\desc\lambda \,.\, \alpha \in \rho +_{\mathrm{c}} 1 \,.\, \beta \in \sigma -_{\mathrm{c}} 1 \,.\, \alpha \cap \beta = \Lambda \tag{1}</mrow>
+                <!-- page 275 (PDF 289) -->
+                <mrow>\amp \vdash .\, \text{*262·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha, \beta \in t_0\desc\lambda \,.\, \alpha \in \rho +_{\mathrm{c}} 1 \,.\, \beta \in \sigma -_{\mathrm{c}} 1 \,.\, \alpha \cap \beta = \Lambda \,.\, \sigma \neq 2 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists P, S) \,.\, P, S \in \Omega \cap t_{00}\desc\lambda \,.\, C\desc P = \alpha \,.\, C\desc S = \beta \,.\, \alpha \cap \beta = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*251·131·141}] \supset .\, (\exists P, S, Q) \,.\, P, S, Q \in \Omega \cap t_{00}\desc\lambda \,.\, C\desc P = \alpha \,.\, C\desc S = \beta \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad Q = B\desc P \addtermleft S \addterm B\desc\breve{P} \,.\, C\desc P \cap C\desc Q = \iota\desc B\desc P \cup \iota\desc B\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha, \beta \in t_0\desc\lambda \,.\, \alpha \in \rho +_{\mathrm{c}} 1 \,.\, \beta = \iota\desc x \,.\, x \mathrel{\sim\in} \alpha \,.\, \sigma = 2 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists P, Q) \,.\, P, Q \in t_{00}\desc\lambda \,.\, P \in \Omega \,.\, C\desc P = \alpha \,.\, Q = (B\desc P) \downarrow x \addterm B\desc\breve{P} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In (2), the last term is "ι‘B‘Q" (not "ι‘B‘P̆" as in the enunciation); kept as printed. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·51 -->
+    <paragraphs xml:id="star-303-51">
+        <title>*303·51</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, \exists!\, (\rho +_{\mathrm{c}} \sigma)_\lambda \,.\supset :</mrow>
+                <mrow>\amp \qquad (\exists R, S) :\, R, S \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.\, R\,(\rho/\sigma)\,S :\, \xi/\eta \neq \rho/\sigma \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·44·45} \,.\, \text{*301·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P \in (\rho +_{\mathrm{c}} 1)_r \,.\, Q \in (\sigma +_{\mathrm{c}} 1)_r \,.\, S = P_1 \,.\, R = Q_1 \,.</mrow>
+                <mrow>\amp \qquad B\desc P = B\desc Q \,.\, B\desc\breve{P} = B\desc\breve{Q} \,.\, C\desc P \cap C\desc Q = \iota\desc B\desc P \cup \iota\desc B\desc\breve{P} \,.\supset .\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·41} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\sim(\xi = \rho \,.\, \eta = \sigma) \,.\supset .\, R^\eta \mathbin{\dot{\cap}} S^\xi = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*303·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,(1) \,.\supset :\, R\,(\rho/\sigma)\,S :\, \xi\, \mathrm{Prm}\, \eta \,.\sim(\xi = \rho \,.\, \eta = \sigma) \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S :</mrow>
+                <mrow>\amp [\text{*303·36}] \quad \supset :\, R\,(\rho/\sigma)\,S :\, \xi\, \mathrm{Prm}\, \eta \,.\, \xi/\eta \neq \rho/\sigma \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S :</mrow>
+                <mrow>\amp [\text{*302·22.*303·211}]</mrow>
+                <mrow>\amp \qquad\qquad \supset :\, R\,(\rho/\sigma)\,S :\, \xi, \eta \in C\desc U \,.\sim(\xi = \eta = 0) \,.\, \xi/\eta \neq \rho/\sigma \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S :</mrow>
+                <mrow>\amp [\text{*303·182}] \supset :\, R\,(\rho/\sigma)\,S :\, \xi/\eta \neq \rho/\sigma \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*300·44} \,.\, \text{*303·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·52 -->
+    <paragraphs xml:id="star-303-52">
+        <title>*303·52</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \exists!\, (\mu +_{\mathrm{c}} \nu)_\lambda \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad (\exists R, S) :\, R, S \in t_{00}\desc\lambda \,.\, R\,(\mu/\nu)\,S :\, \xi/\eta \neq \mu/\nu \,.\supset_{\xi, \eta} .\sim R\,(\xi/\eta)\,S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·24} \,.\, \text{*302·39} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \rho, \sigma) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \mu/\nu = \rho/\sigma \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, \exists!\, \rho +_{\mathrm{c}} \sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*303·51} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·6 -->
+    <paragraphs xml:id="star-303-6">
+        <title>*303·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, 0/\nu = 0_q \qquad [\text{*303·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·61 -->
+    <paragraphs xml:id="star-303-61">
+        <title>*303·61</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, \nu/0 = \infty_q \qquad [\text{*303·16}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·62 -->
+    <paragraphs xml:id="star-303-62">
+        <title>*303·62</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 0_q = \mathrm{Cnv}\desc\infty_q = \hat{R}\hat{S}\,(\dot{\exists}!\, R \mathbin{\dot{\cap}} I \restriction C\desc S) \qquad [\text{*303·6·61·13·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·621 -->
+    <paragraphs xml:id="star-303-621">
+        <title>*303·621</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash .\, 0_q \restriction \mathrm{Rel\,num\,id} = \mathrm{Cnv}\desc(\mathrm{Rel\,num\,id} \upharpoonleft \infty_q)</mrow>
+                <mrow>\amp \qquad = \hat{R}\hat{S}\,(R \mathrel{\dot{\subset}} I \,.\, S \in \mathrm{Rel\,num\,id} \,.\, \exists!\, C\desc R \cap C\desc S) \qquad [\text{*303·6·61·13·151}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 276 (PDF 290) -->
+    <!-- Original: *303·63 -->
+    <paragraphs xml:id="star-303-63">
+        <title>*303·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, 2_\lambda \,.\supset .\, \dot{\exists}!\, 0_q \restriction (\mathrm{Rel\,num} \cap t_{00}\desc\lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*303·15·6} \,.\supset \vdash :\, x \neq y \,.\supset .\, I\, 0_q\, (x \downarrow y) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·631 -->
+    <paragraphs xml:id="star-303-631">
+        <title>*303·631</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, 2_\lambda \,.\supset .\, \dot{\exists}!\, (\mathrm{Rel\,num} \cap t_{00}\desc\lambda) \upharpoonleft \infty_q \qquad [\text{*303·63·62}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·65 -->
+    <paragraphs xml:id="star-303-65">
+        <title>*303·65</title>
+        <p>
+            <!-- A speck over the subscript q of the first "0_q"; not part of the formula. -->
+            <md>
+                <mrow>\vdash :\, \exists!\, 2_\lambda \,.\supset .\, 0_q \fieldlim t_{00}\desc\lambda \neq \infty_q \fieldlim t_{00}\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*303·62} \,.\supset \vdash :\, x \neq y \,.\supset .\, I\, 0_q\, (x \downarrow y) \,.\sim\{I\, \infty_q\, (x \downarrow y)\} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·66 -->
+    <paragraphs xml:id="star-303-66">
+        <title>*303·66</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \exists!\, 2_\lambda \,.\supset :\, (\mu/\nu) \fieldlim t_{00}\desc\lambda = 0_q \,.\equiv .\, \mu = 0 \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In (1) the colon after the assertion sign is printed like a broken colon, and in (5) a speck stands between "≠" and "0"; read as ":" and "≠ 0". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·6} \,.\supset \vdash :\, \mu = 0 \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, \mu/\nu = 0_q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·6·15} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu/\nu = 0_q \,.\supset .\, \mu/\nu = \hat{R}\hat{S}\,(R \in \mathrm{Rl}\desc I \,.\, S \in \mathrm{Rel\,num\,id} \,.\, \exists!\, C\desc R \cap C\desc S) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists x, y) \,.\, x \neq y \,.\, x \downarrow y \in \mathrm{Rel\,num} \cap t_{00}\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*10·24}] \qquad\qquad\qquad\quad \supset .\, \exists!\, (\mathrm{Rel\,num\,id} - \mathrm{Rl}\desc I) \cap t_{00}\desc\lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*303·11·17} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, (\mu/\nu) \fieldlim t_{00}\desc\lambda = 0_q \,.\supset :\, \mu, \nu \in \mathrm{NC\,ind} :\, \mu = 0 \,.\vee .\, \nu = 0 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*303·16} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\mu/\nu) \fieldlim t_{00}\desc\lambda = 0_q \,.\supset .\sim(\mu \neq 0 \,.\, \nu = 0) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\mu/\nu) \fieldlim t_{00}\desc\lambda = 0_q \,.\supset .\, \mu = 0 \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·67 -->
+    <paragraphs xml:id="star-303-67">
+        <title>*303·67</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \exists!\, 2_\lambda \,.\supset :\, (\mu/\nu) \fieldlim t_{00}\desc\lambda = \infty_q \,.\equiv .\, \nu = 0 \,.\, \mu \in \mathrm{NC\,ind} - \iota\desc 0</mrow>
+                <mrow>\amp \qquad [\text{*303·66·62}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·7 -->
+    <paragraphs xml:id="star-303-7">
+        <title>*303·7</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\equiv .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, X = \mu/\nu</mrow>
+                <mrow>\amp \qquad [(\text{*303·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·71 -->
+    <paragraphs xml:id="star-303-71">
+        <title>*303·71</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat\,def} \,.\equiv .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu</mrow>
+                <mrow>\amp \qquad [(\text{*303·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·72 -->
+    <paragraphs xml:id="star-303-72">
+        <title>*303·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, \dot{\exists}!\, X \fieldlim t_{11}\desc\mu \qquad [\text{*303·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·721 -->
+    <paragraphs xml:id="star-303-721">
+        <title>*303·721</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\amp \qquad [\text{*300·18} \,.\, \text{*303·7·71}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·73 -->
+    <paragraphs xml:id="star-303-73">
+        <title>*303·73</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat\,def} \,.\supset .\, \dot{\exists}!\, X \fieldlim \mathrm{Rel\,num} \qquad [\text{*303·322·324}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·731 -->
+    <paragraphs xml:id="star-303-731">
+        <title>*303·731</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, (\rho/\sigma) \fieldlim t_{11}\desc\rho \in \mathrm{Rat\,def} \,.\equiv .\, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·71} \,.\, \text{*302·39}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 277 (PDF 291) -->
+    <!-- Original: *303·74 -->
+    <paragraphs xml:id="star-303-74">
+        <title>*303·74</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\, X = (\rho/\sigma) \fieldlim t_{11}\desc\rho \,.\supset :\, \dot{\exists}!\, X \fieldlim \mathrm{Rel\,num} \,.\equiv .\, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+                <mrow>\amp \qquad [\text{*303·332}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·75 -->
+    <paragraphs xml:id="star-303-75">
+        <title>*303·75</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, \dot{\exists}!\, X \fieldlim (t_{11}\desc\mu \cap \mathrm{Rel\,num}) \,.\supset .\, X \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\amp \qquad [\text{*303·74·71}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·76 -->
+    <paragraphs xml:id="star-303-76">
+        <title>*303·76</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, X, Y \in \mathrm{Rat} \,.\, X \fieldlim t_{11}\desc\rho \in \mathrm{Rat\,def} \,.\supset :\, X \fieldlim t_{11}\desc\rho = Y \fieldlim t_{11}\desc\rho \,.\equiv .\, X = Y</mrow>
+                <mrow>\amp \qquad [\text{*303·391}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·77 -->
+    <paragraphs xml:id="star-303-77">
+        <title>*303·77</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\supset :\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, \mu/\nu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\amp \qquad [\text{*300·14} \,.\, \text{*303·71}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *303·78 -->
+    <paragraphs xml:id="star-303-78">
+        <title>*303·78</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \mathrm{Rat\,def} = \mathrm{Rat} - \iota\desc 0_q \qquad [\text{*303·7·77}]</mrow>
+            </md>
+        </p>
+        <p>
+            The above two propositions assume that <m>\mu/\nu</m> in the first, and <q><m>\mathrm{Rat}</m></q> in
+            the second, have been made typically definite, but they hold however the
+            type may be defined.
+        </p>
+    </paragraphs>
+
 </chapter>
