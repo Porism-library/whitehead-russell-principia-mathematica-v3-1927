@@ -2,7 +2,465 @@
 <!-- Original: *271. Median classes in series -->
 <chapter xml:id="star-271" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Median classes in series</title>
+    <!-- page 186 (PDF 200) -->
+    <!-- The scan prints the heading "*271. MEDIAN CLASSES IN SERIES." -->
+    <!-- Signs: \mathrel{\dot{\subset}} is relational inclusion (a C with a point inside, as in star-265);   -->
+    <!-- \restriction the single hook (limitation of the converse domain, *35: P ↾ α | P, lt_P ↾ D'R_ε);    -->
+    <!-- \fieldlim the sign with a barb at the top and at the foot (limitation of the field, *36: P ⥏ α).    -->
+    <!-- \varsigma\desc P is the series of segments (the final-sigma sign of *212); \mathrel{\mathrm{med}}   -->
+    <!-- the relation "median class of"; \overrightarrow / \overleftarrow the arrows printed over a letter.  -->
+    <!-- \pmsemi is the semicolon of *150 (lt_P ; ς'R, S ; Q); \mathbin{\dot{\cap}} the dotted cap.         -->
+
+    <!-- Original: italic heading "Summary of *271." -->
+    <paragraphs xml:id="star-271-summary">
+        <title>Summary of *271</title>
+
+        <p>
+            We shall call a class <m>\alpha</m> a <q>median</q> class in <m>P</m> if <m>\alpha \subset C\desc P</m> and there is a
+            member of <m>\alpha</m> between any two terms of which one has the relation <m>P</m> to the
+            other. When this is the case, we have
+            <md>
+                <mrow>xPy \,.\supset_{x,y} .\, (\exists z) \,.\, z \in \alpha \,.\, xPz \,.\, zPy,</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>P \mathrel{\dot{\subset}} P \restriction \alpha \mathbin{|} P.</mrow>
+            </md>
+            Thus <m>P</m> cannot contain any median class unless <m>P</m> is compact. Conversely,
+            if <m>P</m> is compact, <m>C\desc P</m> is a median class. Hence relations containing median
+            classes are the same as compact relations. Median classes are important in
+            dealing with rational and continuous series: the rationals are a median class
+            in the series of real numbers, and the series which Cantor calls continuous
+            are characterized by the fact that, in addition to being Dedekindian, they
+            contain a median class which forms a series of the same type as the rationals.
+            If <m>P</m> is a compact series, the class <m>\overrightarrow{P}\pdesc\convdom\desc P</m> is a median class in the series <m>\varsigma\desc P</m>
+            (<xref ref="star-271-31" text="custom">*271·31</xref>). This fact is used in proving that the series of segments of a
+            rational series is a continuous series.
+        </p>
+
+        <p>
+            <!-- A speck at the right margin after "continuous series." on PDF 200 is not part of the text. -->
+            Our definition is
+            <md>
+                <mrow>\mathrm{med} = \hat{\alpha}\hat{P}\,(\alpha \subset C\desc P \,.\, P \mathrel{\dot{\subset}} P \restriction \alpha \mathbin{|} P) \quad \mathrm{Df}.</mrow>
+            </md>
+            Thus <m>\overrightarrow{\mathrm{med}}\desc P</m> will be the median classes of <m>P</m>, and <q><m>P \in \convdom\desc\mathrm{med}</m></q> means that
+            there are median classes of <m>P</m>. We have <m>\convdom\desc\mathrm{med} = \mathrm{comp}</m> (<xref ref="star-271-18" text="custom">*271·18</xref>); also
+            <md>
+                <mrow>\text{*271·15.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, P, P \fieldlim \alpha \in \mathrm{comp}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*271·16.}\quad \vdash :\, (\alpha \cap C\desc P) \mathrel{\mathrm{med}} P \,.\equiv .\, (\alpha \cap \mathrm{D}\desc P) \mathrel{\mathrm{med}} P \,.\equiv .\, (\alpha \cap \convdom\desc P) \mathrel{\mathrm{med}} P \,.</mrow>
+                <mrow>\qquad\qquad\qquad\qquad \equiv .\, (\alpha \cap \mathrm{D}\desc P \cap \convdom\desc P) \mathrel{\mathrm{med}} P</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>P</m> is a series, and <m>\alpha \subset C\desc P</m>, <m>\alpha</m> is a median class when, and only when, its
+            derivative is <m>\convdom\desc P</m>, <em>i.e.</em>
+            <md>
+                <mrow>\text{*271·2.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\, \alpha \subset C\desc P \,.\supset :\, \alpha \mathrel{\mathrm{med}} P \,.\equiv .\, \convdom\desc P = \delta_P\desc\alpha</mrow>
+            </md>
+        </p>
+
+        <p>
+            An important proposition is
+            <md>
+                <mrow>\text{*271·39.}\quad \vdash :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \mathrel{\mathrm{med}} Q \,.\, (P \fieldlim \alpha) \mathrel{\mathrm{smor}} (Q \fieldlim \beta) \,.\supset .</mrow>
+                <mrow>\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> if <m>P</m> and <m>Q</m> are Dedekindian series, and <m>\alpha</m>, <m>\beta</m> are median classes of <m>P</m>
+            and <m>Q</m> respectively, then if <m>P \fieldlim \alpha</m> and <m>Q \fieldlim \beta</m> are similar, so are <m>P</m> and <m>Q</m>. This
+            <!-- page 187 (PDF 201) -->
+            proposition is proved by showing that <m>P</m> is similar to the series of segments
+            of <m>P \fieldlim \alpha</m>, the correlator being <m>\mathrm{lt}_P</m> with its converse domain limited (<xref ref="star-271-37" text="custom">*271·37</xref>).
+            Another important proposition is
+            <md>
+                <mrow>\text{*271·4.}\quad \vdash :\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\, \beta \mathrel{\mathrm{med}} Q \,.\supset .\, (S\pdesc\beta) \mathrel{\mathrm{med}} P</mrow>
+            </md>
+            <em>I.e.</em> a correlator of <m>P</m> with <m>Q</m> correlates median classes with median
+            classes.
+        </p>
+
+        <p>
+            The above two propositions are used in *275·3·31<!-- XREF: star-275, *275·3 and *275·31 -->, which prove that two
+            series which are continuous (in Cantor<rsq/>s sense) are similar, and that a series
+            similar to a continuous series is continuous.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display, and its -->
+    <!-- xml:id on that line; each line of a proof ("Dem.") is set as in the original, with the bracketed -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the mathematics are -->
+    <!-- not linked (as in star-265).                                                                     -->
+
     <p>
-        Not yet transcribed (printed pages 186-190).
+        <md>
+            <mrow xml:id="star-271-01">\text{*271·01.}\quad \mathrm{med} = \hat{\alpha}\hat{P}\,(\alpha \subset C\desc P \,.\, P \mathrel{\dot{\subset}} P \restriction \alpha \mathbin{|} P) \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-1">\text{*271·1.}\quad \vdash :.\, \alpha \mathrel{\mathrm{med}} P \,.\equiv :\, \alpha \subset C\desc P \,.\, P \mathrel{\dot{\subset}} P \restriction \alpha \mathbin{|} P :\equiv :</mrow>
+            <mrow>\qquad\qquad \alpha \subset C\desc P :\, xPy \,.\supset_{x,y} .\, \exists!\, \alpha \cap \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y \qquad \text{[(*271·01)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-11">\text{*271·11.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\equiv .\, \alpha \mathrel{\mathrm{med}} \breve{P} \qquad \text{[*271·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck over the first 1 of "271·13" on PDF 201 is not part of the text. -->
+        <md>
+            <mrow xml:id="star-271-13">\text{*271·13.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \subset C\desc P \,.\supset .\, (\alpha \cup \beta) \mathrel{\mathrm{med}} P \qquad \text{[*271·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "C'P ⥏ α" in the statement and in the last line of the proof: the sign is printed with a barb at -->
+        <!-- the top and at the foot, the same sign as in "P ⥏ α"; kept as printed (PDF 201).                 -->
+        <md>
+            <mrow xml:id="star-271-14">\text{*271·14.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, C\desc P \fieldlim \alpha \mathrel{\mathrm{med}} (P \fieldlim \alpha)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\supset</mrow>
+            <mrow>\vdash :.\, \alpha \mathrel{\mathrm{med}} P \,.\supset :\, x, y \in \alpha \,.\, xPy \,. \amp\supset_{x,y} .\, (\exists z) \,.\, z \in \alpha \,.\, xPz \,.\, zPy \,.</mrow>
+            <mrow>\text{[*35·102]}\qquad \amp\supset_{x,y} .\, (\exists z) \,.\, z \in \alpha \,.\, x (P \fieldlim \alpha) z \,.\, z (P \fieldlim \alpha) y :</mrow>
+            <mrow>\text{[*35·102.*271·1]}\quad \supset :\, C\desc P \fieldlim \alpha \mathrel{\mathrm{med}} (P \fieldlim \alpha) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-15">\text{*271·15.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, P, P \fieldlim \alpha \in \mathrm{comp}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, P \mathrel{\dot{\subset}} P^2 \,.</mrow>
+            <mrow>\text{[*270·1]}\qquad \amp\supset .\, P \in \mathrm{comp} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*271·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \alpha \in \mathrm{comp} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-16">\text{*271·16.}\quad \vdash :\, (\alpha \cap C\desc P) \mathrel{\mathrm{med}} P \,.\equiv .\, (\alpha \cap \mathrm{D}\desc P) \mathrel{\mathrm{med}} P \,.\equiv .\, (\alpha \cap \convdom\desc P) \mathrel{\mathrm{med}} P \,.</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \equiv .\, (\alpha \cap \mathrm{D}\desc P \cap \convdom\desc P) \mathrel{\mathrm{med}} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\, \text{*33·15} \,.\supset</mrow>
+            <mrow>\vdash :.\, (\alpha \cap C\desc P) \mathrel{\mathrm{med}} P \,. \amp\equiv :\, xPy \,.\supset_{x,y} .\, \exists!\, \alpha \cap \mathrm{D}\desc P \cap \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y :</mrow>
+            <mrow>\text{[*271·1]}\qquad \amp\equiv :\, (\alpha \cap \mathrm{D}\desc P) \mathrel{\mathrm{med}} P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\, \text{*33·151} \,.\supset \vdash :\, (\alpha \cap C\desc P) \mathrel{\mathrm{med}} P \,.\equiv .\, (\alpha \cap \convdom\desc P) \mathrel{\mathrm{med}} P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\, \text{*33·15·151} \,.\supset</mrow>
+            <mrow>\vdash :.\, (\alpha \cap C\desc P) \mathrel{\mathrm{med}} P \,. \amp\equiv :\, xPy \,.\supset_{x,y} .\, \exists!\, \alpha \cap \mathrm{D}\desc P \cap \convdom\desc P \cap \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y :</mrow>
+            <mrow>\text{[*271·1]}\qquad \amp\equiv :\, (\alpha \cap \mathrm{D}\desc P \cap \convdom\desc P) \mathrel{\mathrm{med}} P \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 188 (PDF 202) -->
+    <p>
+        <md>
+            <mrow xml:id="star-271-17">\text{*271·17.}\quad \vdash :\, P \in \mathrm{comp} \,.\supset .\, C\desc P, \mathrm{D}\desc P, \convdom\desc P \in \overrightarrow{\mathrm{med}}\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck over the first 1 of "*271·13" in the third line on PDF 202 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, \text{*35·452} \,.\, \text{*270·1} \,.\supset \vdash :\, P \in \mathrm{comp} \,. \amp\supset .\, P \mathrel{\dot{\subset}} P \restriction \convdom\desc P \mathbin{|} P \,.</mrow>
+            <mrow>\text{[*271·1]}\qquad \amp\supset .\, \convdom\desc P \in \overrightarrow{\mathrm{med}}\desc P \,. \tag{1}</mrow>
+            <mrow>\text{[*271·13]}\qquad \amp\supset .\, C\desc P \in \overrightarrow{\mathrm{med}}\desc P \,. \tag{2}</mrow>
+            <mrow>\text{[*271·16]}\qquad \amp\supset .\, \mathrm{D}\desc P \in \overrightarrow{\mathrm{med}}\desc P \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-18">\text{*271·18.}\quad \vdash .\, \convdom\desc\mathrm{med} = \mathrm{comp} \qquad \text{[*271·15·17]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-2">\text{*271·2.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\, \alpha \subset C\desc P \,.\supset :\, \alpha \mathrel{\mathrm{med}} P \,.\equiv .\, \convdom\desc P = \delta_P\desc\alpha \qquad \text{[*216·13.*271·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-3">\text{*271·3.}\quad \vdash :\, P \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \overrightarrow{P}\pdesc\alpha \mathrel{\mathrm{med}} (\varsigma\desc P)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·15} \,.\, \text{*270·34} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \varsigma\desc P = \mathrm{sgm}\desc P \,.</mrow>
+            <mrow>\text{[*212·11]}\qquad \amp\supset .\, \varsigma\desc P = \hat{\beta}\hat{\gamma}\,\{\beta, \gamma \in \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \,.\, \exists!\, \gamma - \beta\} \tag{1}</mrow>
+        </md>
+        <!-- A speck over the second beta of the next line on PDF 202 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*211·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta (\varsigma\desc P) \gamma \,. \amp\supset .\, \exists!\, \gamma - \beta \,.\, P\pdesc\gamma = \gamma \,.\, P\pdesc\beta = \beta \,.</mrow>
+            <mrow>\text{[*37·1]}\qquad \amp\supset .\, (\exists x, y) \,.\, x \in \gamma - \beta \,.\, xPy \,.\, y \in \gamma \,.</mrow>
+            <mrow>\text{[*271·1]}\qquad \amp\supset .\, (\exists x, y, z) \,.\, x \in \gamma - \beta \,.\, xPz \,.\, zPy \,.\, z \in \alpha \,.\, y \in \gamma \,.</mrow>
+            <mrow>\text{[*201·12]}\qquad \amp\supset .\, (\exists x, y, z) \,.\, x \in \gamma - \beta \,.\, xPz \,.\, zPy \,.\, z \in \alpha \,.\, y \in \gamma \,.\, \sim(yPz) \,.</mrow>
+            <mrow>\text{[*32·18]}\qquad \amp\supset .\, (\exists z) \,.\, z \in \alpha \,.\, \exists!\, \overrightarrow{P}\desc z - \beta \,.\, \exists!\, \gamma - \overrightarrow{P}\desc z \,.</mrow>
+            <mrow>\text{[(1).*270·322]}\qquad \amp\supset .\, (\exists z) \,.\, z \in \alpha \,.\, \beta (\varsigma\desc P) (\overrightarrow{P}\desc z) \,.\, (\overrightarrow{P}\desc z) (\varsigma\desc P) \gamma \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*271·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck after the closing bracket of *271·31 on PDF 202 is not part of the text. -->
+        <md>
+            <mrow xml:id="star-271-31">\text{*271·31.}\quad \vdash :\, P \in \mathrm{Rl}\desc J \cap \mathrm{trans} \cap \mathrm{comp} \,.\supset .\, \overrightarrow{P}\pdesc\convdom\desc P \mathrel{\mathrm{med}} (\varsigma\desc P) \qquad \text{[*271·3·17]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The following propositions lead up to the proposition
+        <md>
+            <mrow>\text{*271·37.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \mathrm{lt}_P \restriction C\desc\varsigma\desc(P \fieldlim \alpha) \in P \mathrel{\overline{\mathrm{smor}}} \{\varsigma\desc(P \fieldlim \alpha)\}</mrow>
+        </md>
+        whence, if <m>\alpha</m> is a median class of <m>P</m>, <m>P</m> is similar to the series of segments of
+        <m>P \fieldlim \alpha</m>. This proposition is used in proving that every continuous series is
+        similar to the series of segments of a rational series.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-32">\text{*271·32.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, R = P \fieldlim \alpha \,.\, \beta \in \mathrm{D}\desc R_\epsilon \,.\, \mathrm{E}!\, \mathrm{lt}_P\desc\beta \,.\supset .\, \beta = R\pdesc\beta = \alpha \cap \overrightarrow{P}\desc\mathrm{lt}_P\desc\beta</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Line (1): "max_P (α ∩ β)" is printed without the inverted comma after max_P (PDF 202); kept. -->
+        <md>
+            <mrow>\vdash .\, \text{*205·9} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \cap C\desc P \mathrel{\sim\in} 1 \,.\supset .\, \overrightarrow{\mathrm{max}}_R\desc\beta \amp= \overrightarrow{\mathrm{max}}_P(\alpha \cap \beta)</mrow>
+            <mrow>\text{[*37·413.*211·11]}\qquad \amp= \overrightarrow{\mathrm{max}}_P\desc\beta</mrow>
+            <mrow>\text{[*207·13]}\qquad \amp= \Lambda \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*200·35} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \overrightarrow{\mathrm{max}}_R\desc\beta = \Lambda \,.</mrow>
+            <mrow>\text{[*211·42·12]}\qquad \amp\supset .\, \beta = R\pdesc\beta \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*207·231} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, P\pdesc\beta = \overrightarrow{P}\desc\mathrm{lt}_P\desc\beta \,.</mrow>
+            <mrow>\text{[*37·413]}\qquad \amp\supset .\, R\pdesc\beta = \alpha \cap \overrightarrow{P}\desc\mathrm{lt}_P\desc\beta \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 189 (PDF 203) -->
+    <p>
+        <md>
+            <mrow xml:id="star-271-321">\text{*271·321.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, R = P \fieldlim \alpha \,.\supset .\, \mathrm{lt}_P \restriction \mathrm{D}\desc R_\epsilon \in 1 \to 1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta, \gamma \in \mathrm{D}\desc R_\epsilon \,.\, \mathrm{lt}_P\desc\beta = \mathrm{lt}_P\desc\gamma \,.\supset .\, \beta = \gamma :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The sign "≠" is printed as = crossed by a vertical stroke; written \neq. -->
+        <md>
+            <mrow xml:id="star-271-322">\text{*271·322.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, R = P \fieldlim \alpha \,.\supset .\, \mathrm{lt}_P \pmsemi \varsigma\desc R \mathrel{\dot{\subset}} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*212·23} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x (\mathrm{lt}_P \pmsemi \varsigma\desc R) y \,.\equiv .</mrow>
+            <mrow>\qquad\qquad (\exists \beta, \gamma) \,.\, \beta, \gamma \in \mathrm{D}\desc R_\epsilon \,.\, \beta \subset \gamma \,.\, \beta \neq \gamma \,.\, x = \mathrm{lt}_P\desc\beta \,.\, y = \mathrm{lt}_P\desc\gamma \,.</mrow>
+            <mrow>\text{[*207·231]}\qquad \supset .\, (\exists \beta, \gamma) \,.\, \beta, \gamma \in \mathrm{D}\desc R_\epsilon \,.\, \beta \subset \gamma \,.\, \beta \neq \gamma \,.\, \overrightarrow{P}\desc x = P\pdesc\beta \,.\, \overrightarrow{P}\desc y = P\pdesc\gamma \,.</mrow>
+            <mrow>\text{[*37·2.*271·321]}\quad \supset .\, \overrightarrow{P}\desc x \subset \overrightarrow{P}\desc y \,.\, x \neq y \,.</mrow>
+            <mrow>\text{[*204·33]}\qquad \supset .\, xPy :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-33">\text{*271·33.}\quad \vdash :\, P \in \mathrm{trans} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \overrightarrow{P}\desc x = P\pdesc(\alpha \cap \overrightarrow{P}\desc x)</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck before the first assertion sign of the proof on PDF 203 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, \text{*201·501} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, P\pdesc\overrightarrow{P}\desc x \subset \overrightarrow{P}\desc x \,.</mrow>
+            <mrow>\text{[*37·2]}\qquad \amp\supset .\, P\pdesc(\alpha \cap \overrightarrow{P}\desc x) \subset \overrightarrow{P}\desc x \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*271·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, yPx \,. \amp\supset .\, (\exists z) \,.\, yPz \,.\, z \in \alpha \,.\, zPx \,.</mrow>
+            <mrow>\text{[*37·1]}\qquad \amp\supset .\, y \in P\pdesc(\alpha \cap \overrightarrow{P}\desc x) \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-331">\text{*271·331.}\quad \vdash :\, \mathrm{Hp}\,\text{*271·33} \,.\, R = P \fieldlim \alpha \,.\supset .\, \alpha \cap \overrightarrow{P}\desc x = R\pdesc(\alpha \cap \overrightarrow{P}\desc x)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \cap \overrightarrow{P}\desc x \amp= \alpha \cap P\pdesc(\alpha \cap \overrightarrow{P}\desc x)</mrow>
+            <mrow>\text{[*37·413]}\qquad \amp= R\pdesc(\alpha \cap \overrightarrow{P}\desc x) :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-332">\text{*271·332.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, x \in C\desc P \,.\supset .\, x = \mathrm{lt}_P\desc(\alpha \cap \overrightarrow{P}\desc x)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·331} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \alpha \cap \overrightarrow{P}\desc x \subset P\pdesc(\alpha \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\text{[*205·123]}\qquad \amp\supset .\, \overrightarrow{\mathrm{max}}_P\desc(\alpha \cap \overrightarrow{P}\desc x) = \Lambda \tag{1}</mrow>
+        </md>
+        <!-- The max_P of the second line below is printed without an arrow over it (PDF 203); kept. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*271·33} \,.\supset</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,.\supset .\, x \in C\desc P \,.\, \overrightarrow{P}\desc x = P\pdesc(\alpha \cap \overrightarrow{P}\desc x) \,.\, \sim\mathrm{E}!\, \mathrm{max}_P\desc(\alpha \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\text{[*207·521]}\quad \supset .\, x = \mathrm{lt}_P\desc(\alpha \cap \overrightarrow{P}\desc x) :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-34">\text{*271·34.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, P = \mathrm{lt}_P \pmsemi \varsigma\desc(P \fieldlim \alpha)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*271·331} \,.\, \text{*211·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = P \fieldlim \alpha \,.\supset .\, \alpha \cap \overrightarrow{P}\desc x \in \mathrm{D}\desc R_\epsilon \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*204·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xPy \,.\supset .\, \alpha \cap \overrightarrow{P}\desc x \subset \alpha \cap \overrightarrow{P}\desc y \tag{2}</mrow>
+        </md>
+        <!-- A speck over the second alpha of line (3) on PDF 203 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, \text{*271·332} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xPy \,. \amp\supset .\, x = \mathrm{lt}_P\desc(\alpha \cap \overrightarrow{P}\desc x) \,.\, y = \mathrm{lt}_P\desc(\alpha \cap \overrightarrow{P}\desc y) \,. \tag{3}</mrow>
+            <mrow>\text{[*204·1]}\qquad \amp\supset .\, \alpha \cap \overrightarrow{P}\desc x \neq \alpha \cap \overrightarrow{P}\desc y \tag{4}</mrow>
+        </md>
+        <!-- page 190 (PDF 204) -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, \text{*212·23} \,.\supset</mrow>
+            <mrow>\vdash :.\, \mathrm{Hp} \,.\, R = P \fieldlim \alpha \,.\supset :\, xPy \,.\supset .\, (\alpha \cap \overrightarrow{P}\desc x) (\varsigma\desc R) (\alpha \cap \overrightarrow{P}\desc y) \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (5) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, xPy \,.\supset .\, x \{\mathrm{lt}_P \pmsemi \varsigma\desc(P \fieldlim \alpha)\} y \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (6) \,.\, \text{*271·322} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-35">\text{*271·35.}\quad \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \mathrm{D}\desc(P \fieldlim \alpha)_\epsilon \subset -\convdom\desc\mathrm{max}_P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Line (2): the subscript of the second implication sign is a damaged x on PDF 204; read as x. -->
+        <md>
+            <mrow>\vdash .\, \text{*37·413} \,.\, \text{*211·11} \,.\supset</mrow>
+            <mrow>\vdash :.\, \beta \in \mathrm{D}\desc(P \fieldlim \alpha)_\epsilon \,. \amp\supset :\, (\exists \rho) \,.\, \beta = \alpha \cap P\pdesc(\rho \cap \alpha) : \tag{1}</mrow>
+            <mrow>\text{[*37·1]}\qquad \amp\supset :\, (\exists \rho) :\, x \in \beta \,.\supset_x .\, (\exists y) \,.\, y \in \rho \cap \alpha \,.\, xPy \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*271·1} \,.\supset</mrow>
+            <mrow>\vdash :.\, \mathrm{Hp} \,.\, \beta \in \mathrm{D}\desc(P \fieldlim \alpha)_\epsilon \,.\supset :\, (\exists \rho) :\, x \in \beta \,. \amp\supset_x .\, (\exists y, z) \,.\, xPz \,.\, z \in \alpha \,.\, zPy \,.\, y \in \rho \cap \alpha \,.</mrow>
+            <mrow>\text{[(1)]}\qquad \amp\supset_x .\, (\exists z) \,.\, xPz \,.\, z \in \beta \,.</mrow>
+            <mrow>\text{[*37·1]}\qquad \amp\supset_x .\, x \in P\pdesc\beta \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, \text{*205·123} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta \in \mathrm{D}\desc(P \fieldlim \alpha)_\epsilon \,.\supset .\, \overrightarrow{\mathrm{max}}_P\desc\beta = \Lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-36">\text{*271·36.}\quad \vdash :\, P \in \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \mathrm{D}\desc(P \fieldlim \alpha)_\epsilon \subset \convdom\desc\mathrm{lt}_P \qquad \text{[*271·35.*214·101]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-37">\text{*271·37.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, \mathrm{lt}_P \restriction C\desc\varsigma\desc(P \fieldlim \alpha) \in P \mathrel{\overline{\mathrm{smor}}} \{\varsigma\desc(P \fieldlim \alpha)\}</mrow>
+            <mrow>\qquad\qquad \text{[*271·321·34·36.*151·22]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-38">\text{*271·38.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\supset .\, P \mathrel{\mathrm{smor}} \{\varsigma\desc(P \fieldlim \alpha)\} \qquad \text{[*271·37]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-39">\text{*271·39.}\quad \vdash :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \mathrel{\mathrm{med}} Q \,.\, (P \fieldlim \alpha) \mathrel{\mathrm{smor}} (Q \fieldlim \beta) \,.\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Line (1): the scan prints "P ⥏ β" in the second brace, where line (2) has "Q ⥏ β" (PDF 204); kept as printed. -->
+        <md>
+            <mrow>\vdash .\, \text{*212·72} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{\varsigma\desc(P \fieldlim \alpha)\} \mathrel{\mathrm{smor}} \{\varsigma\desc(P \fieldlim \beta)\} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*271·38} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathrel{\mathrm{smor}} \{\varsigma\desc(P \fieldlim \alpha)\} \,.\, Q \mathrel{\mathrm{smor}} \{\varsigma\desc(Q \fieldlim \beta)\} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is used in proving that all continuous series are similar,
+        by means of the fact that such series contain rational series as medians, and
+        that all rational series are similar.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-271-4">\text{*271·4.}\quad \vdash :\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\, \beta \mathrel{\mathrm{med}} Q \,.\supset .\, (S\pdesc\beta) \mathrel{\mathrm{med}} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Line (1): the bar before the last P is faint on PDF 204; read as the relative-product bar. -->
+        <md>
+            <mrow>\vdash .\, \text{*35·354} \,.\, \text{*74·14} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, Q \restriction \beta \mathbin{|} \breve{S} = Q \mathbin{|} \breve{S} \restriction S\pdesc\beta \,.</mrow>
+            <mrow>\text{[*150·1]}\qquad \amp\supset .\, S \pmsemi (Q \restriction \beta) = (S \pmsemi Q) \restriction S\pdesc\beta \,.</mrow>
+            <mrow>\text{[*151·11]}\qquad \amp\supset .\, \{S \pmsemi (Q \restriction \beta)\} \mathbin{|} (S \pmsemi Q) = (P \restriction S\pdesc\beta) \mathbin{|} P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*72·6} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, (Q \restriction \beta) \mathbin{|} \breve{S} \mathbin{|} S = Q \restriction \beta \,.</mrow>
+            <mrow>\text{[*150·1]}\qquad \amp\supset .\, \{S \pmsemi (Q \restriction \beta)\} \mathbin{|} (S \pmsemi Q) = S \mathbin{|} Q \restriction \beta \mathbin{|} Q \mathbin{|} \breve{S} \tag{2}</mrow>
+        </md>
+        <!-- A speck under the 1 of "[*271·1]" in the last line on PDF 204 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*271·1} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, S \mathbin{|} Q \mathbin{|} \breve{S} \mathrel{\dot{\subset}} \{S \pmsemi (Q \restriction \beta)\} \mathbin{|} (S \pmsemi Q) \,.</mrow>
+            <mrow>\text{[*151·11.(1)]}\qquad \amp\supset .\, P \mathrel{\dot{\subset}} (P \restriction S\pdesc\beta) \mathbin{|} P \,.</mrow>
+            <mrow>\text{[*271·1]}\qquad \amp\supset .\, (S\pdesc\beta) \mathrel{\mathrm{med}} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
     </p>
 </chapter>
