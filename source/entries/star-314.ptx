@@ -2,7 +2,393 @@
 <!-- Original: *314. Real numbers as relations -->
 <chapter xml:id="star-314" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Real numbers as relations</title>
+    <!-- page 336 (PDF 350) -->
+    <!-- The scan prints the heading "*314. REAL NUMBERS AS RELATIONS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-305 to star-313.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: the relational sum is \dot{s}, the segment sign \varsigma, the hook of limitation \restriction, as in star-310; -->
+    <!-- the sum of relational real numbers is +_r, their product \times_r; the signs of *314·04·05 are +_\sigma, \times_\sigma; -->
+    <!-- the sign defined in *314·03, printed as the Mars sign, is the macro \msign; the dotted cup is \mathbin{\dot{\cup}}; -->
+    <!-- the dotted Lambda (null relation) \dot{\Lambda}; "smor" with a bar over it is \overline{\mathrm{smor}}; -->
+    <!-- "|Cnv" is \mathbin{|}\mathrm{Cnv}, as in star-311 and star-313. -->
+
+    <!-- Original: italic heading "Summary of *314." -->
+    <paragraphs xml:id="star-314-summary">
+        <title>Summary of *314</title>
+
+        <!-- "The series of real numbers is now ...": the subscript of the first Theta is a broken glyph, an arch whose right -->
+        <!-- stroke runs below the line, with no closed bowl (zoomed at 1200 dpi, PDF 350); read as g, as in "instead of Theta_g" -->
+        <!-- and in *314·42 (PDF 352). -->
+        <p>
+            In this number we take up the definition of real numbers suggested in
+            <xref ref="star-310" text="custom">*310</xref>, namely <m>\dot{s}\pdesc C\desc\Theta_g</m> instead of <m>C\desc\Theta_g</m>. The series of real numbers is now
+            <m>\dot{s}\pmsemi\Theta_g</m> instead of <m>\Theta_g</m>. Everything in this number depends upon
+            <md>
+                <mrow>\text{*310·32.}\quad \vdash :.\, \mu, \nu \in C\desc\Theta_g \,.\supset :\, \dot{s}\desc\mu = \dot{s}\desc\nu \,.\equiv .\, \mu = \nu</mrow>
+            </md>
+        </p>
+
+        <!-- "In consequence": the page prints "Ir", the n broken (its right stroke missing, PDF 350); read as "In". -->
+        <p>
+            In consequence of this proposition, <m>\dot{s} \restriction C\desc\Theta_g</m> is a correlation of the two
+            sorts of real numbers, and the properties of the relational sort can be
+            immediately deduced from the propositions of previous numbers. We define
+            addition and multiplication of relational real numbers so as to secure that, if
+            <m>\mu, \nu</m> are real numbers of our previous sort, the arithmetical sum of <m>\dot{s}\desc\mu</m> and
+            <m>\dot{s}\desc\nu</m> is <m>\dot{s}\desc(\mu +_a \nu)</m> and their product is <m>\dot{s}\desc(\mu \times_a \nu)</m>. This is effected by putting
+            <md>
+                <mrow>\text{*314·01.}\quad X +_r Y = \hat{R}\hat{S}\,[(\exists \mu, \nu) \,.\, X = \dot{s}\desc\mu \,.\, Y = \dot{s}\desc\nu \,.\, R\,\{\dot{s}\desc(\mu +_a \nu)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+            with a similar definition for <m>X \times_r Y</m>. The zero of real numbers is now
+            <m>0_q</m> instead of <m>\iota\desc 0_q</m>, and the negative of a real number <m>X</m> is <m>X \mathbin{|}\mathrm{Cnv}</m>. The
+            fundamental propositions are
+            <md>
+                <mrow>\amp \text{*314·13.}\quad \vdash :\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu +_r \dot{s}\desc\nu = \dot{s}\desc(\mu +_a \nu)</mrow>
+                <mrow>\amp \text{*314·14.}\quad \vdash :\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu \times_r \dot{s}\desc\nu = \dot{s}\desc(\mu \times_a \nu)</mrow>
+            </md>
+            in virtue of which the arithmetical properties of relational real numbers
+            follow at once from those of real numbers as segments.
+        </p>
+
+        <p>
+            Relational real numbers are useful in applying measurement by means of
+            real numbers to vector-families, since it is convenient to have real numbers
+            of the same type as ratios.
+        </p>
+
+        <p>
+            For some purposes, a somewhat different definition of real numbers as
+            relations is more convenient. Instead of deriving our relations from <m>\Theta_g</m>, we
+            may derive them from <m>\varsigma\desc H_g</m>, <em>i.e.</em> we may consider the relations <m>\dot{s}\pdesc C\desc\varsigma\desc H_g</m>
+            instead of the relations <m>\dot{s}\pdesc C\desc\Theta_g</m>. In virtue of *217·43<!-- XREF: Volume II, *217·43, not in this book -->, <m>(\varsigma\desc H_g) \restriction (-\iota\desc\Lambda - \iota\desc C\desc H_g)</m>
+            is ordinally similar to <m>\Theta_g</m>; hence the requisite properties of <m>\dot{s}\pdesc C\desc\varsigma\desc H_g</m> follow
+            at once.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- page 337 (PDF 351) -->
+    <!-- Original: *314·01 -->
+    <paragraphs xml:id="star-314-01">
+        <title>*314·01</title>
+        <p>
+            <md>
+                <mrow>X +_r Y = \hat{R}\hat{S}\,[(\exists \mu, \nu) \,.\, X = \dot{s}\desc\mu \,.\, Y = \dot{s}\desc\nu \,.\, R\,\{\dot{s}\desc(\mu +_a \nu)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·02 -->
+    <paragraphs xml:id="star-314-02">
+        <title>*314·02</title>
+        <p>
+            <md>
+                <mrow>X \times_r Y = \hat{R}\hat{S}\,[(\exists \mu, \nu) \,.\, X = \dot{s}\desc\mu \,.\, Y = \dot{s}\desc\nu \,.\, R\,\{\dot{s}\desc(\mu \times_a \nu)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·03 -->
+    <!-- The defined sign is printed as the Mars sign (a ring with an arrow rising to the right), zoomed at 1000 dpi; the cup -->
+    <!-- at the start of the second line and the one after "(\iota'0_q)" have a dot inside, the one after "C'H_n" none. -->
+    <paragraphs xml:id="star-314-03">
+        <title>*314·03</title>
+        <p>
+            <md>
+                <mrow>\amp \msign = (\breve{H}_n)_\epsilon \mathbin{|} (C\desc H_n -) \restriction \{\mathrm{D}\desc(H_n)_\epsilon - \iota\desc\Lambda - \iota\desc C\desc H_n\}</mrow>
+                <mrow>\amp \qquad\qquad \mathbin{\dot{\cup}} (C\desc H_n) \downarrow (\iota\desc 0_q) \mathbin{\dot{\cup}} (C\desc H_n \cup) \restriction (\mathrm{D}\desc H_\epsilon - \iota\desc\Lambda - \iota\desc C\desc H) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·04 -->
+    <paragraphs xml:id="star-314-04">
+        <title>*314·04</title>
+        <p>
+            <md>
+                <mrow>M +_\sigma N = \hat{R}\hat{S}\,[(\exists \mu, \nu) \,.\, M = \dot{s}\desc\msign\desc\mu \,.\, N = \dot{s}\desc\msign\desc\nu \,.\, R\,\{\dot{s}\desc\msign\desc(\mu +_a \nu)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·05 -->
+    <paragraphs xml:id="star-314-05">
+        <title>*314·05</title>
+        <p>
+            <md>
+                <mrow>M \times_\sigma N = \hat{R}\hat{S}\,[(\exists \mu, \nu) \,.\, M = \dot{s}\desc\msign\desc\mu \,.\, N = \dot{s}\desc\msign\desc\nu \,.\, R\,\{\dot{s}\desc\msign\desc(\mu \times_a \nu)\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·1 -->
+    <paragraphs xml:id="star-314-1">
+        <title>*314·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, X +_r Y \,.\supset .\, X, Y \in \dot{s}\pdesc C\desc\Theta_g \qquad [\text{*312·31} \,.\, (\text{*314·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·11 -->
+    <paragraphs xml:id="star-314-11">
+        <title>*314·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Infin\,ax} \,.\supset :\, \dot{\exists}!\, X +_r Y \,.\equiv .\, X, Y \in \dot{s}\pdesc C\desc\Theta_g \quad [\text{*314·1} \,.\, \text{*312·34}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·12 -->
+    <paragraphs xml:id="star-314-12">
+        <title>*314·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Infin\,ax} \,.\supset :\, \dot{\exists}!\, X \times_r Y \,.\equiv .\, X, Y \in \dot{s}\pdesc C\desc\Theta_g</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·13 -->
+    <!-- A speck stands over the D of "Dem." and another under the line after "\dot{s}'\nu" (PDF 351); not transcribed. -->
+    <paragraphs xml:id="star-314-13">
+        <title>*314·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu +_r \dot{s}\desc\nu = \dot{s}\desc(\mu +_a \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·1} \,.\, (\text{*314·01}) \,.\supset \vdash :\, R\,\{\dot{s}\desc\mu +_r \dot{s}\desc\nu\}\, S \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \rho, \sigma) \,.\, \rho, \sigma \in C\desc\Theta_g \,.\, \dot{s}\desc\mu = \dot{s}\desc\rho \,.\, \dot{s}\desc\nu = \dot{s}\desc\sigma \,.\, R\,\{\dot{s}\desc(\rho +_a \sigma)\}\, S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*310·32} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·14 -->
+    <paragraphs xml:id="star-314-14">
+        <title>*314·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu \times_r \dot{s}\desc\nu = \dot{s}\desc(\mu \times_a \nu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·2 -->
+    <paragraphs xml:id="star-314-2">
+        <title>*314·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \dot{s}\pdesc(C\desc\Theta_g - \iota\desc\iota\desc 0_q) \,.\supset .\, \dot{\exists}!\, R \restriction \mathrm{Rel\,num} \quad [\text{*310·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·21 -->
+    <paragraphs xml:id="star-314-21">
+        <title>*314·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\supset :\, R, S \in \dot{s}\pdesc C\desc\Theta_g \,.\equiv .\, R +_r S \in \dot{s}\pdesc C\desc\Theta_g \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, R \times_r S \in \dot{s}\pdesc C\desc\Theta_g</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·13·14} \,.\, \text{*312·34} \,.\, \text{*313·44} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \dot{s}\pdesc C\desc\Theta_g \,.\supset .\, R +_r S, R \times_r S \in \dot{s}\pdesc C\desc\Theta_g \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*314·11·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·22 -->
+    <!-- The first R is printed with its bowl broken, so that it looks like a K (zoomed at 1000 dpi, PDF 351); read as R. -->
+    <paragraphs xml:id="star-314-22">
+        <title>*314·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \dot{s}\pdesc C\desc\Theta_g \,.\supset .\, R +_r 0_q = R \,.\, R \times_r 0_q = 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·13·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu +_r 0_q = \dot{s}\desc(\mu +_a \iota\desc 0_q) \,.\, \dot{s}\desc\mu \times_r 0_q = \dot{s}\desc(\mu \times_a \iota\desc 0_q) \,.</mrow>
+                <mrow>\amp [\text{*312·51}.\text{*313·43}] \supset .\, \dot{s}\desc\mu +_r 0_q = \dot{s}\desc\mu \,.\, \dot{s}\desc\mu \times_r 0_q = 0_q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·23 -->
+    <paragraphs xml:id="star-314-23">
+        <title>*314·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, R \in \dot{s}\pdesc C\desc\Theta_g \,.\supset .\, R +_r R \mathbin{|}\mathrm{Cnv} = 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·13} \,.\supset \vdash :\, \mu \in C\desc\Theta_g \,.\supset .\, \dot{s}\desc\mu +_r \dot{s}\desc\mathbin{|}\mathrm{Cnv}\pdesc\mu = \dot{s}\desc(\mu +_a \mathbin{|}\mathrm{Cnv}\pdesc\mu) \,.</mrow>
+                <mrow>\amp [\text{*43·421}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \dot{s}\desc\mu +_r (\dot{s}\desc\mu) \mathbin{|}\mathrm{Cnv} = \dot{s}\desc(\mu +_a \mathbin{|}\mathrm{Cnv}\pdesc\mu)</mrow>
+                <mrow>\amp [\text{*312·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = 0_q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 338 (PDF 352) -->
+    <!-- Original: *314·24 -->
+    <paragraphs xml:id="star-314-24">
+        <title>*314·24</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, R +_r S = S +_r R \quad [\text{*312·41} \,.\, (\text{*314·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·25 -->
+    <paragraphs xml:id="star-314-25">
+        <title>*314·25</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, R \times_r S = S \times_r R \quad [\text{*313·45} \,.\, (\text{*314·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·26 -->
+    <paragraphs xml:id="star-314-26">
+        <title>*314·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (R +_r S) +_r T = R +_r (S +_r T)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho, \sigma, \tau \in C\desc\Theta_g \,.\, R = \dot{s}\desc\rho \,.\, S = \dot{s}\desc\sigma \,.\, T = \dot{s}\desc\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (R +_r S) +_r T = \dot{s}\desc\{(\rho +_a \sigma) +_a \tau\}</mrow>
+                <mrow>\amp [\text{*312·48}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \dot{s}\desc\{\rho +_a (\sigma +_a \tau)\}</mrow>
+                <mrow>\amp [\text{*314·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = R +_r (S +_r T) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*314·11·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sim(\exists \rho, \sigma, \tau) \,.\, \rho, \sigma, \tau \in C\desc\Theta_g \,.\, R = \dot{s}\desc\rho \,.\, S = \dot{s}\desc\sigma \,.\, T = \dot{s}\desc\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad (R +_r S) +_r T = \dot{\Lambda} \,.\, R +_r (S +_r T) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·27 -->
+    <paragraphs xml:id="star-314-27">
+        <title>*314·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (R \times_r S) \times_r T = R \times_r (S \times_r T)</mrow>
+                <mrow>\amp \qquad [\text{*314·14} \,.\, \text{*313·46} \,.\, \text{*314·12·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·28 -->
+    <!-- Dem., first line: the page prints "\rho, \sigma \tau", with no comma after sigma (zoomed at 1000 dpi); kept as printed. -->
+    <!-- Dem., third line: the sigma in "(\rho \times_a \sigma)" is broken, its bowl open on the right like a c (zoomed at -->
+    <!-- 1000 dpi, PDF 352); read as sigma.  A speck after "\dot{\Lambda}" in (2) is not transcribed. -->
+    <paragraphs xml:id="star-314-28">
+        <title>*314·28</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (R \times_r S) +_r (R \times_r T) = R \times_r (S +_r T)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*314·13·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho, \sigma\, \tau \in C\desc\Theta_g \,.\, R = \dot{s}\desc\rho \,.\, S = \dot{s}\desc\sigma \,.\, T = \dot{s}\desc\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (R \times_r S) +_r (R \times_r T) = \dot{s}\desc(\rho \times_a \sigma) +_r \dot{s}\desc(\rho \times_a \tau)</mrow>
+                <mrow>\amp [\text{*314·21·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \dot{s}\desc\{(\rho \times_a \sigma) +_a (\rho \times_a \tau)\}</mrow>
+                <mrow>\amp [\text{*313·55}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \dot{s}\desc\{\rho \times_a (\sigma +_a \tau)\}</mrow>
+                <mrow>\amp [\text{*314·21·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \dot{s}\desc\rho \times_r \dot{s}\desc(\sigma +_a \tau)</mrow>
+                <mrow>\amp [\text{*314·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \dot{s}\desc\rho \times_r (\dot{s}\desc\sigma +_r \dot{s}\desc\tau)</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; = R \times_r (S +_r T) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*314·21·11·12} \,.\supset</mrow>
+                <mrow>\amp \vdash .\, \sim(\exists \rho, \sigma, \tau) \,.\, \rho, \sigma, \tau \in C\desc\Theta_g \,.\, R = \dot{s}\desc\rho \,.\, S = \dot{s}\desc\sigma \,.\, T = \dot{s}\desc\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad (R \times_r S) +_r (R \times_r T) = \dot{\Lambda} \,.\, R \times_r (S +_r T) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·4 -->
+    <paragraphs xml:id="star-314-4">
+        <title>*314·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \msign \in \{(\varsigma\desc H_g) \restriction (-\iota\desc\Lambda - \iota\desc C\desc H_g)\} \mathrel{\overline{\mathrm{smor}}} \Theta_g</mrow>
+                <mrow>\amp \qquad [\text{*217·43} \,.\, \text{*304·31·282·23} \,.\, \text{*307·41·44·46·25} \,.\, (\text{*310·01·011·02·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·41 -->
+    <paragraphs xml:id="star-314-41">
+        <title>*314·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \dot{s} \restriction (C\desc\varsigma\desc H_g) \in 1 \rightarrow 1 \quad [\text{The proof is analogous to that of *310·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·42 -->
+    <paragraphs xml:id="star-314-42">
+        <title>*314·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \dot{s}\pmsemi\msign\pmsemi\Theta_g \mathrel{\mathrm{smor}} \Theta_g \quad [\text{*314·4·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·5 -->
+    <paragraphs xml:id="star-314-5">
+        <title>*314·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \dot{\exists}!\, M +_\sigma N \,.\equiv .\, \dot{\exists}!\, M \times_\sigma N \,.\equiv .\, M, N \in \dot{s}\pdesc(\mathrm{D}\desc\varsigma\desc H_g - \iota\desc\Lambda)</mrow>
+                <mrow>\amp \qquad [\text{*312·34} \,.\, \text{*313·44} \,.\, \text{*314·42} \,.\, (\text{*314·04·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *314·51 -->
+    <paragraphs xml:id="star-314-51">
+        <title>*314·51</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mu, \nu \in C\desc\Theta_g \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \dot{s}\desc\msign\desc\mu +_\sigma \dot{s}\desc\msign\desc\nu = \dot{s}\desc\msign\desc(\mu +_a \nu) \,.\, \dot{s}\desc\msign\desc\mu \times_\sigma \dot{s}\desc\msign\desc\nu = \dot{s}\desc\msign\desc(\mu \times_a \nu)</mrow>
+                <mrow>\amp \qquad [\text{*314·42} \,.\, (\text{*314·04·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A speck stands under the X of "X +_r Y" (PDF 352); not transcribed. -->
     <p>
-        Not yet transcribed (printed pages 336-338).
+        The properties of <m>M +_\sigma N</m> and <m>M \times_\sigma N</m> result from this proposition exactly
+        as those of <m>X +_r Y</m> and <m>X \times_r Y</m> result from <xref ref="star-314-13" text="custom">*314·13</xref><xref ref="star-314-14" text="custom">·14</xref>.
     </p>
 </chapter>
