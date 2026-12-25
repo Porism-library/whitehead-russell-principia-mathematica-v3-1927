@@ -2,7 +2,396 @@
 <!-- Original: *313. Multiplication of real numbers -->
 <chapter xml:id="star-313" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Multiplication of real numbers</title>
+    <!-- page 333 (PDF 347) -->
+    <!-- The scan prints the heading "*313. MULTIPLICATION OF REAL NUMBERS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-305 to star-311.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: the product of real numbers is \times_a, of generalized ratios \times_g, of ratios \times_s; the algebraic sum -->
+    <!-- of real numbers +_a, of generalized ratios +_g (italic subscripts, as printed); "|Cnv" is \mathbin{|}\mathrm{Cnv}, as in -->
+    <!-- star-311; the operator sign with ",," set beneath it (*38) is the book macro \dblop; the breve over Z' is \breve{Z}'; -->
+    <!-- the struck sign of identity is \neq. -->
+
+    <!-- Original: italic heading "Summary of *313." -->
+    <paragraphs xml:id="star-313-summary">
+        <title>Summary of *313</title>
+
+        <p>
+            Multiplication of real numbers is simpler than addition, because it is not
+            necessary to distinguish between factors of the same sign and factors of
+            opposite signs. Thus we put
+            <md>
+                <mrow>\text{*313·01.}\quad \mu \times_a \nu = \hat{X}\,\{\mu, \nu \in C\desc\Theta_g \,.\, X \in s\desc\mu \dblop{\times_g}\pdesc\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <!-- A speck stands in the left margin before "Thus" (PDF 347); not transcribed. -->
+        <p>
+            Thus if <m>\mu</m>, <m>\nu</m> are real numbers, their product is the class of products (in
+            the sense of <xref ref="star-309" text="custom">*309</xref>) of members of <m>\mu</m> and members of <m>\nu</m>; otherwise their product
+            is <m>\Lambda</m>. The propositions of this number are analogous to those of previous
+            numbers, and the proofs are as a rule analogous to those of <xref ref="star-311" text="custom">*311</xref>, except in
+            the case of the distributive law (<xref ref="star-313-55" text="custom">*313·55</xref>).
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *313·01 -->
+    <paragraphs xml:id="star-313-01">
+        <title>*313·01</title>
+        <p>
+            <md>
+                <mrow>\mu \times_a \nu = \hat{X}\,\{\mu, \nu \in C\desc\Theta_g \,.\, X \in s\desc\mu \dblop{\times_g}\pdesc\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
     <p>
-        Not yet transcribed (printed pages 333-335).
+        Proofs in this number are mostly analogous to those for addition, and are
+        therefore often omitted.
     </p>
+
+    <!-- Original: *313·11 -->
+    <paragraphs xml:id="star-313-11">
+        <title>*313·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim(\mu, \nu \in C\desc\Theta_g) \,.\supset .\, \mu \times_a \nu = \Lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·12 -->
+    <paragraphs xml:id="star-313-12">
+        <title>*313·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \mu \times_a \nu = s\desc\mu \dblop{\times_g}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·21 -->
+    <paragraphs xml:id="star-313-21">
+        <title>*313·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc\Theta \cup \iota\desc\iota\desc 0_q \,.\supset .\, \mu \times_a \nu = s\desc\mu \dblop{\times_s}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·22 -->
+    <paragraphs xml:id="star-313-22">
+        <title>*313·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc\Theta_n \cup \iota\desc\iota\desc 0_q \,.\supset .\, \mu \times_a \nu = s\desc(\mathbin{|}\mathrm{Cnv}\pdesc\mu) \dblop{\times_s}\pdesc(\mathbin{|}\mathrm{Cnv}\pdesc\nu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·23 -->
+    <paragraphs xml:id="star-313-23">
+        <title>*313·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc\Theta_n \,.\, \nu \in C\desc\Theta \,.\supset .\, \mu \times_a \nu = \mathbin{|}\mathrm{Cnv}\pdesc s\desc(\mathbin{|}\mathrm{Cnv}\pdesc\mu) \dblop{\times_s}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·24 -->
+    <paragraphs xml:id="star-313-24">
+        <title>*313·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc\Theta \,.\, \nu \in C\desc\Theta_n \,.\supset .\, \mu \times_a \nu = \mathbin{|}\mathrm{Cnv}\pdesc s\desc(\mu \dblop{\times_s})\pdesc\mathbin{|}\mathrm{Cnv}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·25 -->
+    <paragraphs xml:id="star-313-25">
+        <title>*313·25</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \times_a \nu = \mathbin{|}\mathrm{Cnv}\pdesc(\mathbin{|}\mathrm{Cnv}\pdesc\mu \times_a \nu) = \mathbin{|}\mathrm{Cnv}\pdesc\mu \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·26 -->
+    <paragraphs xml:id="star-313-26">
+        <title>*313·26</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu = \mathbin{|}\mathrm{Cnv}\pdesc\mu \times_a \nu = \mathbin{|}\mathrm{Cnv}\pdesc(\mu \times_a \nu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·31 -->
+    <paragraphs xml:id="star-313-31">
+        <title>*313·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta \,.\, X \in C\desc H \,.\supset .\, X \times_g\pdesc\xi \subset H\pdesc X \times_g\pdesc\xi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·32 -->
+    <paragraphs xml:id="star-313-32">
+        <title>*313·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta \,.\, X \in C\desc H \,.\supset .\, X \times_g\pdesc\xi = H\pdesc X \times_g\pdesc\xi</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·33 -->
+    <paragraphs xml:id="star-313-33">
+        <title>*313·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta \,.\, X \in C\desc H \,.\supset .\, X \times_g\pdesc\xi \in C\desc\Theta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·34 -->
+    <paragraphs xml:id="star-313-34">
+        <title>*313·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta_n \,.\, X \in C\desc H_n \,.\supset .\, X \times_g\pdesc\xi \in C\desc\Theta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 334 (PDF 348) -->
+    <!-- Original: *313·35 -->
+    <paragraphs xml:id="star-313-35">
+        <title>*313·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta \,.\, X \in C\desc H_n \,.\supset .\, X \times_g\pdesc\xi \in C\desc\Theta_n</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·351 -->
+    <paragraphs xml:id="star-313-351">
+        <title>*313·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta_n \,.\, X \in C\desc H \,.\supset .\, X \times_g\pdesc\xi \in C\desc\Theta_n</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·36 -->
+    <paragraphs xml:id="star-313-36">
+        <title>*313·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \xi \in C\desc\Theta_g \,.\supset .\, 0_q \times_g\pdesc\xi = \iota\desc 0_q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·37 -->
+    <paragraphs xml:id="star-313-37">
+        <title>*313·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in C\desc H_g \,.\supset .\, X \times_g\pdesc\iota\desc 0_q = \iota\desc 0_q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·38 -->
+    <paragraphs xml:id="star-313-38">
+        <title>*313·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \xi \in C\desc\Theta_g \,.\, X \in C\desc H_g \,.\supset .\, X \times_g\pdesc\xi \in C\desc\Theta_g</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·41 -->
+    <paragraphs xml:id="star-313-41">
+        <title>*313·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}\,(\mu, \nu) \,.\, \mu \neq \iota\desc 0_q \,.\, \nu \neq \iota\desc 0_q \,.\supset .\, \mu \times_a \nu \in C\desc\Theta</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·42 -->
+    <paragraphs xml:id="star-313-42">
+        <title>*313·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \sim\mathrm{concord}\,(\mu, \nu) \,.\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \mu \times_a \nu \in C\desc\Theta_n</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·43 -->
+    <paragraphs xml:id="star-313-43">
+        <title>*313·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu = \iota\desc 0_q \,.\vee .\, \nu = \iota\desc 0_q :\, \mu, \nu \in C\desc\Theta_g :\supset .\, \mu \times_a \nu = \iota\desc 0_q</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·44 -->
+    <paragraphs xml:id="star-313-44">
+        <title>*313·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \mu \times_a \nu \in C\desc\Theta_g</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·45 -->
+    <paragraphs xml:id="star-313-45">
+        <title>*313·45</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \times_a \nu = \nu \times_a \mu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·46 -->
+    <paragraphs xml:id="star-313-46">
+        <title>*313·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (\lambda \times_a \mu) \times_a \nu = \lambda \times_a (\mu \times_a \nu)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The following propositions are concerned with the proof of the distributive
+        law.
+    </p>
+
+    <!-- Original: *313·51 -->
+    <!-- A speck stands after "(\nu \times_a \lambda)" before "+_a" (PDF 348); not transcribed. -->
+    <paragraphs xml:id="star-313-51">
+        <title>*313·51</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}\,(\lambda, \mu, \nu) \,.\supset .\, (\nu \times_a \lambda) +_a (\nu \times_a \mu) =</mrow>
+                <mrow>\amp \qquad \hat{M}\,[(\exists X, Y, Z, Z') \,.\, X \in \lambda \,.\, Y \in \mu \,.\, Z, Z' \in \nu \,.\, M = (Z \times_g X) +_g (Z' \times_g Y)]</mrow>
+                <mrow>\amp \qquad [\text{*313·12} \,.\, \text{*312·32} \,.\, \text{*311·11} \,.\, \text{*313·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·511 -->
+    <paragraphs xml:id="star-313-511">
+        <title>*313·511</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \lambda, \mu \in C\desc\Theta \,.\, Z, Z' \in \mu \,.\, ZHZ' \,.\, X \in \lambda \,.\supset .\, Z \times_g \breve{Z}' \times_g X \in \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*304·1·401} \,.\, \text{*305·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (Z \times_g X)\, H\, (Z' \times_g X) \,.</mrow>
+                <mrow>\amp [\text{*309·41}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (Z \times_g \breve{Z}' \times_g X)\, HX \,.</mrow>
+                <mrow>\amp [\text{*311·58}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Z \times_g \breve{Z}' \times_g X \in \lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·52 -->
+    <!-- Misprint kept as printed: the page prints "Iufin ax" (a turned n, i.e. u), for "Infin ax". -->
+    <paragraphs xml:id="star-313-52">
+        <title>*313·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Iufin\,ax} \,.\, \mathrm{concord}\,(\lambda, \mu, \nu) \,.\supset .\, (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \nu \times_a (\lambda +_a \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*313·51·511} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .</mrow>
+                <mrow>\amp \quad (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \hat{M}\,[(\exists X, Y, Z) \,.\, X \in \lambda \,.\, Y \in \mu \,.\, Z \in \nu \,.\, M = (Z \times_g X) +_g (Z \times_g Y)]</mrow>
+                <mrow>\amp [\text{*309·37}] \qquad\qquad\qquad\quad = \hat{M}\,[(\exists X, Y, Z) \,.\, X \in \lambda \,.\, Y \in \mu \,.\, Z \in \nu \,.\, M = Z \times_g (X +_g Y)]</mrow>
+                <mrow>\amp [\text{*313·12} \,.\, \text{*312·32} \,.\, \text{*311·11}] = \nu \times_a (\lambda +_a \mu) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·53 -->
+    <paragraphs xml:id="star-313-53">
+        <title>*313·53</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}\,(\lambda, \mu) \,.\, \sim\mathrm{concord}\,(\lambda, \nu) \,.\, \nu \in C\desc\Theta_g \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \nu \times_a (\lambda +_a \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (2): the page prints "Cnv" without the bar "|" before it (zoomed at 600 dpi); kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*313·25} \,.\supset \vdash .\, (\lambda +_a \mu) \times_a \nu = \mathbin{|}\mathrm{Cnv}\pdesc\{(\lambda +_a \mu) \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*313·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\lambda +_a \mu) \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu = (\lambda \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu) +_a (\mu \times_a \mathbin{|}\mathrm{Cnv}\pdesc\nu)</mrow>
+                <mrow>\amp [\text{*313·26} \,.\, \text{*311·31}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Cnv}\pdesc\{(\lambda \times_a \nu) +_a (\mu \times_a \nu)\} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 335 (PDF 349) -->
+    <!-- Original: *313·54 -->
+    <!-- Misprint kept as printed: the page prints "Infiu ax" (a turned n, i.e. u), for "Infin ax". -->
+    <paragraphs xml:id="star-313-54">
+        <title>*313·54</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infiu\,ax} \,.\, \mathrm{concord}\,(\lambda, \nu) \,.\, \sim\mathrm{concord}\,(\lambda, \mu) \,.\, \mu \in C\desc\Theta_g \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \nu \times_a (\lambda +_a \mu) = (\nu \times_a \lambda) +_a (\nu \times_a \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·33·34} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \lambda +_a \mu = \rho \,.\supset :\, \mathrm{concord}\,(\lambda, \rho) \,.\vee .\, \mathrm{concord}\,(\mu, \rho) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*313·52} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \mathrm{concord}\,(\lambda, \rho) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\rho \times_a \nu) +_a (\mathbin{|}\mathrm{Cnv}\pdesc\mu \times_a \nu) = (\rho +_a \mathbin{|}\mathrm{Cnv}\pdesc\mu) \times_a \nu</mrow>
+                <mrow>\amp [\text{*312·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \times_a \nu \,.</mrow>
+                <mrow>\amp [\text{*312·53} \,.\, \text{*313·26}] \supset .\, \rho \times_a \nu = (\lambda \times_a \nu) +_a (\mu \times_a \nu) \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \quad \vdash :\, \mathrm{Hp}\,(1) \,.\, \mathrm{concord}\,(\mu, \rho) \,.\supset .\, \rho \times_a \nu = (\lambda \times_a \nu) +_a (\mu \times_a \nu) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *313·55 -->
+    <paragraphs xml:id="star-313-55">
+        <title>*313·55</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \nu \times_a (\lambda +_a \mu)</mrow>
+                <mrow>\amp \qquad [\text{*313·52·53·54·11} \,.\, \text{*312·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
