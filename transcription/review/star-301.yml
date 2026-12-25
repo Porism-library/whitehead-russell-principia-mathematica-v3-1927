@@ -1,0 +1,12 @@
+entry: star-301
+decisions:
+  - pdf_page: 259
+    pdf_pages: [259, 260]
+    where: "Summary, final definitions, *301·02 (and the comment after *301·02 on PDF 260)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["t^3", "t^2"]
+    note: "Zoomed at 300 dpi, the exponent in (0 ∩ t²‘R) has the flat foot of a 2. Next to it, the 3 in t³‘R of *301·01 has a round lower bowl. This matches the copy on PDF 260 and the t²‘R in *301·1 and ·104. Changed t^3 to t^2 and took out the comments on PDF 259 and PDF 260 that claimed the two copies differ."
+summary: "There was one finding, and it was right: the summary's *301·02 prints t²‘R, not t³‘R. I fixed it and removed the comments that described a difference between the two copies, which does not exist."

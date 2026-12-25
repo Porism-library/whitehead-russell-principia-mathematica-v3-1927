@@ -116,10 +116,9 @@
             <!-- The three exponents of "R⁵ = R⁵ | R = R⁵ | R²" are alike on the page (read at 600 dpi). -->
             <md>
                 <mrow>\amp \text{*301·01.}\quad R_p = (\mathbin{|} R) \mathbin{\|} (\breve{U}_1 \fieldlim t^3\desc R) \amp\amp \mathrm{Dft}\ [\text{*301}]</mrow>
-                <mrow>\amp \text{*301·02.}\quad \mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow (0 \cap t^3\desc R)\} \amp\amp \mathrm{Dft}\ [\text{*301}]</mrow>
+                <mrow>\amp \text{*301·02.}\quad \mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow (0 \cap t^2\desc R)\} \amp\amp \mathrm{Dft}\ [\text{*301}]</mrow>
                 <mrow>\amp \text{*301·03.}\quad R^\sigma = \{\dot{s}\desc\mathrm{num}\,(R)\}\desc\sigma \amp\amp \mathrm{Df}</mrow>
             </md>
-            <!-- Here *301·02 has (0 ∩ t³‘R); the list of propositions (PDF 260) prints (0 ∩ t²‘R).  Both as printed. -->
         </p>
 
         <p>
@@ -185,7 +184,6 @@
             <md>
                 <mrow>\mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow (0 \cap t^2\desc R)\} \quad \mathrm{Dft}\ [\text{*301}]</mrow>
             </md>
-            <!-- Here t²‘R, read at 600 dpi; the summary (PDF 259) prints t³‘R. -->
         </p>
     </paragraphs>
 
