@@ -1,0 +1,11 @@
+entry: star-251
+decisions:
+  - pdf_page: 34
+    where: "*251·132, Dem., second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\addterm", "\\mathbin{\\dot{+}\\mkern-14mu\\rightarrow}"]
+    note: "The scan prints the add-a-term sign with a dot over the + (P +̇→ x, ordinal addition of a term, *181·01 as cited). It was written as the undotted \\addterm. Now written as the same sign with a dot accent on the +, since main.ptx has no dotted macro."
+summary: "There was one finding: the dot over the add-a-term sign in the proof of *251·132 (PDF 34) had been dropped. The scan confirms it and it is fixed. Nothing else needed changing."

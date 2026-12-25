@@ -210,7 +210,7 @@
             <!-- The sign written \pmsemi is printed as a turned semicolon (comma above, point below). -->
             <md>
                 <mrow>\amp \vdash .\, \text{*251·111} \,.\, \text{*181·12} \,.\supset \vdash :\, P \in \Omega \,.\equiv .\, {\downarrow}\,\Lambda_x \pmsemi \iota \pmsemi P \in \Omega \,.</mrow>
-                <mrow>\amp [\text{*181·11.(*181·01).*251·131}] \qquad \equiv .\, P \addterm x \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*181·11.(*181·01).*251·131}] \qquad \equiv .\, P \mathbin{\dot{+}\mkern-14mu\rightarrow} x \in \Omega \,.</mrow>
                 <mrow>\amp [\text{*181·3.*251·1}] \qquad \equiv .\, \mathrm{Nr}\desc P \dot{+} \dot{1} \in \mathrm{NO} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*251·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
