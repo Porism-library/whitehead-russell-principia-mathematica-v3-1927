@@ -319,12 +319,12 @@
     </paragraphs>
 
     <!-- Original: *313·52 -->
-    <!-- The page prints "Iufin ax" (the n broken); read as "Infin ax". -->
+    <!-- Misprint kept as printed: the page prints "Iufin ax" (a turned n, i.e. u), for "Infin ax". -->
     <paragraphs xml:id="star-313-52">
         <title>*313·52</title>
         <p>
             <md>
-                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}\,(\lambda, \mu, \nu) \,.\supset .\, (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \nu \times_a (\lambda +_a \mu)</mrow>
+                <mrow>\vdash :\, \mathrm{Iufin\,ax} \,.\, \mathrm{concord}\,(\lambda, \mu, \nu) \,.\supset .\, (\nu \times_a \lambda) +_a (\nu \times_a \mu) = \nu \times_a (\lambda +_a \mu)</mrow>
             </md>
         </p>
         <p>
@@ -361,12 +361,12 @@
 
     <!-- page 335 (PDF 349) -->
     <!-- Original: *313·54 -->
-    <!-- The page prints "Infiu ax" (the n broken); read as "Infin ax". -->
+    <!-- Misprint kept as printed: the page prints "Infiu ax" (a turned n, i.e. u), for "Infin ax". -->
     <paragraphs xml:id="star-313-54">
         <title>*313·54</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}\,(\lambda, \nu) \,.\, \sim\mathrm{concord}\,(\lambda, \mu) \,.\, \mu \in C\desc\Theta_g \,.\supset .</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Infiu\,ax} \,.\, \mathrm{concord}\,(\lambda, \nu) \,.\, \sim\mathrm{concord}\,(\lambda, \mu) \,.\, \mu \in C\desc\Theta_g \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \nu \times_a (\lambda +_a \mu) = (\nu \times_a \lambda) +_a (\nu \times_a \mu)</mrow>
             </md>
         </p>
