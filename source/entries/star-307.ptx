@@ -2,7 +2,448 @@
 <!-- Original: *307. Generalized ratios -->
 <chapter xml:id="star-307" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Generalized ratios</title>
-    <p>
-        Not yet transcribed (printed pages 296-298).
-    </p>
+    <!-- page 296 (PDF 310) -->
+    <!-- The scan prints the heading "*307. GENERALIZED RATIOS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-302, star-304 and star-305.  References inside the formulae (the brackets -->
+    <!-- of a proof) are kept as text. -->
+    <!-- Signs: "|Cnv" is the relative product with Cnv, \mathbin{|}\mathrm{Cnv}; the sign of |Cnv⁏<_r and |Cnv⁏H is the book's -->
+    <!-- \pmsemi; the plus with an arrow of *307·05 is the book's \relsum; the dotted cup, cap, inclusion and minus are written -->
+    <!-- with \dot; the existence sign with a dot over it is \dot{\exists}!, as in star-304 and star-305; X ⫐ κ (stem with a -->
+    <!-- barb at top and foot, PDF 311, 312) is the field limitation \fieldlim, κ ↿ R is \upharpoonleft, R ↾ β is \restriction. -->
+    <!-- PDF 311: the scan's left margin cuts off the asterisk of every number on the page, and the first sign of some proof -->
+    <!-- lines (a ⊢, or the opening bracket of a hint); they are supplied, each place marked by a comment. -->
+
+    <!-- Original: italic heading "Summary of *307." -->
+    <paragraphs xml:id="star-307-summary">
+        <title>Summary of *307</title>
+
+        <p>
+            In this number we introduce negative ratios. If <m>X</m> is a ratio, what would
+            ordinarily be called <m>-X</m> is <m>X \mathbin{|} \mathrm{Cnv}</m>. This may be seen as follows. Suppose we
+            have <m>RXS</m>. We then have <m>R\,(X \mathbin{|} \mathrm{Cnv})\,\breve{S}</m>. Now if <m>R</m> and <m>S</m> are vectors which
+            carry us in the same direction, <m>R</m> and <m>\breve{S}</m> are vectors which carry us in
+            opposite directions, <em>i.e.</em> their ratio is negative. Hence calling the class of
+            negative ratios <q><m>\mathrm{Rat}_n</m>,</q> we may put
+            <md>
+                <mrow>\text{*307·01.}\quad \mathrm{Rat}_n = \mathbin{|}\mathrm{Cnv}\pdesc\mathrm{Rat} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The sum of <q><m>\mathrm{Rat}</m></q> and <q><m>\mathrm{Rat}_n</m></q> we will call <q><m>\mathrm{Rat}_g</m>,</q> where <q><m>g</m></q> stands
+            for <q>generalized.</q> Thus we put
+            <md>
+                <mrow>\text{*307·011.}\quad \mathrm{Rat}_g = \mathrm{Rat} \cup \mathrm{Rat}_n \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>\mu/\nu \lt_r \rho/\sigma</m>, we have <m>\{(\mu/\nu) \mathbin{|} \mathrm{Cnv}\}\,(\mathbin{|}\mathrm{Cnv} \pmsemi \lt_r)\,\{(\rho/\sigma) \mathbin{|} \mathrm{Cnv}\}</m>. Hence
+            we put
+            <md>
+                <mrow>\text{*307·02.}\quad \lt_n = \mathbin{|}\mathrm{Cnv} \pmsemi \lt_r \quad \mathrm{Df}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*307·021.}\quad \gt_n = \mathrm{Cnv}\desc\lt_n \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>X</m> and <m>Y</m> are generalized ratios, we consider <m>X</m> less than <m>Y</m> if either
+            <m>X</m>, <m>Y</m> are both positive and <m>X \lt_r Y</m>, or <m>X</m>, <m>Y</m> are both negative and <m>X \gt_n Y</m>,
+            or <m>X</m> is negative and <m>Y</m> is positive or zero. Hence we put
+            <md>
+                <mrow>\text{*307·03.}\quad \lt_g = (\gt_n) \mathbin{\dot{\cup}} (\lt_r) \mathbin{\dot{\cup}} (\mathrm{Rat}_n - \iota\desc 0_q) \uparrow \mathrm{Rat} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            On the analogy of <m>\lt_n</m> and <m>\lt_g</m>, we put
+            <md>
+                <mrow>\text{*307·04.}\quad H_n = \mathbin{|}\mathrm{Cnv} \pmsemi H \quad \mathrm{Df}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*307·05.}\quad H_g = \breve{H}_n \relsum H' \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We prove in this number that if <m>X</m> is a ratio, <m>X \mathbin{|} \mathrm{Cnv} = \mathrm{Cnv} \mathbin{|} X</m>, and
+            <m>\mathrm{Cnv}\desc(X \mathbin{|} \mathrm{Cnv}) = \breve{X} \mathbin{|} \mathrm{Cnv}</m> (<xref ref="star-307-21" text="custom">*307·21</xref><xref ref="star-307-22" text="custom">·22</xref>). We prove also
+            <md>
+                <mrow>\text{*307·25.}\quad \vdash .\, C\desc H \cap C\desc H_n = \Lambda</mrow>
+            </md>
+        </p>
+
+        <p>
+            We prove that <m>0_q</m> and <m>\infty_q</m> are their own negatives, but are not the negatives
+            of anything else (<xref ref="star-307-26" text="custom">*307·26</xref><xref ref="star-307-27" text="custom">·27</xref><xref ref="star-307-31" text="custom">·31</xref>). We prove <m>\mathrm{Nr}\desc H_n = \mathrm{Nr}\desc H</m> (<xref ref="star-307-41" text="custom">*307·41</xref>)
+            and <m>\mathrm{Infin\,ax} \,.\supset .\, H_g \in \eta</m> (<xref ref="star-307-46" text="custom">*307·46</xref>). None of the propositions of this number
+            offer any difficulty.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- page 297 (PDF 311) -->
+    <!-- Original: *307·01 (the asterisk is cut off by the scan's margin, as for every number on this page) -->
+    <paragraphs xml:id="star-307-01">
+        <title>*307·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rat}_n = \mathbin{|}\mathrm{Cnv}\pdesc\mathrm{Rat} \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·011 -->
+    <paragraphs xml:id="star-307-011">
+        <title>*307·011</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Rat}_g = \mathrm{Rat} \cup \mathrm{Rat}_n \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·02 -->
+    <paragraphs xml:id="star-307-02">
+        <title>*307·02</title>
+        <p>
+            <md>
+                <mrow>\lt_n = \mathbin{|}\mathrm{Cnv} \pmsemi \lt_r \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·021 -->
+    <paragraphs xml:id="star-307-021">
+        <title>*307·021</title>
+        <p>
+            <md>
+                <mrow>\gt_n = \mathrm{Cnv}\desc\lt_n \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·03 -->
+    <paragraphs xml:id="star-307-03">
+        <title>*307·03</title>
+        <p>
+            <md>
+                <mrow>\lt_g = (\gt_n) \mathbin{\dot{\cup}} (\lt_r) \mathbin{\dot{\cup}} (\mathrm{Rat}_n - \iota\desc 0_q) \uparrow \mathrm{Rat} \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·031 -->
+    <paragraphs xml:id="star-307-031">
+        <title>*307·031</title>
+        <p>
+            <md>
+                <mrow>\gt_g = \mathrm{Cnv}\desc\lt_g \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·04 -->
+    <paragraphs xml:id="star-307-04">
+        <title>*307·04</title>
+        <p>
+            <md>
+                <mrow>H_n = \mathbin{|}\mathrm{Cnv} \pmsemi H \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·05 -->
+    <paragraphs xml:id="star-307-05">
+        <title>*307·05</title>
+        <p>
+            <md>
+                <mrow>H_g = \breve{H}_n \relsum H' \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·1 -->
+    <paragraphs xml:id="star-307-1">
+        <title>*307·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R\,(X \mathbin{|} \mathrm{Cnv})\, S \,.\equiv .\, RX\breve{S} \qquad [\text{*71·7}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·11 -->
+    <paragraphs xml:id="star-307-11">
+        <title>*307·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R\,(\mathbin{|}\mathrm{Cnv} \pmsemi X)\, S \,.\equiv .\, \breve{R}X\breve{S} \qquad [\text{*307·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·12 -->
+    <paragraphs xml:id="star-307-12">
+        <title>*307·12</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \mathbin{|} \mathrm{Cnv} \mathbin{|} \mathrm{Cnv} = X \qquad [\text{*307·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·13 -->
+    <paragraphs xml:id="star-307-13">
+        <title>*307·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \mathbin{|} \mathrm{Cnv} = Y \mathbin{|} \mathrm{Cnv} \,.\equiv .\, X = Y \qquad [\text{*307·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·14 -->
+    <paragraphs xml:id="star-307-14">
+        <title>*307·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Y = X \mathbin{|} \mathrm{Cnv} \,.\equiv .\, X = Y \mathbin{|} \mathrm{Cnv} \qquad [\text{*307·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·15 -->
+    <paragraphs xml:id="star-307-15">
+        <title>*307·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, X \fieldlim \kappa \,.\equiv .\, \dot{\exists}!\, \kappa \upharpoonleft (X \mathbin{|} \mathrm{Cnv}) \restriction (\mathrm{Cnv}\pdesc\kappa) \qquad [\text{*307·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·16 -->
+    <paragraphs xml:id="star-307-16">
+        <title>*307·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa = \mathrm{Cnv}\pdesc\kappa \,.\supset :\, \dot{\exists}!\, X \fieldlim \kappa \,.\equiv .\, \dot{\exists}!\, (X \mathbin{|} \mathrm{Cnv}) \fieldlim \kappa \qquad [\text{*307·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·2 -->
+    <paragraphs xml:id="star-307-2">
+        <title>*307·2</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\mu/\nu) \mathbin{|} \mathrm{Cnv} = \mathrm{Cnv} \mathbin{|} (\mu/\nu) \qquad [\text{*307·1} \,.\, \text{*303·19}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·21 -->
+    <paragraphs xml:id="star-307-21">
+        <title>*307·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \cup \iota\desc\infty_q \,.\supset .\, X \mathbin{|} \mathrm{Cnv} = \mathrm{Cnv} \mathbin{|} X \qquad [\text{*307·2} \,.\, \text{*303·7·67}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·22 -->
+    <paragraphs xml:id="star-307-22">
+        <title>*307·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \cup \iota\desc\infty_q \,.\supset .\, \mathrm{Cnv}\desc(X \mathbin{|} \mathrm{Cnv}) = \breve{X} \mathbin{|} \mathrm{Cnv} \qquad [\text{*307·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·23 -->
+    <paragraphs xml:id="star-307-23">
+        <title>*307·23</title>
+        <p>
+            <!-- The closing bracket has a damaged foot (600 dpi); read as "]". -->
+            <md>
+                <mrow>\vdash .\, \mathrm{Cnv}\pdesc C\desc H_n = C\desc H_n \qquad [\text{*304·28} \,.\, \text{*303·13} \,.\, \text{*307·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·24 -->
+    <paragraphs xml:id="star-307-24">
+        <title>*307·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \convdom\desc U \,.\, \mu\, \mathrm{Prm}\,\nu \,.\, \rho\, \mathrm{Prm}\,\sigma \,.\, \rho \geqslant \sigma \,.\, \sigma \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, (\rho/\sigma) \mathbin{\dot{-}} (\mu/\nu) \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The scan's margin cuts off the ⊢ that begins the first line and the opening brackets of the hints; supplied. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·32} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists P, Q) \,.\, P, Q \in \mathrm{Rel\,num} \,.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} Q_{\mathrm{po}} \,.\, P\,(\rho/\sigma)\, Q :</mrow>
+                <mrow>\amp [\text{*303·21}] \qquad\qquad \supset :\, (\exists P, Q) \,.\, P, Q \in \mathrm{Rel\,num} \,.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} Q_{\mathrm{po}} \,.\, \dot{\exists}!\, P^\sigma \mathbin{\dot{\cap}} Q^\rho :</mrow>
+                <mrow>\amp [\text{*300·3}] \qquad\qquad\; \supset :\, (\exists P, Q) \,.\, P, Q \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, P^\sigma \mathbin{\dot{\cap}} Q^\rho \,.\, P^\nu \mathbin{\dot{\cap}} \breve{Q}^\mu = \dot{\Lambda} :</mrow>
+                <mrow>\amp [\text{*303·21}] \qquad\qquad \supset :\, (\exists P, Q) \,.\, P\,(\rho/\sigma)\, Q \,.\, \sim\{P\,(\mu/\nu)\, \breve{Q}\} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·25 -->
+    <paragraphs xml:id="star-307-25">
+        <title>*307·25</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, C\desc H \cap C\desc H_n = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The scan's margin cuts off the ⊢ that begins each line of this proof but the indented one; supplied. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*307·24} \,.\, \text{*303·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \convdom\desc U \,.\, \mu\, \mathrm{Prm}\,\nu \,.\, \rho\, \mathrm{Prm}\,\sigma \,.\supset .\, \mu/\nu \neq (\rho/\sigma) \mathbin{|} \mathrm{Cnv} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·22} \,.\, \text{*303·211} \,.\, \text{*304·27·28} \,.\supset \vdash :\, X, Y \in C\desc H \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \convdom\desc U \,.\, \mu\, \mathrm{Prm}\,\nu \,.\, \rho\, \mathrm{Prm}\,\sigma \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, X, Y \in C\desc H \,.\supset .\, X \neq Y \mathbin{|} \mathrm{Cnv} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 298 (PDF 312) -->
+    <!-- Original: *307·26 -->
+    <paragraphs xml:id="star-307-26">
+        <title>*307·26</title>
+        <p>
+            <!-- The bar of "Cnv | 0_q" at the end is printed broken. -->
+            <md>
+                <mrow>\vdash .\, 0_q \mathbin{|} \mathrm{Cnv} = 0_q = \mathrm{Cnv} \mathbin{|} 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*307·2} \,. \qquad\qquad\qquad\qquad \supset \vdash .\, 0_q \mathbin{|} \mathrm{Cnv} = \mathrm{Cnv} \mathbin{|} 0_q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·6·15} \,.\, \text{*307·1} \,.\supset \vdash :\, R\,(0_q \mathbin{|} \mathrm{Cnv})\, S \,.\equiv .\, \dot{\exists}!\, R \mathbin{\dot{\cap}} I \restriction C\desc\breve{S} \,.</mrow>
+                <mrow>\amp [\text{*33·22}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \dot{\exists}!\, R \mathbin{\dot{\cap}} I \restriction C\desc S \,.</mrow>
+                <mrow>\amp [\text{*303·15}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; \equiv .\, R 0_q S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·27 -->
+    <paragraphs xml:id="star-307-27">
+        <title>*307·27</title>
+        <p>
+            <!-- A speck stands between the first "=" and "∞_q"; it is not part of the formula. -->
+            <md>
+                <mrow>\vdash .\, \infty_q \mathbin{|} \mathrm{Cnv} = \infty_q = \mathrm{Cnv} \mathbin{|} \infty_q \qquad [\text{*307·26} \,.\, \text{*303·62}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·3 -->
+    <paragraphs xml:id="star-307-3">
+        <title>*307·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in C\desc H \,.\supset .\, \dot{\exists}!\, (X \mathbin{|} \mathrm{Cnv}) \fieldlim \mathrm{Rel\,num} \qquad [\text{*304·5} \,.\, \text{*307·16} \,.\, \text{*300·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·31 -->
+    <paragraphs xml:id="star-307-31">
+        <title>*307·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, X \mathbin{|} \mathrm{Cnv} \neq 0_q \,.\, X \mathbin{|} \mathrm{Cnv} \neq \infty_q</mrow>
+                <mrow>\amp [\text{*307·3} \,.\, \text{*304·53} \,.\, \text{*303·62}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·4 -->
+    <paragraphs xml:id="star-307-4">
+        <title>*307·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X H_n Y \,.\equiv .\, (X \mathbin{|} \mathrm{Cnv})\, H\, (Y \mathbin{|} \mathrm{Cnv}) \qquad [\text{*150·41} \,.\, (\text{*307·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·41 -->
+    <paragraphs xml:id="star-307-41">
+        <title>*307·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Nr}\desc H_n = \mathrm{Nr}\desc H \qquad [\text{*307·13} \,.\, (\text{*307·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·42 -->
+    <paragraphs xml:id="star-307-42">
+        <title>*307·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, \mathrm{Nr}\desc H_n = \mathrm{Nr}\desc\breve{H}_n = \eta \qquad [\text{*307·41} \,.\, \text{*304·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·43 -->
+    <paragraphs xml:id="star-307-43">
+        <title>*307·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in C\desc H_n \,.\supset .\, \dot{\exists}!\, X \fieldlim \mathrm{Rel\,num} \qquad [\text{*307·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·44 -->
+    <paragraphs xml:id="star-307-44">
+        <title>*307·44</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 0_q, \infty_q \mathrel{\sim\in} C\desc H_n \qquad [\text{*307·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·45 -->
+    <paragraphs xml:id="star-307-45">
+        <title>*307·45</title>
+        <p>
+            <!-- As printed: "Nr‘H̆", with the breve and no subscript n (600 dpi). -->
+            <md>
+                <mrow>\vdash .\, \mathrm{Nr}\desc H_g = \mathrm{Nr}\desc\breve{H} \dot{+} \dot{1} \dot{+} \mathrm{Nr}\desc H \qquad [\text{*307·25·41} \,.\, (\text{*307·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *307·46 -->
+    <paragraphs xml:id="star-307-46">
+        <title>*307·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, H_g \in \eta \qquad [\text{*307·45} \,.\, \text{*304·33}]</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition requires <m>\eta \dot{+} \dot{1} \dot{+} \eta = \eta</m>, which is easily proved.
+        </p>
+    </paragraphs>
 </chapter>
