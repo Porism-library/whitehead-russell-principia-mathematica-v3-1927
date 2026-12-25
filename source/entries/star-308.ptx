@@ -2,7 +2,1103 @@
 <!-- Original: *308. Addition of generalized ratios -->
 <chapter xml:id="star-308" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Addition of generalized ratios</title>
-    <p>
-        Not yet transcribed (printed pages 299-308).
-    </p>
+    <!-- page 299 (PDF 313) -->
+    <!-- The scan prints the heading "*308. ADDITION OF GENERALIZED RATIOS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-307.  References inside the formulae (the hints of a proof) are kept as text. -->
+    <!-- Signs: "|Cnv" is \mathbin{|}\mathrm{Cnv}; the sum, difference and product of simple ratios and the sum of generalized -->
+    <!-- ratios are written \mathbin{+_s}, \mathbin{-_s}, \mathbin{\times_s}, \mathbin{+_g}; the cup with a dot inside (sum of -->
+    <!-- relations) is \mathbin{\dot{\cup}}, as in star-307; the inverted iota of descriptions is the book's \tiota. -->
+
+    <!-- Original: italic heading "Summary of *308." -->
+    <paragraphs xml:id="star-308-summary">
+        <title>Summary of *308</title>
+
+        <p>
+            In this number we have to extend addition so as to include negative
+            ratios as addenda, and for this purpose we have to define subtraction of
+            simple ratios. This is defined as follows:
+            <!-- A speck stands over the final 1 of the number "*308·01". -->
+            <md>
+                <mrow>\amp \text{*308·01.}\quad X \mathbin{-_s} Y = \hat{R}\hat{S}\,\{(\exists Z) :\, X, Y, Z \in \mathrm{Rat} :\, Z \mathbin{+_s} Y = X \,.\, RZS \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Z \mathbin{+_s} X = Y \,.\, RZ\breve{S}\} \quad \mathrm{Df}</mrow>
+            </md>
+            That is to say, if <m>Y \lt_r X</m>, <m>X \mathbin{-_s} Y</m> is the ratio which must be added to <m>Y</m> to
+            give <m>X</m>, while if <m>X \lt_r Y</m>, <m>X \mathbin{-_s} Y</m> is the negative of the ratio which must be
+            added to <m>X</m> to give <m>Y</m>. Thus we have
+            <md>
+                <mrow>\text{*308·13.}\quad \vdash :.\, Y \lt_r X \,.\vee .\, Y \in \mathrm{Rat} \,.\, Y = X :\supset .\, X \mathbin{-_s} Y = (\tiota Z)(Z \mathbin{+_s} Y = X)</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·14.}\quad \vdash :.\, X \lt_r Y \,.\vee .\, X \in \mathrm{Rat} \,.\, Y = X :\supset .\, X \mathbin{-_s} Y = \{(\tiota Z)(Z \mathbin{+_s} X = Y)\} \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have, of course, <m>X \mathbin{-_s} 0_q = X</m> (<xref ref="star-308-22" text="custom">*308·22</xref>), <m>0_q \mathbin{-_s} X = X \mathbin{|} \mathrm{Cnv}</m> (<xref ref="star-308-23" text="custom">*308·23</xref>),
+            and <m>X \mathbin{-_s} X = 0_q</m> (<xref ref="star-308-12" text="custom">*308·12</xref>)<!-- The point of "*308·12" is printed with a speck below it, like a colon. -->. Existence-theorems for <m>X \mathbin{-_s} Y</m> are closely
+            analogous to those for <m>X \mathbin{+_s} Y</m> and <m>X \mathbin{\times_s} Y</m>. Also we have
+            <md>
+                <mrow>\text{*308·2.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\equiv .\, X \mathbin{-_s} Y \in \mathrm{Rat}_g</mrow>
+            </md>
+        </p>
+
+        <p>
+            We define the sum of two generalized ratios by means of the sums and
+            differences of simple ratios, as follows:
+            <md>
+                <mrow>\amp \text{*308·02.}\quad X \mathbin{+_g} Y = (X \mathbin{+_s} Y) \mathbin{\dot{\cup}} (X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}} (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Of the four relations which occur in the above definition, all but one
+            must be null if neither <m>X</m> nor <m>Y</m> is <m>0_q</m>. Thus if <m>X</m> and <m>Y</m> are positive,
+            <m>X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}</m>, <m>Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</m>, and <m>X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}</m> are null; if <m>X</m> is positive
+            and <m>Y</m> negative, <m>X \mathbin{+_s} Y</m>, <m>Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</m>, and <m>X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}</m> are null; if <m>X</m>
+            and <m>Y</m> are both negative, <m>X \mathbin{+_s} Y</m>, <m>X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}</m>, and <m>Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</m> are null.
+        </p>
+
+        <p>
+            If <m>X</m> is <m>0_q</m> and <m>Y</m> is positive,
+            <md>
+                <mrow>X \mathbin{+_s} Y = Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv} \,.\, X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv} = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} = \dot{\Lambda}.</mrow>
+            </md>
+            If both <m>X</m> and <m>Y</m> are <m>0_q</m>, all four relations are <m>0_q</m>.
+        </p>
+
+        <!-- page 300 (PDF 314) -->
+        <p>
+            Hence we find
+            <!-- The "=" of *308·32 is printed small and broken; read as "=". -->
+            <md>
+                <mrow>\text{*308·32.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·321.}\quad \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·322.}\quad \vdash :\, Y \in \mathrm{Rat} \,.\, X \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·323.}\quad \vdash :\, X, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The existence-theorems for <m>X \mathbin{+_g} Y</m> are closely analogous to those for
+            <m>X \mathbin{+_s} Y</m>, and the formal laws offer no difficulty. We have
+            <md>
+                <mrow>\text{*308·52.}\quad \vdash :.\, X, Y \in \mathrm{Rat}_g \,.\supset :\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\equiv .\, Y = Z</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·54.}\quad \vdash :\, X, Y \in \mathrm{Rat}_g \,.\supset .\, (\exists Z) \,.\, Z \in \mathrm{Rat}_g \,.\, X \mathbin{+_g} Z = Y</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·56.}\quad \vdash :.\, X \lt_g Y \,.\equiv :\, X \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y</mrow>
+            </md>
+            <md>
+                <mrow>\text{*308·72.}\quad \vdash :\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') \,.\equiv .\, X \in \mathrm{Rat}_g \,.\, Z \lt_g Z'</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *308·01 -->
+    <paragraphs xml:id="star-308-01">
+        <title>*308·01</title>
+        <p>
+            <md>
+                <mrow>\amp X \mathbin{-_s} Y = \hat{R}\hat{S}\,\{(\exists Z) :\, X, Y, Z \in \mathrm{Rat} :\, Z \mathbin{+_s} Y = X \,.\, RZS \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Z \mathbin{+_s} X = Y \,.\, RZ\breve{S}\} \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·02 -->
+    <paragraphs xml:id="star-308-02">
+        <title>*308·02</title>
+        <p>
+            <md>
+                <mrow>\amp X \mathbin{+_g} Y = (X \mathbin{+_s} Y) \mathbin{\dot{\cup}} (X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}} (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·1 -->
+    <paragraphs xml:id="star-308-1">
+        <title>*308·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Y \lt_r X \,.\supset .\, X \mathbin{-_s} Y = \hat{R}\hat{S}\,\{(\exists Z) \,.\, Z \in \mathrm{Rat} \,.\, Z \mathbin{+_s} Y = X \,.\, RZS\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(\exists Z) \,.\, Z \mathbin{+_s} X = Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (\text{*308·01}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·11 -->
+    <paragraphs xml:id="star-308-11">
+        <title>*308·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \lt_r Y \,.\supset .\, X \mathbin{-_s} Y = \hat{R}\hat{S}\,\{(\exists Z) \,.\, Z \in \mathrm{Rat} \,.\, Z \mathbin{+_s} X = Y \,.\, RZ\breve{S}\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(\exists Z) \,.\, Z \mathbin{+_s} Y = X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (\text{*308·01}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·12 -->
+    <paragraphs xml:id="star-308-12">
+        <title>*308·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\, X = Y \,.\supset .\, X \mathbin{-_s} Y = 0_q \qquad [\text{*306·54·24}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·13 -->
+    <paragraphs xml:id="star-308-13">
+        <title>*308·13</title>
+        <p>
+            <!-- A speck stands below the point after the second ⊃. -->
+            <md>
+                <mrow>\vdash :.\, Y \lt_r X \,.\vee .\, Y \in \mathrm{Rat} \,.\, Y = X :\supset .\, X \mathbin{-_s} Y = (\tiota Z)(Z \mathbin{+_s} Y = X)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·52·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Z) \,.\, Z \mathbin{+_s} Y = X \,.\, Z \in \mathrm{Rat} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·54} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, Z \mathbin{+_s} Y = X \,.\, Z' \mathbin{+_s} Y = X \,.\supset .\, Z = Z' \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*308·1·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·14 -->
+    <paragraphs xml:id="star-308-14">
+        <title>*308·14</title>
+        <p>
+            <!-- As printed: "X ε Rat . X = Y" here, where the summary (PDF 313) prints "X ε Rat . Y = X". -->
+            <md>
+                <mrow>\amp \vdash :.\, X \lt_r Y \,.\vee .\, X \in \mathrm{Rat} \,.\, X = Y :\supset .\, X \mathbin{-_s} Y = \{(\tiota Z)(Z \mathbin{+_s} X = Y)\} \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{Proof as in *308·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·15 -->
+    <paragraphs xml:id="star-308-15">
+        <title>*308·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim(X, Y \in \mathrm{Rat}) \,.\supset .\, X \mathbin{-_s} Y = \dot{\Lambda} \qquad [(\text{*308·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·16 -->
+    <paragraphs xml:id="star-308-16">
+        <title>*308·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\, Y \mathbin{+_s} Z = X \,.\supset .\, X \mathbin{-_s} Y = Z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands below the asterisk of "*308·13" in the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·55} \,.\, \text{*304·221} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Y \lt_r X \,.\vee .\, Y \in \mathrm{Rat} \,.\, Y = X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*308·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 301 (PDF 315) -->
+    <!-- Original: *308·17 -->
+    <paragraphs xml:id="star-308-17">
+        <title>*308·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\, X \mathbin{+_s} Z = Y \,.\supset .\, X \mathbin{-_s} Y = Z \mathbin{|} \mathrm{Cnv} \qquad [\text{*306·55} \,.\, \text{*308·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·18 -->
+    <paragraphs xml:id="star-308-18">
+        <title>*308·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Y \lt_r X \,.\supset .\, X \mathbin{-_s} Y \in \mathrm{Rat} - \iota\desc 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, Y \mathbin{+_s} Z = X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*308·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·19 -->
+    <paragraphs xml:id="star-308-19">
+        <title>*308·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \lt_r Y \,.\supset .\, X \mathbin{-_s} Y \in \mathrm{Rat}_n - \iota\desc 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_s} Z = Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*308·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·2 -->
+    <paragraphs xml:id="star-308-2">
+        <title>*308·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\equiv .\, X \mathbin{-_s} Y \in \mathrm{Rat}_g \qquad [\text{*308·12·18·19·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·21 -->
+    <paragraphs xml:id="star-308-21">
+        <title>*308·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \mathbin{-_s} Y = (Y \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} = \mathrm{Cnv} \mathbin{|} (Y \mathbin{-_s} X)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·13·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_r Y \,.\vee .\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\, X = Y :\supset .\, X \mathbin{-_s} Y = (Y \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·13·14} \,.\, \text{*307·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, Y \lt_r X \,.\vee .\, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\, Y = X :\supset .\, X \mathbin{-_s} Y = (Y \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*304·221} \,.\supset \vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, X \mathbin{-_s} Y = (Y \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} \tag{3}</mrow>
+                <mrow>\amp [\text{*307·21} \,.\, \text{*308·2}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Cnv} \mathbin{|} (Y \mathbin{-_s} X) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*308·15} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·22 -->
+    <paragraphs xml:id="star-308-22">
+        <title>*308·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, X \mathbin{-_s} 0_q = X \qquad [\text{*306·24} \,.\, \text{*308·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·23 -->
+    <paragraphs xml:id="star-308-23">
+        <title>*308·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, 0_q \mathbin{-_s} X = X \mathbin{|} \mathrm{Cnv} \qquad [\text{*308·21·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·24 -->
+    <paragraphs xml:id="star-308-24">
+        <title>*308·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\nu/\rho) \lt_r (\lambda/\mu) \,.\supset .\, \lambda/\mu \mathbin{-_s} \nu/\rho = \{(\lambda \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu)\}/(\mu \times_{\mathrm{c}} \rho)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the two minus signs between (λ ×c ρ) and (μ ×c ν) in the third and fourth lines have no subscript c (600 dpi). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*304·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \lambda \times_{\mathrm{c}} \rho \gt \mu \times_{\mathrm{c}} \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·23} \,.\, \text{*306·13} \,.\, (1) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \{(\lambda \times_{\mathrm{c}} \rho) - (\mu \times_{\mathrm{c}} \nu)\}/(\mu \times_{\mathrm{c}} \rho) \mathbin{+_s} \nu/\rho =</mrow>
+                <mrow>\amp \qquad\qquad\qquad [\{(\lambda \times_{\mathrm{c}} \rho) - (\mu \times_{\mathrm{c}} \nu)\} +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu)]/(\mu \times_{\mathrm{c}} \rho)</mrow>
+                <mrow>\amp [\text{*303·23} \,.\, \text{*119·34}] = \lambda/\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*308·16} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·241 -->
+    <paragraphs xml:id="star-308-241">
+        <title>*308·241</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\lambda/\mu) \lt_r (\nu/\rho) \,.\supset .\, \lambda/\mu \mathbin{-_s} \nu/\rho = [\{(\mu \times_{\mathrm{c}} \nu) -_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \rho)\}/(\mu \times_{\mathrm{c}} \rho)] \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·24·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·25 -->
+    <paragraphs xml:id="star-308-25">
+        <title>*308·25</title>
+        <p>
+            <!-- The sign before t_00 (a stem with a hook at the top and at the foot, 900 dpi) is the one star-304 writes \restriction -->
+            <!-- in "(μ/ν) ↾ t_11‘μ" of *304·261·28 (PDF 295, the same glyph); written \restriction here and throughout, to agree. -->
+            <md>
+                <mrow>\vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \nu/\rho \lt_r \lambda/\mu \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·24} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \{(\lambda \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu)\} \cap t\desc\mu, (\mu \times_{\mathrm{c}} \rho) \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*308·24} \,.\, \text{*304·28} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 302 (PDF 316) -->
+    <!-- Original: *308·251 -->
+    <paragraphs xml:id="star-308-251">
+        <title>*308·251</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \lambda/\mu \lt_r \nu/\rho \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H_n</mrow>
+                <mrow>\amp [\text{*305·24} \,.\, \text{*308·241}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·252 -->
+    <paragraphs xml:id="star-308-252">
+        <title>*308·252</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp [\text{*308·25·251·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·26 -->
+    <paragraphs xml:id="star-308-26">
+        <title>*308·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp [\text{*308·252} \,.\, \text{*304·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·261 -->
+    <paragraphs xml:id="star-308-261">
+        <title>*308·261</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·3 -->
+    <paragraphs xml:id="star-308-3">
+        <title>*308·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \dot{\exists}!\, (X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}) \,.\supset .\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n</mrow>
+                <mrow>\amp [\text{*308·15} \,.\, \text{*307·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·301 -->
+    <paragraphs xml:id="star-308-301">
+        <title>*308·301</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \,.\supset .\, X, Y \in \mathrm{Rat}_n \qquad [\text{*306·12} \,.\, \text{*307·23·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·31 -->
+    <paragraphs xml:id="star-308-31">
+        <title>*308·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (X \mathbin{+_g} Y) \,.\supset .\, X, Y \in \mathrm{Rat}_g \qquad [\text{*306·12} \,.\, \text{*308·3·301} \,.\, (\text{*308·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·32 -->
+    <paragraphs xml:id="star-308-32">
+        <title>*308·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·3·301} \,.\, \text{*307·25} \,.\, (\text{*308·02}) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·24} \,.\, \text{*308·22·3·301} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\, Y = 0_q \,.\supset .\, X \mathbin{+_g} Y = X = X \mathbin{+_s} Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·24} \,.\, \text{*308·3·301} \,.\supset \vdash :\, X = 0_q \,.\, Y = 0_q \,.\supset .\, X \mathbin{+_g} Y = 0_q = X \mathbin{+_s} Y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \in \mathrm{Rat} \,.\, Y = 0_q \,.\vee .\, Y \in \mathrm{Rat} \,.\, X = 0_q :\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·321 -->
+    <paragraphs xml:id="star-308-321">
+        <title>*308·321</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*306·12} \,.\, \text{*308·3·301} \,.\, \text{*307·25} \,.\, (\text{*308·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·322 -->
+    <paragraphs xml:id="star-308-322">
+        <title>*308·322</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, Y \in \mathrm{Rat} \,.\, X \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*306·12} \,.\, \text{*308·3·301} \,.\, \text{*307·25} \,.\, (\text{*308·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·323 -->
+    <paragraphs xml:id="star-308-323">
+        <title>*308·323</title>
+        <p>
+            <!-- A speck stands above the point after "*307·25". -->
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} Y = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*306·12} \,.\, \text{*308·3·301} \,.\, \text{*307·25} \,.\, (\text{*308·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·33 -->
+    <paragraphs xml:id="star-308-33">
+        <title>*308·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \mathbin{+_g} Y \in \mathrm{Rat}_g \,.\equiv .\, X, Y \in \mathrm{Rat}_g</mrow>
+                <mrow>\amp [\text{*306·22} \,.\, \text{*308·2·32·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·4 -->
+    <paragraphs xml:id="star-308-4">
+        <title>*308·4</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \mathbin{+_g} Y = Y \mathbin{+_g} X \qquad [\text{*306·11} \,.\, (\text{*308·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·41 -->
+    <paragraphs xml:id="star-308-41">
+        <title>*308·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \mathbin{+_g} Y = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed (600 dpi): "(X|Cnv ∪̇ Y|Cnv)|Cnv" in the line hinted [*308·21], with the dotted cup where +_s is expected. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*307·12} \,.\, \text{*34·26} \,.\, (\text{*308·02}) \,.\supset</mrow>
+                <mrow>\amp \vdash .\, (X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (X \mathbin{|} \mathrm{Cnv} \mathbin{-_s} Y) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathbin{\dot{\cup}} (Y \mathbin{|} \mathrm{Cnv} \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (X \mathbin{+_s} Y)</mrow>
+                <mrow>\amp [\text{*308·21}] \qquad\qquad\qquad\qquad\qquad\quad = (X \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv})</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathbin{\dot{\cup}} (X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}} (X \mathbin{+_s} Y)</mrow>
+                <mrow>\amp [(\text{*308·02})] \qquad\qquad\qquad\qquad\qquad = X \mathbin{+_g} Y \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 303 (PDF 317) -->
+    <!-- Original: *308·411 -->
+    <paragraphs xml:id="star-308-411">
+        <title>*308·411</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (X \mathbin{+_g} Y) \mathbin{|} \mathrm{Cnv} = X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv} \qquad [\text{*308·41} \,.\, \text{*307·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·412 -->
+    <paragraphs xml:id="star-308-412">
+        <title>*308·412</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv} = Z \mathbin{|} \mathrm{Cnv} \,.\equiv .\, X \mathbin{+_g} Y = Z</mrow>
+                <mrow>\amp [\text{*308·411} \,.\, \text{*307·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·42 -->
+    <paragraphs xml:id="star-308-42">
+        <title>*308·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_g} Y = X</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·12·32} \,.\, \text{*306·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X = Y \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_g} Y = X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·18·32} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, Y \lt_r X \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_g} Y = (X \mathbin{-_s} Y) \mathbin{+_s} Y</mrow>
+                <mrow>\amp [\text{*308·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = X \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·19·322} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \lt_r Y \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_g} Y = Y \mathbin{-_s} (X \mathbin{-_s} Y) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = Y \mathbin{-_s} (Y \mathbin{-_s} X) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·13} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, X \mathbin{+_s} (Y \mathbin{-_s} X) = Y \,.</mrow>
+                <mrow>\amp [\text{*308·16·18}] \qquad\qquad\qquad\quad \supset .\, X = Y \mathbin{-_s} (Y \mathbin{-_s} X) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, X \lt_r Y \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_g} Y = X \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (5) \,.\, \text{*304·221} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·43 -->
+    <paragraphs xml:id="star-308-43">
+        <title>*308·43</title>
+        <p>
+            <!-- A speck stands above the asterisk of "*308·43". -->
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{-_s} Y = X</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y \,.</mrow>
+                <mrow>\amp [\text{*308·16} \,.\, \text{*306·22}] \qquad \supset .\, (X \mathbin{+_g} Y) \mathbin{-_s} Y = X :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·44 -->
+    <paragraphs xml:id="star-308-44">
+        <title>*308·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X, Z \in \mathrm{Rat} \,.\supset :\, X \mathbin{-_s} Z = Y \mathbin{-_s} Z \,.\equiv .\, X = Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·13·14·15} \,.\supset \vdash :\, X = Y \,.\supset .\, X \mathbin{-_s} Z = Y \mathbin{-_s} Z \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·2} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, X \mathbin{-_s} Z = Y \mathbin{-_s} Z \,.\supset .\, Y \in \mathrm{Rat} \,.</mrow>
+                <mrow>\amp [\text{*308·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (Y \mathbin{-_s} Z) \mathbin{+_s} Z = Y \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, (X \mathbin{-_s} Z) \mathbin{+_s} Z = Y \,.</mrow>
+                <mrow>\amp [\text{*308·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, X = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·45 -->
+    <paragraphs xml:id="star-308-45">
+        <title>*308·45</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, X, Z \in \mathrm{Rat} \,.\supset :\, Z \mathbin{-_s} X = Z \mathbin{-_s} Y \,.\equiv .\, X = Y</mrow>
+                <mrow>\amp [\text{*308·44·21} \,.\, \text{*307·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·46 -->
+    <paragraphs xml:id="star-308-46">
+        <title>*308·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\, Y \neq 0_q \,.\supset .\, (X \mathbin{-_s} Y) \lt_g X</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·19} \,.\supset \vdash :\, X \lt_r Y \,.\supset .\, (X \mathbin{-_s} Y) \in \mathrm{Rat}_n - \iota\desc 0_q \,.\, X \in \mathrm{Rat} \,.</mrow>
+                <mrow>\amp [(\text{*307·03})] \qquad\qquad\qquad\qquad\quad \supset .\, (X \mathbin{-_s} Y) \lt_g X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X = Y \,.\supset .\, X \mathbin{-_s} Y = 0_q \,.</mrow>
+                <mrow>\amp [\text{*304·46} \,.\, (\text{*307·03})] \qquad\qquad \supset .\, (X \mathbin{-_s} Y) \lt_g X \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·13·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Y \lt_r X \,.\supset .\, (X \mathbin{-_s} Y) \mathbin{+_s} Y = X \,.\, X \mathbin{-_s} Y \in \mathrm{Rat} - \iota\desc 0_q \,.</mrow>
+                <mrow>\amp [\text{*306·52}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, (X \mathbin{-_s} Y) \lt_r X \,.</mrow>
+                <mrow>\amp [(\text{*307·03})] \qquad\qquad\qquad\qquad\quad \supset .\, (X \mathbin{-_s} Y) \lt_g X \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 304 (PDF 318) -->
+    <!-- Original: *308·47 -->
+    <paragraphs xml:id="star-308-47">
+        <title>*308·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\, Y, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, X \mathbin{-_s} Y \neq X \mathbin{+_s} Z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed (600 dpi): "<_r" in the first line.  A speck over the point after "*306·52". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·52} \,.\, \text{*308·46} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (X \mathbin{-_s} Y) \lt_r (X \mathbin{+_s} Z) \,.</mrow>
+                <mrow>\amp [\text{*304·201}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, X \mathbin{-_s} Y \neq X \mathbin{+_s} Z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·51 -->
+    <paragraphs xml:id="star-308-51">
+        <title>*308·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X \in \mathrm{Rat}_g \,.\supset :\, X \mathbin{+_g} Y = X \,.\equiv .\, Y = 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point of "*308·32" in the second line is not printed (a space); read as *308·32. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·33} \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, X \mathbin{+_g} Y = X \,.\supset .\, Y \in \mathrm{Rat}_g \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·32} \,. \quad \supset \vdash :\, X \in \mathrm{Rat} \,.\, Y = 0_q \,.\supset .\, X \mathbin{+_g} Y = X \mathbin{+_s} Y</mrow>
+                <mrow>\amp [\text{*306·24}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = X \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·322} \,.\supset \vdash :\, X \in \mathrm{Rat}_n \,.\, Y = 0_q \,.\supset .\, X \mathbin{+_g} Y = Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·23} \,.\, \text{*307·12}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = X \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Y = 0_q \,.\supset .\, X \mathbin{+_g} Y = X \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·32} \,. \quad \supset \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \mathbin{+_g} Y = X \,.\supset .\, X \mathbin{+_s} Y = X \,.</mrow>
+                <mrow>\amp [\text{*306·24·54}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Y = 0_q \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·321} \,.\supset \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n \,.\, X \mathbin{+_g} Y = X \,.\supset .\, X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv} = X \,.</mrow>
+                <mrow>\amp [\text{*308·22·45}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Y \mathbin{|} \mathrm{Cnv} = 0_q \,.</mrow>
+                <mrow>\amp [\text{*307·2}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Y = 0_q \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·322} \,.\supset \vdash :\, X \in \mathrm{Rat}_n \,.\, Y \in \mathrm{Rat} \,.\, X \mathbin{+_g} Y = X \,.\supset .\, Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv} = X</mrow>
+                <mrow>\amp [\text{*308·23} \,.\, \text{*307·12}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = 0_q \mathbin{-_s} X \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [\text{*308·44}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, Y = 0_q \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·323} \,.\, \text{*307·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_n \,.\, X \mathbin{+_g} Y = X \,.\supset .\, X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv} = X \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [(5) \,.\, \text{*307·26}] \qquad\qquad\quad \supset .\, Y = 0_q \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, X \mathbin{+_g} Y = X \,.\supset .\, Y = 0_q \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (9) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·52 -->
+    <paragraphs xml:id="star-308-52">
+        <title>*308·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X, Y \in \mathrm{Rat}_g \,.\supset :\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\equiv .\, Y = Z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·321·47} \,.\supset \vdash :\, X, Y \in \mathrm{Rat} \,.\, Y \neq 0_q \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z \mathrel{\sim\in} \mathrm{Rat}_n \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·51} \,. \quad \supset \vdash :\, X \in \mathrm{Rat}_g \,.\, Y = 0_q \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z = 0_q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*308·33} \,.\supset \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z \in \mathrm{Rat} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*308·32} \,. \quad \supset \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, X \mathbin{+_s} Y = X \mathbin{+_s} Z \,.</mrow>
+                <mrow>\amp [\text{*306·54}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, Y = Z \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*308·323} \,.\, \text{*307·13} \,.\supset \vdash :\, X, Y \in \mathrm{Rat}_n \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Y = Z \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·321·32·47} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z \mathrel{\sim\in} \mathrm{Rat} - \iota\desc 0_q \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2)\, \frac{Z, Y}{Y, Z} \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n - \iota\desc 0_q \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z \neq 0_q \tag{7}</mrow>
+            </md>
+            <!-- page 305 (PDF 319) -->
+            <!-- As printed (600 dpi): "Z ε Rat_n" at the end of line (8). -->
+            <md>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, \text{*308·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n - \iota\desc 0_q \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Z \in \mathrm{Rat}_n \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (8) \,.\, \text{*308·321} \,.\supset \vdash :\, \mathrm{Hp}\,(8) \,.\supset .\, X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv} = X \mathbin{-_s} Z \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [\text{*308·45} \,.\, \text{*307·13}] \qquad\qquad \supset .\, Y = Z \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (9) \,.\, \text{*308·411} \,.\, \text{*307·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat}_n \,.\, Y \in \mathrm{Rat} \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Y = Z \tag{10}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, (9) \,.\, (10) \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \mathbin{+_g} Y = X \mathbin{+_g} Z \,.\supset .\, Y = Z \tag{11}</mrow>
+                <mrow>\amp \vdash .\, (11) \,.\, (\text{*308·02}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·53 -->
+    <paragraphs xml:id="star-308-53">
+        <title>*308·53</title>
+        <p>
+            <!-- A speck stands before the ⊢. -->
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat}_g \,.\supset .\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Specks stand under the point of "*308·4·321" and before "(4)" in the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·321} \,.\, \text{*307·12} \,.\supset \vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = X \mathbin{+_g} (Y \mathbin{-_s} X)</mrow>
+                <mrow>\amp [\text{*308·4·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·32} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat}_n \,.\, Y \in \mathrm{Rat} \,.\supset .\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = X \mathbin{+_g} (Y \mathbin{+_s} X \mathbin{|} \mathrm{Cnv})</mrow>
+                <mrow>\amp [\text{*308·4·321} \,.\, \text{*306·22}] \qquad\qquad\qquad\qquad\qquad\quad = (Y \mathbin{+_s} X \mathbin{|} \mathrm{Cnv}) \mathbin{-_s} X \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·43·32}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·323} \,.\, \text{*307·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X \in \mathrm{Rat} \,.\, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = X \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_s} X) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·321} \,.\, \text{*306·22}] \qquad\qquad\qquad\qquad\qquad\quad = X \mathbin{-_s} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_s} X)</mrow>
+                <mrow>\amp [\text{*308·17} \,.\, \text{*307·12}] \qquad\qquad\qquad\qquad\qquad\quad\; = Y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, X, Y \in \mathrm{Rat}_n \,.\supset .\, X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \mathbin{|} \mathrm{Cnv}) = Y \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [\text{*308·411}] \qquad\qquad\qquad\quad \supset .\, X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} = Y \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [\text{*308·412}] \qquad\qquad\qquad\quad \supset .\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = Y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·54 -->
+    <paragraphs xml:id="star-308-54">
+        <title>*308·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat}_g \,.\supset .\, (\exists Z) \,.\, Z \in \mathrm{Rat}_g \,.\, X \mathbin{+_g} Z = Y \qquad [\text{*308·53·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·55 -->
+    <paragraphs xml:id="star-308-55">
+        <title>*308·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X, Y, Z \in \mathrm{Rat}_g \,.\supset :\, X \mathbin{+_g} Z = Y \,.\equiv .\, X = Y \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·53·52·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \mathbin{+_g} Z = Y \,.\supset .\, Y \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv} = X \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·53·4} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, Y \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv} = X \,.\supset .\, X \mathbin{+_g} Z = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·56 -->
+    <paragraphs xml:id="star-308-56">
+        <title>*308·56</title>
+        <p>
+            <!-- A speck below the point after "(∃Z)" makes it look like ".,". -->
+            <md>
+                <mrow>\vdash :.\, X \lt_g Y \,.\equiv :\, X \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·52} \,.\, \text{*308·32} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_r Y \,.\equiv :\, X \in \mathrm{Rat} :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y : \tag{1}</mrow>
+                <mrow>\amp [\text{*306·52·25}] \supset :\, Y \in \mathrm{Rat} :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2)\, \frac{Y \mathbin{|} \mathrm{Cnv}, X \mathbin{|} \mathrm{Cnv}}{X, Y} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \gt_n Y \,.\supset :\, X \in \mathrm{Rat}_n :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z = X \mathbin{|} \mathrm{Cnv} :</mrow>
+                <mrow>\amp [\text{*308·55·412}] \supset :\, X \in \mathrm{Rat}_n :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y \tag{3}</mrow>
+            </md>
+            <!-- page 306 (PDF 320) -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·32·53} \,.\, \text{*306·23} \,.\supset \vdash :\, X \in \mathrm{Rat}_n \,.\, Y \in \mathrm{Rat} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} (Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv}) = Y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (\text{*307·03}) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_g Y \,.\supset :\, X \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*35·103} \,.\, (\text{*307·03}) \,.\supset \vdash :\, X \in \mathrm{Rat}_n - \iota\desc 0_q \,.\, Y \in \mathrm{Rat} \,.\supset .\, X \lt_g Y \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·55·412} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_n \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y \,.\supset .\, X \mathbin{|} \mathrm{Cnv} = Y \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Z \,.</mrow>
+                <mrow>\amp [\text{*306·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, X \gt_n Y \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\supset \vdash :.\, X \in \mathrm{Rat}_n :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y :\supset .\, X \lt_g Y \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (8) \,.\supset \vdash :.\, X \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y :\supset .\, X \lt_g Y \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (9) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·561 -->
+    <paragraphs xml:id="star-308-561">
+        <title>*308·561</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, X \lt_g Y \,.\equiv :\, Y \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X \mathbin{+_g} Z = Y</mrow>
+                <mrow>\amp [\text{*308·56·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·57 -->
+    <paragraphs xml:id="star-308-57">
+        <title>*308·57</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X \lt_g Y \,.\equiv .\, X \in \mathrm{Rat}_g \,.\, Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \in \mathrm{Rat} - \iota\desc 0_q \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\quad \equiv .\, Y \in \mathrm{Rat}_g \,.\, Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \in \mathrm{Rat} - \iota\desc 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·55·56·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_g Y \,.\equiv :\, X \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, Z = Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·55·561·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_g Y \,.\equiv :\, Y \in \mathrm{Rat}_g :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, Z = Y \mathbin{+_g} X \mathbin{|} \mathrm{Cnv} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·6 -->
+    <paragraphs xml:id="star-308-6">
+        <title>*308·6</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y, Z \in \mathrm{Rat} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z)</mrow>
+                <mrow>\amp [\text{*308·32} \,.\, \text{*306·22·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·601 -->
+    <paragraphs xml:id="star-308-601">
+        <title>*308·601</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y, Z \in \mathrm{Rat}_n \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the first line ends "*307·12" with no "⊃". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·323} \,.\, \text{*307·12}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Z \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·411}] \qquad\qquad\qquad\qquad = \{(X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}\} \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·6} \,.\, \text{*306·22}] \qquad\qquad = \{X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv})\} \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·411}] \qquad\qquad\qquad\qquad = X \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·323}] \qquad\qquad\qquad\qquad = X \mathbin{+_g} (Y \mathbin{+_g} Z) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·602 -->
+    <paragraphs xml:id="star-308-602">
+        <title>*308·602</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho, \sigma, \tau \in \mathrm{NC\,ind} \,.\, \mu, \rho, \tau \mathrel{\sim\in} \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands below the "+_s" of the last line on PDF 320. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma/\tau \lt_r \lambda/\mu \,.\supset .</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \,.</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_s} \nu/\rho = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \tag{1}</mrow>
+            </md>
+            <!-- page 307 (PDF 321) -->
+            <!-- As printed (600 dpi): the minus signs inside the braces of the second and fifth lines have no subscript; -->
+            <!-- "(μ ×c τ) -s (λ ×c σ)" in the third line has an italic s; "λ/μ +c ν/ρ" in line (5) has a c. -->
+            <!-- The ν of "ν/ρ" in the seventh line is printed broken. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu \mathbin{+_s} \nu/\rho \lt_r \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau</mrow>
+                <mrow>\amp \qquad\quad = [\{(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) - (\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) - (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho = [\{(\mu \times_{\mathrm{c}} \tau) \mathbin{-_s} (\lambda \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \mathbin{+_g} \nu/\rho</mrow>
+                <mrow>\amp [\text{*308·322·21}]</mrow>
+                <mrow>\amp \qquad\quad = [\{(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) - (\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) - (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·24·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu \lt_r \sigma/\tau \,.\, \sigma/\tau \lt_r \lambda/\mu \mathbin{+_s} \nu/\rho \,.\supset .</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \,.</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho = [\{(\mu \times_{\mathrm{c}} \sigma) -_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \mathbin{+_g} \nu/\rho</mrow>
+                <mrow>\amp [\text{*308·322·21}] = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·16·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu = \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \nu/\rho = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·12·53·17} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu +_{\mathrm{c}} \nu/\rho = \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = 0_q = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·61 -->
+    <paragraphs xml:id="star-308-61">
+        <title>*308·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X, Y, Z \in \mathrm{Rat} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{-_s} Z = (X \mathbin{-_s} Z) \mathbin{+_g} Y</mrow>
+                <mrow>\amp [\text{*308·602·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·62 -->
+    <paragraphs xml:id="star-308-62">
+        <title>*308·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\, Z \in \mathrm{Rat}_n \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The g of "Y +g Z" in the last line has lost its descender (600 dpi); read as g. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·33·321} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = (X \mathbin{+_g} Y) \mathbin{-_s} Z \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = (Y \mathbin{+_g} X) \mathbin{-_s} Z \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·61}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (Y \mathbin{-_s} Z \mathbin{|} \mathrm{Cnv}) \mathbin{+_g} X</mrow>
+                <mrow>\amp [\text{*308·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = X \mathbin{+_g} (Y \mathbin{-_s} Z \mathbin{|} \mathrm{Cnv})</mrow>
+                <mrow>\amp [\text{*308·321}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = X \mathbin{+_g} (Y \mathbin{+_g} Z) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·621 -->
+    <paragraphs xml:id="star-308-621">
+        <title>*308·621</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat}_n \,.\, Z \in \mathrm{Rat} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·62} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv}) \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv} = X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}) \,.</mrow>
+                <mrow>\amp [\text{*308·411}] \supset .\, (X \mathbin{+_g} Y) \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv} = X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{+_g} Z) \mathbin{|} \mathrm{Cnv}</mrow>
+                <mrow>\amp [\text{*308·411}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \{X \mathbin{+_g} (Y \mathbin{+_g} Z)\} \mathbin{|} \mathrm{Cnv} \,.</mrow>
+                <mrow>\amp [\text{*308·412}] \supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·63 -->
+    <paragraphs xml:id="star-308-63">
+        <title>*308·63</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands below the point after the first ⊢. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·6·601·62·621} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, X, Y, Z \in \mathrm{Rat}_g \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = X \mathbin{+_g} (Y \mathbin{+_g} Z) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·31·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sim(X, Y, Z \in \mathrm{Rat}_g) \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = \dot{\Lambda} \,.\, X \mathbin{+_g} (Y \mathbin{+_g} Z) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 308 (PDF 322) -->
+    <!-- Original: *308·71 -->
+    <paragraphs xml:id="star-308-71">
+        <title>*308·71</title>
+        <p>
+            <!-- A speck stands over the point after the first ⊃. -->
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat}_g \,.\, Z \lt_g Z' \,.\supset .\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z')</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·57} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Z' \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv} \in \mathrm{Rat} - \iota\desc 0_q \,.</mrow>
+                <mrow>\amp [\text{*308·56}] \qquad\qquad\qquad\quad \supset .\, (X \mathbin{+_g} Z) \lt_g \{(X \mathbin{+_g} Z) \mathbin{+_g} (Z' \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv})\} \,.</mrow>
+                <mrow>\amp [\text{*308·63·53}] \qquad\qquad\quad\; \supset .\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·72 -->
+    <paragraphs xml:id="star-308-72">
+        <title>*308·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') \,.\equiv .\, X \in \mathrm{Rat}_g \,.\, Z \lt_g Z'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Several subscripts g on this page have lost their descenders; read as g. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*308·33} \,.\supset \vdash :\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') \,.\supset .\, X, Z, Z' \in \mathrm{Rat}_g \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·57} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') \,.\supset .\, \{(X \mathbin{+_g} Z') \mathbin{+_g} (X \mathbin{+_g} Z) \mathbin{|} \mathrm{Cnv}\} \in \mathrm{Rat} - \iota\desc 0_q \,.</mrow>
+                <mrow>\amp [\text{*308·411·63·53}] \qquad\quad \supset .\, (Z' \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}) \in \mathrm{Rat} - \iota\desc 0_q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*308·57} \,.\supset \vdash :\, (X \mathbin{+_g} Z) \lt_g (X \mathbin{+_g} Z') \,.\supset .\, Z \lt_g Z' \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*308·71} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·8 -->
+    <paragraphs xml:id="star-308-8">
+        <title>*308·8</title>
+        <p>
+            <!-- The first 6 of "*306·64" is printed broken. -->
+            <md>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_g \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp [\text{*308·32·321·322·323} \,.\, \text{*306·64} \,.\, \text{*308·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *308·81 -->
+    <paragraphs xml:id="star-308-81">
+        <title>*308·81</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·8}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
