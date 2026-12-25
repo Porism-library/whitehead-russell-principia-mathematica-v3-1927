@@ -2,7 +2,1198 @@
 <!-- Original: *262. Finite ordinals -->
 <chapter xml:id="star-262" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Finite ordinals</title>
-    <p>
-        Not yet transcribed (printed pages 131-142).
-    </p>
+    <!-- page 131 (PDF 145) -->
+    <!-- The scan prints the heading "*262. FINITE ORDINALS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept as printed text. -->
+    <!-- Signs: the ordinal "greater" and "less" (a > or < with a dot) are \gtrdot and \lessdot, the ordinal "less than or -->
+    <!-- equal" (slanted bar, with a dot) is \ordleq, as in star-255; the cardinal signs, printed without the dot, are \gt, \lt, -->
+    <!-- \leqslant, \geqslant.  The struck-through sign of identity is \neq.  The sign of *181 (a dotted plus with an arrow, -->
+    <!-- P +→ x with a dot over the plus) is the macro \addtermdot, distinct from \addterm (*161, no dot).  -->
+
+    <!-- Original: italic heading "Summary of *262." -->
+    <paragraphs xml:id="star-262-summary">
+        <title>Summary of *262</title>
+
+        <p>
+            Finite ordinals are defined as the ordinals of finite well-ordered series;
+            infinite ordinals are defined as the ordinals of infinite well-ordered series.
+            In virtue of *261·42<!-- XREF: star-261, *261·42 -->, finite ordinals are those whose members have fields
+            which are inductive, and are also those whose members have fields which are
+            not reflexive. Finite ordinals have the formal properties which cardinals have
+            but which relation-numbers and ordinals in general do not have, <em>i.e.</em> their
+            sums and products are commutative, and the distributive law holds in the
+            form
+            <md>
+                <mrow>\mu \mathbin{\dot{\times}} (\nu \dot{+} \varpi) = (\mu \mathbin{\dot{\times}} \nu) \dot{+} (\mu \mathbin{\dot{\times}} \varpi),</mrow>
+            </md>
+            as well as in the form
+            <md>
+                <mrow>(\nu \dot{+} \varpi) \mathbin{\dot{\times}} \mu = (\nu \mathbin{\dot{\times}} \mu) \dot{+} (\varpi \mathbin{\dot{\times}} \mu),</mrow>
+            </md>
+            which was proved generally in *184·35<!-- XREF: Volume II, *184·35, not in this book -->.
+        </p>
+
+        <p>
+            The distinguishing properties of finite ordinals are most readily
+            established by means of their correspondence with inductive cardinals. In
+            general, two well-ordered series whose fields have the same cardinal need
+            not be ordinally similar, but when the cardinal of the fields is inductive,
+            the two series must be ordinally similar. Hence the ordinal of a <em>finite</em> well-ordered
+            series is determined by the cardinal of the field of the series. We
+            put generally
+            <md>
+                <mrow>\mu_r = \Omega \cap \breve{C}\pdesc\mu \quad \mathrm{Df}.</mrow>
+            </md>
+            <!-- A speck in the right margin of this display; not part of the text. -->
+            The result is that, if <m>\mu</m> is an inductive cardinal, <m>\mu_r</m> is the ordinal of all those
+            series whose fields have <m>\mu</m> members. Thus there is a one-one correspondence
+            of inductive cardinals and finite ordinals; and in virtue of this correspondence,
+            the formal properties of finite ordinals can be deduced from those of inductive
+            cardinals.
+        </p>
+
+        <p>
+            It will be observed that, according to the definitions already given,
+            <md>
+                <mrow>\vdash .\, 0_r = \Omega \cap \breve{C}\pdesc\Lambda \quad \text{by *250·43},</mrow>
+                <mrow>\vdash .\, 2_r = \Omega \cap \breve{C}\pdesc 2 \quad \text{by *250·44}.</mrow>
+            </md>
+            <!-- XREF: star-250, *250·43 -->
+            <!-- XREF: star-250, *250·44 -->
+            <!-- page 132 (PDF 146) -->
+            Hence the notations <m>0_r</m>, <m>2_r</m> are particular cases of the general notation <m>\mu_r</m>.
+            But in virtue of *200·12<!-- XREF: Volume II, *200·12, not in this book -->, we have, by the definition of <m>\mu_r</m>,
+            <md>
+                <mrow>\vdash .\, 1_r = \Lambda,</mrow>
+            </md>
+            so that <m>1_r</m> does not take its place in the series of finite ordinals.
+        </p>
+
+        <p>
+            Our definitions in this number are
+            <md>
+                <mrow>\mathrm{NO\,fin} = \mathrm{N}_0\mathrm{r}\pdesc\Omega\,\mathrm{fin} \quad \mathrm{Df},</mrow>
+                <mrow>\mathrm{NO\,infin} = \mathrm{N}_0\mathrm{r}\pdesc\Omega\,\mathrm{infin} \quad \mathrm{Df},</mrow>
+                <mrow>\mu_r = \Omega \cap \breve{C}\pdesc\mu \quad \mathrm{Df}.</mrow>
+            </md>
+            It will be observed that for the sake of convenience we have defined NO fin
+            and NO infin so as to exclude <m>\Lambda</m>. The definition of <m>\mu_r</m> is chiefly useful when
+            <m>\mu</m> is an inductive cardinal.
+        </p>
+
+        <p>
+            The number begins with various elementary propositions, partly embodying
+            the definitions, partly concerned with <m>\mu_r</m>. We have
+            <md>
+                <mrow>\amp \text{*262·12.}\quad \vdash :\, P \in \mu_r \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mu</mrow>
+                <mrow>\amp \text{*262·18.}\quad \vdash :\, \mu \in \mathrm{NC} \,.\, \exists!\,\mu_r \,.\supset .\, \mu = C\pdesc\mu_r</mrow>
+            </md>
+        </p>
+
+        <p>
+            This proposition does not require that <m>\mu_r</m> should be a relation-number.
+            If <m>\mu</m> is a reflexive cardinal, <m>\mu_r</m> is not a relation-number unless it is null,
+            because series of many different relation-numbers can be made with a given
+            cardinal number of terms. When <m>\mu</m> is a cardinal, <q><m>\exists!\,\mu_r</m></q> means that classes
+            having <m>\mu</m> terms can be well-ordered.
+            <md>
+                <mrow>\text{*262·19.}\quad \vdash :.\, \mu, \nu \in \mathrm{NC} \,.\, \exists!\,\mu_r \,.\supset :\, \mu = \nu \,.\equiv .\, \mu_r = \nu_r</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus the relation of <m>\mu</m> to <m>\mu_r</m> is one-one so long as <m>\mu</m> is the cardinal number
+            of a class which can be well-ordered.
+            <!-- A speck after "number" at the line end; not part of the text. -->
+        </p>
+
+        <p>
+            We next prove that if <m>\mu</m> is an inductive cardinal other than <m>\Lambda</m> or 1, <m>\mu_r</m> is
+            a finite ordinal, and that every finite ordinal is of the form <m>\mu_r</m> for an appropriate
+            <m>\mu</m>. We have
+            <!-- A speck between "μ_r" and "is", and one over the v of "have"; not part of the text. -->
+            <md>
+                <mrow>\amp \text{*262·21.}\quad \vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 1 \,.\supset .\, \exists!\,\mu_r</mrow>
+                <mrow>\amp \text{*262·24.}\quad \vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 1 \,.\supset .\, \mu_r \in \mathrm{NO\,fin}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We prove this by means of an inductive proof that two series are similar
+            if their fields are inductive and similar.
+            <md>
+                <mrow>\text{*262·26.}\quad \vdash :\, \alpha \in \mathrm{NO\,fin} \,.\equiv .\, (\exists\mu) \,.\, \mu \in \mathrm{N}_0\mathrm{C\,induct} - \iota\desc 1 \,.\, \alpha = \mu_r</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence we easily obtain the properties of finite ordinals from those of the
+            corresponding cardinals. Assuming that <m>\mu</m>, <m>\nu</m> are inductive cardinals other
+            than 1, we have
+            <!-- The comma after μ is printed like a full stop. -->
+            <md>
+                <mrow>\amp \text{*262·33.}\quad \mu_r \dot{+} \nu_r = (\mu +_{\mathrm{c}} \nu)_r</mrow>
+                <mrow>\amp \text{*262·35.}\quad \mu_r \dot{+} \dot{1} = (\mu +_{\mathrm{c}} 1)_r, \text{ if } \mu \neq 0,</mrow>
+                <mrow>\amp \text{*262·43.}\quad \mu_r \mathbin{\dot{\times}} \nu_r = (\mu \times_{\mathrm{c}} \nu)_r</mrow>
+            </md>
+            <!-- In *262·35 a speck after μ_r looks like a comma; not part of the text. -->
+            <!-- page 133 (PDF 147) -->
+            <md>
+                <mrow>\amp \text{*262·53.}\quad \mu_r \mathbin{\mathrm{exp}_r} \nu_r = (\mu^\nu)_r, \text{ if } \nu \neq 0,</mrow>
+                <mrow>\amp \text{*262·7.}\quad \mu \gt \nu \,.\equiv .\, \mu_r \gtrdot \nu_r</mrow>
+            </md>
+            Hence if <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are finite ordinals,
+            <md>
+                <mrow>\amp \text{*262·6.}\quad \alpha \dot{+} \beta = \beta \dot{+} \alpha</mrow>
+                <mrow>\amp \text{*262·61.}\quad \alpha \mathbin{\dot{\times}} \beta = \beta \mathbin{\dot{\times}} \alpha</mrow>
+                <mrow>\amp \text{*262·62.}\quad \alpha \mathbin{\dot{\times}} (\beta \dot{+} \gamma) = (\alpha \mathbin{\dot{\times}} \beta) \dot{+} (\alpha \mathbin{\dot{\times}} \gamma)</mrow>
+                <mrow>\amp \text{*262·63.}\quad (\alpha \mathbin{\dot{\times}} \beta) \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \gamma) \mathbin{\dot{\times}} (\beta \mathbin{\mathrm{exp}_r} \gamma)</mrow>
+            </md>
+            <!-- A speck over the 1 of the number "*262·61"; not part of the text. -->
+            Thus the arithmetic of finite ordinals obeys the same formal laws as the
+            arithmetic of inductive cardinals.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *262·01 -->
+    <paragraphs xml:id="star-262-01">
+        <title>*262·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{NO\,fin} = \mathrm{N}_0\mathrm{r}\pdesc\Omega\,\mathrm{fin} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·02 -->
+    <paragraphs xml:id="star-262-02">
+        <title>*262·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{NO\,infin} = \mathrm{N}_0\mathrm{r}\pdesc\Omega\,\mathrm{infin} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·03 -->
+    <paragraphs xml:id="star-262-03">
+        <title>*262·03</title>
+        <p>
+            <!-- The scan prints the defined sign as a μ with a speck over it and a subscript broken to a comma; read as μ_r, as in the summary (PDF 145, 146). -->
+            <md>
+                <mrow>\mu_r = \Omega \cap \breve{C}\pdesc\mu \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·1 -->
+    <paragraphs xml:id="star-262-1">
+        <title>*262·1</title>
+        <p>
+            <!-- The sign of equivalence is faint, showing only its middle bar. -->
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO\,fin} \,.\equiv .\, (\exists P) \,.\, P \in \Omega\,\mathrm{fin} \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \qquad [(\text{*262·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·11 -->
+    <paragraphs xml:id="star-262-11">
+        <title>*262·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO\,infin} \,.\equiv .\, (\exists P) \,.\, P \in \Omega\,\mathrm{infin} \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \qquad [(\text{*262·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·111 -->
+    <paragraphs xml:id="star-262-111">
+        <title>*262·111</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha \in \mathrm{NO\,fin} \,.\equiv :\, \alpha \in \mathrm{N}_0\mathrm{O} :\, \alpha \neq \dot{1} \dot{+} \alpha \,.\vee .\, \alpha = 0_r :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad \equiv :\, \alpha \in \mathrm{NO} :\, \alpha \neq \dot{1} \dot{+} \alpha \,.\vee .\, \alpha = 0_r</mrow>
+            </md>
+            <!-- In the second line the subscript of the last 0_r is broken to a comma-like mark (also in line (2) below). -->
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \alpha \in \mathrm{NO\,fin} \,.\equiv :\, \alpha \in \mathrm{N}_0\mathrm{O} :\, (\exists P) \,.\, P \in \Omega\,\mathrm{fin} \,.\, \alpha = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [\text{*261·36}] \qquad \equiv :\, \alpha \in \mathrm{N}_0\mathrm{O} :\, (\exists P) :\, \mathrm{Nr}\desc P \neq \dot{1} \dot{+} \mathrm{Nr}\desc P \,.\vee .\, P = \dot{\Lambda} :\, \alpha = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [(\text{*255·03})] \quad\ \equiv :\, \alpha \in \mathrm{N}_0\mathrm{O} :\, \alpha \neq \dot{1} \dot{+} \alpha \,.\vee .\, \alpha = 0_r : \tag{1}</mrow>
+                <mrow>\amp [\text{*180·4} \,.\, \text{*155·5}] \equiv :\, \alpha \in \mathrm{NO} :\, \alpha \neq \dot{1} \dot{+} \alpha \,.\vee .\, \alpha = 0_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·112 -->
+    <paragraphs xml:id="star-262-112">
+        <title>*262·112</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NO\,infin} \,.\equiv .\, \alpha \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\, \dot{1} \dot{+} \alpha = \alpha</mrow>
+                <mrow>\amp \qquad [\text{*262·111} \,.\, \mathrm{Transp} \,.\, \text{*261·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·12 -->
+    <paragraphs xml:id="star-262-12">
+        <title>*262·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mu_r \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mu \qquad [(\text{*262·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·13 -->
+    <paragraphs xml:id="star-262-13">
+        <title>*262·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Nr}\desc P \in \mathrm{NO\,fin} \,.\equiv .\, P \in \Omega\,\mathrm{fin} \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·1} \,.\supset \vdash :\, \mathrm{Nr}\desc P \in \mathrm{NO\,fin} \,.\equiv .\, (\exists Q) \,.\, Q \in \Omega\,\mathrm{fin} \,.\, \mathrm{Nr}\desc P = \mathrm{N}_0\mathrm{r}\desc Q \,.</mrow>
+                <mrow>\amp [\text{*152·35} \,.\, \text{*155·13}] \qquad\qquad\qquad\quad \equiv .\, (\exists Q) \,.\, Q \in \Omega\,\mathrm{fin} \,.\, P \mathrel{\mathrm{smor}} Q \,.</mrow>
+                <mrow>\amp [\text{*261·183}] \qquad\qquad\qquad\qquad\qquad\ \ \equiv .\, P \in \Omega\,\mathrm{fin} \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*261·42·14}] \qquad\qquad\qquad\qquad\qquad \equiv .\, P \in \Omega \,.\, C\desc P \in \mathrm{Cls\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- The signs of equivalence on this page (PDF 147) are faint, often showing only one bar; read as ≡ throughout. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 134 (PDF 148) -->
+    <!-- Original: *262·14 -->
+    <paragraphs xml:id="star-262-14">
+        <title>*262·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \in \mathrm{NO\,infin} \,.\equiv .\, P \in \Omega\,\mathrm{infin} \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mathrm{Cls\,refl}</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·15 -->
+    <paragraphs xml:id="star-262-15">
+        <title>*262·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \alpha \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \alpha \in \mathrm{NO\,fin} \,.\equiv .\, C\pdesc\alpha \in \mathrm{NC\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·13} \,.\, \text{*120·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{N}_0\mathrm{r}\desc P \in \mathrm{NO\,fin} \,.\equiv .\, P \in \Omega \,.\, \mathrm{N}_0\mathrm{c}\desc C\desc P \in \mathrm{NC\,induct} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{N}_0\mathrm{r}\desc P \in \mathrm{NO} \,.\supset :\, \mathrm{N}_0\mathrm{r}\desc P \in \mathrm{NO\,fin} \,.\equiv .\, \mathrm{N}_0\mathrm{c}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*152·7}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, C\pdesc\mathrm{N}_0\mathrm{r}\desc P \in \mathrm{NC\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*155·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·16 -->
+    <paragraphs xml:id="star-262-16">
+        <title>*262·16</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha \in \mathrm{N}_0\mathrm{O} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad \alpha \in \mathrm{NO\,infin} \,.\equiv .\, C\pdesc\alpha \mathrel{\sim\in} \mathrm{NC\,induct} \,.\equiv .\, C\pdesc\alpha \in \mathrm{NC\,refl}</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·17 -->
+    <paragraphs xml:id="star-262-17">
+        <title>*262·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P \in (\mathrm{Nc}\desc C\desc P)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*100·3} \,.\supset \vdash .\, C\desc P \in \mathrm{Nc}\desc C\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*262·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·18 -->
+    <paragraphs xml:id="star-262-18">
+        <title>*262·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC} \,.\, \exists!\,\mu_r \,.\supset .\, \mu = C\pdesc\mu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad \supset \vdash .\, C\pdesc\mu_r \subset \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad \supset \vdash :\, \alpha \in \mu \,.\, P \in \mu_r \,.\supset .\, \alpha, C\desc P \in \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*100·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mu \,.\, P \in \mu_r \,.\supset .\, \alpha \mathrel{\mathrm{sm}} C\desc P \,.</mrow>
+                <mrow>\amp [\text{*73·1}] \qquad\qquad\qquad \supset .\, (\exists S) \,.\, S \in 1 \to 1 \,.\, \alpha = \mathrm{D}\desc S \,.\, C\desc P = \convdom\desc S \,.</mrow>
+                <mrow>\amp [\text{*151·1} \,.\, \text{*150·23}] \quad \supset .\, (\exists S) \,.\, S \pmsemi P \mathrel{\mathrm{smor}} P \,.\, C\desc S \pmsemi P = \alpha \,.</mrow>
+                <mrow>\amp [\text{*251·111} \,.\, \text{*262·12}] \supset .\, (\exists S) \,.\, S \pmsemi P \in \Omega \,.\, C\desc S \pmsemi P = \alpha \,.</mrow>
+                <mrow>\amp [\text{*262·12} \,.\, \mathrm{Hp}] \qquad\ \ \supset .\, (\exists S) \,.\, S \pmsemi P \in \mu_r \,.\, C\desc S \pmsemi P = \alpha \,.</mrow>
+                <mrow>\amp [\text{*37·6}] \qquad\qquad\qquad \supset .\, \alpha \in C\pdesc\mu_r \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*10·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \subset C\pdesc\mu_r \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- The full stop at the end of the line of *73·1 is printed like an exclamation mark. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·19 -->
+    <paragraphs xml:id="star-262-19">
+        <title>*262·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu, \nu \in \mathrm{NC} \,.\, \exists!\,\mu_r \,.\supset :\, \mu = \nu \,.\equiv .\, \mu_r = \nu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,.\supset \vdash :\, \mu = \nu \,.\supset .\, \mu_r = \nu_r \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu_r = \nu_r \,.\supset .\, \mu = C\pdesc\nu_r</mrow>
+                <mrow>\amp [\text{*262·18}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\ = \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- The ν of line (2) is blotted with ink; read as ν, as the line above requires (= C"ν_r, by *262·18). -->
+        </p>
+    </paragraphs>
+
+    <!-- page 135 (PDF 149) -->
+    <!-- Original: *262·2 -->
+    <paragraphs xml:id="star-262-2">
+        <title>*262·2</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Cls\,induct} - 1 = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*261·29} \,.\supset \vdash .\, \mathrm{Cls\,induct} - 1 = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) - 1</mrow>
+                <mrow>\amp [\text{*200·12}] \qquad\qquad\qquad\qquad\qquad\quad = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·21 -->
+    <paragraphs xml:id="star-262-21">
+        <title>*262·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 1 \,.\supset .\, \exists!\,\mu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·2} \,.\, \text{*100·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha) \,.\, \alpha \in \mu \,.\, \alpha \in \mathrm{Cls\,induct} \,.\, \alpha \mathrel{\sim\in} 1 \,.</mrow>
+                <mrow>\amp [\text{*262·2}] \qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, (\exists\alpha, P) \,.\, \alpha \in \mu \,.\, P \in \Omega \,.\, C\desc P = \alpha \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\,\mu_r :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·211 -->
+    <paragraphs xml:id="star-262-211">
+        <title>*262·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{Cls\,induct} - 1 \,.\supset .\, \exists!\,(\mathrm{Nc}\desc\alpha)_r \cap t_{00}\desc\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·21} \,.\, \text{*103·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\,(\mathrm{N}_0\mathrm{c}\desc\alpha)_r \,.\, \alpha \in \mathrm{N}_0\mathrm{c}\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad \supset .\, (\exists P) \,.\, P \in (\mathrm{Nc}\desc\alpha)_r \,.\, C\desc P \in \mathrm{N}_0\mathrm{c}\desc\alpha \,.\, \alpha \in \mathrm{N}_0\mathrm{c}\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*63·13}] \qquad\qquad\qquad\qquad\ \ \supset .\, (\exists P) \,.\, P \in (\mathrm{Nc}\desc\alpha)_r \,.\, C\desc P \in t\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*64·24} \,.\, \text{*35·9}] \qquad\qquad\quad \supset .\, (\exists P) \,.\, P \in (\mathrm{Nc}\desc\alpha)_r \,.\, P \in t\desc(\alpha \uparrow \alpha) \,.</mrow>
+                <mrow>\amp [\text{*64·11}] \qquad\qquad\qquad\qquad\ \ \supset .\, \exists!\,(\mathrm{Nc}\desc\alpha)_r \cap t_{00}\desc\alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·212 -->
+    <paragraphs xml:id="star-262-212">
+        <title>*262·212</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \neq 0 \,.\, \mu \neq 1 \,.\, P \in (\mu +_{\mathrm{c}} 1)_r \,.\supset .\, P \restriction \convdom\desc P \in \mu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P \in \mu +_{\mathrm{c}} 1 \,.\, P \in \Omega \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*110·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, \mu \in \mathrm{NC} - \iota\desc\Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*93·103} \,.\, \text{*250·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P = \iota\desc B\desc P \cup \convdom\desc P \,.\, B\desc P \mathrel{\sim\in} \convdom\desc P \,.</mrow>
+                <mrow>\amp [\text{*110·63}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc\convdom\desc P +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [(1) \,.\, (2)] \qquad\qquad\qquad\qquad\qquad\qquad\ \ \supset .\, \mu +_{\mathrm{c}} 1 = \mathrm{Nc}\desc\convdom\desc P +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*120·311} \,.\, (1)] \qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu = \mathrm{Nc}\desc\convdom\desc P \,.\, P \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*202·55} \,.\, \text{*250·141}] \qquad\qquad\qquad\ \ \supset .\, \mu = \mathrm{Nc}\desc C\desc(P \restriction \convdom\desc P) \,.\, P \restriction \convdom\desc P \in \Omega \,.</mrow>
+                <mrow>\amp [\text{*262·12} \,.\, \text{*100·3} \,.\, (2)] \qquad\qquad\quad \supset .\, P \restriction \convdom\desc P \in \mu_r :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·213 -->
+    <paragraphs xml:id="star-262-213">
+        <title>*262·213</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \neq 0 \,.\, \mu \neq 1 :\, P, Q \in \mu_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad P, Q \in (\mu +_{\mathrm{c}} 1)_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·212·12} \,.\, \text{*120·124} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P, Q \in (\mu +_{\mathrm{c}} 1)_r \,.\supset .\, P \restriction \convdom\desc P, Q \restriction \convdom\desc Q \in \mu_r \,.\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*11·1} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\quad \supset .\, P \restriction \convdom\desc P \mathrel{\mathrm{smor}} Q \restriction \convdom\desc Q \,.\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*250·17}] \qquad\qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{smor}} Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 136 (PDF 150) -->
+    <!-- Original: *262·22 -->
+    <paragraphs xml:id="star-262-22">
+        <title>*262·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,induct} \,.\, P, Q \in \mu_r \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*153·101} \,.\, \text{*262·12} \,.\supset \vdash :\, P, Q \in 0_r \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*200·12} \,. \qquad\qquad\quad \supset \vdash .\, 1_r = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*10·53}] \qquad\qquad\qquad\quad\ \ \supset \vdash :\, P, Q \in 1_r \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*153·202} \,. \qquad\qquad\ \ \supset \vdash :\, P, Q \in 2_r \,.\supset .\, P \mathrel{\mathrm{smor}} Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*2·02} \,. \qquad \supset \vdash :.\, \mu = 0 \,.\vee .\, \mu = 1 :</mrow>
+                <mrow>\amp \qquad P, Q \in \mu_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q :\supset :\, P, Q \in (\mu +_{\mathrm{c}} 1)_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*262·213} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, P, Q \in \mu_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q :\supset :\, P, Q \in (\mu +_{\mathrm{c}} 1)_r \,.\supset_{P,Q} .\, P \mathrel{\mathrm{smor}} Q \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (1) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·23 -->
+    <paragraphs xml:id="star-262-23">
+        <title>*262·23</title>
+        <p>
+            <!-- The sign of equivalence is faint, showing only one bar. -->
+            <md>
+                <mrow>\vdash :.\, P, Q \in \Omega\,\mathrm{fin} \,.\supset :\, C\desc P \mathrel{\mathrm{sm}} C\desc Q \,.\equiv .\, P \mathrel{\mathrm{smor}} Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·17·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, C\desc P \mathrel{\mathrm{sm}} C\desc Q \,.\supset .\, P, Q \in (\mathrm{Nc}\desc C\desc P)_r \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*262·22}] \qquad\quad \supset .\, P \mathrel{\mathrm{smor}} Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*151·18} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above is the fundamental proposition in the theory of finite ordinals,
+            since it enables us to reduce relations among finite ordinals to relations among
+            the corresponding cardinals.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·24 -->
+    <paragraphs xml:id="star-262-24">
+        <title>*262·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc\Lambda - \iota\desc 1 \,.\supset .\, \mu_r \in \mathrm{NO\,fin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·21} \,. \qquad\qquad\qquad\ \ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\,\mu_r \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·22} \,. \qquad\qquad\qquad\ \ \supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\supset .\, \mu_r \subset \mathrm{Nr}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·12} \,.\, \text{*151·18} \,.\supset \vdash :\, P \in \mu_r \,.\supset .\, \mathrm{Nr}\desc P \subset \mu_r \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\supset .\, \mu_r = \mathrm{Nr}\desc P \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu_r \in \mathrm{NR} - \iota\desc\Lambda \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad\qquad\qquad\ \ \supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\supset .\, C\desc P \in \mathrm{Cls\,induct} \,.</mrow>
+                <mrow>\amp [\text{*262·13} \,.\, (4) \,.\, (5)] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu_r \in \mathrm{NO\,fin} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·241 -->
+    <paragraphs xml:id="star-262-241">
+        <title>*262·241</title>
+        <p>
+            <!-- Specks under the c of "Nc" here and under the C of line (2); not part of the text. -->
+            <md>
+                <mrow>\vdash :.\, \mu \in \mathrm{NC\,induct} \,.\, P \in \Omega \,.\supset :\, \mu_r = \mathrm{Nr}\desc P \,.\equiv .\, \mu = \mathrm{Nc}\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*100·3} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mu = \mathrm{Nc}\desc C\desc P \,.\supset .\, C\desc P \in \mu \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \in \mu_r \,.</mrow>
+                <mrow>\amp [\text{*152·45} \,.\, \text{*262·24}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mu_r = \mathrm{Nr}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*152·3} \,.\, \text{*262·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu_r = \mathrm{Nr}\desc P \,.\supset .\, \mu = C\pdesc\mathrm{Nr}\desc P</mrow>
+                <mrow>\amp [\text{*152·7}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu = \mathrm{Nc}\desc C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 137 (PDF 151) -->
+    <!-- Original: *262·25 -->
+    <paragraphs xml:id="star-262-25">
+        <title>*262·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \,.\equiv .\, \alpha \in \mathrm{NO\,fin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·1·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NO\,fin} \,.\supset .\, (\exists P) \,.\, P \in \Omega\,\mathrm{fin} \,.\, \alpha = \mathrm{Nr}\desc P \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*262·241}] \quad\ \supset .\, (\exists P) \,.\, P \in \Omega\,\mathrm{fin} \,.\, \alpha = \mathrm{Nr}\desc P \,.\, (\mathrm{Nc}\desc C\desc P)_r = \mathrm{Nr}\desc P \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*13·172}] \quad\ \ \supset .\, (\exists P) \,.\, \alpha = (\mathrm{Nc}\desc C\desc P)_r \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*200·12} \,.\, \text{*262·1} \,.\, \text{*155·13}] \supset .\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·24} \,.\supset \vdash :\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \,.\supset .\, \alpha \in \mathrm{NO\,fin} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- "*264·24" in line (2) is as printed (zoomed); *262·24 is presumably meant. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·26 -->
+    <paragraphs xml:id="star-262-26">
+        <title>*262·26</title>
+        <p>
+            <!-- The sign of equivalence is faint, showing only one bar. -->
+            <md>
+                <mrow>\amp \vdash :\, \alpha \in \mathrm{NO\,fin} \,.\equiv .\, (\exists\mu) \,.\, \mu \in \mathrm{N}_0\mathrm{C\,induct} - \iota\desc 1 \,.\, \alpha = \mu_r</mrow>
+                <mrow>\amp \qquad [\text{*262·25} \,.\, \text{*103·13·34}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·27 -->
+    <paragraphs xml:id="star-262-27">
+        <title>*262·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO\,fin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*180·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \alpha \,.\, Q \in \beta \,.\supset .\, P + Q \in \alpha \dot{+} \beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*251·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*180·111} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{Nc}\desc C\desc(P + Q) = \mathrm{Nc}\desc(C\desc P + C\desc Q)</mrow>
+                <mrow>\amp [\text{*110·3}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ = \mathrm{Nc}\desc C\desc P +_{\mathrm{c}} \mathrm{Nc}\desc C\desc Q \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·13} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{Nc}\desc C\desc P, \mathrm{Nc}\desc C\desc Q \in \mathrm{NC\,induct} \,.</mrow>
+                <mrow>\amp [\text{*120·45}] \qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mathrm{Nc}\desc C\desc P +_{\mathrm{c}} \mathrm{Nc}\desc C\desc Q \in \mathrm{NC\,induct} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*155·26} \,.\, \text{*251·122} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, P + Q \in \Omega \,.\, \alpha \dot{+} \beta = \mathrm{N}_0\mathrm{r}\desc(P + Q) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, C\desc(P + Q) \in \mathrm{Cls\,induct} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\, \text{*262·1} \,.\, \text{*261·42} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO\,fin} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·1} \,.\, \text{*155·13} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\,\alpha \,.\, \exists!\,\beta \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·271 -->
+    <paragraphs xml:id="star-262-271">
+        <title>*262·271</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\supset .\, \alpha \mathbin{\dot{\times}} \beta \in \mathrm{NO\,fin}</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·27, using *184·12} \,.\, \text{*166·12} \,.\, \text{*251·55} \,.\, \text{*120·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·272 -->
+    <paragraphs xml:id="star-262-272">
+        <title>*262·272</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \beta \in \mathrm{NO\,fin}</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·27, using *186·1} \,.\, \text{*176·14} \,.\, \text{*261·62} \,.\, \text{*120·52}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·31 -->
+    <paragraphs xml:id="star-262-31">
+        <title>*262·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC} \,.\supset .\, \mu_r \dot{+} \nu_r \subset (\mu +_{\mathrm{c}} \nu)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*180·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, Z \in \mu_r \dot{+} \nu_r \,.\equiv :\, (\exists P, Q) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu_r = \mathrm{N}_0\mathrm{r}\desc Q \,.\, Z \mathrel{\mathrm{smor}} (P + Q) : \tag{1}</mrow>
+                <mrow>\amp [\text{*180·111} \,.\, \text{*151·18}] \supset :\, (\exists P, Q) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu_r = \mathrm{N}_0\mathrm{r}\desc Q \,.\, C\desc Z \mathrel{\mathrm{sm}} (C\desc P + C\desc Q) :</mrow>
+                <mrow>\amp [\text{*155·12}] \qquad\qquad\quad\ \ \supset :\, (\exists P, Q) \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\, C\desc Z \mathrel{\mathrm{sm}} (C\desc P + C\desc Q) :</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\quad\ \ \supset :\, (\exists P, Q) \,.\, C\desc P \in \mu \,.\, C\desc Q \in \nu \,.\, C\desc Z \mathrel{\mathrm{sm}} (C\desc P + C\desc Q) :</mrow>
+                <mrow>\amp [\text{*110·21}] \qquad\qquad\quad\ \ \supset :\, \mathrm{Hp} \,.\supset .\, C\desc Z \in \mu +_{\mathrm{c}} \nu \tag{2}</mrow>
+                <!-- page 138 (PDF 152) -->
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*262·12} \,.\, \text{*155·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, Z \in \mu_r \dot{+} \nu_r \,.\supset .\, (\exists P, Q) \,.\, P, Q \in \Omega \,.\, Z \mathrel{\mathrm{smor}} (P + Q) \,.</mrow>
+                <mrow>\amp [\text{*251·25} \,.\, \text{*180·11·12} \,.\, (\text{*180·01})] \supset .\, Z \in \Omega \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*262·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Z \in \mu_r \dot{+} \nu_r \,.\supset .\, Z \in (\mu +_{\mathrm{c}} \nu)_r :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck before (2) at the right margin of PDF 151; the dot over the first : of line (1) is the second dot of ":."; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·32 -->
+    <paragraphs xml:id="star-262-32">
+        <title>*262·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,induct} \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\supset .\, P + Q \in \mu_r \dot{+} \nu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*200·12} \,.\, \text{*262·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu, \nu \in -\iota\desc 1 - \iota\desc\Lambda \,.</mrow>
+                <mrow>\amp [\text{*262·24}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu_r, \nu_r \in \mathrm{NO} \,.</mrow>
+                <mrow>\amp [\text{*180·21}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P + Q \in \mu_r \dot{+} \nu_r :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·33 -->
+    <paragraphs xml:id="star-262-33">
+        <title>*262·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\supset .\, \mu_r \dot{+} \nu_r = (\mu +_{\mathrm{c}} \nu)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,.\supset \vdash :.\, \mu = \Lambda \,.\vee .\, \nu = \Lambda :\supset :\, \mu_r = \Lambda \,.\vee .\, \nu_r = \Lambda :</mrow>
+                <mrow>\amp [\text{*180·4}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, \mu_r \dot{+} \nu_r = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*110·4} \,. \quad \supset \vdash :.\, \mu = \Lambda \,.\vee .\, \nu = \Lambda :\supset .\, \mu +_{\mathrm{c}} \nu = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\mu +_{\mathrm{c}} \nu)_r = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\supset .\, P + Q \in \mu_r \dot{+} \nu_r \,. \tag{3}</mrow>
+                <mrow>\amp [\text{*180·42} \,.\, \text{*152·45}] \qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r \dot{+} \nu_r = \mathrm{Nr}\desc(P + Q) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*262·31} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, P + Q \in (\mu +_{\mathrm{c}} \nu)_r \,.</mrow>
+                <mrow>\amp [\text{*120·45} \,.\, \text{*262·24}] \qquad\qquad\quad\ \ \supset .\, P + Q \in (\mu +_{\mathrm{c}} \nu)_r \,.\, (\mu +_{\mathrm{c}} \nu)_r \in \mathrm{NR} \,.</mrow>
+                <mrow>\amp [\text{*152·45}] \qquad\qquad\qquad\qquad\qquad\ \ \supset .\, (\mu +_{\mathrm{c}} \nu)_r = \mathrm{Nr}\desc(P + Q) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, \text{*10·23} \,.\, \text{*262·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\,\mu \,.\, \exists!\,\nu \,.\supset .\, \mu_r \dot{+} \nu_r = (\mu +_{\mathrm{c}} \nu)_r \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition still holds (as we shall now prove) when one of
+            <m>\mu</m> and <m>\nu</m> is equal to 1, but not both. When both are equal to 1, <m>\mu_r \dot{+} \nu_r = \Lambda</m>,
+            while <m>(\mu +_{\mathrm{c}} \nu)_r = 2_r</m>.
+            <!-- A speck on the o of "of"; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·34 -->
+    <paragraphs xml:id="star-262-34">
+        <title>*262·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC} - \iota\desc 0 \,.\supset .\, \mu_r \dot{+} \dot{1} \subset (\mu +_{\mathrm{c}} 1)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*181·2} \,.\supset \vdash :.\, Z \in \mu_r \dot{+} \dot{1} \,.\equiv :\, (\exists P, x) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, Z \mathrel{\mathrm{smor}} (P \addtermdot x) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*181·6} \,.\, \text{*152·7} \,.\supset \vdash :\, \dot{\exists}!\,P \,.\supset .\, \mathrm{Nc}\desc C\desc(P \addtermdot x) = \mathrm{Nc}\desc C\desc P +_{\mathrm{c}} 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, Z \in \mu_r \dot{+} \dot{1} \,.\supset .\, (\exists P) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \mathrm{Nc}\desc C\desc Z = \mathrm{Nc}\desc C\desc P +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*262·241·12}] \qquad\qquad\quad\ \supset .\, (\exists P) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \mathrm{Nc}\desc C\desc Z = \mu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*100·3}] \qquad\qquad\qquad\quad\ \ \supset .\, C\desc Z \in \mu +_{\mathrm{c}} 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*262·12} \,.\, \text{*155·12} \,.\supset \vdash :\, Z \in \mu_r \dot{+} \dot{1} \,.\supset .\, (\exists P) \,.\, P \in \Omega \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.</mrow>
+                <mrow>\amp [\text{*251·1·132}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r \dot{+} \dot{1} \in \mathrm{NO} \,.</mrow>
+                <mrow>\amp [\text{*251·122}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, Z \in \Omega \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*262·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Z \in \mu_r \dot{+} \dot{1} \,.\supset .\, Z \in (\mu +_{\mathrm{c}} 1)_r :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 139 (PDF 153) -->
+    <!-- Original: *262·341 -->
+    <paragraphs xml:id="star-262-341">
+        <title>*262·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,induct} \,.\, P \in \mu_r \,.\supset .\, P \addtermdot x \in \mu_r \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*200·12} \,.\, \text{*262·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \in -\iota\desc 1 - \iota\desc\Lambda \,.</mrow>
+                <mrow>\amp [\text{*262·24}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu_r \in \mathrm{NO} \,.</mrow>
+                <mrow>\amp [\text{*181·21}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \addtermdot x \in \mu_r \dot{+} \dot{1} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·35 -->
+    <paragraphs xml:id="star-262-35">
+        <title>*262·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, \mu_r \dot{+} \dot{1} = (\mu +_{\mathrm{c}} 1)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad \supset \vdash :\, \mu = \Lambda \,.\supset .\, \mu_r = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*181·4}] \qquad\qquad\qquad\qquad\qquad\ \ \supset .\, \mu_r \dot{+} \dot{1} = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*110·4} \,. \qquad\ \ \supset \vdash :\, \mu = \Lambda \,.\supset .\, \mu +_{\mathrm{c}} 1 = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\mu +_{\mathrm{c}} 1)_r = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·341} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\supset .\, P \addtermdot x \in \mu_r \dot{+} \dot{1} \,. \tag{3}</mrow>
+                <mrow>\amp [\text{*181·42} \,.\, \text{*152·45}] \qquad\qquad\qquad\quad \supset .\, \mu_r \dot{+} \dot{1} = \mathrm{Nr}\desc(P \addtermdot x) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*262·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\supset .\, P \addtermdot x \in (\mu +_{\mathrm{c}} 1)_r \,.</mrow>
+                <mrow>\amp [\text{*120·45} \,.\, \text{*262·24}] \qquad\qquad\qquad\quad \supset .\, P \addtermdot x \in (\mu +_{\mathrm{c}} 1)_r \,.\, (\mu +_{\mathrm{c}} 1)_r \in \mathrm{NR} \,.</mrow>
+                <mrow>\amp [\text{*152·45}] \qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\mu +_{\mathrm{c}} 1)_r = \mathrm{Nr}\desc(P \addtermdot x) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \exists!\,\mu_r \,.\supset .\, \mu_r \dot{+} \dot{1} = (\mu +_{\mathrm{c}} 1)_r :</mrow>
+                <mrow>\amp [\text{*262·21}] \qquad\qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\, \exists!\,\mu \,.\supset .\, \mu_r \dot{+} \dot{1} = (\mu +_{\mathrm{c}} 1)_r \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·36 -->
+    <paragraphs xml:id="star-262-36">
+        <title>*262·36</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \in \mathrm{NC\,induct} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, \dot{1} \dot{+} \mu_r = (1 +_{\mathrm{c}} \mu)_r</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·35, by means of analogues of *262·34·341}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·41 -->
+    <paragraphs xml:id="star-262-41">
+        <title>*262·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC} \,.\supset .\, \mu_r \mathbin{\dot{\times}} \nu_r \subset (\mu \times_{\mathrm{c}} \nu)_r</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·31, using *184·1·5} \,.\, \text{*113·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·42 -->
+    <paragraphs xml:id="star-262-42">
+        <title>*262·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,induct} \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\supset .\, P \times Q \in \mu_r \mathbin{\dot{\times}} \nu_r</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·32, using *184·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·43 -->
+    <paragraphs xml:id="star-262-43">
+        <title>*262·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\supset .\, \mu_r \mathbin{\dot{\times}} \nu_r = (\mu \times_{\mathrm{c}} \nu)_r</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·33, using *184·11} \,.\, \text{*113·204} \,.\, \text{*184·15} \,.\, \text{*120·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·51 -->
+    <paragraphs xml:id="star-262-51">
+        <title>*262·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC} \,.\, \nu \in \mathrm{NC\,induct} \,.\supset .\, \mu_r \mathbin{\mathrm{exp}_r} \nu_r \subset (\mu^\nu)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*186·5} \,.\supset \vdash :\, \mu_r, \nu_r \in \mathrm{N}_0\mathrm{R} \,.\, \nu \neq 0 \,.\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, C\desc R \in (C\pdesc\mu_r)^{C\pdesc\nu_r} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*186·11} \,.\supset \vdash :\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, \exists!\,\mu_r \,.\, \exists!\,\nu_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*262·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \neq 0 \,.\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, C\desc R \in \mu^\nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·12} \,. \qquad\qquad \supset \vdash .\, \mu_r \subset \Omega \,.</mrow>
+                <mrow>\amp [(2) \,.\, \text{*251·1} \,.\, \text{*186·11}] \supset \vdash :\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, \mu_r \in \mathrm{NO} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·24} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \neq 1 \,.\, \nu \neq \Lambda \,.\supset .\, \nu_r \in \mathrm{NO\,fin} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\, (5) \,.\, \text{*261·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \neq 1 \,.\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, R \in \Omega \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*200·12} \,.\supset \vdash :\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, \nu \neq 1 \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (6) \,.\, (7) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \mu_r \mathbin{\mathrm{exp}_r} \nu_r \,.\supset .\, R \in \Omega \,.\, C\desc R \in \mu^\nu \,.</mrow>
+                <mrow>\amp [\text{*262·12}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R \in (\mu^\nu)_r :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 140 (PDF 154) -->
+    <!-- Original: *262·52 -->
+    <paragraphs xml:id="star-262-52">
+        <title>*262·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,induct} \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\supset .\, (P \mathbin{\mathrm{exp}} Q) \in (\mu_r \mathbin{\mathrm{exp}_r} \nu_r)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*200·12} \,.\, \text{*262·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu, \nu \in -\iota\desc 1 - \iota\desc\Lambda \,.</mrow>
+                <mrow>\amp [\text{*262·24}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu_r, \nu_r \in \mathrm{NO} \,.</mrow>
+                <mrow>\amp [\text{*186·13} \,.\, \text{*152·45}] \qquad\qquad\qquad\qquad\ \ \supset .\, (P \mathbin{\mathrm{exp}} Q) \in (\mu_r \mathbin{\mathrm{exp}_r} \nu_r) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·53 -->
+    <paragraphs xml:id="star-262-53">
+        <title>*262·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \nu \neq 0 \,.\supset .\, \mu_r \mathbin{\mathrm{exp}_r} \nu_r = (\mu^\nu)_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·12} \,.\, \text{*186·11} \,. \quad \supset \vdash :.\, \mu = \Lambda \,.\vee .\, \nu = \Lambda :\supset .\, \mu_r \mathbin{\mathrm{exp}_r} \nu_r = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*116·204} \,.\, \text{*262·12} \,.\supset \vdash :.\, \mu = \Lambda \,.\vee .\, \nu = \Lambda :\supset .\, (\mu^\nu)_r = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu_r \,.\, Q \in \nu_r \,.\supset .\, (P \mathbin{\mathrm{exp}} Q) \in (\mu_r \mathbin{\mathrm{exp}_r} \nu_r) \,. \tag{3}</mrow>
+                <mrow>\amp [\text{*186·13} \,.\, \text{*152·45}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{Nr}\desc(P \mathbin{\mathrm{exp}} Q) = \mu_r \mathbin{\mathrm{exp}_r} \nu_r \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*262·51} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, (P \mathbin{\mathrm{exp}} Q) \in (\mu^\nu)_r \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*120·52} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \mu^\nu \in \mathrm{NC\,induct} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,. \qquad\qquad\qquad\quad\ \ \supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \exists!\,(\mu^\nu)_r \,.</mrow>
+                <mrow>\amp [\text{*200·12} \,.\, \text{*262·12}] \qquad\qquad\qquad\quad\ \ \supset .\, \mu^\nu \neq 1 \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, \text{*262·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu^\nu)_r \in \mathrm{NO} \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (8) \,.\, \text{*152·45} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \mathrm{Nr}\desc(P \mathbin{\mathrm{exp}} Q) = (\mu^\nu)_r \,.</mrow>
+                <mrow>\amp [(4)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r \mathbin{\mathrm{exp}_r} \nu_r = (\mu^\nu)_r \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (9) \,.\, \text{*262·21} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \exists!\,\mu \,.\, \exists!\,\nu \,.\supset .\, \mu_r \mathbin{\mathrm{exp}_r} \nu_r = (\mu^\nu)_r \tag{10}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (10) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks after "*262·12]" in the line of (7) and before "(3)"; not part of the text. -->
+        </p>
+        <p>
+            We are now in a position to establish the commutative property of
+            addition and multiplication of finite ordinals. This is effected by means
+            of <xref ref="star-262-33" text="custom">*262·33</xref> and <xref ref="star-262-43" text="custom">*262·43</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·6 -->
+    <paragraphs xml:id="star-262-6">
+        <title>*262·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\supset .\, \alpha \dot{+} \beta = \beta \dot{+} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.</mrow>
+                <mrow>\amp [\text{*13·12}] \ \ \supset .\, (\exists\mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha \dot{+} \beta = \mu_r \dot{+} \nu_r \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.</mrow>
+                <mrow>\amp [\text{*262·33}] \supset .\, (\exists\mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha \dot{+} \beta = (\mu +_{\mathrm{c}} \nu)_r \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.</mrow>
+                <mrow>\amp [\text{*110·51}] \supset .\, (\exists\mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha \dot{+} \beta = (\nu +_{\mathrm{c}} \mu)_r \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.</mrow>
+                <mrow>\amp [\text{*262·33}] \supset .\, (\exists\mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha \dot{+} \beta = \nu_r \dot{+} \mu_r \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.</mrow>
+                <mrow>\amp [\text{*13·22}] \ \ \supset .\, \alpha \dot{+} \beta = \beta \dot{+} \alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·61 -->
+    <paragraphs xml:id="star-262-61">
+        <title>*262·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\supset .\, \alpha \mathbin{\dot{\times}} \beta = \beta \mathbin{\dot{\times}} \alpha</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·6, using *262·43 and *113·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·62 -->
+    <paragraphs xml:id="star-262-62">
+        <title>*262·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta, \gamma \in \mathrm{NO\,fin} \,.\supset .\, \alpha \mathbin{\dot{\times}} (\beta \dot{+} \gamma) = (\alpha \mathbin{\dot{\times}} \beta) \dot{+} (\alpha \mathbin{\dot{\times}} \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·27·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \mathbin{\dot{\times}} (\beta \dot{+} \gamma) = (\beta \dot{+} \gamma) \mathbin{\dot{\times}} \alpha</mrow>
+                <mrow>\amp [\text{*184·35}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\beta \mathbin{\dot{\times}} \alpha) \dot{+} (\gamma \mathbin{\dot{\times}} \alpha)</mrow>
+                <mrow>\amp [\text{*262·61}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\alpha \mathbin{\dot{\times}} \beta) \dot{+} (\alpha \mathbin{\dot{\times}} \gamma) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the 1 of "*262·61" in the last line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 141 (PDF 155) -->
+    <!-- Original: *262·63 -->
+    <paragraphs xml:id="star-262-63">
+        <title>*262·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta, \gamma \in \mathrm{NO\,fin} \,.\supset .\, (\alpha \mathbin{\dot{\times}} \beta) \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \gamma) \mathbin{\dot{\times}} (\beta \mathbin{\mathrm{exp}_r} \gamma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·26} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\mu, \nu, \varpi) \,.\, \mu, \nu, \varpi \in \mathrm{NC\,induct} - \iota\desc 1 \,.\, \alpha = \mu_r \,.\, \beta = \nu_r \,.\, \gamma = \varpi_r \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·43} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \varpi \in \mathrm{NC\,induct} - \iota\desc 1 \,.\supset .\, (\mu_r \mathbin{\dot{\times}} \nu_r) \mathbin{\mathrm{exp}_r} \varpi_r = (\mu \times_{\mathrm{c}} \nu)_r \mathbin{\mathrm{exp}_r} \varpi_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·602} \,.\supset \vdash :\, \mu = 0 \,.\, \nu = 0 \,.\supset .\, \mu \times_{\mathrm{c}} \nu \neq 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·631} \,.\supset \vdash :\, \mu, \nu \in \mathrm{NC} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, \mu \times_{\mathrm{c}} \nu \neq 1 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \quad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mu \times_{\mathrm{c}} \nu \neq 1 \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·5} \,. \quad\ \ \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mu \times_{\mathrm{c}} \nu \in \mathrm{NC\,induct} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\, \text{*262·53} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, \varpi \neq 0_r \,.\supset .\, (\mu \times_{\mathrm{c}} \nu)_r \mathbin{\mathrm{exp}_r} \varpi_r = \{(\mu \times_{\mathrm{c}} \nu)^\varpi\}_r</mrow>
+                <mrow>\amp [\text{*116·55}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\mu^\varpi \times_{\mathrm{c}} \nu^\varpi)_r \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·652} \,.\supset \vdash :\, \mathrm{Hp}\,(7) \,.\, \mu \neq 0_r \,.\supset .\, \mu^\varpi \geqslant \mu \times_{\mathrm{c}} \varpi \,.</mrow>
+                <mrow>\amp [\text{*117·631}] \qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu^\varpi \neq 1 \tag{8}</mrow>
+                <mrow>\amp \vdash .\, \text{*116·311} \,.\supset \vdash :\, \mathrm{Hp}\,(7) \,.\, \mu = 0_r \,.\supset .\, \mu^\varpi \neq 1 \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (8) \,.\, (9) \,. \quad \supset \vdash :\, \mathrm{Hp}\,(7) \,.\supset .\, \mu^\varpi \neq 1 \tag{10}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp}\,(7) \,.\supset .\, \nu^\varpi \neq 1 \tag{11}</mrow>
+                <mrow>\amp \vdash .\, (10) \,.\, (11) \,.\, \text{*120·52} \,.\, \text{*262·43} \,.\supset \vdash :\, \mathrm{Hp}\,(7) \,.\supset .\, (\mu^\varpi \times_{\mathrm{c}} \nu^\varpi)_r = (\mu^\varpi)_r \mathbin{\dot{\times}} (\nu^\varpi)_r</mrow>
+                <mrow>\amp [\text{*262·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\mu_r \mathbin{\mathrm{exp}_r} \varpi_r) \mathbin{\dot{\times}} (\nu_r \mathbin{\mathrm{exp}_r} \varpi_r) \tag{12}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (7) \,.\, (12) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(7) \,.\supset .\, (\mu_r \mathbin{\dot{\times}} \nu_r) \mathbin{\mathrm{exp}_r} \varpi_r = (\mu_r \mathbin{\mathrm{exp}_r} \varpi_r) \mathbin{\dot{\times}} (\nu_r \mathbin{\mathrm{exp}_r} \varpi_r) \tag{13}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (13) \,.\, \text{*262·19} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \gamma \neq 0_r \,.\supset .\, (\alpha \mathbin{\dot{\times}} \beta) \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \gamma) \mathbin{\dot{\times}} (\beta \mathbin{\mathrm{exp}_r} \gamma) \tag{14}</mrow>
+                <mrow>\amp \vdash .\, \text{*186·2} \,.\, \text{*184·16} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \gamma = 0_r \,.\supset .\, (\alpha \mathbin{\dot{\times}} \beta) \mathbin{\mathrm{exp}_r} \gamma = 0_r \,.\, (\alpha \mathbin{\mathrm{exp}_r} \gamma) \mathbin{\dot{\times}} (\beta \mathbin{\mathrm{exp}_r} \gamma) = 0_r \tag{15}</mrow>
+                <mrow>\amp \vdash .\, (14) \,.\, (15) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In line (2) the comma after ν is printed like a semicolon; in the line of (7) a speck over the sign of identity -->
+            <!-- (it looks like a dotted =); a speck after the full stop of the line of *117·652; none is part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·64 -->
+    <paragraphs xml:id="star-262-64">
+        <title>*262·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO\,fin} \,.\supset .\, \alpha \dot{+} \dot{1} = \dot{1} \dot{+} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·35·36·26} \,.\, \text{*110·51} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \neq 0_r \,.\supset .\, \alpha \dot{+} \dot{1} = \dot{1} \dot{+} \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*161·2·201} \,. \qquad\qquad\qquad\ \supset \vdash :\, \alpha = 0_r \,.\supset .\, \alpha \dot{+} \dot{1} = 0_r \,.\, \dot{1} \dot{+} \alpha = 0_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·65 -->
+    <paragraphs xml:id="star-262-65">
+        <title>*262·65</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (\beta \dot{+} \dot{1}) = (\alpha \mathbin{\dot{\times}} \beta) \dot{+} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \mathbin{\dot{\times}} (\beta \dot{+} \dot{1}) = (\beta \dot{+} \dot{1}) \mathbin{\dot{\times}} \alpha</mrow>
+                <mrow>\amp [\text{*184·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\beta \mathbin{\dot{\times}} \alpha) \dot{+} \alpha</mrow>
+                <mrow>\amp [\text{*262·61}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\alpha \mathbin{\dot{\times}} \beta) \dot{+} \alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·66 -->
+    <paragraphs xml:id="star-262-66">
+        <title>*262·66</title>
+        <p>
+            <!-- The 1 in (1 +̇ β) is printed without a dot (misprint for the ordinal 1̇); kept as printed. -->
+            <md>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (1 \dot{+} \beta) = \alpha \dot{+} (\alpha \mathbin{\dot{\times}} \beta)</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *262·65}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 142 (PDF 156) -->
+    <!-- Original: *262·7 -->
+    <paragraphs xml:id="star-262-7">
+        <title>*262·7</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mu, \nu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\supset :\, \mu \gt \nu \,.\equiv .\, \mu_r \gtrdot \nu_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·21} \,.\, \text{*117·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \gt \nu \,.\supset .\, \exists!\,\mu_r \,.\, \exists!\,\nu_r \,.</mrow>
+                <mrow>\amp [\text{*262·18}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu = C\pdesc\mu_r \,.\, \nu = C\pdesc\nu_r \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*255·76} \,.\, \text{*262·24}] \qquad\qquad\qquad\qquad\ \ \supset .\, \mu_r \gtrdot \nu_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·441} \,.\supset \vdash :\, \mathrm{Hp} \,.\, {\sim}(\mu \gt \nu) \,.\supset .\, \mu \leqslant \nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mu \lt \nu \,.\supset .\, \mu_r \lessdot \nu_r \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = \mathrm{sm}\pdesc\nu \,.\supset .\, (\exists P) \,.\, \mu = \mathrm{N}_0\mathrm{c}\desc C\desc P \,.\, \mu = \mathrm{sm}\pdesc\nu \,.</mrow>
+                <mrow>\amp [\text{*103·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\exists P) \,.\, \mu = \mathrm{N}_0\mathrm{c}\desc C\desc P \,.\, \nu = \mathrm{Nc}\desc C\desc P \,.</mrow>
+                <mrow>\amp [\text{*262·241}] \qquad\qquad\qquad\qquad\qquad\qquad\ \supset .\, (\exists P) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu_r = \mathrm{Nr}\desc P \,.</mrow>
+                <mrow>\amp [\text{*155·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r = \mathrm{smor}\pdesc\nu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, \text{*117·104} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \nu \,.\supset .\, \mu_r \ordleq \nu_r \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (6) \,.\, \text{*255·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\, {\sim}(\mu \gt \nu) \,.\supset .\, {\sim}(\mu_r \gtrdot \nu_r) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Line (5) ends "smor"ν" as printed (zoomed at 600 dpi), with no subscript r. A speck after ν_r in the first line. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·71 -->
+    <paragraphs xml:id="star-262-71">
+        <title>*262·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO\,fin} - \iota\desc 0_r \,.\supset .\, (\exists\beta) \,.\, \beta \in \mathrm{NO\,fin} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha = \beta \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·11} \,.\, \text{*261·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\,\alpha \cap \convdom\desc(B \mid \mathrm{Cnv}) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*204·483} \,.\, (\text{*181·04}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·8 -->
+    <paragraphs xml:id="star-262-8">
+        <title>*262·8</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha, \beta \in \mathrm{NO} \,.\, \gamma \in \mathrm{NO\,fin} \,.\, \alpha \lessdot \beta \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \lessdot \beta \mathbin{\mathrm{exp}_r} \gamma \qquad [\text{*261·64}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·81 -->
+    <paragraphs xml:id="star-262-81">
+        <title>*262·81</title>
+        <p>
+            <!-- "α β" with no comma between them, as printed (zoomed). -->
+            <md>
+                <mrow>\vdash :\, \alpha\ \beta \in \mathrm{N}_0\mathrm{O} \,.\, \gamma \in \mathrm{NO\,fin} \,.\, \alpha \mathbin{\mathrm{exp}_r} \gamma = \beta \mathbin{\mathrm{exp}_r} \gamma \,.\supset .\, \alpha = \mathrm{smor}\pdesc\beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*262·8} \,.\, \mathrm{Transp} \,.\, \text{*255·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, {\sim}(\alpha \lessdot \beta) \,.\, {\sim}(\alpha \gtrdot \beta) \,.</mrow>
+                <mrow>\amp [\text{*255·112}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \alpha = \mathrm{smor}\pdesc\beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·82 -->
+    <paragraphs xml:id="star-262-82">
+        <title>*262·82</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{NO\,fin} \,.\, \beta \in \mathrm{NO\,infin} \,.\supset .\, \alpha \lessdot \beta \qquad [\text{*261·65}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·83 -->
+    <paragraphs xml:id="star-262-83">
+        <title>*262·83</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\, \beta, \gamma \in \mathrm{NO\,fin} \,.\, \beta \lessdot \gamma \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \beta \lessdot \alpha \mathbin{\mathrm{exp}_r} \gamma</mrow>
+            </md>
+            <!-- A blot in the right margin beside this line; not part of the text. -->
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·33} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists\varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \gamma = \beta \dot{+} \varpi \,.\vee .\, \beta \neq 0_r \,.\, \gamma = \beta \dot{+} \dot{1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*254·51} \,.\supset \vdash :\, Q \mathrel{\dot{\subset}} P \,.\supset .\, {\sim}(P \mathrel{\mathrm{less}} Q) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*255·1} \,.\supset \vdash :\, \gamma = \beta \dot{+} \varpi \,.\supset .\, {\sim}(\gamma \lessdot \varpi) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*262·82} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \gamma = \beta \dot{+} \varpi \,.\supset .\, \varpi \in \mathrm{NO\,fin} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*186·14} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\, \varpi \neq 0_r \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} (\alpha \mathbin{\mathrm{exp}_r} \varpi) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·71·272} \,.\supset \vdash :\, \mathrm{Hp}\,(5) \,.\supset .\, (\exists\delta) \,.\, \delta \in \mathrm{NR} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha \mathbin{\mathrm{exp}_r} \beta = \delta \dot{+} \dot{1} \,.</mrow>
+                <mrow>\amp [(5) \,.\, (4) \,.\, \text{*255·573}] \qquad\qquad\qquad\qquad \supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·51} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\, \varpi \neq 0_r \,.\, \beta = 0_r \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*186·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta \neq 0_r \,.\, \gamma = \beta \dot{+} \dot{1} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} \beta \,.</mrow>
+                <mrow>\amp [\text{*262·71} \,.\, \text{*255·573}] \qquad\qquad\qquad\qquad\quad \supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Line (2): the inclusion sign has a dot in its opening (relational inclusion), written \mathrel{\dot{\subset}} as in star-260. -->
+            <!-- The line before (8) ends "(α exp_r β) ×̇ β" as printed (zoomed at 600 dpi). -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *262·84 -->
+    <paragraphs xml:id="star-262-84">
+        <title>*262·84</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\, Q, R \in \Omega\,\mathrm{fin} \,.\, Q \mathrel{\mathrm{less}} R \,.\supset .\, P^Q \mathrel{\mathrm{less}} P^R \qquad [\text{*262·83}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>

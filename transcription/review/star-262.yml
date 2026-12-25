@@ -1,0 +1,10 @@
+entry: star-262
+decisions:
+  - pdf_page: 155
+    where: "*262·66, enunciation, (1 +̇ β)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the 1 in α ×̇ (1 +̇ β) is printed without a dot, unlike the dotted signs beside it. The transcription had supplied the dot; now kept as printed, with a comment noting the misprint for the ordinal 1̇."
+summary: "The single finding was confirmed on the scan: the undotted 1 in *262·66 had been silently mended to 1̇. It is now kept as printed, with a comment. Nothing else needed changing."
