@@ -2,7 +2,777 @@
 <!-- Original: *256. The series of ordinals -->
 <chapter xml:id="star-256" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The series of ordinals</title>
-    <p>
-        Not yet transcribed (printed pages 73-80).
-    </p>
+    <!-- page 73 (PDF 87) -->
+    <!-- The scan prints the heading "*256. THE SERIES OF ORDINALS." in the lower half of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links, as in star-254. -->
+    <!-- Signs: \lessdot is the ordinal "less than", printed as < with a point inside its angle (*255); -->
+    <!-- \gtrdot the converse; \lesseqdot (book macro) the same sign with a slanted bar below. -->
+    <!-- \mathbin{\dot{\cup}} is the dotted cup (relational sum), \relsum the + with an arrow up (*160). \fieldlim is the bracket-like sign with a barb at top and foot -->
+    <!-- (P_s ... D'P_s, *36), \restriction the hook with a barb at the top only (N_0r ... D'P_s, *35), -->
+    <!-- \pmsemi the relative product, \addterm the sign of *161 (+ over an arrow), \dot{\subset} relational -->
+    <!-- inclusion.  P_\varsigma is the P with the final-sigma subscript of *213 (as in star-254). -->
+
+    <!-- Original: italic heading "Summary of *256." -->
+    <paragraphs xml:id="star-256-summary">
+        <title>Summary of *256</title>
+
+        <p>
+            In the present number, we have to consider the series of ordinals in order
+            of magnitude. Propositions on this subject deserve close attention, because
+            it is in this connection that Burali-Forti<rsq/>s paradox<!-- Original: footnote * --><fn><q>Una questione sui numeri transfiniti,</q> <pubtitle>Rendiconti del circolo matematico di Palermo</pubtitle>,
+            Vol. xi. (1897).</fn><!-- The volume number is printed in small capitals. --> arises. This paradox, as
+            we shall show in the present number, is avoided by the doctrine of types.
+            But before discussing the paradox, it will be well to explain various propositions
+            which raise no difficulty.
+        </p>
+
+        <p>
+            For convenience of notation, we shall, in the present number, employ the
+            letter <m>M</m> for the relation <q><m>\lessdot</m></q>. (This letter is chosen as the initial of
+            <q>minor.</q>) Thus <q><m>\alpha M\beta</m></q> means that <m>\alpha</m> and <m>\beta</m> are ordinals of which <m>\alpha</m> is less
+            than <m>\beta</m>. <m>\overrightarrow{M}\desc\beta</m> will be the class of ordinals less than <m>\beta</m>, <m>\breve{M}_1\desc\beta</m> will be <m>\beta \dot{+} \dot{1}</m>,
+            and <m>M_1\desc\beta</m>, when it exists, will be such that either <m>M_1\desc\beta \dot{+} \dot{1} = \beta</m>, or
+            <m>\beta = 2_r \,.\, M_1\desc\beta = 0_r</m>. Thus <m>\convdom\desc M_1</m> is the class of ordinals having immediate
+            predecessors, and <m>\overrightarrow{B}\desc M_1</m> is the class of ordinals not having immediate predecessors.
+        </p>
+
+        <p>
+            We have (<xref ref="star-256-12" text="custom">*256·12</xref>)
+            <md>
+                <mrow>\vdash :.\, \alpha M\beta \,.\equiv :\, \alpha, \beta \in \mathrm{N}_0\mathrm{O} :\, (\exists\gamma) \,.\, \gamma \in \mathrm{NO} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \beta = \alpha \dot{+} \gamma,</mrow>
+            </md>
+            that is, one ordinal is less than another when something not zero can be
+            added to the first to make it equal to the second;
+            <md>
+                <mrow>\text{*256·11.} \quad \vdash :\, P \in \Omega \,.\supset .\, \overrightarrow{M}\desc\mathrm{Nr}\desc P = \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> the numbers less than that of <m>P</m> are the numbers of the proper
+            segments of <m>P</m>. Also, if <m>P \in \Omega</m>,
+            <md>
+                <mrow>M \fieldlim \overrightarrow{M}\desc\mathrm{Nr}\desc P = \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \,.\, \mathrm{N}_0\mathrm{r} \restriction \mathrm{D}\desc P_\varsigma \in 1 \to 1 \qquad (\text{*256·2·201}),</mrow>
+            </md>
+            so that (<xref ref="star-256-202" text="custom">*256·202</xref>) the series of ordinals less than that of <m>P</m> is similar to the
+            series of the proper segments of <m>P</m>, <em>i.e.</em> to <m>P \fieldlim \convdom\desc P</m> (in virtue of <xref ref="star-253-22" text="custom">*253·22</xref>).
+            It follows (<xref ref="star-256-22" text="custom">*256·22</xref>) that every section of <m>M</m> is well-ordered, and therefore
+            that <m>M</m> is well-ordered (<xref ref="star-256-3" text="custom">*256·3</xref>), <em>i.e.</em> that the ordinals in order of magnitude
+            form a well-ordered series.
+        </p>
+
+        <!-- page 74 (PDF 88) -->
+        <p>
+            For the purposes of the present number, it is convenient to include <m>1_s</m>
+            (cf. *153<!-- XREF: Volume II, *153, not in this book -->) in the series of ordinals; we therefore get
+            <md>
+                <!-- The bracket after *256 is printed as a broken ] ; read as ]. -->
+                <mrow>N = M \mathbin{\dot{\cup}} 0_r \downarrow 1_s \mathbin{\dot{\cup}} (\iota\desc 1_s) \uparrow \convdom\desc M \quad \mathrm{Dft}\ [\text{*256}].</mrow>
+            </md>
+            The effect of this definition is merely to insert <m>1_s</m> in the series <m>M</m> between
+            <m>0_r</m> and <m>2_r</m>. We then have (<xref ref="star-256-42" text="custom">*256·42</xref>)
+            <md>
+                <mrow>\mathrm{Nr}\desc N = \dot{1} \dot{+} \mathrm{Nr}\desc M.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now if <m>P \in \Omega</m>, <m>P \fieldlim \convdom\desc P</m> (as we have just seen) is similar to a proper
+            segment of <m>M</m>, so that if we omit to mention types we obtain
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \fieldlim \convdom\desc P \lessdot \mathrm{Nr}\desc M.</mrow>
+            </md>
+            Hence <m>\mathrm{Nr}\desc P</m>, which is <m>\dot{1} \dot{+} \mathrm{Nr}\desc P \fieldlim \convdom\desc P</m>, is less than <m>\dot{1} \dot{+} \mathrm{Nr}\desc M</m> (by *255·63<!-- XREF: star-255, *255·63 -->),
+            <em>i.e.</em> is less than <m>N</m>. Hence
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc N.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nevertheless <m>N \in \Omega</m>, so that it might seem as if <m>\mathrm{Nr}\desc N</m> must be less than
+            itself, which is impossible by *255·42<!-- XREF: star-255, *255·42 -->. Hence we are led to Burali-Forti<rsq/>s
+            paradox concerning the ordinal number of all ordinals.
+        </p>
+
+        <p>
+            Burali-Forti<rsq/>s own statement of his paradox, which is somewhat different
+            from the above, may be summarized as follows. Assuming
+            <!-- A point is printed above the = of alpha = beta; read as a speck, like the points over = on PDF 91 and 93. -->
+            <md>
+                <mrow>\alpha, \beta \in \mathrm{N}_0\mathrm{O} \,.\supset :\, \alpha \lessdot \beta \,.\vee .\, \alpha = \beta \,.\vee .\, \alpha \gtrdot \beta \tag*{(A),}</mrow>
+            </md>
+            we shall have
+            <md>
+                <mrow>\alpha \in \mathrm{N}_0\mathrm{O} \,.\supset .\, \alpha \lessdot \alpha \dot{+} \dot{1}.</mrow>
+            </md>
+            But we also have
+            <md>
+                <mrow>\alpha \in \mathrm{N}_0\mathrm{O} \,.\supset .\, \alpha \lesseqdot \mathrm{Nr}\desc N.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\mathrm{Nr}\desc N \lessdot \mathrm{Nr}\desc N \dot{+} \dot{1} \,.\, \mathrm{Nr}\desc N \dot{+} \dot{1} \lesseqdot \mathrm{Nr}\desc N,</mrow>
+            </md>
+            which is impossible. The conclusion drawn by Burali-Forti is that the
+            above proposition (A) is false. This, however, cannot be maintained in view
+            of Cantor<rsq/>s proof, reproduced above (*255·112<!-- XREF: star-255, *255·112 -->, depending on <xref ref="star-254-4" text="custom">*254·4</xref>). The
+            solution of the paradox must therefore be sought elsewhere.
+        </p>
+
+        <p>
+            With regard to Burali-Forti<rsq/>s statement of the paradox, it is to be
+            observed that <q><m>\alpha \lessdot \alpha \dot{+} \dot{1}</m></q> only holds if <m>\exists!\, \alpha \dot{+} \dot{1}</m>, <em>i.e.</em> if <m>(\exists P) \,.\, P \in \alpha \,.\, C\desc P \neq \mathrm{V}</m>.
+            This will always hold if <m>\alpha</m> exists and is infinite, because then, if <m>P \in \alpha</m>,
+            <m>P \fieldlim \convdom\desc P \addterm B\desc P \in \alpha \dot{+} \dot{1}</m>. But if <m>\alpha</m> is finite, this method fails, since
+            <!-- A small mark after "since" on the page, not part of the text. -->
+            <md>
+                <mrow>P \fieldlim \convdom\desc P \addterm B\desc P \in \alpha.</mrow>
+            </md>
+            Thus if the total number of entities in the universe (of any one type) is
+            finite, <q><m>\alpha \lessdot \alpha \dot{+} \dot{1}</m></q> fails when <m>C\pdesc\alpha = \iota\desc\mathrm{V}</m>, which is just the crucial case for
+            Burali-Forti<rsq/>s proof. Hence as it stands, his proof is only applicable if we
+            assume the axiom of infinity; it might, therefore, be regarded as a reductio
+            ad absurdum of the axiom of infinity, <em>i.e.</em> as showing that the total number
+            of entities of any one type is finite.
+        </p>
+
+        <p>
+            In order to make it plain that the paradox does not depend upon the
+            axiom of infinity, we have above stated it in a form independent of this
+            <!-- page 75 (PDF 89) -->
+            axiom. The paradox, stated simply, is as follows: The ordinal number of
+            the series of ordinals from <m>0_r</m> (including <m>1_s</m>) to any ordinal <m>\alpha</m> is <m>\alpha \dot{+} \dot{1}</m>; hence
+            <m>\alpha \dot{+} \dot{1}</m> exists, and is therefore <m>\gtrdot \alpha</m>. But the ordinal <m>\alpha</m> is similar to the
+            segment of the series of ordinals consisting of the predecessors of <m>\alpha</m>, and is
+            therefore less than the ordinal number of all ordinals. Hence the ordinal
+            number of all ordinals is greater than every ordinal, and therefore than itself,
+            which is absurd; moreover, though the greatest of all ordinals, it can be
+            increased by the addition of <m>\dot{1}</m>, which is again absurd.
+        </p>
+
+        <p>
+            In order to dispel the above paradox, it is only necessary to make the
+            types explicit. In the proposition
+            <md>
+                <mrow>P \in \Omega \,.\supset .\, P \mathrel{\mathrm{less}} N \tag*{(B),}</mrow>
+            </md>
+            upon which the paradox depends, the relation <q>less</q> is not homogeneous.
+            <m>N</m> is of the same type as <m>M</m>, which is defined as <m>\mathrm{Nr} \pmsemi \mathrm{less}</m>, where <m>C\desc\mathrm{less} = \Omega</m>.
+            Thus <m>\mathrm{Nr}\desc P \in C\desc N</m>. Thus <m>N</m>, as it occurs in (B), should really be <m>N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P</m>,
+            <!-- The page prints a point over this N; read as N, as in the rest of the passage. -->
+            <em>i.e.</em> <m>N \fieldlim t\desc t\desc P</m>, <em>i.e.</em> <m>N\,(P, P)</m>, according to the definition *65·12<!-- XREF: Volume I, *65·12, not in this book -->. We have
+            therefore
+            <md>
+                <mrow>\text{*256·53.} \quad \vdash :\, P \in \Omega \,.\supset .\, P \mathrel{\mathrm{less}} N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P</mrow>
+            </md>
+            but this does not allow the inference
+            <md>
+                <mrow>N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P \mathrel{\mathrm{less}} N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P,</mrow>
+            </md>
+            which is what would be required in order to elicit a paradox. The correct
+            inference is, substituting for <m>N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P</m> the equivalent form <m>N\,(P, P)</m>,
+            <md>
+                <mrow>N\,(P, P) \mathrel{\mathrm{less}} N\,\{N\,(P, P), N\,(P, P)\}, \text{ or, more generally,}</mrow>
+            </md>
+            <!-- A speck before *256·56 at the left margin, not part of the text. -->
+            <md>
+                <mrow>\text{*256·56.} \quad \vdash .\, (N \fieldlim \lambda) \mathrel{\mathrm{less}} \{N \fieldlim (t\desc t_{00}\desc\lambda)\}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus in higher types there are greater ordinals than any to be found in
+            lower types. This fact is what gave rise to the paradox, as the corresponding
+            fact in cardinals gave rise to the paradox of the greatest cardinal.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·01 -->
+    <paragraphs xml:id="star-256-01">
+        <title>*256·01</title>
+        <p>
+            <md>
+                <mrow>M = \lessdot \quad \mathrm{Dft}\ [\text{*256}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·02 -->
+    <paragraphs xml:id="star-256-02">
+        <title>*256·02</title>
+        <p>
+            <md>
+                <mrow>N = M \mathbin{\dot{\cup}} 0_r \downarrow 1_s \mathbin{\dot{\cup}} (\iota\desc 1_s) \uparrow \convdom\desc M \quad \mathrm{Dft}\ [\text{*256}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·1 -->
+    <paragraphs xml:id="star-256-1">
+        <title>*256·1</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, M \in \mathrm{Ser} \,.\, C\desc M \subset \mathrm{N}_0\mathrm{O}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·42} \,. \qquad\qquad\qquad \supset \vdash .\, M \mathrel{\dot{\subset}} J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·471} \,. \qquad\qquad\quad\;\; \supset \vdash .\, M \in \mathrm{trans} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·12} \,. \qquad\qquad\qquad \supset \vdash .\, C\desc M \subset \mathrm{N}_0\mathrm{O} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*255·112} \,.\, \text{*155·43} \,.\supset \vdash .\, M \in \mathrm{connex} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition assumes that <m>M</m> is homogeneous, since otherwise
+            <q><m>C\desc M</m></q> is not significant. But <m>M</m> is significant even when it is not homogeneous.
+            Thus the conditions of significance in the above proposition impose
+            a limitation upon <m>M</m> which is not always imposed upon <m>M</m>.
+        </p>
+    </paragraphs>
+
+    <!-- page 76 (PDF 90) -->
+    <!-- Original: *256·101 -->
+    <paragraphs xml:id="star-256-101">
+        <title>*256·101</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, M \,.\supset .\, C\desc M = \mathrm{N}_0\mathrm{O} \,.\, 0_r = B\desc M :\, \mathrm{N}_0\mathrm{O} - \iota\desc 0_r = \convdom\desc M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*200·12} \,.\, \text{*256·1} \,.\supset \vdash .\, C\desc M \mathrel{\sim\in} 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*51·4} \,. \qquad \supset \vdash :\, \dot{\exists}!\, M \,.\supset .\, \exists!\, C\desc M - \iota\desc 0_r \,.</mrow>
+                <mrow>\amp [\text{*256·1}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\, \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·51} \,. \qquad\quad \supset \vdash :\, \mu \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\equiv .\, 0_r M\mu \tag{3}</mrow>
+                <!-- A speck before the assertion sign of (4). -->
+                <mrow>\amp \vdash .\, (3) \,. \qquad\qquad\quad\;\; \supset \vdash .\, \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \subset \convdom\desc M \,.\, 0_r \mathrel{\sim\in} \convdom\desc M \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\quad\;\; \supset \vdash :\, \dot{\exists}!\, M \,.\supset .\, 0_r \in \mathrm{D}\desc M \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*256·1} \,. \qquad \supset \vdash .\, \convdom\desc M \subset \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The hypothesis <m>\dot{\exists}!\, M</m> will fail in the lowest type for which <m>M</m> is
+            significant, if the universe contains only one individual. Under any other
+            circumstances, <m>\dot{\exists}!\, M</m> must hold.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·102 -->
+    <paragraphs xml:id="star-256-102">
+        <title>*256·102</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\supset .\, \dot{\exists}!\, M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \convdom\desc M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*33·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·11 -->
+    <paragraphs xml:id="star-256-11">
+        <title>*256·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \overrightarrow{M}\desc\mathrm{Nr}\desc P = \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma \qquad [\text{*225·174}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·12 -->
+    <paragraphs xml:id="star-256-12">
+        <title>*256·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha M\beta \,.\equiv :\, \alpha, \beta \in \mathrm{N}_0\mathrm{O} :</mrow>
+                <mrow>\amp \qquad (\exists\gamma) \,.\, \gamma \in \mathrm{NO} - \iota\desc 0_r \,.\, \beta = \alpha \dot{+} \gamma \,.\vee .\, \alpha \neq 0_r \,.\, \beta = \alpha \dot{+} \dot{1} \qquad [\text{*255·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·2 -->
+    <paragraphs xml:id="star-256-2">
+        <title>*256·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .</mrow>
+                <!-- A small mark under the final D'P_s of this line, not part of the text. -->
+                <mrow>\amp \qquad\qquad M \fieldlim (\overrightarrow{M_*}\desc\mathrm{Nr}\desc P) = \mathrm{N}_0\mathrm{r} \pmsemi P_\varsigma \,.\, M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P) = \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- After *256·101 in (1) the point is printed with a second point above it; read as a single point. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in 0_r \,.\supset .\, M \fieldlim \overrightarrow{M_*}\desc\mathrm{Nr}\desc P = \dot{\Lambda} \,.\, M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P) = \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*213·3} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P \in 0_r \,.\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi P_\varsigma = \dot{\Lambda} \,.\, \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*256·11} \,.\, \text{*213·158} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \mathrel{\sim\in} 0_r \,.\supset .\, \overrightarrow{M_*}\desc\mathrm{Nr}\desc P = \mathrm{Nr}\pdesc C\desc P_\varsigma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*255·17} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, P \mathrel{\sim\in} 0_r \,.\supset :\, \alpha\,\{M \fieldlim (\overrightarrow{M_*}\desc\mathrm{Nr}\desc P)\}\,\beta \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad (\exists Q, R) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc R \,.\, Q, R \in C\desc P_\varsigma \,.\, Q \mathrel{\mathrm{less}} R \,.</mrow>
+                <mrow>\amp [\text{*254·47}] \qquad\quad \equiv .\, (\exists Q, R) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc R \,.\, QP_\varsigma R \,.</mrow>
+                <mrow>\amp [\text{*150·4}] \qquad\quad\;\; \equiv .\, \alpha\,(\mathrm{N}_0\mathrm{r} \pmsemi P_\varsigma)\,\beta \tag{4}</mrow>
+                <mrow>\amp \text{Similarly } \vdash :.\, \mathrm{Hp} \,.\, P \mathrel{\sim\in} 0_r \,.\supset :\, \alpha\,\{M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P)\}\,\beta \,.\equiv .\, \alpha\,\{\mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma)\}\,\beta \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·201 -->
+    <paragraphs xml:id="star-256-201">
+        <title>*256·201</title>
+        <p>
+            <!-- A point is printed over the sign of implication; read as the plain sign. -->
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .\, \mathrm{N}_0\mathrm{r} \restriction \mathrm{D}\desc P_\varsigma \in \{M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P)\} \mathrel{\overline{\mathrm{smor}}} (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \,.</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{N}_0\mathrm{r} \restriction C\desc P_\varsigma \in \{M \fieldlim (\overrightarrow{M_*}\desc\mathrm{Nr}\desc P)\} \mathrel{\overline{\mathrm{smor}}} P_\varsigma \qquad [\text{*253·461} \,.\, \text{*256·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 77 (PDF 91) -->
+    <!-- Original: *256·202 -->
+    <paragraphs xml:id="star-256-202">
+        <title>*256·202</title>
+        <p>
+            <!-- The N of the second Nr is broken on the page. -->
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc\{M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P)\} = \mathrm{Nr}\desc(P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) = \mathrm{Nr}\desc(P \fieldlim \convdom\desc P)</mrow>
+                <mrow>\amp \qquad [\text{*256·201} \,.\, \text{*253·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·203 -->
+    <paragraphs xml:id="star-256-203">
+        <title>*256·203</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc\{M \fieldlim (\overrightarrow{M_*}\desc\mathrm{Nr}\desc P)\} = \mathrm{Nr}\desc P_\varsigma \qquad [\text{*256·201}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·204 -->
+    <paragraphs xml:id="star-256-204">
+        <title>*256·204</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in \mathrm{N}_0\mathrm{O} - \iota\desc 2_r \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc(M \fieldlim \overrightarrow{M}\desc\alpha) = \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the = after Nr'{M ... M'alpha}; read as =. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·101} \,.\, \text{*256·202} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\supset :\, \mathrm{Nr}\desc\{M \fieldlim \overrightarrow{M}\desc\alpha\} = \mathrm{Nr}\desc(P \fieldlim \convdom\desc P) :</mrow>
+                <mrow>\amp [\text{*204·46·272}] \qquad\qquad \supset :\, P \mathrel{\sim\in} 2_r \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc(M \fieldlim \overrightarrow{M}\desc\alpha) = \mathrm{Nr}\desc P :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·21 -->
+    <paragraphs xml:id="star-256-21">
+        <title>*256·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NO} \,.\, P \in \mu \,.\supset .\, \overrightarrow{M}\desc\mu = \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma \qquad [\text{*256·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·211 -->
+    <paragraphs xml:id="star-256-211">
+        <title>*256·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NO} - \iota\desc 0_r \,.\, P \in \mu \,.\supset .\, \overrightarrow{M_*}\desc\mu = \mathrm{Nr}\pdesc C\desc P_\varsigma \qquad [\text{*213·158} \,.\, \text{*256·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·22 -->
+    <paragraphs xml:id="star-256-22">
+        <title>*256·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NO} \,.\supset .\, M \fieldlim \overrightarrow{M_*}\desc\mu \in \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A small mark like a comma before Nr in the first line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·203} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \mu \,.\supset .\, \mathrm{Nr}\desc(M \fieldlim \overrightarrow{M_*}\desc\mu) = \mathrm{Nr}\desc P_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*253·24}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, M \fieldlim \overrightarrow{M_*}\desc\mu \in \Omega \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad\quad \supset \vdash :\, \mu \neq \Lambda \,.\supset .\, M \fieldlim \overrightarrow{M_*}\desc\mu \in \Omega \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*250·4} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·221 -->
+    <paragraphs xml:id="star-256-221">
+        <title>*256·221</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NO} \,.\supset .\, M \fieldlim \overrightarrow{M}\desc\mu \in \Omega \qquad [\text{*256·202}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·3 -->
+    <paragraphs xml:id="star-256-3">
+        <title>*256·3</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, M \in \Omega \qquad [\text{*256·22·1} \,.\, \text{*250·7}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·31 -->
+    <paragraphs xml:id="star-256-31">
+        <title>*256·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, M \,.\supset .\, 2_r = 2_M = \breve{M}_1\desc 0_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·51·53} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{M}\desc 0_r = \iota\desc 2_r \cup \overleftarrow{M}\desc 2_r \,.</mrow>
+                <mrow>\amp [\text{*205·196} \,.\, \text{*256·1}] \qquad\quad \supset .\, 2_r = \mathrm{min}_M\desc\overleftarrow{M}\desc 0_r</mrow>
+                <mrow>\amp [\text{*206·42} \,.\, \text{*201·63}] \qquad\qquad\;\; = \breve{M}_1\desc 0_r</mrow>
+                <mrow>\amp [\text{*250·42} \,.\, \text{*256·101}] \qquad\quad\;\; = 2_M :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We shall have, for every finite <m>\nu</m>, <m>\nu_r = \nu_M</m>, where <m>\nu_r</m> will be defined as the
+            ordinal corresponding to <m>\nu</m>, <em>i.e.</em> as
+            <md>
+                <mrow>\Omega \cap \breve{C}\pdesc\nu.</mrow>
+            </md>
+            (This is a single ordinal when <m>\nu</m> is finite; otherwise, it is the sum of a class
+            of ordinals.) This subject will be considered in the next section.
+        </p>
+    </paragraphs>
+
+    <!-- page 78 (PDF 92) -->
+    <!-- Original: *256·32 -->
+    <paragraphs xml:id="star-256-32">
+        <title>*256·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \alpha M_1\beta \,.\equiv :\, \alpha, \beta \in \mathrm{N}_0\mathrm{O} :\, \alpha \neq 0_r \,.\, \beta = \alpha \dot{+} \dot{1} \,.\vee .\, \alpha = 0_r \,.\, \beta = 2_r</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·65} \,.\supset \vdash :\, \alpha \in \mathrm{N}_0\mathrm{O} - \iota\desc 0_r \,.\supset .\, \overleftarrow{M}\desc\alpha = \iota\desc(\alpha \dot{+} \dot{1}) \cup \overleftarrow{M}\desc(\alpha \dot{+} \dot{1}) \,.</mrow>
+                <mrow>\amp [\text{*205·196}] \qquad\qquad\qquad\qquad\qquad \supset .\, \alpha \dot{+} \dot{1} = \mathrm{min}_M\desc\overleftarrow{M}\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*206·42} \,.\, \text{*201·63}] \qquad\qquad\quad\;\; \supset .\, \alpha \dot{+} \dot{1} = \breve{M}_1\desc\alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*256·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·4 -->
+    <paragraphs xml:id="star-256-4">
+        <title>*256·4</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 1_s \mathrel{\sim\in} \mathrm{NO}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*153·36} \,. \qquad \supset \vdash :\, R \in 1_s \,.\supset .\, C\desc R \in 1 \,.</mrow>
+                <mrow>\amp [\text{*200·12} \,.\, \text{*250·12}] \qquad\qquad\quad\;\; \supset .\, R \mathrel{\sim\in} \Omega \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*251·122} \,.\supset \vdash :\, \alpha \in \mathrm{NO} \,.\supset .\, \alpha \cap 1_s = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*153·34} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·41 -->
+    <paragraphs xml:id="star-256-41">
+        <title>*256·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, N = M \mathbin{\dot{\cup}} 0_r \downarrow 1_s \mathbin{\dot{\cup}} (\iota\desc 1_s) \uparrow \convdom\desc M \qquad [(\text{*256·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·411 -->
+    <paragraphs xml:id="star-256-411">
+        <title>*256·411</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \alpha N\beta \,.\equiv :\, \alpha = 0_r \,.\, \beta \in \iota\desc 1_s \cup \convdom\desc M \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad \alpha = 1_s \,.\, \beta \in \convdom\desc M \,.\vee .\, \alpha, \beta \in \convdom\desc M \,.\, \alpha M\beta \qquad [\text{*256·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·412 -->
+    <paragraphs xml:id="star-256-412">
+        <title>*256·412</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, M = \dot{\Lambda} \,.\supset .\, N = 0_r \downarrow 1_s \,.\, N \in 2_r \qquad [\text{*256·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·413 -->
+    <paragraphs xml:id="star-256-413">
+        <title>*256·413</title>
+        <p>
+            <!-- The page prints 1_r (not 1_s) before the last couple sign: kept as printed. -->
+            <md>
+                <mrow>\amp \vdash :\, M = 0_r \downarrow 2_r \,.\supset .\, N = 0_r \downarrow 1_s \mathbin{\dot{\cup}} 0_r \downarrow 2_r \mathbin{\dot{\cup}} 1_r \downarrow 2_r \,.\, N \in \dot{1} \dot{+} 2_r</mrow>
+                <mrow>\amp \qquad [\text{*256·41} \,.\, \text{*161·211}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·414 -->
+    <paragraphs xml:id="star-256-414">
+        <title>*256·414</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \convdom\desc M \mathrel{\sim\in} 1 \,.\supset .\, N = 0_r \downarrow 1_s \relsum M \fieldlim \convdom\desc M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*204·46} \,.\, \text{*256·101} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, M \,.\supset .\, N = 0_r \addtermleft M \fieldlim \convdom\desc M \mathbin{\dot{\cup}} 0_r \downarrow 1_s \mathbin{\dot{\cup}} (\iota\desc 1_s) \uparrow C\desc(M \fieldlim \convdom\desc M)</mrow>
+                <mrow>\amp [\text{*161·101}] \qquad\qquad = 0_r \downarrow 1_s \mathbin{\dot{\cup}} (\iota\desc 0_r \cup \iota\desc 1_s) \uparrow C\desc(M \fieldlim \convdom\desc M) \mathbin{\dot{\cup}} M \fieldlim \convdom\desc M</mrow>
+                <mrow>\amp [\text{*160·1}] \qquad\qquad\;\;\; = 0_r \downarrow 1_s \relsum M \fieldlim \convdom\desc M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*256·412} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·42 -->
+    <paragraphs xml:id="star-256-42">
+        <title>*256·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, M \,.\supset .\, \mathrm{Nr}\desc N = \dot{1} \dot{+} \mathrm{Nr}\desc M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·414} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \convdom\desc M \mathrel{\sim\in} 1 \,.\supset .\, \mathrm{Nr}\desc N = 2_r \dot{+} \mathrm{Nr}\desc(M \fieldlim \convdom\desc M)</mrow>
+                <mrow>\amp [\text{*181·57}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \dot{1} \dot{+} \dot{1} \dot{+} \mathrm{Nr}\desc(M \fieldlim \convdom\desc M)</mrow>
+                <mrow>\amp [\text{*204·46}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \dot{1} \dot{+} \mathrm{Nr}\desc M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*256·413} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·43 -->
+    <paragraphs xml:id="star-256-43">
+        <title>*256·43</title>
+        <p>
+            <!-- The Omega is broken at the foot of the page; read as Omega. -->
+            <md>
+                <mrow>\vdash :\, N \in \Omega - \iota\desc\dot{\Lambda} \qquad [\text{*256·412·42}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 79 (PDF 93) -->
+    <!-- Original: *256·44 -->
+    <paragraphs xml:id="star-256-44">
+        <title>*256·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, P \mathrel{\mathrm{less}} N \,.\, \dot{\exists}!\, M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A small mark over the equivalence sign of (1), and a point over the = of (3): read as specks. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*255·17·601} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \fieldlim \convdom\desc P \lessdot \dot{1} \dot{+} \mathrm{Nr}\desc M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*256·412·42} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, P \mathrel{\mathrm{less}} N \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·51} \,. \qquad \supset \vdash :.\, P = \dot{\Lambda} \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, \dot{\exists}!\, M \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad \supset \vdash :.\, P = \dot{\Lambda} \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, P \mathrel{\mathrm{less}} N \,.\, \dot{\exists}!\, M \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*200·35} \,.\, \text{*255·51} \,.\supset \vdash :.\, \convdom\desc P \in 1 \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, \dot{\exists}!\, M \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*256·42} \,. \qquad\qquad \supset \vdash :.\, \mathrm{Hp} \,.\, \convdom\desc P \in 1 \,.\, \dot{\exists}!\, M \,.\supset .\, P \mathrel{\mathrm{less}} N \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \convdom\desc P \in 1 \,.\supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, \dot{\exists}!\, M \,.\, P \mathrel{\mathrm{less}} N \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*204·46} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\, \convdom\desc P \mathrel{\sim\in} 1 \,.\supset :\, \dot{1} \dot{+} \mathrm{Nr}\desc P \fieldlim \convdom\desc P = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\quad \supset :\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \,.\equiv .\, \mathrm{Nr}\desc P \lessdot \dot{1} \dot{+} \mathrm{Nr}\desc M \,.</mrow>
+                <mrow>\amp [\text{*256·101·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\;\; \equiv .\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc N \,.\, \dot{\exists}!\, M \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We now make use of the above propositions to show that every well-ordered
+            relation <m>P</m> of the type we start from is less than <m>N</m>, where <m>N</m> is to
+            hold between ordinals of the type to which <m>\mathrm{N}_0\mathrm{r}\desc P</m> belongs. This proposition
+            embodies what Burali-Forti<rsq/>s paradox becomes when account is taken of
+            types.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·5 -->
+    <paragraphs xml:id="star-256-5">
+        <title>*256·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, M \,.\, P \in \Omega \,.\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \in \mathrm{D}\desc(M \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P)_\varsigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·2} \,.\, \text{*253·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \in \mathrm{D}\desc M_\varsigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*150·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{N}_0\mathrm{r}\pdesc\mathrm{D}\desc P_\varsigma \subset t_0\desc C\desc M_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*213·141}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{N}_0\mathrm{r}\desc P \in t_0\desc C\desc M_\varsigma \,.</mrow>
+                <mrow>\amp [\text{*63·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, t_0\desc C\desc M_\varsigma = t\desc\mathrm{N}_0\mathrm{r}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·51 -->
+    <paragraphs xml:id="star-256-51">
+        <title>*256·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \mathrel{\mathrm{smor}} P \fieldlim \convdom\desc P \qquad [\text{*253·463}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·52 -->
+    <paragraphs xml:id="star-256-52">
+        <title>*256·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, M \,.\, P \in \Omega \,.\supset .\, P \fieldlim \convdom\desc P \mathrel{\mathrm{less}} M \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P \qquad [\text{*256·5·51} \,.\, \text{*254·182}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·53 -->
+    <paragraphs xml:id="star-256-53">
+        <title>*256·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P \mathrel{\mathrm{less}} N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the second line the point after the implication sign is printed low; read as a point. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·44·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, M \,.\supset .\, P \mathrel{\mathrm{less}} N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*256·102} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, M = \dot{\Lambda} \,.\supset .\, P = \dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*256·43}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \mathrel{\mathrm{less}} N \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·54 -->
+    <paragraphs xml:id="star-256-54">
+        <title>*256·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P) = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·53} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Q \in t\desc P \,.\supset_Q .\, \sim\{Q \mathrel{\mathrm{smor}} N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P\} :</mrow>
+                <mrow>\amp [\text{*152·11}] \qquad\qquad\qquad \supset :\, t\desc P \cap \mathrm{Nr}\desc(N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P) = \Lambda :</mrow>
+                <mrow>\amp [(\text{*65·04})] \qquad\qquad\quad\;\; \supset :\, \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P) = \Lambda :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 80 (PDF 94) -->
+    <!-- Original: *256·55 -->
+    <paragraphs xml:id="star-256-55">
+        <title>*256·55</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .</mrow>
+                <mrow>\amp \qquad \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P) = \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc t\desc P) = \mathrm{Nr}\,(P)\desc\{N\,(P, P)\} = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*155·12} \,.\supset \vdash .\, P \in \mathrm{N}_0\mathrm{r}\desc P \,.</mrow>
+                <mrow>\amp [\text{*63·105}] \quad \supset \vdash .\, P \in t_0\desc\mathrm{N}_0\mathrm{r}\desc P \,.</mrow>
+                <mrow>\amp [\text{*63·53}] \quad\;\; \supset \vdash .\, t\desc t\desc P = t\desc\mathrm{N}_0\mathrm{r}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad \supset \vdash .\, \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc\mathrm{N}_0\mathrm{r}\desc P) = \mathrm{Nr}\,(P)\desc(N \fieldlim t\desc t\desc P) \tag{2}</mrow>
+                <mrow>\amp [(\text{*65·12})] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nr}\,(P)\desc\{N\,(P, P)\} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*256·54} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *256·56 -->
+    <paragraphs xml:id="star-256-56">
+        <title>*256·56</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (N \fieldlim \lambda) \mathrel{\mathrm{less}} \{N \fieldlim (t\desc t_{00}\desc\lambda)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck before "Dem." and a point inside the sign after N in the second line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*256·43·53} \,.\supset \vdash .\, (N \fieldlim \lambda) \mathrel{\mathrm{less}} \{N \fieldlim (t\desc\mathrm{N}_0\mathrm{r}\desc N \fieldlim \lambda)\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*155·12} \,. \quad \supset \vdash .\, N \fieldlim \lambda \in \mathrm{N}_0\mathrm{r}\desc N \fieldlim \lambda \,.</mrow>
+                <mrow>\amp [\text{*63·105}] \qquad \supset \vdash .\, N \fieldlim \lambda \in t_0\desc\mathrm{N}_0\mathrm{r}\desc N \fieldlim \lambda \,.</mrow>
+                <mrow>\amp [\text{*63·53}] \qquad\;\; \supset \vdash .\, t\desc t\desc N \fieldlim \lambda = t\desc\mathrm{N}_0\mathrm{r}\desc N \fieldlim \lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*64·16} \,. \quad\;\; \supset \vdash .\, N \fieldlim \lambda \in t\desc(t_0\desc\lambda \uparrow t_0\desc\lambda) \,.</mrow>
+                <mrow>\amp [(\text{*64·01})] \quad\;\; \supset \vdash .\, N \fieldlim \lambda \in t_{00}\desc\lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \quad \supset \vdash .\, t\desc t_{00}\desc\lambda = t\desc\mathrm{N}_0\mathrm{r}\desc N \fieldlim \lambda \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            When types are neglected, the above proposition appears as
+            <md>
+                <mrow>N \mathrel{\mathrm{less}} N,</mrow>
+            </md>
+            which is impossible, and embodies Burali-Forti<rsq/>s paradox. In the form
+            proved above, however, the paradox has disappeared, and we have instead
+            the proposition that in higher types longer series are possible than in lower
+            ones.
+        </p>
+    </paragraphs>
 </chapter>
