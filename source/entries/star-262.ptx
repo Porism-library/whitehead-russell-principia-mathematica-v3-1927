@@ -1066,8 +1066,9 @@
     <paragraphs xml:id="star-262-66">
         <title>*262·66</title>
         <p>
+            <!-- The 1 in (1 +̇ β) is printed without a dot (misprint for the ordinal 1̇); kept as printed. -->
             <md>
-                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (\dot{1} \dot{+} \beta) = \alpha \dot{+} (\alpha \mathbin{\dot{\times}} \beta)</mrow>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (1 \dot{+} \beta) = \alpha \dot{+} (\alpha \mathbin{\dot{\times}} \beta)</mrow>
                 <mrow>\amp \qquad [\text{Proof as in *262·65}]</mrow>
             </md>
         </p>
