@@ -2,7 +2,1005 @@
 <!-- Original: *276. On series of infinite sub-classes of a series -->
 <chapter xml:id="star-276" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On series of infinite sub-classes of a series</title>
+    <!-- page 221 (PDF 235) -->
+    <!-- The scan prints the heading "*276. ON SERIES OF INFINITE SUB-CLASSES OF A SERIES." in the middle of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept,     -->
+    <!-- PreTeXt numbers none of them), as in star-258.  References inside the formulae (the brackets of a proof) -->
+    <!-- are kept as printed text, without links.  Signs, each read on a zoom: \fieldlim the bracket with barbs   -->
+    <!-- at top and foot (P_cl ⫿ ...); \overleftarrow{\in} the membership sign with an arrow over it;            -->
+    <!-- (T_P \ast A) the transfinite ancestral of *257 (as in star-258); \overrightarrow{P} the arrow over P;      -->
+    <!-- \overrightarrow{\mathrm{limin}} the arrow printed over "limin"; \convdom the reversed D.                  -->
+
+    <!-- Original: italic heading "Summary of *276." -->
+    <paragraphs xml:id="star-276-summary">
+        <title>Summary of *276</title>
+
+        <p>
+            The subject of the present number bears the same relation to <m>\theta</m> as that of
+            <xref ref="star-274" text="custom">*274</xref> bears to <m>\eta</m>. We shall consider, in the present number, the arrangement
+            of all the <em>infinite</em> sub-classes of a series (together with <m>\Lambda</m>) by the principle of
+            first differences, <em>i.e.</em> the relation
+            <md>
+                <mrow>P_{\mathrm{cl}} \fieldlim (-\, \mathrm{Cls\,induct} \cup \iota\desc\Lambda),</mrow>
+            </md>
+            where <m>P</m> is the given series. This relation we will call <m>P_\theta</m>. It consists
+            of <m>P_{\mathrm{cl}}</m> with its field limited to terms not belonging to <m>C\desc P_\eta</m> (<xref ref="star-276-12" text="custom">*276·12</xref>). It
+            will (under a certain hypothesis) contain a part similar to <m>\breve{P}_\eta</m>, namely <m>P_{\mathrm{cl}}</m>
+            with its field limited to complements of finite sub-classes of <m>C\desc P</m>. Hence
+            if <m>P \in \omega</m>, <m>P_\theta</m> will contain an <m>\eta</m>, whose field is composed of the complements
+            of members of <m>C\desc P_\eta</m> (<xref ref="star-276-2" text="custom">*276·2</xref>). The field of this <m>\eta</m> will be a median class of <m>P_\theta</m>.
+            We shall find, also, that <m>P_\theta \in \mathrm{Ser}</m>, if <m>P \in \Omega</m> (<xref ref="star-276-14" text="custom">*276·14</xref>), and <m>P_\theta \in \mathrm{Ded}</m>, if <m>P \in \Omega\,\mathrm{infin}</m>
+            (<xref ref="star-276-4" text="custom">*276·4</xref>). Hence
+            <md>
+                <mrow>\text{*276·41.}\quad \vdash :\, P \in \omega \,.\supset .\, P_\theta \in \theta</mrow>
+            </md>
+        </p>
+
+        <p>
+            Also, since <m>P \in \omega \,.\supset .\, \mathrm{Cl}\desc C\desc P \in 2^{\aleph_0}</m>, and since <m>C\desc P_\eta \in \aleph_0</m>, we shall have <m>C\desc P_\theta \in 2^{\aleph_0}</m>
+            (<xref ref="star-276-42" text="custom">*276·42</xref>). This result is important, since it gives the proposition
+            <md>
+                <mrow>\text{*276·43.}\quad \vdash .\, C\pdesc\theta = 2^{\aleph_0}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The proof that <m>P_\theta</m> is Dedekindian if <m>P</m> is an infinite well-ordered series
+            is somewhat complicated. We proceed by proving that every sub-class of
+            <m>C\desc P_\theta</m> has a lower limit or a minimum. In this proof, we observe first of all
+            that
+            <md>
+                <mrow>C\desc P = B\desc P_\theta \,.\, \Lambda = B\desc\breve{P}_\theta \quad (\text{*276·121}).</mrow>
+            </md>
+            Hence <m>C\desc P</m> is the lower limit of the null-class, and <m>\Lambda</m> is the minimum of <m>\iota\desc\Lambda</m>;
+            also if <m>\kappa</m> is any existent sub-class of <m>C\desc P_\theta</m>, other than <m>\iota\desc\Lambda</m>, we have
+            <md>
+                <mrow>\overrightarrow{\mathrm{limin}}\,(P_\theta)\desc\kappa = \overrightarrow{\mathrm{limin}}\,(P_\theta)\desc(\kappa - \iota\desc\Lambda).</mrow>
+            </md>
+            Hence if we can prove
+            <md>
+                <mrow xml:id="star-276-eq-A">\kappa \subset C\desc P_\theta \,.\, \exists!\, \kappa \,.\, \Lambda \mathrel{\sim\in} \kappa \,.\supset_\kappa .\, \mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa, \tag{A}</mrow>
+            </md>
+            <!-- The page prints the comma after the label: "(A)," -->
+            we shall have
+            <md>
+                <mrow>\mathrm{Cl\,ex}\desc C\desc P_\theta \subset \convdom\desc\mathrm{limin}\,(P_\theta),</mrow>
+            </md>
+            <!-- page 222 (PDF 236) -->
+            whence, by *214·12·14<!-- XREF: Volume II, *214·12·14, not in this book -->, we shall have <m>P_\theta \in \mathrm{Ded}</m>. Thus we have to prove <xref ref="star-276-eq-A" text="custom">(A)</xref>,
+            <em>i.e.</em> <m>\kappa \subset \mathrm{D}\desc P_\theta \,.\, \exists!\, \kappa \,.\supset_\kappa .\, \mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa</m>, which is <xref ref="star-276-39" text="custom">*276·39</xref>. To prove this
+            proposition, consider <m>\mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa)</m>. This exists unless <m>\kappa \in 1</m>; it is the
+            first term which belongs to some members of <m>\kappa</m> but not to others. Those
+            members of <m>\kappa</m> to which it belongs precede (in the order <m>P_\theta</m>) those to which it
+            does not belong. Let us call those to which it belongs <m>\breve{T}_P\desc\kappa</m>, so that
+            <md>
+                <mrow>T_P = \hat{\kappa}\hat{\lambda}\,\{\lambda = \kappa \cap \overleftarrow{\in}\desc\mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa)\}.</mrow>
+            </md>
+            Put also
+            <md>
+                <mrow>P_m\desc\kappa = \mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa) \quad \mathrm{Dft},</mrow>
+            </md>
+            so that we may put
+            <md>
+                <mrow>\breve{T}_P\desc\kappa = \kappa \cap \overleftarrow{\in}\desc P_m\desc\kappa \qquad \mathrm{Dft}.</mrow>
+            </md>
+            Then if we put <m>A = \hat{\kappa}\hat{\lambda}\,(\lambda \subset \kappa \,.\, \lambda \neq \kappa)</m>, <m>T_P</m> and <m>A</m> fulfil the hypotheses of <xref ref="star-258" text="custom">*258</xref>,
+            and we have
+            <md>
+                <mrow>A\,(T_P, \kappa) \in \Omega.</mrow>
+            </md>
+            The series <m>A\,(T_P, \kappa)</m> proceeds to smaller and smaller sub-classes of <m>\kappa</m>, of which
+            any one, say <m>\lambda</m>, consists of terms which come earlier (in the order <m>P_\theta</m>) than
+            any other sub-class of <m>\kappa</m> not belonging to <m>\lambda</m>. By *258·231<!-- XREF: star-258, *258·231 -->, the series <m>A\,(T_P, \kappa)</m>
+            has an end, namely
+            <md>
+                <mrow>p\desc(T_P \ast A)\desc\kappa.</mrow>
+            </md>
+            If this is not null, it must consist of a single term, which will be the minimum
+            of <m>\kappa</m> (<xref ref="star-276-33" text="custom">*276·33</xref>). But if it is null, we proceed as follows. Put
+            <md>
+                <mrow>P_{\mathrm{tl}}\desc\kappa = s\desc\hat{\gamma}\,\{(\exists\lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \gamma = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda\} \quad \mathrm{Dft}.</mrow>
+            </md>
+            Then <m>P_{\mathrm{tl}}\desc\kappa</m> will be the lower limit of <m>\kappa</m>.
+        </p>
+
+        <p>
+            In the first place, we easily prove that, since <m>p\desc(T_P \ast A)\desc\kappa = \Lambda</m>, if
+            <md>
+                <mrow>\lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda,</mrow>
+            </md>
+            <m>P_m\desc\lambda</m> and <m>\breve{T}_P\desc\lambda</m> both exist (<xref ref="star-276-341" text="custom">*276·341</xref>). Hence every member of <m>\kappa</m> has
+            predecessors in <m>\kappa</m>, and <m>\kappa</m> has no minimum. In the second place, we show
+            that
+            <md>
+                <mrow>\lambda\,\{A\,(T_P, \kappa)\}\,\mu \,.\, \exists!\, \mu \,.\supset .\, (P_m\desc\lambda)\, P\, (P_m\desc\mu) \quad (\text{*276·34·342}),</mrow>
+            </md>
+            and that
+            <md>
+                <mrow>\alpha \in \lambda \,.\supset .\, p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda \quad (\text{*276·353}).</mrow>
+            </md>
+            Hence we find that
+            <md>
+                <mrow>\amp \lambda\,\{A\,(T_P, \kappa)\}\,\mu \,.\, \alpha \in \mu \,.\supset .\, p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \supset .\, p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda \subset p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\mu \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad (p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\mu) \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\mu,</mrow>
+            </md>
+            whence it follows that
+            <md>
+                <mrow>\lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\supset .\, p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda,</mrow>
+            </md>
+            whence, by what was stated above,
+            <md>
+                <mrow>\lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \lambda \,.\supset .\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda \quad (\text{*276·354}).</mrow>
+            </md>
+        </p>
+
+        <!-- page 223 (PDF 237) -->
+        <p>
+            Again, if <m>\alpha \in \kappa</m>, the product of all the members of <m>(T_P \ast A)\desc\kappa</m> to which <m>\alpha</m>
+            belongs is a member of <m>(T_P \ast A)\desc\kappa</m> to which <m>\alpha</m> belongs, but if we call this
+            product <m>\lambda</m>, <m>P_m\desc\lambda \mathrel{\sim\in} \alpha</m> (because, if <m>P_m\desc\lambda \in \alpha</m>, <m>\alpha \in \breve{T}_P\desc\lambda</m>, which is contrary to the
+            definition of <m>\lambda</m>). Hence we have
+            <md>
+                <mrow>\alpha \in \kappa \,.\supset .\, (P_{\mathrm{tl}}\desc\kappa)\, P_\theta\, \alpha \quad (\text{*276·36}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            It only remains to prove
+            <md>
+                <mrow>(P_{\mathrm{tl}}\desc\kappa)\, P_\theta\, \beta \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \kappa \,.\, \alpha P_\theta \beta \quad (\text{*276·37}).</mrow>
+            </md>
+            By the hypothesis, and the definition of <m>P_{\mathrm{tl}}\desc\kappa</m>, we have
+            <md>
+                <mrow>(\exists z, \lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, z \in p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda - \beta \,.\, P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z.</mrow>
+            </md>
+            Since this involves <m>\mathrm{E}!\, P_m\desc\lambda</m>, it involves <m>\lambda \neq \Lambda</m>, hence, by what was stated
+            above, it involves
+            <md>
+                <mrow>(\exists z, \lambda, \alpha) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \lambda \,.\, z \in \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda - \beta \,.\, P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z.</mrow>
+            </md>
+            Hence we obtain
+            <md>
+                <mrow>\beta \cap \overrightarrow{P}\desc z \subset P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\beta \cap \overrightarrow{P}\desc z \subset \alpha.</mrow>
+            </md>
+            Hence, by *170·11<!-- XREF: Volume II, *170·11, not in this book -->, we have <m>\alpha P_\theta \beta</m>.
+        </p>
+
+        <p>
+            This completes the proof of <m>P_{\mathrm{tl}}\desc\kappa = \mathrm{tl}\,(P_\theta)\desc\kappa</m> (<xref ref="star-276-38" text="custom">*276·38</xref>). Hence, combining
+            the two cases, we find that <m>\kappa</m> has a minimum if <m>\exists!\, p\desc(T_P \ast A)\desc\kappa</m>, and a lower
+            limit if <m>\sim\exists!\, p\desc(T_P \ast A)\desc\kappa</m>. Hence <m>\mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa</m>, in either case (<xref ref="star-276-39" text="custom">*276·39</xref>).
+        </p>
+
+        <p>
+            This completes the proof of <m>P_\theta \in \mathrm{Ded}</m> if <m>P \in \Omega\,\mathrm{infin}</m>.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *276·01 -->
+    <paragraphs xml:id="star-276-01">
+        <title>*276·01</title>
+        <p>
+            <md>
+                <mrow>P_\theta = P_{\mathrm{cl}} \fieldlim (-\, \mathrm{Cls\,induct} \cup \iota\desc\Lambda) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·02 -->
+    <paragraphs xml:id="star-276-02">
+        <title>*276·02</title>
+        <p>
+            <md>
+                <mrow>A = \hat{\alpha}\hat{\beta}\,(\beta \subset \alpha \,.\, \beta \neq \alpha) \qquad \mathrm{Dft}\ [\text{*276}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·03 -->
+    <paragraphs xml:id="star-276-03">
+        <title>*276·03</title>
+        <p>
+            <md>
+                <mrow>P_m\desc\lambda = \mathrm{min}_P\desc(s\desc\lambda - p\desc\lambda) \qquad \mathrm{Dft}\ [\text{*276}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·04 -->
+    <paragraphs xml:id="star-276-04">
+        <title>*276·04</title>
+        <p>
+            <md>
+                <mrow>T_P = \hat{\lambda}\hat{\mu}\,\{\mu = \lambda \cap \overleftarrow{\in}\desc P_m\desc\lambda\} \qquad \mathrm{Dft}\ [\text{*276}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·05 -->
+    <paragraphs xml:id="star-276-05">
+        <title>*276·05</title>
+        <p>
+            <md>
+                <mrow>P_{\mathrm{tl}}\desc\kappa = s\desc\hat{\gamma}\,\{(\exists\lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\, \gamma = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda\} \qquad \mathrm{Dft}\ [\text{*276}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·1 -->
+    <paragraphs xml:id="star-276-1">
+        <title>*276·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \alpha P_\theta \beta \,.\equiv .\, \alpha, \beta \in (\mathrm{Cl}\desc C\desc P - \mathrm{Cls\,induct}) \cup \iota\desc\Lambda \,.\, \exists!\, \alpha - \beta - \breve{P}\pdesc(\beta - \alpha)</mrow>
+                <mrow>\amp [\text{*170·1} \,.\, (\text{*276·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·11 -->
+    <paragraphs xml:id="star-276-11">
+        <title>*276·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, P \in \Omega \,.\supset :.\, \alpha P_\theta \beta \,.\equiv :\, \alpha, \beta \in (\mathrm{Cl}\desc C\desc P - \mathrm{Cls\,induct}) \cup \iota\desc\Lambda :</mrow>
+                <mrow>\amp \qquad\qquad (\exists z) \,.\, z \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \qquad [\text{*251·35} \,.\, (\text{*276·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·12 -->
+    <paragraphs xml:id="star-276-12">
+        <title>*276·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, C\desc P \mathrel{\sim\in} 1 \,.\supset .\, P_\theta = P_{\mathrm{cl}} \fieldlim (-\, C\desc P_\eta) \qquad [\text{*274·17} \,.\, \text{*276·1} \,.\, \text{*170·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·121 -->
+    <paragraphs xml:id="star-276-121">
+        <title>*276·121</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,induct} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad B\desc\breve{P}_\theta = \Lambda \,.\, B\desc P_\theta = C\desc P \,.\, C\desc P_\theta = (\mathrm{Cl}\desc C\desc P - \mathrm{Cls\,induct}) \cup \iota\desc\Lambda</mrow>
+                <mrow>\amp [\text{*170·31·32·38} \,.\, (\text{*276·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 224 (PDF 238) -->
+    <!-- Original: *276·122 -->
+    <paragraphs xml:id="star-276-122">
+        <title>*276·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, C\desc P \mathrel{\sim\in} 0 \cup 1 \,.\supset .\, C\desc P_\eta \cup C\desc P_\theta = \mathrm{Cl}\desc C\desc P \qquad [\text{*276·121} \,.\, \text{*274·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·123 -->
+    <paragraphs xml:id="star-276-123">
+        <title>*276·123</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,induct} \,.\equiv .\, \dot{\exists}!\, P_\theta \qquad [\text{*276·1·121}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·13 -->
+    <paragraphs xml:id="star-276-13">
+        <title>*276·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, C\desc P \mathrel{\sim\in} 0 \cup 1 \,.\supset .\, \mathrm{Nc}\desc C\desc P_\eta +_{\mathrm{c}} \mathrm{Nc}\desc C\desc P_\theta = 2^{\mathrm{Nc}\desc C\desc P}</mrow>
+                <mrow>\amp [\text{*276·122} \,.\, \text{*116·72}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·14 -->
+    <paragraphs xml:id="star-276-14">
+        <title>*276·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_\theta \in \mathrm{Ser} \qquad [\text{*251·36} \,.\, (\text{*276·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·2 -->
+    <paragraphs xml:id="star-276-2">
+        <title>*276·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \omega \,.\supset .\, (C\desc P -)\pdesc(\mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda) \in \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc P_\theta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck at the left of the line beginning "⊃ . min_P" and a speck over its "min"; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*24·492} \,.\supset \vdash .\, (C\desc P -)\pdesc(\mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda) \mathrel{\mathrm{sm}} (\mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*274·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (C\desc P -)\pdesc(\mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda) \in \aleph_0 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*200·361} \,.\, \text{*263·47} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha P_\theta \beta \,.\, z \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.\, \gamma = (\alpha \cap \overrightarrow{P}_{\!*}\desc z) \cup \overleftarrow{P}\desc\mathrm{min}_P\desc(\alpha \cap \overleftarrow{P}\desc z) \,.</mrow>
+                <mrow>\amp \qquad \supset .\, \mathrm{min}_P\desc(\alpha \cap \overleftarrow{P}\desc z) \in \alpha - \gamma \,.\, \alpha \cap \overrightarrow{P}\desc\mathrm{min}_P\desc(\alpha \cap \overleftarrow{P}\desc z) = \gamma \cap \overrightarrow{P}\desc\mathrm{min}_P\desc(\alpha \cap \overleftarrow{P}\desc z) \,.</mrow>
+                <mrow>\amp \qquad\qquad z \in \gamma - \beta \,.\, \gamma \cap \overrightarrow{P}\desc z = \alpha \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.\, \gamma \mathrel{\sim\in} \mathrm{Cls\,induct} \,.</mrow>
+                <mrow>\amp [\text{*276·11}] \quad \supset .\, \alpha P_\theta \gamma \,.\, \gamma P_\theta \beta \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*263·47} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, C\desc P - \gamma \in \mathrm{Cls\,induct} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*276·11} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha P_\theta \beta \,.\supset .\, (\exists \gamma) \,.\, C\desc P - \gamma \in \mathrm{Cls\,induct} \,.\, \alpha P_\theta \gamma \,.\, \gamma P_\theta \beta \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·71} \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda \,.\supset .\, (C\desc P - \alpha) \mathrel{\sim\in} \mathrm{Cls\,induct} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, \text{*276·121} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (C\desc P -)\pdesc(\mathrm{Cl\,induct}\desc C\desc P - \iota\desc\Lambda) \subset C\desc P_\theta \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\, \text{*271·1} \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
     <p>
-        Not yet transcribed (printed pages 221-230).
+        The following propositions constitute the proof of
+        <md>
+            <mrow>P \in \Omega\,\mathrm{infin} \,.\supset .\, P_\theta \in \mathrm{Ded} \quad (\text{*276·4}).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: *276·3 -->
+    <paragraphs xml:id="star-276-3">
+        <title>*276·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{E}!\, P_m\desc\lambda \,.\supset :\, \alpha \in \breve{T}_P\desc\lambda \,.\equiv .\, \alpha \in \lambda \,.\, P_m\desc\lambda \in \alpha :\, P_m\desc\lambda = \mathrm{min}_P\desc(s\desc\lambda - p\desc\lambda)</mrow>
+                <mrow>\amp [(\text{*276·03·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·301 -->
+    <paragraphs xml:id="star-276-301">
+        <title>*276·301</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \lambda \subset \mathrm{Cl}\desc C\desc P - \iota\desc\Lambda \,.\, \lambda \mathrel{\sim\in} 0 \cup 1 \,.\supset .\, \mathrm{E}!\, P_m\desc\lambda \,.\, \mathrm{E}!\, \breve{T}_P\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: kappa, not lambda, in s‘κ − p‘κ in the last two lines (PDF 238). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*40·12·13} \,. \qquad \supset \vdash :.\, p\desc\lambda = s\desc\lambda \,.\supset :\, \alpha, \beta \in \lambda \,.\supset_{\alpha, \beta} .\, \alpha = \beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\, \text{*40·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, s\desc\kappa - p\desc\kappa \,.</mrow>
+                <mrow>\amp [\text{*250·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·302 -->
+    <paragraphs xml:id="star-276-302">
+        <title>*276·302</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{E}!\, P_m\desc\lambda \,.\supset .\, P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda - p\desc\lambda \qquad [\text{*276·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·303 -->
+    <paragraphs xml:id="star-276-303">
+        <title>*276·303</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, T_P \mathrel{\dot{\subset}} A \,.\, (T_P)_{\mathrm{po}} \mathrel{\dot{\subset}} A</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck over the lambda at the end of step (1); read as lambda. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·3} \,. \qquad \supset \vdash :\, \mu \breve{T}_P \lambda \,.\supset .\, \mu \subset \lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·302} \,.\supset \vdash :\, \mu \breve{T}_P \lambda \,.\supset .\, \mu \neq \lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*201·18} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 225 (PDF 239) -->
+    <!-- Original: *276·304 -->
+    <paragraphs xml:id="star-276-304">
+        <title>*276·304</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu\,\{A\,(T_P, \kappa)\}\,\lambda \,.\supset .\, \mu \subset \lambda \,.\, p\desc\lambda \subset p\desc\mu \,.\, \mu \neq \lambda \,.\, p\desc\lambda \neq p\desc\mu</mrow>
+                <mrow>\amp [\text{*276·302·303}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·305 -->
+    <paragraphs xml:id="star-276-305">
+        <title>*276·305</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, A\,(T_P, \kappa) \in \Omega \qquad [\text{*258·201} \,.\, \text{*276·303}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·31 -->
+    <paragraphs xml:id="star-276-31">
+        <title>*276·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \exists!\, \lambda \,.\, \lambda \subset \mathrm{Cl}\desc C\desc P - \iota\desc\Lambda \,.\, \lambda \mathrel{\sim\in} \mathrm{D}\desc T_P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \lambda \in 1 \,.\, s\desc\lambda = p\desc\lambda = \breve{\iota}\desc\lambda \qquad [\text{*276·301} \,.\, \mathrm{Transp}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·32 -->
+    <paragraphs xml:id="star-276-32">
+        <title>*276·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, \lambda \mathrel{\sim\in} 0 \cup 1 \,.\, \lambda \subset \mathrm{D}\desc P_\theta \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda - p\desc\lambda :\, \alpha \in \lambda \,.\supset_\alpha .\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·301} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \breve{T}_P\desc\lambda \,.\, \mathrm{E}!\, P_m\desc\lambda \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*276·302}] \qquad\qquad\qquad\quad \supset .\, P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda - p\desc\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*276·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\desc P_m\desc\lambda \cap s\desc\lambda = \overrightarrow{P}\desc P_m\desc\lambda \cap p\desc\lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·321 -->
+    <!-- A speck after the number on PDF 239 makes "*276·321." look like "*276·321:"; not part of the text. -->
+    <paragraphs xml:id="star-276-321">
+        <title>*276·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·32} \,.\, \alpha \in \breve{T}_P\desc\lambda \,.\, \beta \in \lambda - \breve{T}_P\desc\lambda \,.\supset .\, \alpha P_\theta \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·3·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_m\desc\lambda \in \alpha - \beta \,.\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = \beta \cap \overrightarrow{P}\desc P_m\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*276·11}] \qquad\qquad\qquad\quad \supset .\, \alpha P_\theta \beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·322 -->
+    <paragraphs xml:id="star-276-322">
+        <title>*276·322</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·32} \,.\, \mu \in (T_P \ast A)\desc\lambda \,.\, \alpha \in \mu \,.\, \beta \in \lambda - \mu \,.\supset .\, \alpha P_\theta \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*40·23} \,.\supset \vdash :.\, \rho \subset (T_P \ast A)\desc\lambda \,.\, \exists!\, \rho :\, \mu \in \rho \,.\, \alpha \in \mu \,.\, \beta \in \lambda - \mu \,.\supset_{\mu, \alpha, \beta} .\, \alpha P_\theta \beta :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha \in p\desc\rho \,.\, \beta \in \lambda - p\desc\rho \,.\supset_{\alpha, \beta} .\, \alpha P_\theta \beta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*276·321} \,.\, \text{*258·241} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·33 -->
+    <paragraphs xml:id="star-276-33">
+        <title>*276·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·32} \,.\, \exists!\, p\desc(T_P \ast A)\desc\lambda \,.\supset .\, \breve{\iota}\desc p\desc(T_P \ast A)\desc\lambda = \mathrm{min}\,(P_\theta)\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·31} \,.\, \text{*258·231} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, p\desc(T_P \ast A)\desc\lambda \in 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*276·322} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \lambda - p\desc(T_P \ast A)\desc\lambda \,.\supset .\, \{\breve{\iota}\desc p\desc(T_P \ast A)\desc\lambda\}\, P_\theta\, \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·331 -->
+    <paragraphs xml:id="star-276-331">
+        <title>*276·331</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·32} \,.\, \exists!\, p\desc(T_P \ast A)\desc\lambda \,.\supset .\, \mathrm{E}!\, \mathrm{min}\,(P_\theta)\desc\lambda \qquad [\text{*276·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·34 -->
+    <paragraphs xml:id="star-276-34">
+        <title>*276·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·32} \,.\, \mu \breve{T}_P \lambda \,.\, \mu \in \mathrm{D}\desc T_P \,.\supset .\, (P_m\desc\lambda)\, P\, (P_m\desc\mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·3} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_m\desc\lambda = \mathrm{min}_P\desc(s\desc\lambda - p\desc\lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·3·304} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_m\desc\mu \in (s\desc\lambda - p\desc\lambda) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·302} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_m\desc\lambda \in p\desc\mu \,.\, P_m\desc\mu \mathrel{\sim\in} p\desc\mu \,.</mrow>
+                <mrow>\amp [\text{*13·12}] \qquad\qquad\qquad\qquad \supset .\, P_m\desc\lambda \neq P_m\desc\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 226 (PDF 240) -->
+    <!-- Original: *276·341 -->
+    <paragraphs xml:id="star-276-341">
+        <title>*276·341</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\ \text{*276·32} \,.\, p\desc(T_P \ast A)\desc\lambda = \Lambda \,.\supset :</mrow>
+                <mrow>\amp \qquad P_m\pdesc(T_P \ast A)\desc\lambda \subset P\pdesc P_m\pdesc(T_P \ast A)\desc\lambda \,.\, P_m\pdesc(T_P \ast A)\desc\lambda \mathrel{\sim\in} \mathrm{Cls\,induct} :</mrow>
+                <mrow>\amp \qquad \mu \in (T_P \ast A)\desc\lambda - \iota\desc\Lambda \,.\supset_\mu .\, \mathrm{E}!\, \breve{T}_P\desc\mu \,.\, \mathrm{E}!\, P_m\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·231} \,.\, \text{*276·301} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \in (T_P \ast A)\desc\lambda - \iota\desc p\desc(T_P \ast A)\desc\lambda \,.\supset .\, \mathrm{E}!\, \breve{T}_P\desc\mu \,.\, \mathrm{E}!\, P_m\desc\mu :</mrow>
+                <mrow>\amp [\text{*276·34} \,.\, \mathrm{Hp}] \quad \supset :\, \mu \in (T_P \ast A)\desc\lambda \,.\, \mathrm{E}!\, P_m\desc\mu \,.\supset .\, (P_m\desc\mu)\, P\, (P_m\desc\breve{T}_P\desc\mu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*261·26} \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·342 -->
+    <paragraphs xml:id="star-276-342">
+        <title>*276·342</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·341} \,.\, \lambda\,\{A\,(T_P, \kappa)\}\,\mu \,.\, \mathrm{E}!\, P_m\desc\mu \,.\supset .\, (P_m\desc\lambda)\, P\, (P_m\desc\mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: (T_P * A)‘κ, with kappa, in the second line (PDF 240). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·3} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} :\, \rho \subset (T_P \ast A)\desc\kappa \,.\, \exists!\, \rho \,.\, \exists!\, p\desc\rho :\supset :.\, P_m\desc p\desc\rho \in s\desc p\desc\rho - p\desc p\desc\rho :.</mrow>
+                <mrow>\amp [\text{*40·1·11}] \qquad\quad \supset :.\, (\exists \alpha) \,.\, \alpha \in p\desc\rho \,.\, P_m\desc p\desc\rho \in \alpha :\, (\exists \alpha) \,.\, \alpha \in p\desc\rho \,.\, P_m\desc p\desc\rho \mathrel{\sim\in} \alpha :.</mrow>
+                <mrow>\amp [\text{*40·1} \,.\, \text{*11·26}] \supset :.\, \lambda \in \rho \,.\supset_\lambda :\, (\exists \alpha) \,.\, \alpha \in \lambda \,.\, P_m\desc p\desc\rho \in \alpha :\, (\exists \alpha) \,.\, \alpha \in \lambda \,.\, P_m\desc p\desc\rho \mathrel{\sim\in} \alpha :.</mrow>
+                <mrow>\amp [\text{*40·1·11}] \qquad\quad \supset :.\, \lambda \in \rho \,.\supset_\lambda .\, P_m\desc p\desc\rho \in (s\desc\lambda - p\desc\lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*276·302} \,.\supset \vdash :.\, \mathrm{Hp}\,(1) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \breve{T}_P\desc\lambda \in \rho \,.\, \lambda \in \rho \,.\supset_\lambda .\, P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda \,.\, P_m\desc p\desc\rho \mathrel{\sim\in} p\desc\breve{T}_P\desc\lambda :</mrow>
+                <mrow>\amp [\text{*13·12}] \qquad\qquad\quad \supset :\, \breve{T}_P\desc\lambda \in \rho \,.\, \lambda \in \rho \,.\supset_\lambda .\, P_m\desc\lambda \neq P_m\desc p\desc\rho \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*276·3} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \breve{T}_P\desc\lambda \in \rho \,.\, \lambda \in \rho \,.\supset .\, (P_m\desc\lambda)\, P\, (P_m\desc p\desc\rho) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*276·34} \,.\, \text{*258·241} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·35 -->
+    <paragraphs xml:id="star-276-35">
+        <title>*276·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, \kappa \subset \mathrm{D}\desc P_\theta \,.\, \exists!\, \kappa \,.\, p\desc(T_P \ast A)\desc\kappa = \Lambda \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\supset .\, P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\breve{T}_P\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·341} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\supset .\, \mathrm{E}!\, \breve{T}_P\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*276·302·34}] \qquad\qquad\qquad\qquad \supset .\, P_m\desc\lambda \in p\desc\breve{T}_P\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\breve{T}_P\desc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·351 -->
+    <paragraphs xml:id="star-276-351">
+        <title>*276·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\supset .\, P_m\pdesc(T_P \ast A)\desc\kappa \subset P_{\mathrm{tl}}\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·3} \,. \qquad\qquad \supset \vdash .\sim \mathrm{E}!\, P_m\desc\Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·35} \,.\, (\text{*276·05}) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\supset .\, P_m\desc\lambda \in P_{\mathrm{tl}}\desc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·352 -->
+    <paragraphs xml:id="star-276-352">
+        <title>*276·352</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\supset .\, P_{\mathrm{tl}}\desc\kappa \mathrel{\sim\in} \mathrm{Cls\,induct} \qquad [\text{*276·351·341}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·353 -->
+    <paragraphs xml:id="star-276-353">
+        <title>*276·353</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \lambda\,\{A\,(T_P, \kappa)\}\,\mu \,.\, \alpha \in \mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In step (3) the sign after the second ⊃ is printed as two dots set askew, read as a colon. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·304} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \in \lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·35·31} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, P_m\desc\lambda \,.\, \lambda \mathrel{\sim\in} 0 \cup 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*276·32} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset :\, p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{3}</mrow>
+                <!-- page 227 (PDF 241) -->
+                <mrow>\amp \vdash .\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \beta \in \mu \,.\supset_\beta .\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = \beta \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·354 -->
+    <paragraphs xml:id="star-276-354">
+        <title>*276·354</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The first P under an arrow in the second line is damaged in the print (PDF 241); read as P. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·353} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mu \,.\, \lambda\,\{A\,(T_P, \kappa)\}\,\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\lambda = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*22·47}] \qquad\qquad\qquad \supset .\, (p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\mu) \cap \overrightarrow{P}\desc P_m\desc\lambda \subset p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·353} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu\,\{A\,(T_P, \kappa)\}\,\lambda \,.\supset .\, p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\mu = p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\mu</mrow>
+                <mrow>\amp [\text{*276·342}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \subset p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*276·305} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \in (T_P \ast A)\desc\kappa - \iota\desc\Lambda \,.\supset .\, (p\desc\mu \cap \overrightarrow{P}\desc P_m\desc\mu) \cap \overrightarrow{P}\desc P_m\desc\lambda \subset p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*276·32} \,.\, (\text{*276·05}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·355 -->
+    <paragraphs xml:id="star-276-355">
+        <title>*276·355</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\, \alpha \in \kappa \,.\supset .\, (\exists \lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \lambda \,.\, P_m\desc\lambda \mathrel{\sim\in} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*40·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \mathrel{\sim\in} \lambda :</mrow>
+                <mrow>\amp [\text{*276·305}] \supset :\, (\exists \lambda) :\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \mathrel{\sim\in} \lambda :\, \mu\,\{A\,(T_P, \kappa)\}\,\lambda \,.\supset_\mu .\, \alpha \in \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*40·1} \,.\supset \vdash :.\, \mu\,\{A\,(T_P, \kappa)\}\,\lambda \,.\supset_\mu .\, \alpha \in \mu :\, \lambda = p\desc\overrightarrow{A\,(T_P, \kappa)}\desc\lambda :\supset .\, \alpha \in \lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \lambda, \mu) \,.\, \mu, \lambda \in (T_P \ast A)\desc\kappa \,.\, \lambda = \breve{T}_P\desc\mu \,.\, \alpha \in \mu \,.\, \alpha \mathrel{\sim\in} \lambda \,.</mrow>
+                <mrow>\amp [\text{*276·3}] \supset .\, (\exists \mu) \,.\, \mu \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \mu \,.\, P_m\desc\mu \mathrel{\sim\in} \alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·36 -->
+    <paragraphs xml:id="star-276-36">
+        <title>*276·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\, \alpha \in \kappa \,.\supset .\, (P_{\mathrm{tl}}\desc\kappa)\, P_\theta\, \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·351·355·354} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, P_m\desc\lambda \in P_{\mathrm{tl}}\desc\kappa - \alpha \,.\, P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc P_m\desc\lambda = \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*276·352}] \supset .\, (P_{\mathrm{tl}}\desc\kappa)\, P_\theta\, \alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·361 -->
+    <!-- A speck over the asterisk of "*276·35" (PDF 241); not part of the text. -->
+    <paragraphs xml:id="star-276-361">
+        <title>*276·361</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\supset .\, \kappa \subset \overleftarrow{P}_\theta\desc P_{\mathrm{tl}}\desc\kappa \qquad [\text{*276·36}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·37 -->
+    <paragraphs xml:id="star-276-37">
+        <title>*276·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*276·35} \,.\, (P_{\mathrm{tl}}\desc\kappa)\, P_\theta\, \beta \,.\supset .\, (\exists \alpha) \,.\, \alpha \in \kappa \,.\, \alpha P_\theta \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists z) \,.\, z \in P_{\mathrm{tl}}\desc\kappa - \beta \,.\, P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.</mrow>
+                <mrow>\amp [(\text{*276·05})] \qquad\qquad \supset .\, (\exists z, \lambda) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, z \in p\desc\lambda \cap \overrightarrow{P}\desc P_m\desc\lambda - \beta \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P_{\mathrm{tl}}\desc\kappa \cap \overrightarrow{P}\desc z = \beta \cap \overrightarrow{P}\desc z \,.</mrow>
+                <mrow>\amp [\text{*276·354}] \qquad\qquad\quad \supset .\, (\exists z, \lambda, \alpha) \,.\, \lambda \in (T_P \ast A)\desc\kappa \,.\, \alpha \in \lambda \,.\, z \in \alpha - \beta \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\desc z \subset \overrightarrow{P}\desc P_m\desc\lambda \,.\, \alpha \cap \overrightarrow{P}\desc P_m\desc\lambda = \beta \cap \overrightarrow{P}\desc P_m\desc\lambda \,.</mrow>
+                <mrow>\amp [\mathrm{Fact} \,.\, \text{*276·304}] \supset .\, (\exists z, \alpha) \,.\, \alpha \in \kappa \,.\, z \in \alpha - \beta \,.\, \beta \cap \overrightarrow{P}\desc z \subset \alpha \,.</mrow>
+                <mrow>\amp [\text{*170·11}] \qquad\qquad\quad \supset .\, (\exists \alpha) \,.\, \alpha \in \kappa \,.\, \alpha P_\theta \beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 228 (PDF 242) -->
+    <!-- Original: *276·38 -->
+    <paragraphs xml:id="star-276-38">
+        <title>*276·38</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \kappa \subset \mathrm{D}\desc P_\theta \,.\, \exists!\, \kappa \,.\, p\desc(T_P \ast A)\desc\kappa = \Lambda \,.\supset .\, P_{\mathrm{tl}}\desc\kappa = \mathrm{tl}\,(P_\theta)\desc\kappa</mrow>
+                <mrow>\amp [\text{*276·361·37}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·381 -->
+    <paragraphs xml:id="star-276-381">
+        <title>*276·381</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \kappa \subset \mathrm{D}\desc P_\theta \,.\, \exists!\, \kappa \,.\, p\desc(T_P \ast A)\desc\kappa = \Lambda \,.\supset .\, \mathrm{E}!\, \mathrm{tl}\,(P_\theta)\desc\kappa</mrow>
+                <mrow>\amp [\text{*276·38}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·39 -->
+    <!-- A speck over the colon after the assertion sign (PDF 242); not part of the text. -->
+    <paragraphs xml:id="star-276-39">
+        <title>*276·39</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \kappa \subset \mathrm{D}\desc P_\theta \,.\, \exists!\, \kappa \,.\supset .\, \mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa \qquad [\text{*276·331·381}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        <!-- The I of "In" is broken in the print (PDF 242) and looks like "ın". -->
+        In the following proposition, the only reason why <m>P</m> has to be infinite is
+        in order that <m>P_\theta</m> may exist; for <q>Ded</q> was so defined as to exclude <m>\dot{\Lambda}</m>.
+    </p>
+
+    <!-- Original: *276·4 -->
+    <paragraphs xml:id="star-276-4">
+        <title>*276·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, P_\theta \in \mathrm{Ded}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck below the ⊃ before "E ! limin" in step (4) and one below the H of "Hp" in the next line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·121} \,.\, \text{*207·3} \,.\, \text{*205·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{limin}_P\desc\Lambda = C\desc P \,.\, \mathrm{limin}_P\desc\iota\desc\Lambda = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·7} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \kappa \subset C\desc P_\theta \,.\, \Lambda \in \kappa \,.\, \kappa \neq \iota\desc\Lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{prec}}\,(P_\theta)\desc\kappa = \overrightarrow{\mathrm{prec}}\,(P_\theta)\desc(\kappa - \iota\desc\Lambda) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·192} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \overrightarrow{\mathrm{min}}\,(P_\theta)\desc\kappa = \overrightarrow{\mathrm{min}}\,(P_\theta)\desc(\kappa - \iota\desc\Lambda) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \quad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \overrightarrow{\mathrm{limin}}\,(P_\theta)\desc\kappa = \overrightarrow{\mathrm{limin}}\,(P_\theta)\desc(\kappa - \iota\desc\Lambda) \,.</mrow>
+                <mrow>\amp [\text{*276·39}] \qquad\qquad\qquad\quad \supset .\, \mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*276·39} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \kappa \subset C\desc P_\theta \,.\supset_\kappa .\, \mathrm{E}!\, \mathrm{limin}\,(P_\theta)\desc\kappa :</mrow>
+                <mrow>\amp [\text{*214·12·14}] \qquad\qquad\qquad \supset :\, P_\theta \in \mathrm{Ded} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·41 -->
+    <paragraphs xml:id="star-276-41">
+        <title>*276·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \omega \,.\supset .\, P_\theta \in \theta \qquad [\text{*276·2·4·14} \,.\, \text{*275·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·42 -->
+    <paragraphs xml:id="star-276-42">
+        <title>*276·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \omega \,.\supset .\, C\desc P_\theta \in 2^{\aleph_0}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·13} \,.\, \text{*274·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc C\desc P_\theta +_{\mathrm{c}} \aleph_0 = 2^{\aleph_0} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*276·2} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu) \,.\, \mathrm{Nc}\desc C\desc P_\theta = \mu +_{\mathrm{c}} \aleph_0 \,.</mrow>
+                <mrow>\amp [\text{*123·421}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{Nc}\desc C\desc P_\theta +_{\mathrm{c}} \aleph_0 = \mathrm{Nc}\desc C\desc P_\theta \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *276·43 -->
+    <paragraphs xml:id="star-276-43">
+        <title>*276·43</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, C\pdesc\theta = 2^{\aleph_0}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*276·42·41} \,.\supset \vdash :\, \exists!\, \omega \,.\supset .\, \exists!\, C\pdesc\theta \cap 2^{\aleph_0} \,.</mrow>
+                <mrow>\amp [\text{*100·42} \,.\, \text{*275·33} \,.\, \text{*152·71}] \supset .\, C\pdesc\theta = 2^{\aleph_0} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*275·11} \,.\, \text{*263·101} \,.\supset \vdash :\, \omega = \Lambda \,.\supset .\, \theta = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*263·101} \,.\, \text{*116·204} \,.\supset \vdash :\, \omega = \Lambda \,.\supset .\, 2^{\aleph_0} = \Lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\qquad\qquad \supset \vdash :\, \omega = \Lambda \,.\supset .\, C\pdesc\theta = 2^{\aleph_0} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The propositions proved in the present number are capable of being to
+        some extent generalized. Also we can prove
+        <md>
+            <mrow>\vdash .\, \theta = (\omega\, \mathrm{exp}_r\, \omega) \dot{+} \dot{1}.</mrow>
+        </md>
+        <!-- page 229 (PDF 243) -->
+        For this purpose, we prove first that if <m>P, Q</m> are well-ordered series, <m>P^Q</m> is
+        Dedekindian (except that if <m>\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P^Q</m> has no last term); <em>i.e.</em> we prove
+        <md>
+            <mrow>P, Q \in \Omega \,.\supset :\, \lambda \subset C\desc P^Q \,.\, \exists!\, \lambda \,.\supset_\lambda .\, \mathrm{E}!\, \mathrm{limin}\,(P^Q)\desc\lambda.</mrow>
+        </md>
+        For this purpose, assuming <m>\lambda \subset C\desc P^Q \,.\, \exists!\, \lambda</m>, put
+        <!-- A speck below the lambda before "=" in the second line; not part of the text. -->
+        <md>
+            <mrow>\amp Q_m\desc\lambda = \mathrm{min}_Q\desc\hat{y}\,(\dot{s}\desc\overrightarrow{\lambda}\desc y \mathrel{\sim\in} 0 \cup 1),</mrow>
+            <mrow>\amp \breve{T}_P\desc\lambda = \lambda \cap \hat{M}\,\{M\desc Q_m\desc\lambda = \mathrm{min}_P\desc\dot{s}\desc\overrightarrow{\lambda}\desc Q_m\desc\lambda\},</mrow>
+            <mrow>\amp \quad A = \hat{\lambda}\hat{\mu}\,(\mu \subset \lambda \,.\, \mu \neq \lambda),</mrow>
+            <mrow>\amp (PQ)\desc\lambda = \dot{s}\desc\hat{N}\,\{(\exists \mu) \,.\, \mu \in (T_P \ast A)\desc\lambda \,.\, N = (\dot{p}\desc\mu) \restriction \overrightarrow{Q}\desc Q_m\desc\mu\}.</mrow>
+        </md>
+        We can then show, by steps closely analogous to those in the proof of <m>P_\theta \in \mathrm{Ded}</m>,
+        that we have
+        <md>
+            <mrow>\amp \exists!\, p\desc(T_P \ast A)\desc\lambda \,.\supset .\, \breve{\iota}\desc p\desc(T_P \ast A)\desc\lambda = \mathrm{min}\,(P^Q)\desc\lambda,</mrow>
+            <mrow>\amp \sim\exists!\, p\desc(T_P \ast A)\desc\lambda \,.\supset .\, (PQ)\desc\lambda = \mathrm{prec}\,(P^Q)\desc\lambda,</mrow>
+        </md>
+        whence, in either case, <m>\mathrm{E}!\, \mathrm{limin}\,(P^Q)\desc\lambda</m>.
+    </p>
+
+    <p>
+        Hence we have
+        <!-- The P of C‘P^Q in the second line is damaged in the print and looks like "J"; read as P. -->
+        <md>
+            <mrow>\amp \vdash :\, P, Q \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, P^Q \in \mathrm{Ded},</mrow>
+            <mrow>\amp \vdash :\, P, Q \in \Omega \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\, Z \mathrel{\sim\in} C\desc P^Q \,.\supset .\, P^Q \addterm Z \in \mathrm{Ded}.</mrow>
+        </md>
+        We have therefore
+        <md>
+            <mrow>\vdash .\, (\omega\, \mathrm{exp}_r\, \omega) \dot{+} \dot{1} \subset \mathrm{Ded}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        We now have to prove
+        <md>
+            <mrow>Q \in (\omega\, \mathrm{exp}_r\, \omega) \dot{+} \dot{1} \,.\supset .\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc Q.</mrow>
+        </md>
+        For this purpose, it will be sufficient to prove
+        <md>
+            <mrow>P \in \omega \,.\supset .\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc(P^P).</mrow>
+        </md>
+        The <m>\aleph_0</m> in question will be the class of those members of <m>C\desc(P^P)</m> in which,
+        from a certain point onward, the correlate of every member of <m>C\desc P</m> is <m>B\desc P</m>.
+        We have
+        <!-- Specks below the M of "M ↾" in the second line; not part of the text. -->
+        <md>
+            <mrow>\amp M\,(P^P)\,N \,.\equiv :\, M, N \in (C\desc P \uparrow C\desc P)_\Delta\desc C\desc P :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad (\exists x) \,.\, x \in C\desc P \,.\, M \restriction \overrightarrow{P}\desc x = N \restriction \overrightarrow{P}\desc x \,.\, (M\desc x)\, P\, (N\desc x).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Now consider the relation
+        <md>
+            <mrow>L = M \restriction \overrightarrow{P}_{\!*}\desc x \mathbin{\dot{\cup}} y \downarrow \breve{P}_1\desc x \mathbin{\dot{\cup}} (\iota\desc B\desc P) \uparrow \overleftarrow{P}\desc\breve{P}_1\desc x,</mrow>
+        </md>
+        where <m>(M\desc\breve{P}_1\desc x)\, P y</m>.
+    </p>
+
+    <p>
+        Then <m>M\,(P^P)\,L \,.\, L\,(P^P)\,N</m>. Also <m>L</m> has <m>B\desc P</m> for the correlate of every term
+        after <m>\breve{P}_1\desc x</m>. Hence it is determined by the correlates of the terms up to and
+        including <m>\breve{P}_1\desc x</m>. Thus, putting <m>z = \breve{P}_1\desc x</m>, we have to consider the class of
+        relations
+        <md>
+            <mrow>\mu = \hat{X}\,\{(\exists z) \,.\, z \in \convdom\desc P \,.\, X \in 1 \to \mathrm{Cls} \,.\, \convdom\desc X = \overrightarrow{P}_{\!*}\desc z \,.\, \mathrm{D}\desc X \subset C\desc P\}.</mrow>
+        </md>
+        <!-- page 230 (PDF 244) -->
+        If <m>X \in \mu</m>, <m>X \mathbin{\dot{\cup}} (\iota\desc B\desc P) \uparrow \overleftarrow{P}\desc\mathrm{max}_P\desc\convdom\desc X</m> is a member of <m>C\desc P^P</m>. We have therefore
+        only to show that <m>\mu \in \aleph_0</m>.
+    </p>
+
+    <p>
+        To show that <m>\mu \in \aleph_0</m>, we observe that if <m>X \in \mu</m>, <m>\mathrm{D}\desc X</m> and <m>\convdom\desc X</m> are both
+        inductive classes; hence each has a maximum. Let <m>X</m> and <m>X'</m> be two
+        members of <m>\mu</m>, and let us put
+        <md>
+            <mrow>x = \mathrm{max}_P\desc\mathrm{D}\desc X \,.\, x' = \mathrm{max}_P\desc\mathrm{D}\desc X' \,.\, y = \mathrm{max}_P\desc\convdom\desc X \,.\, y' = \mathrm{max}_P\desc\convdom\desc X'.</mrow>
+        </md>
+        If <m>x = \mu_P</m> and <m>y = \nu_P</m>, put <m>x +_P y = (\mu +_{\mathrm{c}} \nu)_P</m>. Then put <m>X</m> before <m>X'</m> if
+        <m>(x +_P y)\, P\, (x' +_P y')</m>, or if <m>x +_P y = x' +_P y' \,.\, y P y'</m>. But if <m>x +_P y = x' +_P y'</m> and
+        <m>y = y'</m>, <em>i.e.</em> if <m>x = x' \,.\, y = y'</m>, take the immediate predecessors of <m>x</m>, <m>y</m>, <m>x'</m>, <m>y'</m> in
+        <m>\mathrm{D}\desc X</m>, <m>\convdom\desc X</m>, <m>\mathrm{D}\desc X'</m>, <m>\convdom\desc X'</m> respectively, and apply the same tests to them, and
+        so on, until we come to a difference. In this way, we obtain an arrangement
+        by last differences (in a slightly extended sense), and this arrangement is
+        easily shown to be an <m>\omega</m>. Hence <m>\mu \in \aleph_0</m>. Hence the class
+        <md>
+            <mrow>\nu = \hat{\gamma}\,\{(\exists X) \,.\, X \in \mu \,.\, \gamma = X \mathbin{\dot{\cup}} (\iota\desc B\desc P) \uparrow \overleftarrow{P}\desc\mathrm{max}_P\desc\convdom\desc X\}</mrow>
+        </md>
+        is an <m>\aleph_0</m>, and we have already shown that it is a median class of <m>C\desc P^P</m>.
+        Hence
+        <md>
+            <mrow>\vdash :\, P \in \omega \,.\supset .\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc(P^P).</mrow>
+        </md>
+        The same class will be a median class of <m>P^P \addterm Z</m>, if <m>Z \mathrel{\sim\in} C\desc P^P</m>. Hence
+        <!-- A speck below the membership sign after the first P; not part of the text. -->
+        <md>
+            <mrow>\vdash :\, P \in \omega \,.\, Z \mathrel{\sim\in} C\desc P^P \,.\supset .\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc(P^P \addterm Z).</mrow>
+        </md>
+        Hence, by what was proved earlier,
+        <md>
+            <mrow>\vdash :\, P \in \omega \,.\, Z \mathrel{\sim\in} C\desc P^P \,.\supset .\, (P^P \addterm Z) \in \theta,</mrow>
+        </md>
+        <em>i.e.</em>
+        <md>
+            <mrow>\vdash .\, (\omega\, \mathrm{exp}_r\, \omega) \dot{+} \dot{1} = \theta.</mrow>
+        </md>
     </p>
 </chapter>
