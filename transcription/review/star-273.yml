@@ -1,0 +1,10 @@
+entry: star-273
+decisions:
+  - pdf_page: 220
+    where: "last line of the entry, the word \"Tbus\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The scan really prints 'Tbus' (the second letter has a closed b bowl, a misprint or damaged h); the transcription keeps it as printed with an XML comment, as the conventions require for misprints."
+summary: "The claude reviewer found nothing. The single check finding ('Tbus' on PDF 220) is a misprint that is really on the page and is already kept as printed with a comment, so it was rejected; the entry is unchanged."
