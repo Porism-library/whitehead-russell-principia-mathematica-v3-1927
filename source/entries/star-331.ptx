@@ -2,7 +2,698 @@
 <!-- Original: *331. Connected families -->
 <chapter xml:id="star-331" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Connected families</title>
-    <p>
-        Not yet transcribed (printed pages 360-366).
-    </p>
+    <!-- page 360 (PDF 374) -->
+    <!-- The scan prints the heading "*331. CONNECTED FAMILIES." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-314.  References inside the formulae (the hints of a proof) are kept as text. -->
+    <!-- Signs: FM is printed in bold italic, written \boldsymbol{FM}; conx, Cl ex, cr, Rl, Cnv, Pot, Hp, Prop, Induct upright; -->
+    <!-- the family subscripts are \kappa_\iota and \kappa_\partial; the referential classes of \dot{s}'\kappa carry an arrow -->
+    <!-- over "\dot{s}'\kappa" (\overrightarrow, \overleftarrow); the relational sum (a cup with a dot inside) is -->
+    <!-- \mathbin{\dot{\cup}}, the class sum a plain \cup; the dotted cap \mathbin{\dot{\cap}}; the dotted inclusion -->
+    <!-- \mathrel{\dot{\subset}}; the limitation hook \restriction; the field-limiting sign \fieldlim; "|" with ",," under it -->
+    <!-- is the book macro \dblop{|}; "not equal" (printed as = with a vertical stroke) is \neq. -->
+
+    <!-- Original: italic heading "Summary of *331." -->
+    <paragraphs xml:id="star-331-summary">
+        <title>Summary of *331</title>
+
+        <p>
+            A <q>connected point</q> of a family <m>\kappa</m> is a point of the field of <m>\kappa</m> from which
+            every member of the field can be reached by a member of <m>\kappa</m> or the converse
+            of a member. That is, if <m>a</m> is a connected point, we are to have
+            <md>
+                <mrow>x \in s\desc\convdom\pdesc\kappa \,.\supset_x .\, (\exists R) \,.\, R \in \kappa \,.\, x\,(R \mathbin{\dot{\cup}} \breve{R})\, a</mrow>
+            </md>
+            as well as <m>a \in s\desc\convdom\pdesc\kappa</m>. This amounts to saying that every member of <m>s\desc\convdom\pdesc\kappa</m>
+            is of the form <m>R\desc a</m> or <m>\breve{R}\desc a</m>, where <m>R \in \kappa</m>. The definition is
+            <md>
+                <mrow>\text{*331·01.}\quad \mathrm{conx}\desc\kappa = s\desc\convdom\pdesc\kappa \cap \hat{a}\,(\overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Here we include the factor <m>s\desc\convdom\pdesc\kappa</m> in the definition, in order to exclude
+            the case when <m>\kappa = \iota\desc\dot{\Lambda}</m>. If <m>s\desc\convdom\pdesc\kappa</m> were not included, we should have
+            <m>\mathrm{conx}\desc\iota\desc\dot{\Lambda} = \mathrm{V}</m>, whereas with the above definition <m>\mathrm{conx}\desc\iota\desc\dot{\Lambda} = \Lambda</m>.
+        </p>
+
+        <!-- "if \kappa is a family": a speck stands under the i of "is" (PDF 374); not transcribed. -->
+        <p>
+            In the case of any other family, the factor <m>s\desc\convdom\pdesc\kappa</m> makes no difference,
+            since if <m>s\desc\convdom\pdesc\kappa</m> exists,
+            <md>
+                <mrow>\overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa \,.\supset .\, a \in C\desc\dot{s}\desc\kappa,</mrow>
+            </md>
+            and if <m>\kappa</m> is a family, <m>C\desc\dot{s}\desc\kappa = s\desc\convdom\pdesc\kappa</m>. But in the case of <m>\iota\desc\dot{\Lambda}</m>, the factor
+            <m>s\desc\convdom\pdesc\kappa</m> insures that no connected point exists, thus securing, conversely, that
+            a family which has a connected point is not <m>\iota\desc\dot{\Lambda}</m>. This is convenient, since
+            the case of <m>\iota\desc\dot{\Lambda}</m>, which is trivial, would often otherwise have to be explicitly
+            excluded.
+        </p>
+
+        <!-- The display: the c of the first "conx" is broken at its top (PDF 374); read as c. -->
+        <p>
+            The definition would be more analogous to the definition of a connected
+            relation in *202<!-- XREF: Volume II, *202, not in this book --> if we put
+            <md>
+                <mrow>\mathrm{conx}\desc\kappa = s\desc\convdom\pdesc\kappa \cap \hat{a}\,(\overrightarrow{\dot{s}\desc\kappa_\partial}\desc a \cup \overleftarrow{\dot{s}\desc\kappa_\partial}\desc a \cup \iota\desc a = s\desc\convdom\pdesc\kappa) \quad \mathrm{Df.}</mrow>
+            </md>
+            But this definition fails to give us the information that there is a member
+            of <m>\kappa</m> which relates <m>a</m> to itself, whereas our definition does give this information,
+            and hence leads to the proof that <m>I \restriction s\desc\convdom\pdesc\kappa \in \kappa</m>, <em>i.e.</em> that there is a zero
+            vector.
+        </p>
+
+        <!-- "has": the s is a heavy blot (PDF 374); read as "has". -->
+        <p>
+            We say that a family <q>is connected</q> when it has at least one connected
+            point, <em>i.e.</em> we put
+            <md>
+                <mrow>\text{*331·02.}\quad \boldsymbol{FM}\,\mathrm{conx} = \boldsymbol{FM} \cap \hat{\kappa}\,(\exists!\, \mathrm{conx}\desc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <!-- page 361 (PDF 375) -->
+        <p>
+            When <em>all</em> points of the field are connected points, the family <q>has connexity</q>
+            (cf. *334·27<!-- XREF: star-334, *334·27 -->), provided <m>\kappa \neq \iota\desc\dot{\Lambda}</m>. For the present, we only assume
+            that at least one of the points of the field is a connected point. To
+            take an illustration: the family whose members are of the form
+            <m>(\times_0 \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m>, where <m>\mu \in \mathrm{NC\,induct} - \iota\desc 0</m>, has only one connected
+            point, namely 1. If we had taken positive and negative integers,
+            both as multipliers and as constituting the field, we should have had two
+            connected points, namely 1 and <m>-1</m>.
+        </p>
+
+        <p>
+            Almost all our future propositions on vector-families will be confined to
+            <em>connected</em> families. In the present number, we prove first that in a connected
+            family <m>\kappa</m>, the vector which relates a connected point to itself also relates any
+            other member of the field to itself (<xref ref="star-331-2" text="custom">*331·2</xref>), whence it follows that <m>I \restriction s\desc\convdom\pdesc\kappa</m>
+            is a member of <m>\kappa</m> (<xref ref="star-331-22" text="custom">*331·22</xref>), and that every other member of <m>\kappa</m> is wholly
+            contained in diversity (<xref ref="star-331-23" text="custom">*331·23</xref>), and that <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa \subset \kappa_\iota</m> (<xref ref="star-331-24" text="custom">*331·24</xref>). We
+            next prove that the product of two members of <m>\kappa</m> is a member of <m>\kappa</m> or of
+            <m>\mathrm{Cnv}\pdesc\kappa</m> (<xref ref="star-331-33" text="custom">*331·33</xref>). We then proceed to consider <m>\kappa_\iota</m>, and prove at once the
+            two fundamental properties of <m>\kappa_\iota</m> in a connected family, namely (1) that
+            between any two members of <m>s\desc\convdom\pdesc\kappa</m> there is a relation which is a member
+            of <m>\kappa_\iota</m> (<xref ref="star-331-4" text="custom">*331·4</xref>), and (2) that two members of <m>\kappa_\iota</m> whose logical product exists
+            are identical (<xref ref="star-331-42" text="custom">*331·42</xref>). From these two propositions it follows that there is
+            just one member of <m>\kappa_\iota</m> which relates any two members of <m>s\desc\convdom\pdesc\kappa</m> (<xref ref="star-331-43" text="custom">*331·43</xref>).
+            Finally we prove that any power of a member of <m>\kappa</m> is a member of <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>
+            (<xref ref="star-331-54" text="custom">*331·54</xref>), and that any power of a member of <m>\kappa_\iota</m> is contained in some member
+            of <m>\kappa_\iota</m> (<xref ref="star-331-56" text="custom">*331·56</xref>).
+        </p>
+
+        <p>
+            Stated symbolically, the above propositions are as follows:
+            <md>
+                <mrow>\amp \text{*331·2.}\quad \vdash :.\, \kappa \in \boldsymbol{FM} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, x \in s\desc\convdom\pdesc\kappa \,.\, R \in \kappa \,.\supset :\, R\desc a = a \,.\equiv .\, R\desc x = x</mrow>
+                <mrow>\amp \text{*331·22.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, I \restriction s\desc\convdom\pdesc\kappa \in \kappa</mrow>
+                <mrow>\amp \text{*331·23.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, \kappa \subset \mathrm{Rl}\desc I \cup \mathrm{Rl}\desc J</mrow>
+                <mrow>\amp \text{*331·24.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, \kappa \cup \mathrm{Cnv}\pdesc\kappa \subset \kappa_\iota</mrow>
+                <mrow>\amp \text{*331·33.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, s\desc\kappa \dblop{|}\pdesc\kappa \subset \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+                <mrow>\amp \text{*331·4.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, x, y \in s\desc\convdom\pdesc\kappa \,.\supset .\, (\exists L) \,.\, L \in \kappa_\iota \,.\, x = L\desc y</mrow>
+                <mrow>\amp \text{*331·42.}\quad \vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset :\, \dot{\exists}!\, L \mathbin{\dot{\cap}} M \,.\equiv .\, L = M</mrow>
+                <mrow>\amp \text{*331·43.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, x, y \in s\desc\convdom\pdesc\kappa \,.\supset .\, \hat{M}\,(M \in \kappa_\iota \,.\, x M y) \in 1</mrow>
+                <mrow>\amp \text{*331·54.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P \in \kappa \,.\supset .\, \mathrm{Pot}\desc P \subset \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+                <mrow>\amp \text{*331·56.}\quad \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L \in \kappa_\iota \,.\, M \in \mathrm{Pot}\desc L \,.\supset .\, (\exists N) \,.\, N \in \kappa_\iota \,.\, M \mathrel{\dot{\subset}} N</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *331·01 -->
+    <paragraphs xml:id="star-331-01">
+        <title>*331·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{conx}\desc\kappa = s\desc\convdom\pdesc\kappa \cap \hat{a}\,(\overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·02 -->
+    <!-- A speck stands over the 0 of the number "*331·02" (PDF 375); not transcribed. -->
+    <paragraphs xml:id="star-331-02">
+        <title>*331·02</title>
+        <p>
+            <md>
+                <mrow>\boldsymbol{FM}\,\mathrm{conx} = \boldsymbol{FM} \cap \hat{\kappa}\,(\exists!\, \mathrm{conx}\desc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 362 (PDF 376) -->
+    <!-- Original: *331·1 -->
+    <paragraphs xml:id="star-331-1">
+        <title>*331·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, a \in \mathrm{conx}\desc\kappa \,.\equiv .\, a \in s\desc\convdom\pdesc\kappa \,.\, \overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa \qquad [(\text{*331·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·11 -->
+    <paragraphs xml:id="star-331-11">
+        <title>*331·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, a \in \mathrm{conx}\desc\kappa \,.\equiv :\, a \in s\desc\convdom\pdesc\kappa :\, x \in s\desc\convdom\pdesc\kappa \,.\supset_x .\, (\exists R) \,.\, R \in \kappa \,.\, x\,(R \mathbin{\dot{\cup}} \breve{R})\, a</mrow>
+                <mrow>\amp [\text{*331·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·12 -->
+    <paragraphs xml:id="star-331-12">
+        <title>*331·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, \mathrm{conx}\desc\kappa \,.\supset .\, \kappa \neq \iota\desc\dot{\Lambda} \qquad [\text{*331·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·13 -->
+    <paragraphs xml:id="star-331-13">
+        <title>*331·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset :\, a \in \mathrm{conx}\desc\kappa \,.\equiv .\, \kappa \neq \iota\desc\dot{\Lambda} \,.\, \overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*53·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \kappa \neq \iota\desc\dot{\Lambda} \,.\, \overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa \,.\supset .\, \exists!\, \overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·13}] \qquad\qquad\qquad\qquad \supset .\, a \in s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*331·1·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·131 -->
+    <paragraphs xml:id="star-331-131">
+        <title>*331·131</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset :.\, a \in \mathrm{conx}\desc\kappa \,.\equiv :\, \kappa \neq \iota\desc\dot{\Lambda} :\, x \in s\desc\convdom\pdesc\kappa \,.\supset_x .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists R) \,.\, R \in \kappa \,.\, x\,(R \mathbin{\dot{\cup}} \breve{R})\, a \qquad [\text{*331·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·14 -->
+    <paragraphs xml:id="star-331-14">
+        <title>*331·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \lambda = \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\supset :\, a \in \mathrm{conx}\desc\kappa \,.\equiv .\, a \in s\desc\convdom\pdesc\kappa \,.\, \overrightarrow{\dot{s}\desc\lambda}\desc a = s\desc\convdom\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*331·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·2 -->
+    <paragraphs xml:id="star-331-2">
+        <title>*331·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, x \in s\desc\convdom\pdesc\kappa \,.\, R \in \kappa \,.\supset :\, R\desc a = a \,.\equiv .\, R\desc x = x</mrow>
+            </md>
+        </p>
+        <!-- A speck stands before the label (2) (PDF 376); not transcribed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·11} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists S) \,.\, S \in \kappa \,.\, x\,(S \mathbin{\dot{\cup}} \breve{S})\, a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·5} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, S \in \kappa \,.\, x = S\desc a \,.\, R\desc a = a \,.\supset .\, R\desc x = S\desc R\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = S\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·56} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, S \in \kappa \,.\, x = \breve{S}\desc a \,.\, R\desc a = a \,.\supset .\, R\desc x = \breve{S}\desc R\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \breve{S}\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R\desc a = a \,.\supset .\, R\desc x = x \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :.\, \mathrm{Hp} \,.\supset :\, R\desc x = x \,.\supset .\, R\desc a = a \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·21 -->
+    <paragraphs xml:id="star-331-21">
+        <title>*331·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, R \in \kappa \,.\supset :\, R\desc a = a \,.\equiv .\, I \restriction s\desc\convdom\pdesc\kappa = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\desc a = a \,.\supset .\, I \restriction s\desc\convdom\pdesc\kappa = R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, I \restriction s\desc\convdom\pdesc\kappa = R \,.\supset .\, R\desc a = a \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·22 -->
+    <!-- A speck stands before the last line of the proof, and another after the label (1) (PDF 376); not transcribed. -->
+    <paragraphs xml:id="star-331-22">
+        <title>*331·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, I \restriction s\desc\convdom\pdesc\kappa \in \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\supset .\, (\exists R) \,.\, R \in \kappa \,.\, R\desc a = a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*331·21} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 363 (PDF 377) -->
+    <!-- Original: *331·23 -->
+    <paragraphs xml:id="star-331-23">
+        <title>*331·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, \kappa \subset \mathrm{Rl}\desc I \cup \mathrm{Rl}\desc J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*331·2·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\, \dot{\exists}!\, R \mathbin{\dot{\cap}} I \,.\supset .\, R \mathrel{\dot{\subset}} I :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·24 -->
+    <paragraphs xml:id="star-331-24">
+        <title>*331·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, \kappa \cup \mathrm{Cnv}\pdesc\kappa \subset \kappa_\iota \qquad [\text{*330·42} \,.\, \text{*331·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·25 -->
+    <paragraphs xml:id="star-331-25">
+        <title>*331·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} - 1 \,.\supset .\, \exists!\, \kappa \cap \mathrm{Rl}\desc J \qquad [\text{*331·22·23}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·26 -->
+    <!-- A speck stands to the right of the label (2) (PDF 377); not transcribed. -->
+    <paragraphs xml:id="star-331-26">
+        <title>*331·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} - 1 \,.\supset .\, \dot{s}\desc\kappa, \dot{s}\desc\kappa_\iota \mathrel{\sim\in} \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·22·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists a, R, S, x) \,.\, R, S \in \kappa \,.\, a R a \,.\, a S x \,.\, a \neq x \,.</mrow>
+                <mrow>\amp [\text{*71·172} \,.\, \text{*41·11}] \qquad \supset .\, \dot{s}\desc\kappa \mathrel{\sim\in} 1 \rightarrow 1 \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*331·24}] \qquad\qquad\qquad\quad \supset .\, \dot{s}\desc\kappa_\iota \mathrel{\sim\in} 1 \rightarrow 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*330·52} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·31 -->
+    <!-- Specks stand at the right margin beside the statement, over the = before the first \breve{R}, and before -->
+    <!-- "[*330·56]" (PDF 377); not transcribed. -->
+    <paragraphs xml:id="star-331-31">
+        <title>*331·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \boldsymbol{FM} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, x \in s\desc\convdom\pdesc\kappa \,.\, P \in \kappa \,.\, N \in \kappa_\iota \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P\desc a = N\desc a \,.\equiv .\, P\desc x = N\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·11} \,.\, \text{*330·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Q, R, S) \,.\, Q, R, S \in \kappa \,.\, x\,(Q \mathbin{\dot{\cup}} \breve{Q})\, a \,.\, N = \breve{R} \mathbin{|} S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·5} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q, R, S \in \kappa \,.\, x = Q\desc a \,.\, N = \breve{R} \mathbin{|} S \,.\, P\desc a = N\desc a \,.\supset .\, P\desc x = Q\desc\breve{R}\desc S\desc a</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \breve{R}\desc Q\desc S\desc a</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \breve{R}\desc S\desc Q\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = N\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q, R, S \in \kappa \,.\, x = \breve{Q}\desc a \,.\, N = \breve{R} \mathbin{|} S \,.\, P\desc a = N\desc a \,.\supset .\, P\desc x = \breve{Q}\desc\breve{R}\desc S\desc a</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \breve{R}\desc\breve{Q}\desc S\desc a</mrow>
+                <mrow>\amp [\text{*330·56} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \breve{R}\desc S\desc\breve{Q}\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = N\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, P\desc a = N\desc a \,.\supset .\, P\desc x = N\desc x \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, P\desc x = N\desc x \,.\supset .\, P\desc a = N\desc a \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·32 -->
+    <paragraphs xml:id="star-331-32">
+        <title>*331·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P \in \kappa \,.\, N \in \kappa_\iota \,.\supset :\, \dot{\exists}!\, P \mathbin{\dot{\cap}} N \,.\equiv .\, P = N</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·31} \,.\supset \vdash ::\, \mathrm{Hp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\supset :.\, x, y \in s\desc\convdom\pdesc\kappa \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad P\desc x = N\desc x \,.\equiv .\, P\desc a = N\desc a \,.\equiv .\, P\desc y = N\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (\text{*331·02}) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x, y \in s\desc\convdom\pdesc\kappa \,.\, P\desc x = N\desc x \,.\supset .\, P\desc y = N\desc y :</mrow>
+                <mrow>\amp [\text{*33·45} \,.\, \text{*72·94}] \qquad\qquad \supset :\, \dot{\exists}!\, P \mathbin{\dot{\cap}} N \,.\supset .\, P = N \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·12} \,.\, \text{*330·16} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P = N \,.\supset .\, \dot{\exists}!\, P \mathbin{\dot{\cap}} N \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 364 (PDF 378) -->
+    <!-- Original: *331·321 -->
+    <paragraphs xml:id="star-331-321">
+        <title>*331·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\supset :\, \dot{\exists}!\, P \mathbin{\dot{\cap}} Q \,.\equiv .\, P = Q \qquad [\text{*331·32·24}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·33 -->
+    <!-- Specks stand under the P of "Hp . P, Q, R" in the line before (3), and before "[Hp]" there; "[*330·56.Hp]" -->
+    <!-- before (3) shows the point as a semicolon-like blot (PDF 378); read as a point, as in "[*330·5.Hp]" above it. -->
+    <paragraphs xml:id="star-331-33">
+        <title>*331·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, s\desc\kappa \dblop{|}\pdesc\kappa \subset \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·11} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists a) :\, P, Q \in \kappa \,.\supset_{P, Q} .\, (\exists R) \,.\, (P\desc Q\desc a)\,(R \mathbin{\dot{\cup}} \breve{R})\, a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·5} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P, Q, R \in \kappa \,.\, P\desc Q\desc a = R\desc a \,.\, S \in \kappa \,.\, y = S\desc a \,.\supset .\, P\desc Q\desc y = S\desc P\desc Q\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = S\desc R\desc a</mrow>
+                <mrow>\amp [\text{*330·5} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = R\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P, Q, R \in \kappa \,.\, P\desc Q\desc a = R\desc a \,.\, S \in \kappa \,.\, y = \breve{S}\desc a \,.\supset .\, P\desc Q\desc y = \breve{S}\desc P\desc Q\desc a</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \breve{S}\desc R\desc a</mrow>
+                <mrow>\amp [\text{*330·56} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = R\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*331·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P, Q, R \in \kappa \,.\, P\desc Q\desc a = R\desc a \,.\supset .\, P \mathbin{|} Q = R \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, P, Q, R \in \kappa \,.\, P\desc Q\desc a = \breve{R}\desc a \,.\supset .\, P \mathbin{|} Q = \breve{R} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, P, Q \in \kappa \,.\supset :\, (\exists R) :\, R \in \kappa :\, P \mathbin{|} Q = R \,.\vee .\, P \mathbin{|} Q = \breve{R} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·4 -->
+    <!-- A short dash stands to the left of the label (1) (PDF 378); not transcribed. -->
+    <paragraphs xml:id="star-331-4">
+        <title>*331·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, x, y \in s\desc\convdom\pdesc\kappa \,.\supset .\, (\exists L) \,.\, L \in \kappa_\iota \,.\, x = L\desc y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists a, R, S) \,.\, R, S \in \kappa \,.\, x\,(R \mathbin{\dot{\cup}} \breve{R})\, a \,.\, y\,(S \mathbin{\dot{\cup}} \breve{S})\, a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, x = R\desc a \,.\, y = S\desc a \,.\supset .\, x = \breve{S}\desc R\desc y \,.</mrow>
+                <mrow>\amp [\text{*330·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\exists L) \,.\, L \in \kappa_\iota \,.\, x = L\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·24·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, x = R\desc a \,.\, y = \breve{S}\desc a \,.\supset .\, R \mathbin{|} S \in \kappa_\iota \,.\, x = (R \mathbin{|} S)\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·24·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, x = \breve{R}\desc a \,.\, y = S\desc a \,.\supset .\, \breve{R} \mathbin{|} \breve{S} \in \kappa_\iota \,.\, x = (\breve{R} \mathbin{|} \breve{S})\desc y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, x = \breve{R}\desc a \,.\, y = \breve{S}\desc a \,.\supset .\, \breve{R} \mathbin{|} S \in \kappa_\iota \,.\, x = (\breve{R} \mathbin{|} S)\desc y \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·41 -->
+    <paragraphs xml:id="star-331-41">
+        <title>*331·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\supset .\, \dot{s}\desc\kappa_\iota = (s\desc\convdom\pdesc\kappa) \uparrow (s\desc\convdom\pdesc\kappa) \qquad [\text{*331·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·42 -->
+    <!-- The first "\vdash :" of the last line of PDF 378 has a speck beside it (PDF 378); not transcribed. -->
+    <paragraphs xml:id="star-331-42">
+        <title>*331·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset :\, \dot{\exists}!\, L \mathbin{\dot{\cap}} M \,.\equiv .\, L = M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\, \text{*331·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L = M \,.\supset .\, \dot{\exists}!\, L \mathbin{\dot{\cap}} M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L\desc x = M\desc x \,.\, \mathrm{E}!\, L\desc y \,.\supset .\, (\exists N) \,.\, N \in \kappa_\iota \,.\, N\desc x = y \,.\, \mathrm{E}!\, L\desc y \,.</mrow>
+                <!-- page 365 (PDF 379) -->
+                <!-- The 6 of the first "[*330·63]" is broken, like a C (PDF 379); read as 6. -->
+                <mrow>\amp [\text{*330·63}] \qquad\qquad\qquad \supset .\, (\exists N) \,.\, N \in \kappa_\iota \,.\, N\desc x = y \,.\, L\desc y = N\desc L\desc x</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = N\desc M\desc x</mrow>
+                <mrow>\amp [\text{*330·63}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = M\desc N\desc x</mrow>
+                <mrow>\amp [\text{*13·12}] \qquad\qquad\qquad \supset .\, L\desc y = M\desc y \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \quad \vdash :\, \mathrm{Hp} \,.\, L\desc x = M\desc x \,.\, \mathrm{E}!\, M\desc y \,.\supset .\, L\desc y = M\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*71·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, L \mathbin{\dot{\cap}} M \,.\supset .\, L = M \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·43 -->
+    <paragraphs xml:id="star-331-43">
+        <title>*331·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, x, y \in s\desc\convdom\pdesc\kappa \,.\supset .\, \hat{M}\,(M \in \kappa_\iota \,.\, x M y) \in 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·4} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists M) \,.\, (M \in \kappa_\iota \,.\, x M y) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L, M \in \kappa_\iota \,.\, x M y \,.\, x L y \,.\supset .\, L = M \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·44 -->
+    <paragraphs xml:id="star-331-44">
+        <title>*331·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\supset :\, \dot{\exists}!\, P \mathbin{\dot{\cap}} Q \,.\equiv .\, P = Q \qquad [\text{*331·42·24}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·45 -->
+    <!-- A speck stands under the 1 of the number "*331·45", and another before the first line of the proof (PDF 379); -->
+    <!-- not transcribed. -->
+    <paragraphs xml:id="star-331-45">
+        <title>*331·45</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, L \mathbin{|} M \mathbin{\dot{\cap}} N \,.\equiv .\, L \mathbin{|} M = N \restriction \convdom\desc(L \mathbin{|} M)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·611} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L \mathbin{|} M = N \restriction \convdom\desc(L \mathbin{|} M) \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M \mathbin{\dot{\cap}} N \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·63} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, L\desc M\desc x = N\desc x \,.\, \mathrm{E}!\, L\desc M\desc y \,.\, X \in \kappa_\iota \,.\, y = X\desc x \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad L\desc M\desc y = L\desc X\desc M\desc x \,.\, \mathrm{E}!\, L\desc M\desc x \,.\, \mathrm{E}!\, L\desc X\desc M\desc x \,.\, \mathrm{E}!\, X\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·63}] \qquad\quad \supset .\, L\desc M\desc y = X\desc L\desc M\desc x \,.\, \mathrm{E}!\, X\desc x \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\quad\;\; \supset .\, L\desc M\desc y = X\desc N\desc x \,.\, \mathrm{E}!\, X\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·63}] \qquad\quad \supset .\, L\desc M\desc y = N\desc X\desc x</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\;\; = N\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*331·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L\desc M\desc x = N\desc x \,.\, y \in \convdom\desc(L \mathbin{|} M) \,.\supset .\, L\desc M\desc y = N\desc y \tag{3}</mrow>
+                <!-- "\supset \vdash . Prop": the point is printed with a fainter dot above it, like a colon (PDF 379); read as a point. -->
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·46 -->
+    <paragraphs xml:id="star-331-46">
+        <title>*331·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\,\text{*331·45} \,.\supset :\, M \mathbin{|} L = N \restriction \convdom\desc(M \mathbin{|} L) \,.\equiv .\, L \mathbin{|} M = N \restriction \convdom\desc(L \mathbin{|} M)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·642·63} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L \mathbin{|} M = N \restriction \convdom\desc(L \mathbin{|} M) \,.\supset .\, (\exists x) \,.\, M\desc L\desc x = N\desc x \,.</mrow>
+                <mrow>\amp [\text{*331·45}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, M \mathbin{|} L = N \restriction \convdom\desc(M \mathbin{|} L) \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, M \mathbin{|} L = N \restriction \convdom\desc(M \mathbin{|} L) \,.\supset .\, L \mathbin{|} M = N \restriction \convdom\desc(L \mathbin{|} M) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·47 -->
+    <!-- "conx . L, M": the point after conx is printed with a faint speck above it (PDF 379); read as a point. -->
+    <paragraphs xml:id="star-331-47">
+        <title>*331·47</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, (\exists N) \,.\, N \in \kappa_\iota \,.\, L \mathbin{|} M \mathrel{\dot{\subset}} N \,.\, M \mathbin{|} L \mathrel{\dot{\subset}} N</mrow>
+                <mrow>\amp [\text{*331·46·45·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·48 -->
+    <paragraphs xml:id="star-331-48">
+        <title>*331·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM} \,.\, L \in \kappa_\iota \,.\, \exists!\, \mathrm{conx}\desc\kappa \cap C\desc L \,.\supset .\, L \in \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, a \in \mathrm{conx}\desc\kappa \cap C\desc L \,.\supset :\, L, \breve{L} \in \kappa_\iota :\, \mathrm{E}!\, L\desc a \,.\vee .\, \mathrm{E}!\, \breve{L}\desc a :</mrow>
+                <mrow>\amp [\text{*331·11}] \qquad \supset :\, L, \breve{L} \in \kappa_\iota :\, (\exists R) :\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa :\, L\desc a = R\desc a \,.\vee .\, \breve{L}\desc a = R\desc a :</mrow>
+                <mrow>\amp [\text{*331·24·42}] \supset :\, (\exists R) :\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa :\, L = R \,.\vee .\, \breve{L} = R :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 366 (PDF 380) -->
+    <!-- Original: *331·5 -->
+    <!-- Specks stand under the e of "Dem.", at the right margin beside "\vdash . *331·33", after "T \in \kappa" (a comma-like -->
+    <!-- mark below the line), and under the first [ of "[*331·24]" (PDF 380); not transcribed. -->
+    <paragraphs xml:id="star-331-5">
+        <title>*331·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P \in \kappa \,.\, L \in \kappa_\iota \,.\supset .\, L \mathbin{|} P, \breve{P} \mathbin{|} L \in \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q, R \in \kappa \,.\, L = \breve{Q} \mathbin{|} R \,.\supset .\, (\exists S) \,.\, S \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, L \mathbin{|} P = \breve{Q} \mathbin{|} S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·4} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, S \in \kappa \,.\, L \mathbin{|} P = \breve{Q} \mathbin{|} S \,.\supset .\, L \mathbin{|} P \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*34·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, S \in \mathrm{Cnv}\pdesc\kappa \,.\, L \mathbin{|} P = \breve{Q} \mathbin{|} S \,.\supset .\, (\exists T) \,.\, T \in \kappa \,.\, L \mathbin{|} P = \mathrm{Cnv}\desc(T \mathbin{|} Q) \,.</mrow>
+                <mrow>\amp [\text{*331·33}] \qquad\qquad\qquad\qquad\qquad \supset .\, L \mathbin{|} P \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*331·24}] \qquad\qquad\qquad\qquad\qquad \supset .\, L \mathbin{|} P \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*330·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·51 -->
+    <paragraphs xml:id="star-331-51">
+        <title>*331·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P \in \kappa \,.\supset .\, \mathrm{Pot}\desc P \subset \kappa_\iota \qquad [\text{*331·5} \,.\, \mathrm{Induct}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·52 -->
+    <paragraphs xml:id="star-331-52">
+        <title>*331·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\, L \in \kappa_\iota \,.\supset .\, \breve{P} \mathbin{|} L \mathbin{|} Q \in \kappa_\iota \qquad [\text{*331·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·53 -->
+    <paragraphs xml:id="star-331-53">
+        <title>*331·53</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\, \rho, \sigma \in \mathrm{NC\,induct} \,.\supset .\, \breve{P}^\rho \mathbin{|} Q^\sigma \in \kappa_\iota</mrow>
+                <mrow>\amp [\text{*331·5} \,.\, \mathrm{Induct} \,.\, \text{*331·51} \,.\, \text{*330·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·54 -->
+    <!-- A speck stands over the end of the line "... E! Q'a ." and another after "T'a ." (PDF 380); not transcribed. -->
+    <paragraphs xml:id="star-331-54">
+        <title>*331·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P \in \kappa \,.\supset .\, \mathrm{Pot}\desc P \subset \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·711} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, Q \in \mathrm{Pot}\desc P \,.\supset .\, \mathrm{E}!\, Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*331·11}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists T) \,.\, T \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, Q\desc a = T\desc a \,.</mrow>
+                <mrow>\amp [\text{*331·51·42·24}] \qquad\qquad\qquad \supset .\, Q \in \kappa \cup \mathrm{Cnv}\pdesc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·55 -->
+    <paragraphs xml:id="star-331-55">
+        <title>*331·55</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa_\iota \,.\, \rho \in \mathrm{NC\,induct} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\breve{P} \mathbin{|} Q)^\rho \mathrel{\dot{\subset}} \breve{P}^\rho \mathbin{|} Q^\rho \,.\, \breve{P}^\rho \mathbin{|} Q^\rho \in \kappa_\iota \qquad [\text{*330·73} \,.\, \text{*331·53}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *331·56 -->
+    <paragraphs xml:id="star-331-56">
+        <title>*331·56</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \boldsymbol{FM}\,\mathrm{conx} \,.\, L \in \kappa_\iota \,.\, M \in \mathrm{Pot}\desc L \,.\supset .\, (\exists N) \,.\, N \in \kappa_\iota \,.\, M \mathrel{\dot{\subset}} N</mrow>
+                <mrow>\amp [\text{*331·55} \,.\, \text{*330·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- The rest of PDF 380 is blank; *332 begins on PDF 381. -->
 </chapter>
