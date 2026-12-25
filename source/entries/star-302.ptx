@@ -2,7 +2,841 @@
 <!-- Original: *302. On relative primes -->
 <chapter xml:id="star-302" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On relative primes</title>
-    <p>
-        Not yet transcribed (printed pages 251-259).
-    </p>
+    <!-- page 251 (PDF 265) -->
+    <!-- The scan prints the heading "*302. ON RELATIVE PRIMES." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-300.  References inside the formulae (the brackets of a proof) are kept as text. -->
+    <!-- Signs: cardinal product and sum are \times_{\mathrm{c}} and +_{\mathrm{c}}, as in star-300; the inverted iota of -->
+    <!-- description, (℩τ), is the macro \tiota; the struck sign of identity is \neq; the slanted signs are \geqslant, \leqslant. -->
+
+    <!-- Original: italic heading "Summary of *302." -->
+    <paragraphs xml:id="star-302-summary">
+        <title>Summary of *302</title>
+
+        <p>
+            The present number is merely preparatory for the definition and discussion
+            of ratios. We want, of course, to give a definition of ratio which shall ensure
+            that <m>\mu/\nu = (\mu \times_{\mathrm{c}} \tau)/(\nu \times_{\mathrm{c}} \tau)</m>. Hence in defining <m>\mu/\nu</m> in any given type, we
+            cannot exact that <m>\mu</m> and <m>\nu</m> themselves should exist in that type, but only
+            that, if <m>\rho/\sigma</m> is the same ratio in its lowest terms, <m>\rho</m> and <m>\sigma</m> should exist in that
+            type. Hence, if we are not to assume the axiom of infinity, it is necessary to
+            deal with relative primes before defining ratios.
+            <!-- A speck over the e of the second "Hence"; not an accent. -->
+        </p>
+
+        <p>
+            The theory of relative primes is concerned with typically indefinite inductive
+            cardinals (NC ind). It will be observed that we have three different
+            sorts of inductive cardinals, namely NC ind, NC induct, and <m>C\desc U</m>. NC ind
+            consists of typically indefinite cardinals, NC induct consists of all cardinals
+            of some one type, and <m>C\desc U</m> consists of all <em>existent</em> cardinals of some
+            one type. If the axiom of infinity holds, we have <m>C\desc U = \mathrm{NC\,induct}</m>, and
+            <m>\mathrm{NC\,ind} = \mathrm{sm}\pdesc\mathrm{NC\,induct}</m>. But neither of these is true if the axiom of
+            infinity does not hold. It will be found that, where we require typically
+            definite cardinals, it is <m>C\desc U</m> or <m>\convdom\desc U</m> or <m>\mathrm{D}\desc U</m> that we require, not NC induct;
+            that is to say, we almost always want to exclude <m>\Lambda</m>, and sometimes we want
+            to exclude the greatest existent cardinal of the type in question, or to
+            exclude 0. Thus <q>NC induct</q> will seldom occur in what follows. The
+            cases in which <m>C\desc U</m> or <m>\mathrm{D}\desc U</m> or <m>\convdom\desc U</m> occurs are of two sorts: (1) where we
+            are proving typically definite existent-theorems, (2) where we are concerned
+            with <em>series</em>, as <em>e.g.</em> in <xref ref="star-300" text="custom">*300</xref>, where we considered the series of existent
+            cardinals, or in <xref ref="star-304" text="custom">*304</xref> below, where we shall consider the series of ratios.
+            Wherever <em>series</em> are concerned, we must have typical definiteness, because
+            the definition of <q><m>P \in \mathrm{Ser}</m></q> involves <m>C\desc P</m>, and therefore only a <em>homogeneous</em>
+            relation can be serial. This is a particular instance of the fact that when we
+            require numbers as apparent variables (as <em>e.g.</em> in the theory of real numbers),
+            typical definiteness becomes essential. Many propositions containing the
+            hypothesis <q><m>\mu \in \mathrm{NC\,ind}</m></q> (where <m>\mu</m> is a real variable) do not allow of <m>\mu</m>
+            being turned into an apparent variable, because this requires that <m>\mu</m> should
+            be fixed in one type, and our original proposition may demand that the
+            <!-- page 252 (PDF 266) -->
+            type in which <m>\mu</m> is fixed should be a function of <m>\mu</m>. For example, <xref ref="star-300-17" text="custom">*300·17</xref>
+            states
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} \,.\supset .\, (\exists \alpha) \,.\, \mu \in C\desc(U \fieldlim t^2\desc\alpha).</mrow>
+            </md>
+            If we fix the type of <m>\mu</m>, we thereby also fix the type of <m>\alpha</m>, and the proposition
+            becomes false unless the axiom of infinity is true. In fact, the proposition
+            demands that, the greater <m>\mu</m> becomes, the higher must the type of <m>\alpha</m> become.
+            <q>NC ind</q> is not a strictly correct idea, and the primitive proposition *9·13<!-- XREF: Volume I, *9·13, not in this book -->
+            does not apply without reserve to propositions in which it occurs. We have
+            introduced it because it immensely simplifies the expression of many propositions,
+            and because it is easy to avoid the errors to which it might give rise if
+            used without remembering that it is a concession to convenience.
+        </p>
+
+        <p>
+            It will be found that, when we are not concerned with existence-theorems,
+            or with numbers as apparent variables, <q>NC ind</q> is almost always the notion
+            required. This applies to all cases where we are only concerned with addition,
+            multiplication, subtraction and division; it applies to ratios except when
+            ratios are considered as forming a series, or when we are investigating their
+            existence. As regards the use of an <q>NC ind</q> as an apparent variable,
+            there is a distinction between <q>all values</q> and <q>some value.</q> If we have
+            <q><m>\rho \in \mathrm{NC\,ind}</m>,</q> <q><m>(\exists \rho)</m></q> will often be legitimate when <q><m>(\rho)</m></q> is not. The
+            reason of this is that, if we are to fix upon one typically indefinite cardinal,
+            it will be possible to assign one definite type in which it exists; <em>e.g.</em> there are
+            at least two classes, four classes of classes, sixteen classes of classes of classes,
+            and so on. But if we are making a statement about <em>all</em> typically indefinite
+            inductive cardinals, it will not be true unless there is a type such that our
+            statement holds of all inductive cardinals in this type.
+            <!-- After "two classes" the page shows a mark at the foot of the line, like a point or a broken comma; read as a comma. -->
+        </p>
+
+        <p>
+            In virtue of <xref ref="star-300-17" text="custom">*300·17</xref>, if we have <q><m>\rho \in \mathrm{NC\,ind}</m>,</q> we may replace it by <q><m>\rho \in C\desc U</m></q>
+            if we may take <m>U</m> in as high a type as we please, or if, on account of the rest
+            of our proposition, <m>\rho</m> cannot be greater than some assigned inductive cardinal
+            so long as the hypothesis of our proposition is true.
+            <!-- A speck over the y of "by"; not part of the text. -->
+        </p>
+
+        <p>
+            The above remarks will enable the reader to test the uses of typically
+            indefinite inductive cardinals as apparent variables, and the passage from
+            propositions concerning NC ind to propositions concerning <m>C\desc U</m>.
+        </p>
+
+        <p>
+            We define <m>\rho</m> as prime to <m>\sigma</m> when both are typically indefinite cardinals and
+            1 is their only common factor, <em>i.e.</em> we put
+            <md>
+                <mrow>\text{*302·01.}\quad \mathrm{Prm} = \hat{\rho}\hat{\sigma}\,\{\rho, \sigma \in \mathrm{NC\,ind} :\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau \,.\supset_{\xi, \eta, \tau} .\, \tau = 1\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this definition, <m>\xi</m>, <m>\eta</m>, <m>\tau</m> may be taken to be typically indefinite cardinals,
+            because, when <m>\rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau</m>, we must have <m>\xi \leqslant \rho \,.\, \eta \leqslant \sigma \,.\, \tau \leqslant \rho \,.\, \tau \leqslant \sigma</m>,
+            so that <m>\xi</m>, <m>\eta</m>, <m>\tau</m> cannot grow indefinitely (with a given <m>\rho</m> and <m>\sigma</m>) while the
+            hypothesis remains true.
+            <!-- A speck between "τ" and the third "⩽" (it looks like "τ.⩽ρ"), and specks over "while"; not part of the text. -->
+        </p>
+
+        <p>
+            We define <q><m>(\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu)</m></q> as meaning that <m>\rho</m> is prime to <m>\sigma</m>, that <m>\tau</m> is
+            not zero, and <m>\mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau</m>, <em>i.e.</em> <m>\rho/\sigma</m> is <m>\mu/\nu</m> in its lowest terms, and <m>\tau</m> is
+            the highest common factor of <m>\mu</m> and <m>\nu</m>. The definition is:
+            <!-- A speck over "and" before "ν"; not part of the text. -->
+            <!-- page 253 (PDF 267) -->
+            <md>
+                <mrow>\amp \text{*302·02.}\quad (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \,.=.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \rho\, \mathrm{Prm}\, \sigma \,.\, \tau \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We then put further
+            <md>
+                <mrow>\text{*302·03.}\quad (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.=.\, (\exists \tau) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Here again there is no objection to <m>\tau</m> as an apparent variable, because <m>\tau</m>
+            must be not greater than <m>\mu</m> and <m>\nu</m>. <q><m>(\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</m></q> secures that <m>\rho/\sigma</m> is <m>\mu/\nu</m>
+            in its lowest terms.
+            <!-- A speck over the e of "secures"; not an accent. -->
+        </p>
+
+        <p>
+            We also define, in this number, the lowest common multiple and the
+            highest common factor.
+        </p>
+
+        <p>
+            Our definition of <q>Prm</q> is so framed that every inductive cardinal is prime
+            to 1 (<xref ref="star-302-12" text="custom">*302·12</xref>), that 1 is the only number which is prime to itself (<xref ref="star-302-13" text="custom">*302·13</xref>),
+            and the only number which is prime to 0 (<xref ref="star-302-14" text="custom">*302·14</xref>).
+        </p>
+
+        <p>
+            After a number of preliminary propositions, we arrive at the result that
+            if <m>\mu</m> and <m>\nu</m> are not both zero, and <m>\xi</m> and <m>\eta</m> are not both zero, the existence of
+            a couple <m>\rho</m>, <m>\sigma</m> which is prime both to <m>\mu</m>, <m>\nu</m> and to <m>\xi</m>, <m>\eta</m> is equivalent to
+            <m>\mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi</m>, <em>i.e.</em>
+            <md>
+                <mrow>\amp \text{*302·34.}\quad \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\, \sim(\xi = \eta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta)</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have also
+            <md>
+                <mrow>\text{*302·36.}\quad \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</mrow>
+            </md>
+            <md>
+                <mrow>\text{*302·38.}\quad \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\xi, \eta)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \rho = \xi \,.\, \sigma = \eta</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> there is only one way of reducing a fraction to its lowest terms.
+        </p>
+
+        <p>
+            We prove also (<xref ref="star-302-15" text="custom">*302·15</xref>) that if <m>\mu</m>, <m>\nu</m> are typically indefinite cardinals, which
+            both exist in the type of <m>\lambda</m> (<em>i.e.</em> <m>\mu_\lambda, \nu_\lambda \in C\desc U</m>), then
+            <md>
+                <mrow>(\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\equiv .\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu_\lambda, \nu_\lambda).</mrow>
+            </md>
+            This enables us, when we wish, to substitute typically definite cardinals for
+            the typically indefinite <m>\mu</m> and <m>\nu</m>.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *302·01 -->
+    <paragraphs xml:id="star-302-01">
+        <title>*302·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Prm} = \hat{\rho}\hat{\sigma}\,\{\rho, \sigma \in \mathrm{NC\,ind} :\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau \,.\supset_{\xi, \eta, \tau} .\, \tau = 1\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·02 -->
+    <paragraphs xml:id="star-302-02">
+        <title>*302·02</title>
+        <p>
+            <md>
+                <mrow>\amp (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \,.=.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \rho\, \mathrm{Prm}\, \sigma \,.\, \tau \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>\mu, \nu</m> are to be typically indefinite in the same way as <m>\rho \times_{\mathrm{c}} \tau</m> and <m>\sigma \times_{\mathrm{c}} \tau</m>.
+            Thus if, in some one type, <m>\rho \times_{\mathrm{c}} \tau</m> and <m>\sigma \times_{\mathrm{c}} \tau</m> are both null, that does not justify
+            us in writing <m>(\rho, \sigma)\, \mathrm{Prm}_\tau\, (\Lambda, \Lambda)</m>, because there are other types in which <m>\rho \times_{\mathrm{c}} \tau</m>
+            and <m>\sigma \times_{\mathrm{c}} \tau</m> are not null. On this subject, cf. *126<!-- XREF: Volume II, *126, not in this book -->.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·03 -->
+    <paragraphs xml:id="star-302-03">
+        <title>*302·03</title>
+        <p>
+            <!-- A speck over the ν of the last "(μ, ν)"; not part of the formula. -->
+            <md>
+                <mrow>(\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.=.\, (\exists \tau) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·04 -->
+    <paragraphs xml:id="star-302-04">
+        <title>*302·04</title>
+        <p>
+            <md>
+                <mrow>\mathrm{hcf}\, (\mu, \nu) = (\tiota \tau)\, \{(\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu)\} \qquad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·05 -->
+    <paragraphs xml:id="star-302-05">
+        <title>*302·05</title>
+        <p>
+            <md>
+                <mrow>\mathrm{lcm}\, (\mu, \nu) = (\tiota \xi)\, \{(\exists \rho, \sigma, \tau) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \,.\, \xi = \rho \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 254 (PDF 268) -->
+    <!-- Original: *302·1 -->
+    <paragraphs xml:id="star-302-1">
+        <title>*302·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \rho\, \mathrm{Prm}\, \sigma \,.\equiv :\, \rho, \sigma \in \mathrm{NC\,ind} :\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau \,.\supset_{\xi, \eta, \tau} .\, \tau = 1</mrow>
+                <mrow>\amp [(\text{*302·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·11 -->
+    <paragraphs xml:id="star-302-11">
+        <title>*302·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \rho\, \mathrm{Prm}\, \sigma \,.\equiv .\, \sigma\, \mathrm{Prm}\, \rho \qquad [\text{*302·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·12 -->
+    <paragraphs xml:id="star-302-12">
+        <title>*302·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \rho\, \mathrm{Prm}\, 1 \,.\equiv .\, \rho \in \mathrm{NC\,ind} \qquad [\text{*302·1} \,.\, \text{*117·631·61}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·13 -->
+    <paragraphs xml:id="star-302-13">
+        <title>*302·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \rho\, \mathrm{Prm}\, \rho \,.\equiv .\, \rho = 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·12} \,.\supset \vdash :\, \rho = 1 \,.\supset .\, \rho\, \mathrm{Prm}\, \rho \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·1} \,. \quad \supset \vdash :.\, \rho\, \mathrm{Prm}\, \rho \,.\supset :\, \rho = 1 \times_{\mathrm{c}} \rho \,.\supset .\, \rho = 1 :</mrow>
+                <mrow>\amp [\text{*113·621}] \qquad\qquad\qquad\quad \supset :\, \rho = 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·14 -->
+    <paragraphs xml:id="star-302-14">
+        <title>*302·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, 0\, \mathrm{Prm}\, \mu \,.\equiv .\, \mu = 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·12} \,.\supset \vdash :\, \mu = 1 \,.\supset .\, 0\, \mathrm{Prm}\, \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·1} \,. \quad \supset \vdash :.\, 0\, \mathrm{Prm}\, \mu \,.\supset :\, 0 = 0 \times_{\mathrm{c}} \mu \,.\, \mu = 1 \times_{\mathrm{c}} \mu \,.\supset .\, \mu = 1 :</mrow>
+                <mrow>\amp [\text{*113·601·621}] \qquad\qquad\quad \supset :\, \mu = 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·15 -->
+    <paragraphs xml:id="star-302-15">
+        <title>*302·15</title>
+        <p>
+            <!-- The m of the first "Prm" is worn (it looks like "Prin"); read as Prm. -->
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu_\lambda, \nu_\lambda \in C\desc U \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\equiv .\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu_\lambda, \nu_\lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*126·101} \,.\, \text{*300·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \tau \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\quad \rho\, \mathrm{Prm}\, \sigma \,.\, \tau \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu_\lambda = \rho \times_{\mathrm{c}} \tau \,.\, \nu_\lambda = \sigma \times_{\mathrm{c}} \tau \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (\text{*302·02·03}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·2 -->
+    <paragraphs xml:id="star-302-2">
+        <title>*302·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in C\desc U \,.\, \sim(\mu = \nu = 0) \,.\, \kappa = \hat{\tau}\,\{(\exists \rho, \sigma) \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{E}!\, \mathrm{max}\, (\breve{U})\desc\kappa \,.\, \mathrm{max}\, (\breve{U})\desc\kappa \in \mathrm{D}\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*113·621} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, 1 \in \kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·62} \,.\, \text{*113·602} \,.\, \mathrm{Transp} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \tau \in \kappa \,.\supset :\, \tau \leqslant \mu \,.\vee .\, \tau \leqslant \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*300·21·22} \,.\, \text{*261·26} \,.\, \text{*300·26} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition we write <q><m>\mathrm{max}\, (\breve{U})\desc\kappa</m></q> rather than <q><m>\mathrm{min}\, (U)\desc\kappa</m>,</q>
+            because, since <m>U</m> arranges the natural numbers in <em>descending</em> order, <q><m>\mathrm{min}\, (U)\desc\kappa</m></q>
+            is the <em>greatest</em> number which is a member of <m>\kappa</m>, and therefore it is less confusing
+            to speak of this number as <q><m>\mathrm{max}\, (\breve{U})\desc\kappa</m>.</q>
+        </p>
+    </paragraphs>
+
+    <!-- page 255 (PDF 269) -->
+    <!-- Original: *302·21 -->
+    <paragraphs xml:id="star-302-21">
+        <title>*302·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*302·2} \,.\, \tau = \mathrm{max}\, (\breve{U})\desc\kappa \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*13·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho = \rho' \times_{\mathrm{c}} \tau' \,.\, \sigma = \sigma' \times_{\mathrm{c}} \tau' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mu = \rho' \times_{\mathrm{c}} \tau' \times_{\mathrm{c}} \tau \,.\, \nu = \sigma' \times_{\mathrm{c}} \tau' \times_{\mathrm{c}} \tau \,.</mrow>
+                <mrow>\amp [\text{*113·602.Transp.Hp}] \supset .\, \tau' \times_{\mathrm{c}} \tau \neq 0 \,.\, \tau' \times_{\mathrm{c}} \tau \leqslant \tau \,.</mrow>
+                <mrow>\amp [\text{*120·511.*117·62}] \qquad \supset .\, \tau' = 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho\, \mathrm{Prm}\, \sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*302·2} \,.\, (\text{*302·02}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·22 -->
+    <paragraphs xml:id="star-302-22">
+        <title>*302·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\supset :\, (\exists \rho, \sigma, \tau) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</mrow>
+                <mrow>\amp \qquad [\text{*302·2·21} \,.\, \text{*300·17} \,.\, (\text{*302·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·23 -->
+    <paragraphs xml:id="star-302-23">
+        <title>*302·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{D}\desc U \,.\supset :\, (\exists \rho, \sigma) :\, \rho, \sigma \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \xi, \eta \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset_{\xi, \eta} .\, \xi \geqslant \rho \,.\, \eta \geqslant \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck after "Dem."; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·23} \,.\, \text{*113·27} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \kappa = \mathrm{D}\desc U \cap \hat{\rho}\,\{(\exists \sigma) \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho\} \,.\supset .\, \mathrm{E}!\, \mathrm{min}\, (\breve{U})\desc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \rho, \sigma) :\, \rho, \sigma \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \xi, \eta \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset_{\xi, \eta} .\, \xi \geqslant \rho \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·51} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \rho, \sigma \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .\, \rho \times_{\mathrm{c}} \eta = \sigma \times_{\mathrm{c}} \xi \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·571} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\, \xi, \eta \in \mathrm{D}\desc U \,.\, \xi \geqslant \rho \,.\supset .\, \xi \times_{\mathrm{c}} \sigma \geqslant \rho \times_{\mathrm{c}} \sigma \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*126·51} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(4) \,.\, \sigma \gt \eta \,.\supset .\, \rho \times_{\mathrm{c}} \sigma \gt \rho \times_{\mathrm{c}} \eta \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,. \quad \supset \vdash :.\, \mathrm{Hp}\,(4) \,.\supset :\, \sigma \gt \eta \,.\supset .\, \xi \times_{\mathrm{c}} \sigma \gt \rho \times_{\mathrm{c}} \eta :</mrow>
+                <mrow>\amp [\mathrm{Transp}] \qquad\qquad\qquad\qquad\quad \supset :\, \xi \times_{\mathrm{c}} \sigma = \rho \times_{\mathrm{c}} \eta \,.\supset .\, \eta \geqslant \sigma \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck before "[Transp]"; not part of the formula. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·24 -->
+    <paragraphs xml:id="star-302-24">
+        <title>*302·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho :</mrow>
+                <mrow>\amp \qquad\qquad \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\, \xi, \eta \in \mathrm{D}\desc U \,.\supset_{\xi, \eta} .\, \xi \geqslant \rho \,.\, \eta \geqslant \sigma :\supset .\, \rho\, \mathrm{Prm}\, \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \rho, \sigma \in \mathrm{D}\desc U \,.\, \sim(\rho\, \mathrm{Prm}\, \sigma) \,.\supset .\, (\exists \xi, \eta, \tau) \,.\, \tau \neq 1 \,.\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau</mrow>
+                <mrow>\amp [\text{*113·203·602.*120·511.*117·62}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists \xi, \eta, \tau) \,.\, \xi, \eta, \tau \in \mathrm{D}\desc U - \iota\desc 1 \,.\, \xi \lt \rho \,.\, \eta \lt \sigma \,.\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·51} \,.\supset \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\, \rho = \xi \times_{\mathrm{c}} \tau \,.\, \sigma = \eta \times_{\mathrm{c}} \tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\, \sim(\rho\, \mathrm{Prm}\, \sigma) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists \xi, \eta) \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\, \xi, \eta \in \mathrm{D}\desc U \,.\, \xi \lt \rho \,.\, \eta \lt \sigma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \mathrm{Transp} \,.\, \text{*300·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 256 (PDF 270) -->
+    <!-- Original: *302·25 -->
+    <paragraphs xml:id="star-302-25">
+        <title>*302·25</title>
+        <p>
+            <!-- A speck over the "<" before ξ; not part of the formula. -->
+            <md>
+                <mrow>\vdash :\, \rho, \xi \in \mathrm{D}\desc U \,.\supset .\, (\exists \alpha, \beta) \,.\, \alpha \in C\desc U \,.\, \beta \lt \xi \,.\, \rho = (\alpha \times_{\mathrm{c}} \xi) +_{\mathrm{c}} \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*117·62} \,.\, \text{*120·428} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho \lt (\rho +_{\mathrm{c}} 1) \times_{\mathrm{c}} \xi \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \mathrm{min}\, (\breve{U})\desc\hat{\alpha}\,\{\alpha \in C\desc U \,.\, \rho \lt (\alpha +_{\mathrm{c}} 1) \times_{\mathrm{c}} \xi\} \,.</mrow>
+                <mrow>\amp [\text{*120·414·416}] \qquad\qquad \supset .\, (\exists \alpha) \,.\, \alpha \in C\desc U \,.\, \rho \lt (\alpha +_{\mathrm{c}} 1) \times_{\mathrm{c}} \xi \,.\, \rho \geqslant \alpha \times_{\mathrm{c}} \xi \,.</mrow>
+                <mrow>\amp [\text{*117·31.*120·452}] \supset .\, (\exists \alpha, \beta) \,.\, \alpha, \beta \in C\desc U \,.\, \rho \lt (\alpha +_{\mathrm{c}} 1) \times_{\mathrm{c}} \xi \,.\, \rho = (\alpha \times_{\mathrm{c}} \xi) +_{\mathrm{c}} \beta \,.</mrow>
+                <mrow>\amp [\text{*113·671}] \qquad\qquad\quad\ \ \supset .\, (\exists \alpha, \beta) \,.\, \alpha, \beta \in C\desc U \,.\, \rho \lt (\alpha \times_{\mathrm{c}} \xi) +_{\mathrm{c}} \xi \,.\, \rho = (\alpha \times_{\mathrm{c}} \xi) +_{\mathrm{c}} \beta \,.</mrow>
+                <mrow>\amp [\text{*120·442.*117·561.Transp}]</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists \alpha, \beta) \,.\, \alpha \in C\desc U \,.\, \beta \lt \xi \,.\, \rho = (\alpha \times_{\mathrm{c}} \xi) +_{\mathrm{c}} \beta :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Line (1): a speck over the subscript of "+"; line 4: the second ρ is broken; line 5: the closing point is -->
+            <!-- printed like a comma.  None changes the reading. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·26 -->
+    <paragraphs xml:id="star-302-26">
+        <title>*302·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*302·24} \,.\supset .\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·25} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \alpha, \beta, \gamma, \delta) \,.\, \mu = (\alpha \times_{\mathrm{c}} \rho) +_{\mathrm{c}} \beta \,.\, \nu = (\gamma \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} \delta \,.\, \beta \lt \rho \,.\, \delta \lt \sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·43} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu = (\alpha \times_{\mathrm{c}} \rho) +_{\mathrm{c}} \beta \,.\, \nu = (\gamma \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} \delta \,.\, \beta \lt \rho \,.\, \delta \lt \sigma \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\supset .</mrow>
+                <mrow>\amp \qquad (\alpha \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\beta \times_{\mathrm{c}} \sigma) = (\gamma \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\delta \times_{\mathrm{c}} \rho) \,.\, \beta \lt \rho \,.\, \delta \lt \sigma \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*117·31.*120·452.*113·671}]</mrow>
+                <mrow>\amp \qquad\qquad \supset .\, \alpha \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma \lt (\gamma +_{\mathrm{c}} 1) \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma \,.\, \gamma \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma \lt (\alpha +_{\mathrm{c}} 1) \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma \,.</mrow>
+                <mrow>\amp [\text{*126·51}] \qquad\qquad\quad \supset .\, \alpha \lt \gamma +_{\mathrm{c}} 1 \,.\, \gamma \lt \alpha +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*120·429·442.*117·25}] \supset .\, \alpha = \gamma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*120·41} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \beta \times_{\mathrm{c}} \sigma = \delta \times_{\mathrm{c}} \rho \,.\, \beta \lt \rho \,.\, \delta \lt \sigma \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \beta = 0 \,.\, \delta = 0 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mu = \alpha \times_{\mathrm{c}} \rho \,.\, \nu = \alpha \times_{\mathrm{c}} \sigma \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*302·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·27 -->
+    <paragraphs xml:id="star-302-27">
+        <title>*302·27</title>
+        <p>
+            <!-- The sign of identity in the second line is worn (an extra stroke through it, like "≒"); read as "=", as in the -->
+            <!-- last line of the proof. -->
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*113·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \xi \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \sigma</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \eta \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \rho \,.</mrow>
+                <mrow>\amp [\text{*126·41}] \qquad\qquad\qquad \supset .\, \xi \times_{\mathrm{c}} \sigma = \eta \times_{\mathrm{c}} \rho :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·28 -->
+    <paragraphs xml:id="star-302-28">
+        <title>*302·28</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*302·24} \,.\, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \qquad [\text{*302·26·27} \,.\, \text{*300·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·29 -->
+    <paragraphs xml:id="star-302-29">
+        <title>*302·29</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*302·28} \,.\, \xi\, \mathrm{Prm}\, \eta \,.\supset .\, \xi = \rho \,.\, \eta = \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·28·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \alpha) \,.\, \xi = \alpha \times_{\mathrm{c}} \rho \,.\, \eta = \alpha \times_{\mathrm{c}} \sigma :\, \xi = \alpha \times_{\mathrm{c}} \rho \,.\, \eta = \alpha \times_{\mathrm{c}} \sigma \,.\supset_\alpha .\, \alpha = 1 :</mrow>
+                <mrow>\amp [\text{*14·122}] \supset :\, \xi = 1 \times_{\mathrm{c}} \rho \,.\, \eta = 1 \times_{\mathrm{c}} \sigma :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 257 (PDF 271) -->
+    <!-- Original: *302·3 -->
+    <paragraphs xml:id="star-302-3">
+        <title>*302·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·23·24} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \rho, \sigma) :\, \rho\, \mathrm{Prm}\, \sigma \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \alpha, \beta \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \beta = \nu \times_{\mathrm{c}} \alpha \,.\supset_{\alpha, \beta} .\, \alpha \geqslant \rho \,.\, \beta \geqslant \sigma :</mrow>
+                <mrow>\amp [\text{*302·26·28}] \supset :\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·31 -->
+    <paragraphs xml:id="star-302-31">
+        <title>*302·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \mu\, \mathrm{Prm}\, \nu \,.\supset .\, \mu = \rho \,.\, \nu = \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·1} \,.\, (\text{*302·02·03}) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \tau) \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau :\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\supset_\tau .\, \tau = 1 :</mrow>
+                <mrow>\amp [\text{*14·122}] \supset .\, \mu = \rho \times_{\mathrm{c}} 1 \,.\, \nu = \sigma \times_{\mathrm{c}} 1 :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·32 -->
+    <paragraphs xml:id="star-302-32">
+        <title>*302·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \xi\, \mathrm{Prm}\, \eta \,.\, \mu\, \mathrm{Prm}\, \nu \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu \,.\supset .\, \xi = \mu \,.\, \eta = \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Specks before and over the first line of the proof; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·3·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \rho, \sigma) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi = \rho \,.\, \mu = \rho \,.\, \eta = \sigma \,.\, \nu = \sigma :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·33 -->
+    <paragraphs xml:id="star-302-33">
+        <title>*302·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \mathrm{Id} \,.\, (\text{*302·02·03}) \,.\supset \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \tau, \tau') \,.\, \tau, \tau' \in \mathrm{D}\desc U \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\, \xi = \rho \times_{\mathrm{c}} \tau' \,.\, \eta = \sigma \times_{\mathrm{c}} \tau' \,.</mrow>
+                <mrow>\amp [\text{*113·27}] \supset .\, (\exists \tau, \tau') \,.\, \mu \times_{\mathrm{c}} \eta = \rho \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau \times_{\mathrm{c}} \tau' = \nu \times_{\mathrm{c}} \xi \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck under the label (1), and one in "(μ, ν)" of the statement; not part of the formulae. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·34 -->
+    <paragraphs xml:id="star-302-34">
+        <title>*302·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\, \sim(\xi = \eta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*113·602} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = 0 \,.\, \nu \neq 0 \,.\supset .\, \xi = 0 \,.\, \eta \neq 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·602·621} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu = 0 \,.\, \nu \neq 0 \,.\, \xi = 0 \,.\, \eta \neq 0 \,.\supset .\, \mu = 0 \times_{\mathrm{c}} \nu \,.\, \nu = 1 \times_{\mathrm{c}} \nu \,.\, \xi = 0 \times_{\mathrm{c}} \eta \,.\, \eta = 1 \times_{\mathrm{c}} \eta \,.</mrow>
+                <mrow>\amp [\text{*302·14}] \qquad\qquad\qquad\qquad\quad \supset .\, (0, 1)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (0, 1)\, \mathrm{Prm}\, (\xi, \eta) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = 0 \,.\, \nu \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \tag{3}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, \nu = 0 \,.\, \mu \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*302·33} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- In the third line the point after the first "μ = 0" is printed low, like a comma; read as a point. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·35 -->
+    <paragraphs xml:id="star-302-35">
+        <title>*302·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\equiv .\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \qquad [\text{*302·34·14·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 258 (PDF 272) -->
+    <!-- Original: *302·36 -->
+    <paragraphs xml:id="star-302-36">
+        <title>*302·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\equiv .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·14} \,.\supset \vdash :.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset :</mrow>
+                <mrow>\amp \qquad \rho, \sigma \in \mathrm{NC\,ind} \,.\, \sim(\rho = \sigma = 0) :\, (\exists \tau) \,.\, \tau \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau :</mrow>
+                <mrow>\amp [\text{*120·5.*113·602}] \supset :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·37 -->
+    <paragraphs xml:id="star-302-37">
+        <title>*302·37</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\equiv .</mrow>
+                <mrow>\amp \qquad \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = 0 \,.\, \nu = 0) \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \qquad [\text{*302·35·36}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·38 -->
+    <paragraphs xml:id="star-302-38">
+        <title>*302·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, (\xi, \eta)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \rho = \xi \,.\, \sigma = \eta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·37} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \sim(\mu = 0 \,.\, \nu = 0) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·14} \,.\, \text{*113·602} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = 0 \,.\supset .\, \rho = 0 \,.\, \xi = 0 \,.\, \sigma = 1 \,.\, \eta = 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·14} \,.\, \text{*113·602} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu = 0 \,.\supset .\, \rho = 1 \,.\, \xi = 1 \,.\, \sigma = 0 \,.\, \eta = 0 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\supset .\, \rho \times_{\mathrm{c}} \eta = \sigma \times_{\mathrm{c}} \xi \,.</mrow>
+                <mrow>\amp [(1) \,.\, \text{*302·32}] \qquad\qquad\qquad\qquad\quad \supset .\, \rho = \xi \,.\, \sigma = \eta \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·39 -->
+    <paragraphs xml:id="star-302-39">
+        <title>*302·39</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \mu \geqslant \rho \,.\, \nu \geqslant \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·23·36} \,.\supset \vdash :.\, \mu, \nu \in \mathrm{D}\desc U \,.\supset :</mrow>
+                <mrow>\amp \qquad (\exists \rho, \sigma) :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) :\, \xi, \eta \in \mathrm{D}\desc U \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset_{\xi, \eta} .\, \xi \geqslant \rho \,.\, \eta \geqslant \sigma :</mrow>
+                <mrow>\amp [\text{*113·27}] \supset :\, (\exists \rho, \sigma) \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \mu \geqslant \rho \,.\, \nu \geqslant \sigma :</mrow>
+                <mrow>\amp [\text{*302·38}] \supset :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \mu \geqslant \rho \,.\, \nu \geqslant \sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·37·14} \,.\supset \vdash :\, \mu = 0 \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \nu \neq 0 \,.\, \rho = 0 \,.\, \sigma = 1 \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \nu = 0 \,.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \mu \neq 0 \,.\, \rho = 1 \,.\, \sigma = 0 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \quad \vdash :.\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) :\, \mu = 0 \,.\vee .\, \nu = 0 :\supset .\, \mu \geqslant \rho \,.\, \nu \geqslant \sigma \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*302·36} \,.\, \text{*300·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·4 -->
+    <paragraphs xml:id="star-302-4">
+        <title>*302·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\supset .\, \mathrm{E}!\, \mathrm{hcf}\, (\mu, \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \rho, \sigma, \tau) \,.\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*302·38} \,.\, (\text{*302·02·03}) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}_\tau\, (\mu, \nu) \,.\, (\xi, \eta)\, \mathrm{Prm}_\varpi\, (\mu, \nu) \,.\supset .\, \rho = \xi \,.\, \sigma = \eta \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \mu = \xi \times_{\mathrm{c}} \varpi \,.</mrow>
+                <mrow>\amp [\text{*126·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \tau = \varpi \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (\text{*302·04}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the comma of the first "(μ, ν)" in the third line; not part of the formula. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·41 -->
+    <paragraphs xml:id="star-302-41">
+        <title>*302·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\supset .\, \mathrm{E}!\, \mathrm{lcm}\, (\mu, \nu)</mrow>
+                <mrow>\amp \qquad [\text{Proof as in } \text{*302·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 259 (PDF 273) -->
+    <!-- Original: *302·42 -->
+    <paragraphs xml:id="star-302-42">
+        <title>*302·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \sim(\mu = \nu = 0) \,.\supset .\, \mathrm{hcf}\, (\mu, \nu) \times_{\mathrm{c}} \mathrm{lcm}\, (\mu, \nu) = \mu \times_{\mathrm{c}} \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·4·41} \,.\, (\text{*302·04·05}) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .</mrow>
+                <mrow>\amp \qquad\quad (\exists \rho, \sigma, \tau) \,.\, \mu = \rho \times_{\mathrm{c}} \tau \,.\, \nu = \sigma \times_{\mathrm{c}} \tau \,.\, \mathrm{hcf}\, (\mu, \nu) = \tau \,.\, \mathrm{lcm}\, (\mu, \nu) = \rho \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau \,.</mrow>
+                <mrow>\amp [\text{*113·27.*116·34}] \supset .\, (\exists \rho, \sigma, \tau) \,.\, \mu \times_{\mathrm{c}} \nu = \rho \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau^2 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{hcf}\, (\mu, \nu) \times_{\mathrm{c}} \mathrm{lcm}\, (\mu, \nu) = \rho \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau^2 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·43 -->
+    <paragraphs xml:id="star-302-43">
+        <title>*302·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \rho \times_{\mathrm{c}} \mathrm{hcf}\, (\mu, \nu) = \mu \,.\, \sigma \times_{\mathrm{c}} \mathrm{hcf}\, (\mu, \nu) = \nu</mrow>
+                <mrow>\amp [\text{*302·4} \,.\, (\text{*302·02·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·44 -->
+    <paragraphs xml:id="star-302-44">
+        <title>*302·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\supset .\, \rho \times_{\mathrm{c}} \nu = \mathrm{lcm}\, (\mu, \nu) = \sigma \times_{\mathrm{c}} \mu</mrow>
+                <mrow>\amp [\text{*302·41} \,.\, (\text{*302·02·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *302·45 -->
+    <paragraphs xml:id="star-302-45">
+        <title>*302·45</title>
+        <p>
+            <!-- In "ρ ×_c ξ" the subscript of the multiplication sign is printed as a solid blot; read as c, as everywhere else. -->
+            <md>
+                <mrow>\amp \vdash :\, (\rho, \sigma)\, \mathrm{Prm}\, (\mu, \nu) \,.\, \xi, \eta \in \mathrm{NC\,ind} \,.\, \sim(\xi = \eta = 0) \,.\, \mu \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \xi \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{lcm}\, (\xi, \eta) = \rho \times_{\mathrm{c}} \xi = \sigma \times_{\mathrm{c}} \eta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*302·37} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\rho, \sigma)\, \mathrm{Prm}\, (\xi, \eta) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*302·44} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
