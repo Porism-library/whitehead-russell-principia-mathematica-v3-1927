@@ -2,7 +2,1128 @@
 <!-- Original: *330. Elementary properties of vector-families -->
 <chapter xml:id="star-330" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elementary properties of vector-families</title>
-    <p>
-        Not yet transcribed (printed pages 350-359).
-    </p>
+    <!-- page 350 (PDF 364) -->
+    <!-- The scan prints the heading "*330. ELEMENTARY PROPERTIES OF VECTOR-FAMILIES." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-300 to star-313.  References inside the formulae (the brackets of a proof) -->
+    <!-- are kept as printed text. -->
+    <!-- Signs: the reversed D (converse domain) is \convdom, with an arrow over it (the class of relations with a given converse -->
+    <!-- domain) \overleftarrow{\convdom}; the breve of the converse is \breve; the null relation (Lambda with a dot over it) is -->
+    <!-- \dot{\Lambda}; the dotted existence sign is \dot{\exists}!; the C with a point inside (inclusion of relations) is -->
+    <!-- \mathrel{\dot{\subset}}, as in star-300; the stroke with a barb at top and foot (field limited) is \fieldlim; the -->
+    <!-- relative product with two commas below (*330·05) is \dblop{|}; italic FM is \mathit{FM}; the subscript of +_c, printed -->
+    <!-- like a small o, is c, as on PDF 249. -->
+
+    <!-- Original: italic heading "Summary of *330." -->
+    <paragraphs xml:id="star-330-summary">
+        <title>Summary of *330</title>
+
+        <p>
+            In this number, we begin by defining the class of <q>correspondences</q> of
+            <m>\alpha</m>. A <q>correspondence</q> of <m>\alpha</m> is a one-one relation <m>R</m> which makes every
+            member of <m>\alpha</m> correspond to an <m>\alpha</m>, <em>i.e.</em> which is such that, if <m>x \in \alpha</m>, <m>R\desc x</m> always
+            exists and is a member of <m>\alpha</m>. Thus, for example, if <m>\mu</m> is an inductive number,
+            <m>+_{\mathrm{c}} \mu</m>, with its field limited to inductive numbers, is a correspondence of the
+            class of inductive numbers, provided the axiom of infinity holds. (Otherwise,
+            <m>(+_{\mathrm{c}} \mu) \fieldlim \mathrm{NC\,induct}</m> is not one-one.) The definition of correspondences of
+            <m>\alpha</m> is
+            <md>
+                <mrow>\text{*330·01.}\quad \mathrm{cr}\desc\alpha = (1 \rightarrow 1) \cap \overleftarrow{\convdom}\desc\alpha \cap \breve{\mathrm{D}}\pdesc\mathrm{Cl}\desc\alpha \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>I.e.</em> a correspondence of <m>\alpha</m> is a one-one relation whose converse domain is
+            <m>\alpha</m> and whose domain is contained in <m>\alpha</m>. The definition should be compared
+            with the definition of <q><m>\mathrm{cror}\desc P</m></q> in *208<!-- XREF: Volume II, *208, not in this book -->.
+        </p>
+
+        <p>
+            It will be seen that if <m>R \in \mathrm{cr}\desc\alpha</m> and <m>x \in \alpha</m>, <m>R\desc x</m> exists and is an <m>\alpha</m>, and
+            therefore <m>R\desc R\desc x</m> exists and is an <m>\alpha</m>, and so on. Hence all the powers of
+            <m>R</m> exist (<xref ref="star-330-23" text="custom">*330·23</xref>). Similarly if <m>R</m>, <m>S</m>, <m>T</m>, ... are any finite number of correspondences
+            of <m>\alpha</m>, <m>R \mathbin{|} S \mathbin{|} T \mathbin{|} \ldots</m> exists. This is proved for two and three factors
+            in <xref ref="star-330-21" text="custom">*330·21</xref><xref ref="star-330-22" text="custom">·22</xref>.
+        </p>
+
+        <p>
+            We define a <q>vector-family of <m>\alpha</m></q> as an existent Abelian class of
+            correspondences of <m>\alpha</m>, where an Abelian class of relations is defined as one
+            such that the relative product of any two of its members is commutative.
+            Thus we put
+            <md>
+                <mrow>\amp \text{*330·02.}\quad \mathrm{Abel} = \hat{\kappa}\,(R, S \in \kappa \,.\supset_{R, S} .\, R \mathbin{|} S = S \mathbin{|} R) \amp\amp \mathrm{Df}</mrow>
+                <mrow>\amp \text{*330·03.}\quad \mathrm{fm}\desc\alpha = \mathrm{Abel} \cap \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \amp\amp \mathrm{Df}</mrow>
+                <mrow>\amp \text{*330·04.}\quad \mathit{FM} = s\desc\mathrm{D}\desc\mathrm{fm} \amp\amp \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            It will be remembered that <m>\mathrm{Potid}\desc P</m> and (for certain kinds of relations)<!-- A speck below the line after "of". -->
+            <m>\mathrm{finid}\desc P</m> are Abelian classes of relations (*91·34<!-- XREF: Volume I, *91·34, not in this book --> and *121·352<!-- XREF: Volume II, *121·352, not in this book -->). If <m>P \in 1 \rightarrow 1</m>,
+            <m>\mathrm{Potid}\desc P</m> will be a vector-family of <m>C\desc P</m>, and if further <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, <m>\mathrm{finid}\desc P</m> will be
+            the same vector-family.
+        </p>
+
+        <p>
+            One other definition belongs to this number, namely
+            <md>
+                <mrow>\text{*330·05.}\quad \kappa_\iota = s\desc(\mathrm{Cnv}\pdesc\kappa) \dblop{|}\pdesc\kappa \quad \mathrm{Df}</mrow>
+            </md>
+            This definition has been sufficiently discussed in the summary of the
+            present<!-- A speck below the line after "present", like a comma; not read as one. --> <xref ref="part-6-section-b" text="custom">Section</xref>.
+        </p>
+
+        <!-- page 351 (PDF 365) -->
+        <p>
+            After some preliminary propositions on <m>\mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha</m> (<xref ref="star-330-1" text="custom">*330·1</xref><mdash/><xref ref="star-330-32" text="custom">·32</xref>) and on
+            <m>\kappa_\iota</m> (<xref ref="star-330-4" text="custom">*330·4</xref><mdash/><xref ref="star-330-43" text="custom">·43</xref>), we proceed to such properties of families as do not require
+            any further hypothesis as to the nature of the family concerned. These
+            properties are mainly such as assert the existence of relative products, and
+            of logical products of converse domains, or such as assert commutativeness of
+            the relative product under certain circumstances. The earlier propositions
+            deal with members of <m>\kappa</m>, the later propositions mainly with members of <m>\kappa_\iota</m>.
+            The most useful propositions are:
+            <md>
+                <mrow>\amp \text{*330·54.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc x \,.\supset .\, \mathrm{E}!\, \breve{R}\desc Q\desc x</mrow>
+                <mrow>\amp \text{*330·56.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc a \,.\supset .\, \breve{R}\desc Q\desc a = Q\desc\breve{R}\desc a</mrow>
+                <mrow>\amp \text{*330·61.}\quad \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, \convdom\desc L \cap \convdom\desc M \,.\, \exists!\, \mathrm{D}\desc L \cap \convdom\desc M \,.\, \exists!\, \convdom\desc L \cap \mathrm{D}\desc M \,.\, \exists!\, \mathrm{D}\desc L \cap \mathrm{D}\desc M</mrow>
+                <mrow>\amp \text{*330·611.}\quad \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M</mrow>
+                <mrow>\amp \text{*330·624.}\quad \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L \in \kappa_\iota \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc L</mrow>
+                <mrow>\amp \text{*330·63.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\, L, M \in \kappa_\iota \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, L\desc M\desc x \,.\supset .\, L\desc M\desc x = M\desc L\desc x</mrow>
+                <mrow>\amp \text{*330·642.}\quad \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .\, (\exists x) \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, L\desc M\desc x</mrow>
+                <mrow>\amp \text{*330·71.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{E}!\, \breve{P}^\rho\desc x \,.\supset .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc x</mrow>
+                <mrow>\amp \text{*330·72.}\quad \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\, \rho, \sigma \in \mathrm{NC\,induct} \,.\supset .\, \exists!\, \convdom\desc L^\rho \cap \convdom\desc M^\sigma</mrow>
+                <mrow>\amp \text{*330·73.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,ind} \,.\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc x \,.\supset .\, (\breve{P} \mathbin{|} Q)^\rho\desc x = \breve{P}^\rho\desc Q^\rho\desc x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *330·01 -->
+    <paragraphs xml:id="star-330-01">
+        <title>*330·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{cr}\desc\alpha = (1 \rightarrow 1) \cap \overleftarrow{\convdom}\desc\alpha \cap \breve{\mathrm{D}}\pdesc\mathrm{Cl}\desc\alpha \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·02 -->
+    <paragraphs xml:id="star-330-02">
+        <title>*330·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{Abel} = \hat{\kappa}\,(R, S \in \kappa \,.\supset_{R, S} .\, R \mathbin{|} S = S \mathbin{|} R) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·03 -->
+    <paragraphs xml:id="star-330-03">
+        <title>*330·03</title>
+        <p>
+            <md>
+                <mrow>\mathrm{fm}\desc\alpha = \mathrm{Abel} \cap \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·04 -->
+    <paragraphs xml:id="star-330-04">
+        <title>*330·04</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM} = s\desc\mathrm{D}\desc\mathrm{fm} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·05 -->
+    <paragraphs xml:id="star-330-05">
+        <title>*330·05</title>
+        <p>
+            <md>
+                <mrow>\kappa_\iota = s\desc(\mathrm{Cnv}\pdesc\kappa) \dblop{|}\pdesc\kappa \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·1 -->
+    <paragraphs xml:id="star-330-1">
+        <title>*330·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\equiv .\, \kappa \subset 1 \rightarrow 1 \,.\, \convdom\pdesc\kappa = \iota\desc\alpha \,.\, \mathrm{D}\pdesc\kappa \subset \mathrm{Cl}\desc\alpha \qquad [(\text{*330·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·11 -->
+    <paragraphs xml:id="star-330-11">
+        <title>*330·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, (\exists\alpha) \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\equiv :\, \kappa \subset 1 \rightarrow 1 :\, (\exists\alpha) \,.\, \convdom\pdesc\kappa = \iota\desc\alpha \,.\, s\desc\mathrm{D}\pdesc\kappa \subset \alpha</mrow>
+                <mrow>\amp [\text{*330·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·12 -->
+    <paragraphs xml:id="star-330-12">
+        <title>*330·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, s\desc\convdom\pdesc\kappa = \alpha \qquad [\text{*330·1} \,.\, \text{*53·02}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·13 -->
+    <paragraphs xml:id="star-330-13">
+        <title>*330·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, \mathrm{D}\pdesc\kappa \subset \mathrm{Cl}\desc s\desc\convdom\pdesc\kappa \,.\, s\desc\mathrm{D}\pdesc\kappa \subset s\desc\convdom\pdesc\kappa \qquad [\text{*330·1·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·131 -->
+    <paragraphs xml:id="star-330-131">
+        <title>*330·131</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, (\exists\alpha) \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\equiv .\, \kappa \subset 1 \rightarrow 1 \,.\, \convdom\pdesc\kappa \in 1 \,.\, s\desc\mathrm{D}\pdesc\kappa \subset s\desc\convdom\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*330·11·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·14 -->
+    <paragraphs xml:id="star-330-14">
+        <title>*330·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, \mathrm{D}\pdesc\kappa \subset \mathrm{Nc}\desc\alpha \qquad [\text{*330·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 352 (PDF 366) -->
+    <!-- Original: *330·15 -->
+    <paragraphs xml:id="star-330-15">
+        <title>*330·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\Lambda = \iota\desc\iota\desc\dot{\Lambda} \qquad [\text{*330·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·151 -->
+    <paragraphs xml:id="star-330-151">
+        <title>*330·151</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, \alpha \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \kappa \qquad [\text{*330·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·16 -->
+    <paragraphs xml:id="star-330-16">
+        <title>*330·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, (\exists\alpha) \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha :\, \kappa \neq \iota\desc\dot{\Lambda} :\supset .\, \dot{\Lambda} \mathrel{\sim\in} \kappa \qquad [\text{*330·15·151}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·17 -->
+    <paragraphs xml:id="star-330-17">
+        <title>*330·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, \alpha \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, \mathrm{D}\pdesc\kappa \subset \mathrm{Cl\,ex}\desc s\desc\convdom\pdesc\kappa \qquad [\text{*330·13·151}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·18 -->
+    <paragraphs xml:id="star-330-18">
+        <title>*330·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, (\exists\alpha) \,.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha :\, \kappa \neq \iota\desc\dot{\Lambda} :\supset .\, \mathrm{D}\pdesc\kappa \subset \mathrm{Cl\,ex}\desc s\desc\convdom\pdesc\kappa \qquad [\text{*330·15·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·19 -->
+    <paragraphs xml:id="star-330-19">
+        <title>*330·19</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \iota\desc(I \restriction \alpha) \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \qquad [\text{*330·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·2 -->
+    <paragraphs xml:id="star-330-2">
+        <title>*330·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, R \in \kappa \,.\, \exists!\, \mathrm{D}\desc M \cap s\desc\convdom\pdesc\kappa \,.\supset .\, \dot{\exists}!\, R \mathbin{|} M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*330·1·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{D}\desc M \cap \convdom\desc R :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·21 -->
+    <paragraphs xml:id="star-330-21">
+        <title>*330·21</title>
+        <p>
+            <!-- A speck stands below the 1 of the number "*330·21". -->
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, \kappa \neq \iota\desc\dot{\Lambda} \,.\, R, S \in \kappa \,.\supset .\, \dot{\exists}!\, R \mathbin{|} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{D}\desc S \cap s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·22 -->
+    <paragraphs xml:id="star-330-22">
+        <title>*330·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, \kappa \neq \iota\desc\dot{\Lambda} \,.\, R, S, T \in \kappa \,.\supset .\, \dot{\exists}!\, R \mathbin{|} S \mathbin{|} T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The page prints the existence sign of line (1) with a dot over it (zoomed at 600 dpi), although what follows is a class. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·21·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, \mathrm{D}\desc(S \mathbin{|} T) \cap s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·23 -->
+    <paragraphs xml:id="star-330-23">
+        <title>*330·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, \kappa \neq \iota\desc\dot{\Lambda} \,.\, R \in \kappa \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Potid}\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, I \restriction C\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \mathrm{Potid}\desc R \,.\, \dot{\exists}!\, P \,.\supset .\, \exists!\, \mathrm{D}\desc P \cap s\desc\convdom\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*330·2}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \dot{\exists}!\, R \mathbin{|} P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·3 -->
+    <paragraphs xml:id="star-330-3">
+        <title>*330·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, I \restriction \alpha \in \kappa \,.\supset .\, \kappa \subset s\desc\kappa \dblop{|}\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*330·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \kappa \,.\supset .\, R = R \mathbin{|} I \restriction \alpha :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·31 -->
+    <paragraphs xml:id="star-330-31">
+        <title>*330·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, R \in \kappa \,.\supset .\, \breve{R} \mathbin{|} R = I \restriction s\desc\convdom\pdesc\kappa \qquad [\text{*330·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·32 -->
+    <paragraphs xml:id="star-330-32">
+        <title>*330·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, R, S \in \kappa \,.\supset :\, \breve{R} \mathbin{|} S = I \restriction s\desc\convdom\pdesc\kappa \,.\equiv .\, R = S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·31} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R = S \,.\supset .\, \breve{R} \mathbin{|} S = I \restriction s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R \mathbin{|} \breve{R} \mathbin{|} S = (\mathrm{D}\desc R) \upharpoonleft S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \breve{R} \mathbin{|} S = I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, R = (\mathrm{D}\desc R) \upharpoonleft S \,.</mrow>
+                <mrow>\amp [\text{*72·92}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R = S \restriction \convdom\desc R \,.</mrow>
+                <mrow>\amp [\text{*330·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R = S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck stands below the assertion sign of the last line. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 353 (PDF 367) -->
+    <!-- Original: *330·4 -->
+    <paragraphs xml:id="star-330-4">
+        <title>*330·4</title>
+        <p>
+            <!-- A speck stands raised after "*330·4"; no footnote belongs to it. -->
+            <md>
+                <mrow>\vdash :\, M \in \kappa_\iota \,.\equiv .\, (\exists R, S) \,.\, R, S \in \kappa \,.\, M = \breve{R} \mathbin{|} S \qquad [(\text{*330·05})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·41 -->
+    <paragraphs xml:id="star-330-41">
+        <title>*330·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{Cnv}\pdesc\kappa_\iota = \kappa_\iota \qquad [\text{*330·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·42 -->
+    <paragraphs xml:id="star-330-42">
+        <title>*330·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\, I \restriction \alpha \in \kappa \,.\supset .\, \kappa \cup \mathrm{Cnv}\pdesc\kappa \subset \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·1} \,.\, \text{*50·5·51} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\supset .\, R = (I \restriction \alpha) \mathbin{|} R \,.\, I \restriction \alpha \in \mathrm{Cnv}\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·4·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·43 -->
+    <paragraphs xml:id="star-330-43">
+        <title>*330·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.\supset .\, I \restriction s\desc\convdom\pdesc\kappa \in \kappa_\iota \qquad [\text{*330·31·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·5 -->
+    <paragraphs xml:id="star-330-5">
+        <title>*330·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathrm{Abel} \,.\equiv :\, R, S \in \kappa \,.\supset_{R, S} .\, R \mathbin{|} S = S \mathbin{|} R \qquad [(\text{*330·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·51 -->
+    <paragraphs xml:id="star-330-51">
+        <title>*330·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{fm}\desc\alpha \,.\equiv .\, \kappa \in \mathrm{Abel} \cap \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \qquad [(\text{*330·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·52 -->
+    <paragraphs xml:id="star-330-52">
+        <title>*330·52</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM} \,.\equiv .\, (\exists\alpha) \,.\, \kappa \in \mathrm{Abel} \cap \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \equiv .\, \kappa \in \mathrm{Abel} \,.\, \kappa \subset 1 \rightarrow 1 \,.\, \convdom\pdesc\kappa \in 1 \,.\, s\desc\mathrm{D}\pdesc\kappa \subset s\desc\convdom\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*330·51·131} \,.\, (\text{*330·04})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·53 -->
+    <paragraphs xml:id="star-330-53">
+        <title>*330·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc\breve{Q}\desc x \,.\supset .\, \mathrm{E}!\, \breve{Q}\desc x \,.\, \mathrm{E}!\, \breve{R}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \breve{Q}\desc\breve{R}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*30·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·54 -->
+    <paragraphs xml:id="star-330-54">
+        <title>*330·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc x \,.\supset .\, \mathrm{E}!\, \breve{R}\desc Q\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·31·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\desc x = \breve{R}\desc\breve{Q}\desc Q\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·53} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·541 -->
+    <paragraphs xml:id="star-330-541">
+        <title>*330·541</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\supset .\, Q\pdesc\mathrm{D}\desc R \subset \mathrm{D}\desc R \qquad [\text{*330·54}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·542 -->
+    <paragraphs xml:id="star-330-542">
+        <title>*330·542</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, R \in \kappa \,.\supset .\, \mathrm{D}\desc R \in \mathrm{sect}\desc\dot{s}\desc\kappa \qquad [\text{*330·541} \,.\, \text{*211·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·55 -->
+    <paragraphs xml:id="star-330-55">
+        <title>*330·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, Q, R \in \kappa \,.\supset .\, \exists!\, \mathrm{D}\desc Q \cap \mathrm{D}\desc R \,.\, \exists!\, Q\pdesc\mathrm{D}\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·54} \,.\qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in \mathrm{D}\desc R \,.\supset .\, Q\desc x \in \mathrm{D}\desc R :</mrow>
+                <mrow>\amp [\text{*33·43}] \qquad\qquad\qquad\qquad \supset :\, \exists!\, \mathrm{D}\desc R \,.\supset .\, \exists!\, \mathrm{D}\desc Q \cap \mathrm{D}\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{D}\desc Q \cap \mathrm{D}\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·11·16} \,.\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc R \subset \convdom\desc Q \,.\, \exists!\, \mathrm{D}\desc R \,.</mrow>
+                <mrow>\amp [\text{*37·43}] \qquad\qquad\qquad\qquad \supset .\, \exists!\, Q\pdesc\mathrm{D}\desc R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·551 -->
+    <paragraphs xml:id="star-330-551">
+        <title>*330·551</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*330·55} \,.\supset .\, \dot{\exists}!\, Q \mathbin{|} R \qquad [\text{*330·55} \,.\, \text{*37·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 354 (PDF 368) -->
+    <!-- Original: *330·56 -->
+    <paragraphs xml:id="star-330-56">
+        <title>*330·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc a \,.\supset .\, \breve{R}\desc Q\desc a = Q\desc\breve{R}\desc a</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·5·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q\desc R\desc\breve{R}\desc a = R\desc Q\desc\breve{R}\desc a \,.</mrow>
+                <mrow>\amp [\text{*72·24}] \qquad\qquad\qquad\qquad\quad \supset .\, Q\desc a = R\desc Q\desc\breve{R}\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·31·54}] \qquad\qquad\qquad\quad\, \supset .\, \breve{R}\desc Q\desc a = Q\desc\breve{R}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·561 -->
+    <paragraphs xml:id="star-330-561">
+        <title>*330·561</title>
+        <p>
+            <!-- A speck stands over the kappa of "R ∈ κ"; read as kappa. -->
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\supset .\, \breve{R} \mathbin{|} Q \restriction \mathrm{D}\desc R = Q \mathbin{|} \breve{R} \qquad [\text{*330·56}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·562 -->
+    <paragraphs xml:id="star-330-562">
+        <title>*330·562</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R \in \kappa \,.\supset .\, R \pmsemi Q \mathrel{\dot{\subset}} Q \qquad [\text{*330·561}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·563 -->
+    <paragraphs xml:id="star-330-563">
+        <title>*330·563</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, R \in \kappa \,.\, \lambda \subset \kappa \,.\supset .\, R \pmsemi \dot{s}\desc\lambda \mathrel{\dot{\subset}} \dot{s}\desc\lambda \qquad [\text{*330·562}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·57 -->
+    <paragraphs xml:id="star-330-57">
+        <title>*330·57</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Abel} \,.\, R, S \in \kappa \,.\, \nu \in \mathrm{NC\,induct} \,.\supset .\, R^\nu \mathbin{|} S^\nu = (R \mathbin{|} S)^\nu \,.\, R \mathbin{|} S^\nu = S^\nu \mathbin{|} R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands after "Dem.". In line (4) a speck stands over the dot after the assertion sign. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·2} \,.\qquad\qquad\quad \supset \vdash .\, R^0 \mathbin{|} S^0 = (R \mathbin{|} S)^0 \,.\, R \mathbin{|} S^0 = S^0 \mathbin{|} R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·5} \,.\, \text{*301·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \mathbin{|} S^\nu = S^\nu \mathbin{|} R \,.\supset .\, R \mathbin{|} S^{\nu +_{\mathrm{c}} 1} = S^{\nu +_{\mathrm{c}} 1} \mathbin{|} R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R \mathbin{|} S^\nu = S^\nu \mathbin{|} R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*301·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R^{\nu +_{\mathrm{c}} 1} \mathbin{|} S^{\nu +_{\mathrm{c}} 1} = R^\nu \mathbin{|} S^\nu \mathbin{|} R \mathbin{|} S \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*301·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R^\nu \mathbin{|} S^\nu = (R \mathbin{|} S)^\nu \,.\supset .\, R^{\nu +_{\mathrm{c}} 1} \mathbin{|} S^{\nu +_{\mathrm{c}} 1} = (R \mathbin{|} S)^{\nu +_{\mathrm{c}} 1} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R^\nu \mathbin{|} S^\nu = (R \mathbin{|} S)^\nu \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·6 -->
+    <paragraphs xml:id="star-330-6">
+        <title>*330·6</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L \in \kappa_\iota \,.\supset .\, \dot{\exists}!\, L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·16·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Q, R) \,.\, Q, R \in \kappa \,.\, \dot{\exists}!\, R \,.\, L = \breve{R} \mathbin{|} Q \,.</mrow>
+                <mrow>\amp [\text{*330·54}] \qquad\qquad\qquad\qquad\quad \supset .\, (\exists Q, R, x) \,.\, Q, R \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc Q\desc x \,.\, L = \breve{R} \mathbin{|} Q \,.</mrow>
+                <mrow>\amp [\text{*34·41}] \qquad\qquad\qquad\qquad\quad\; \supset .\, \dot{\exists}!\, L :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·61 -->
+    <paragraphs xml:id="star-330-61">
+        <title>*330·61</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \exists!\, \convdom\desc L \cap \convdom\desc M \,.\, \exists!\, \mathrm{D}\desc L \cap \convdom\desc M \,.\, \exists!\, \convdom\desc L \cap \mathrm{D}\desc M \,.\, \exists!\, \mathrm{D}\desc L \cap \mathrm{D}\desc M</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·55·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists Q, R, S, T) \,.\, Q, R, S, T \in \kappa \,.\, L = \breve{R} \mathbin{|} Q \,.\, M = \breve{T} \mathbin{|} S \,.\, \exists!\, \mathrm{D}\desc R \cap \mathrm{D}\desc T \,.</mrow>
+                <mrow>\amp [\text{*330·54}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists Q, R, S, T, x) \,.\, Q, R, S, T \in \kappa \,.\, L = \breve{R} \mathbin{|} Q \,.\, M = \breve{T} \mathbin{|} S \,.\, \mathrm{E}!\, \breve{R}\desc Q\desc x \,.\, \mathrm{E}!\, \breve{T}\desc S\desc x \,.</mrow>
+                <mrow>\amp [\text{*34·41}] \supset .\, (\exists x) \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, M\desc x \,.</mrow>
+                <mrow>\amp [\text{*33·43}] \supset .\, \exists!\, \convdom\desc L \cap \convdom\desc M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck stands below the second 3 of "*330·41" in the last line. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 355 (PDF 369) -->
+    <!-- Original: *330·611 -->
+    <paragraphs xml:id="star-330-611">
+        <title>*330·611</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M \qquad [\text{*330·61} \,.\, \text{*34·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·612 -->
+    <paragraphs xml:id="star-330-612">
+        <title>*330·612</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M, N \in \kappa_\iota \,.\supset .\, \exists!\, \convdom\desc L \cap \convdom\desc M \cap \convdom\desc N</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·22·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q, R, S, T, W) \,.\, P, Q, R, S, T, W \in \kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\, N = \breve{T} \mathbin{|} W \,.\, \dot{\exists}!\, P \mathbin{|} R \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*330·53}] \supset .\, (\exists P, Q, R, S, T, W, x) \,.\, P, Q, R, S, T, W \in \kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\, N = \breve{T} \mathbin{|} W \,.\, \mathrm{E}!\, \breve{P}\desc x \,.\, \mathrm{E}!\, \breve{R}\desc x \,.\, \mathrm{E}!\, \breve{T}\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·54}] \supset .\, (\exists x) \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, M\desc x \,.\, \mathrm{E}!\, N\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·613 -->
+    <paragraphs xml:id="star-330-613">
+        <title>*330·613</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M, N \in \kappa_\iota \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M \mathbin{|} N</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·22·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q, R, S, T, W, x) \,.\, P, Q, R, S, T, W \in \kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\, N = \breve{T} \mathbin{|} W \,.\, \mathrm{E}!\, \breve{P}\desc\breve{R}\desc\breve{T}\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·54}] \supset .\, (\exists P, Q, R, S, x) \,.\, P, Q, R, S \in \kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\, \mathrm{E}!\, \breve{P}\desc\breve{R}\desc(N\desc x) \,.</mrow>
+                <mrow>\amp [\text{*330·54}] \supset .\, (\exists P, Q) \,.\, P, Q \in \kappa \,.\, L = \breve{P} \mathbin{|} Q \,.\, \mathrm{E}!\, \breve{P}\desc(M\desc N\desc x) \,.</mrow>
+                <mrow>\amp [\text{*330·54}] \supset .\, (\exists x) \,.\, \mathrm{E}!\, L\desc M\desc N\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·62 -->
+    <paragraphs xml:id="star-330-62">
+        <title>*330·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, L \in \kappa_\iota \,.\, S \in \kappa \,.\supset .\, S \mathbin{|} L \mathrel{\dot{\subset}} L \mathbin{|} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·561} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P, Q \in \kappa \,.\, L = \breve{P} \mathbin{|} Q \,.\supset .\, S \mathbin{|} \breve{P} \mathrel{\dot{\subset}} \breve{P} \mathbin{|} S \,.</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, S \mathbin{|} \breve{P} \mathbin{|} Q \mathrel{\dot{\subset}} \breve{P} \mathbin{|} Q \mathbin{|} S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·621 -->
+    <paragraphs xml:id="star-330-621">
+        <title>*330·621</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L \in \kappa_\iota \,.\, C\desc P \subset s\desc\convdom\pdesc\kappa \,.\, \dot{\exists}!\, P :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad S \in \kappa \,.\supset_S .\, S \mathbin{|} P \mathrel{\dot{\subset}} P \mathbin{|} S :\supset .\, \dot{\exists}!\, P \mathbin{|} L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·11} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, Q, R \in \kappa \,.\, L = \breve{Q} \mathbin{|} R \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad xPy \,.\supset .\, (\exists u, z) \,.\, uRx \,.\, zQy \,.\, xPy \,.</mrow>
+                <mrow>\amp [\text{*34·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; \supset .\, \dot{\exists}!\, R \mathbin{|} P \mathbin{|} \breve{Q} \,.</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\, \supset .\, \dot{\exists}!\, P \mathbin{|} R \mathbin{|} \breve{Q} \,.</mrow>
+                <mrow>\amp [\text{*330·561}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; \supset .\, \dot{\exists}!\, P \mathbin{|} \breve{Q} \mathbin{|} R \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\;\; \supset .\, \dot{\exists}!\, P \mathbin{|} L :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 356 (PDF 370) -->
+    <!-- Original: *330·622 -->
+    <paragraphs xml:id="star-330-622">
+        <title>*330·622</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*330·621} \,.\supset .\, \dot{\exists}!\, L \mathbin{|} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands over the L of "L = Q̆ | R" in the first line; read as L. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·11} \,.\, \text{*72·59} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q, R \in \kappa \,.\, L = \breve{Q} \mathbin{|} R \,.\supset .\, P \mathrel{\dot{\subset}} \breve{Q} \mathbin{|} P \mathbin{|} Q \,.</mrow>
+                <mrow>\amp [\text{*72·59}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \mathbin{|} \breve{Q} \mathrel{\dot{\subset}} \breve{Q} \mathbin{|} P \,.</mrow>
+                <mrow>\amp [\text{*330·621}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\, \supset .\, \dot{\exists}!\, \breve{Q} \mathbin{|} P \mathbin{|} R \,.</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; \supset .\, \dot{\exists}!\, \breve{Q} \mathbin{|} R \mathbin{|} P \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; \supset .\, \dot{\exists}!\, L \mathbin{|} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·623 -->
+    <paragraphs xml:id="star-330-623">
+        <title>*330·623</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, S \in \kappa \,.\, L \in \kappa_\iota \,.\, M \in \mathrm{Pot}\desc L \,.\supset .\, S \mathbin{|} M \mathrel{\dot{\subset}} M \mathbin{|} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*34·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\, S \mathbin{|} M \mathrel{\dot{\subset}} M \mathbin{|} S \,.\supset .\, S \mathbin{|} M \mathbin{|} L \mathrel{\dot{\subset}} M \mathbin{|} S \mathbin{|} L \,.</mrow>
+                <mrow>\amp [\text{*330·62}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, S \mathbin{|} M \mathbin{|} L \mathrel{\dot{\subset}} M \mathbin{|} L \mathbin{|} S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·62} \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·624 -->
+    <paragraphs xml:id="star-330-624">
+        <title>*330·624</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L \in \kappa_\iota \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, L \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·622·623} \,.\qquad \supset \vdash :\, \mathrm{Hp} \,.\, M \in \mathrm{Pot}\desc L \,.\, \dot{\exists}!\, M \,.\supset .\, \dot{\exists}!\, M \mathbin{|} L \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, M \in \mathrm{Pot}\desc L \,.\supset_M .\, \dot{\exists}!\, M :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·625 -->
+    <paragraphs xml:id="star-330-625">
+        <title>*330·625</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, L, M \in \kappa_\iota \,.\, Q \in \mathrm{Pot}\desc(L \mathbin{|} M) \,.\, S \in \kappa \,.\supset .\, S \mathbin{|} Q \mathrel{\dot{\subset}} Q \mathbin{|} S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands over the R at the start of the second member of line (2); read as R. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, S \mathbin{|} L \mathbin{|} M \mathrel{\dot{\subset}} L \mathbin{|} M \mathbin{|} S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*34·34} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{Pot}\desc(L \mathbin{|} M) \,.\, S \mathbin{|} R \mathrel{\dot{\subset}} R \mathbin{|} S \,.\supset .\, S \mathbin{|} R \mathbin{|} L \mathbin{|} M \mathrel{\dot{\subset}} R \mathbin{|} S \mathbin{|} L \mathbin{|} M</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrel{\dot{\subset}} R \mathbin{|} L \mathbin{|} M \mathbin{|} S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·626 -->
+    <paragraphs xml:id="star-330-626">
+        <title>*330·626</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc(L \mathbin{|} M)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·611} \,.\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·621·625} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc(L \mathbin{|} M) \,.\, \dot{\exists}!\, Q \,.\supset .\, \dot{\exists}!\, Q \mathbin{|} L \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·625} \,.\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc(L \mathbin{|} M) \,.\, S \in \kappa \,.\supset .\, S \mathbin{|} Q \mathbin{|} L \mathrel{\dot{\subset}} Q \mathbin{|} S \mathbin{|} L</mrow>
+                <mrow>\amp [\text{*330·62}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \mathrel{\dot{\subset}} Q \mathbin{|} L \mathbin{|} S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*330·621} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc(L \mathbin{|} M) \,.\, \dot{\exists}!\, Q \,.\supset .\, \dot{\exists}!\, Q \mathbin{|} L \mathbin{|} M \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 357 (PDF 371) -->
+    <!-- Original: *330·627 -->
+    <paragraphs xml:id="star-330-627">
+        <title>*330·627</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\, P \in \mathrm{Pot}\desc M \,.\supset .\, \dot{\exists}!\, P \mathbin{|} L \,.\, \dot{\exists}!\, L \mathbin{|} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·611} \,.\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, M \mathbin{|} L \,.\, \dot{\exists}!\, L \mathbin{|} M \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·623} \,.\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, S \in \kappa \,.\supset .\, S \mathbin{|} P \mathbin{|} L \mathrel{\dot{\subset}} P \mathbin{|} S \mathbin{|} L \,.</mrow>
+                <mrow>\amp [\text{*330·62}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, S \mathbin{|} P \mathbin{|} L \mathrel{\dot{\subset}} P \mathbin{|} L \mathbin{|} S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*330·622} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \mathbin{|} L \,.\supset .\, \dot{\exists}!\, M \mathbin{|} P \mathbin{|} L \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, P \mathbin{|} L \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*330·621} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, L \mathbin{|} P \,.\supset .\, \dot{\exists}!\, L \mathbin{|} P \mathbin{|} M \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, L \mathbin{|} P \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·63 -->
+    <paragraphs xml:id="star-330-63">
+        <title>*330·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, L, M \in \kappa_\iota \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, L\desc M\desc x \,.\supset .\, L\desc M\desc x = M\desc L\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q, R, S, T \in \kappa \,.\, L = \breve{Q} \mathbin{|} R \,.\, M = \breve{S} \mathbin{|} T \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{Q}\desc R\desc\breve{S}\desc T\desc x = \breve{Q}\desc\breve{S}\desc R\desc T\desc x</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\, = \breve{S}\desc\breve{Q}\desc T\desc R\desc x</mrow>
+                <mrow>\amp [\text{*330·56} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; = \breve{S}\desc T\desc\breve{Q}\desc R\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck stands below the assertion sign of the first line. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·64 -->
+    <paragraphs xml:id="star-330-64">
+        <title>*330·64</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM} \,.\, L, M \in \kappa_\iota \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, L\desc M\desc x \,.\equiv .\, \mathrm{E}!\, M\desc x \,.\, \mathrm{E}!\, M\desc L\desc x \qquad [\text{*330·63}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·641 -->
+    <paragraphs xml:id="star-330-641">
+        <title>*330·641</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM} \,.\, L, M \in \kappa_\iota \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, M\desc x \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mathrm{E}!\, L\desc M\desc x \,.\equiv .\, \mathrm{E}!\, M\desc L\desc x \,.\equiv .\, L\desc M\desc x = M\desc L\desc x \qquad [\text{*330·63·64}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·642 -->
+    <paragraphs xml:id="star-330-642">
+        <title>*330·642</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\supset .\, (\exists x) \,.\, \mathrm{E}!\, L\desc x \,.\, \mathrm{E}!\, L\desc M\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands on the line after "Dem.". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q, R, S, x) \,.\, P, Q, R, S \in \kappa \,.\, L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\, \mathrm{E}!\, \breve{P}\desc\breve{R}\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·53·54}] \supset .\, (\exists P, Q, R, S, x) \,.\, P, Q, R, S \in \kappa \,.\, L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{E}!\, \breve{P}\desc Q\desc x \,.\, \mathrm{E}!\, \breve{P}\desc Q\desc\breve{R}\desc S\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·643 -->
+    <paragraphs xml:id="star-330-643">
+        <title>*330·643</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, P \in \kappa \,.\, L \in \kappa_\iota \,.\, \mathrm{E}!\, L\desc x \,.\supset .\, P\desc L\desc x = L\desc P\desc x \qquad [\text{*330·56·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·65 -->
+    <paragraphs xml:id="star-330-65">
+        <title>*330·65</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q, R, S, T \in \kappa \,.\, \breve{R}\desc Q\desc x = \breve{T}\desc S\desc x \,.\supset .\, T\desc Q\desc x = R\desc S\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*72·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q\desc x = R\desc\breve{T}\desc S\desc x</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\quad\;\; = \breve{T}\desc R\desc S\desc x \,.</mrow>
+                <mrow>\amp [\text{*72·24}] \qquad\qquad\qquad\quad\; \supset .\, T\desc Q\desc x = R\desc S\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 358 (PDF 372) -->
+    <!-- Original: *330·66 -->
+    <paragraphs xml:id="star-330-66">
+        <title>*330·66</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM} \,.\, Q, R, S, T \in \kappa \,.\, \mathrm{E}!\, \breve{R}\desc Q\desc x \,.\, \mathrm{E}!\, \breve{T}\desc S\desc x \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{R}\desc Q\desc x = \breve{T}\desc S\desc x \,.\equiv .\, T\desc Q\desc x = R\desc S\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T\desc Q\desc x = R\desc S\desc x \,.\supset .\, T\desc\breve{R}\desc Q\desc x = \breve{R}\desc R\desc S\desc x</mrow>
+                <mrow>\amp [\text{*72·241}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; = S\desc x \,.</mrow>
+                <mrow>\amp [\text{*72·241}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \breve{R}\desc Q\desc x = \breve{T}\desc S\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·65} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·7 -->
+    <paragraphs xml:id="star-330-7">
+        <title>*330·7</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^\rho\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\, \text{*301·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^0\desc\breve{P}\desc x \,.\supset .\, Q\desc(\breve{P} \mathbin{|} Q)^0\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^1\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\, \text{*301·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} :\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x \,.\supset_x .\, Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^\rho\desc x :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x \,.\supset .\, Q\desc(\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^\rho\desc Q\desc\breve{P}\desc x</mrow>
+                <!-- In the exponent "ρ + 1" of line (2) no subscript c is printed after the plus sign (zoomed at 600 dpi: a gap where it -->
+                <!-- would stand); kept as printed. -->
+                <mrow>\amp [\text{*330·56} \,.\, \text{*301·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\breve{P} \mathbin{|} Q)^{\rho +\; 1}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·71 -->
+    <paragraphs xml:id="star-330-71">
+        <title>*330·71</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{E}!\, \breve{P}^\rho\desc x \,.\supset .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·54} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \breve{P}^1\desc x \,.\supset .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^1\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·21} \,.\supset \vdash :.\, \mathrm{Hp} :\, \mathrm{E}!\, \breve{P}^\rho\desc x \,.\supset_x .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc x :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad \mathrm{E}!\, \breve{P}^{\rho +_{\mathrm{c}} 1}\desc x \,.\supset .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·52}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x \,.</mrow>
+                <mrow>\amp [\text{*330·7}] \qquad\qquad\qquad\qquad\qquad\qquad\;\; \supset .\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^{\rho +_{\mathrm{c}} 1}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·711 -->
+    <paragraphs xml:id="star-330-711">
+        <title>*330·711</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, Q \in s\desc\mathrm{Pot}\pdesc\kappa \,.\supset .\, \convdom\desc Q = s\desc\convdom\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in \kappa \,.\supset .\, \convdom\desc P = s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·322} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P \in \kappa \,.\, Q \in \mathrm{Pot}\desc P \,.\, \convdom\desc Q = s\desc\convdom\pdesc\kappa \,.\supset .\, \convdom\desc(Q \mathbin{|} P) = s\desc\convdom\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 359 (PDF 373) -->
+    <!-- Original: *330·72 -->
+    <paragraphs xml:id="star-330-72">
+        <title>*330·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\, L, M \in \kappa_\iota \,.\, \rho, \sigma \in \mathrm{NC\,induct} \,.\supset .\, \exists!\, \convdom\desc L^\rho \cap \convdom\desc M^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The exponents of the proof are printed as here (zoomed at 600 dpi): sigma throughout lines (1) and (2), rho only on L. -->
+            <!-- In "⊢ . (2) . *330·71" a speck stands after the 2. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·711·23} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, P, R \in \kappa \,.\supset .\, (\exists a) \,.\, \mathrm{E}!\, R^\sigma\desc a \,.\, R^\sigma\desc a \in \convdom\desc P^\sigma \,.</mrow>
+                <mrow>\amp [\text{*330·52}] \qquad\quad \supset .\, (\exists a) \,.\, \mathrm{E}!\, P^\sigma\desc R^\sigma\desc a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·57} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, x = P^\sigma\desc R^\sigma\desc a \,.\supset .\, \mathrm{E}!\, \breve{P}^\sigma\desc x \,.\, \mathrm{E}!\, \breve{R}^\sigma\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*330·71} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(2) \,.\, Q, S \in \kappa \,.\, L = \breve{P} \mathbin{|} Q \,.\, M = \breve{R} \mathbin{|} S \,.\supset .\, \mathrm{E}!\, L^\rho\desc x \,.\, \mathrm{E}!\, M^\sigma\desc x \,.</mrow>
+                <mrow>\amp [\text{*33·43}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, x \in \convdom\desc L^\rho \cap \convdom\desc M^\sigma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We have <q><m>\mathrm{NC\,induct}</m></q> in the above proposition, not <q><m>\mathrm{NC\,ind}</m>,</q> because
+            it is necessary to have <m>\mathrm{E}!\, L^\rho \,.\, \mathrm{E}!\, M^\sigma</m>, and by <xref ref="star-301-16" text="custom">*301·16</xref> this may fail if either
+            <m>\rho</m> or <m>\sigma</m> is null in the type of <m>L</m> and <m>M</m>. The existence of a family does not
+            imply the axiom of infinity, since the family may be cyclic.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *330·73 -->
+    <paragraphs xml:id="star-330-73">
+        <title>*330·73</title>
+        <p>
+            <!-- A speck stands over the Q of "P, Q ∈ κ". -->
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,ind} \,.\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^\rho\desc x \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\breve{P} \mathbin{|} Q)^\rho\desc x = \breve{P}^\rho\desc Q^\rho\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line (2) has x in its hypothesis and y in its conclusion, as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·56} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \breve{P}\desc y \,.\supset .\, Q\desc\breve{P}\desc y = \breve{P}\desc Q\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc x = \breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc x \,.\, \mathrm{E}!\, \breve{P}^\rho\desc y \,.\supset .\, Q\desc\breve{P}^\rho\desc y = \breve{P}\desc Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc y</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{P}\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc y</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \breve{P}^\rho\desc Q\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \breve{P}^\rho\desc y \,.\supset .\, Q\desc\breve{P}^\rho\desc y = \breve{P}^\rho\desc Q\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, (\breve{P} \mathbin{|} Q)^\rho\desc x = \breve{P}^\rho\desc Q^\rho\desc x \,.\, \mathrm{E}!\, (\breve{P} \mathbin{|} Q)^{\rho +_{\mathrm{c}} 1}\desc x \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (\breve{P} \mathbin{|} Q)^{\rho +_{\mathrm{c}} 1}\desc x = \breve{P}\desc Q\desc\breve{P}^\rho\desc Q^\rho\desc x</mrow>
+                <mrow>\amp [(3)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; = \breve{P}\desc\breve{P}^\rho\desc Q\desc Q^\rho\desc x</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\, = \breve{P}^{\rho +_{\mathrm{c}} 1}\desc Q^{\rho +_{\mathrm{c}} 1}\desc x \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
