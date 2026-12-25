@@ -2,7 +2,608 @@
 <!-- Original: *258. Zermelo's theorem -->
 <chapter xml:id="star-258" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zermelo's theorem</title>
-    <p>
-        Not yet transcribed (printed pages 96-101).
-    </p>
+    <!-- page 96 (PDF 110) -->
+    <!-- The scan prints the heading "*258. ZERMELO'S THEOREM." in the upper part of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links, as in star-256. -->
+    <!-- Signs: \mathrel{\dot{\subset}} is relational inclusion (a C with a point inside), \restriction the hook -->
+    <!-- with a barb at the top only, \fieldlim the hook with a barb at top and foot (*36), \pmsemi the sign of -->
+    <!-- S;Q (*150), (R \ast Q) the transfinite ancestral of *257, \overrightarrow{\mathrm{max}}_Q and -->
+    <!-- \overleftarrow{Q} the arrows printed over max and Q.  The small subscript in Q_{R\alpha} is read as alpha: -->
+    <!-- in the subscript size the alpha has the same shape as the subscript of \supset_\alpha (PDF 111). -->
+
+    <!-- Original: italic heading "Summary of *258." -->
+    <paragraphs xml:id="star-258-summary">
+        <title>Summary of *258</title>
+
+        <p>
+            In this number, we shall first show the applicability of the propositions
+            of <xref ref="star-257" text="custom">*257</xref> to the case where the <m>Q</m> of that number is replaced by logical
+            inclusion combined with diversity, <em>i.e.</em> by any one of the four relations:
+            <md>
+                <mrow>\hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta), \quad \hat{\alpha}\hat{\beta}\,(\beta \subset \alpha \,.\, \alpha \neq \beta),</mrow>
+                <mrow>\hat{M}\hat{N}\,(M \mathrel{\dot{\subset}} N \,.\, M \neq N), \quad \hat{M}\hat{N}\,(N \mathrel{\dot{\subset}} M \,.\, M \neq N).</mrow>
+            </md>
+            If we put
+            <md>
+                <mrow>Q = \hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta),</mrow>
+            </md>
+            and if <m>\kappa</m> is any class of classes, then <m>s\desc\kappa</m> is the maximum of <m>\kappa</m> with respect to
+            <m>Q</m> if <m>s\desc\kappa \in \kappa</m>, and the sequent of <m>\kappa</m> with respect to <m>Q</m> if <m>s\desc\kappa \mathrel{\sim\in} \kappa</m>
+            (<xref ref="star-258-1" text="custom">*258·1</xref><xref ref="star-258-11" text="custom">·11</xref>);
+            similarly <m>p\desc\kappa</m> is the minimum of <m>\kappa</m> if <m>p\desc\kappa \in \kappa</m> and the precedent of <m>\kappa</m> if <m>p\desc\kappa \mathrel{\sim\in} \kappa</m>
+            (<xref ref="star-258-101" text="custom">*258·101</xref><xref ref="star-258-111" text="custom">·111</xref>).
+            Hence every class of classes has a unique maximum or<!-- The r of "or" is worn on the page and looks like "oı"; read as "or". -->
+            a unique sequent with respect to <m>Q</m>, and every class of classes has a unique
+            minimum or a unique precedent (<xref ref="star-258-12" text="custom">*258·12</xref>); we have, moreover,
+            <md>
+                <mrow>\mathrm{lt}_Q = s \restriction (-\convdom\desc\mathrm{max}_Q) \,.\, \mathrm{tl}_Q = p \restriction (-\convdom\desc\mathrm{min}_Q) \qquad (\text{*258·13·131}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <m>\mathrm{lt}_Q, \mathrm{tl}_Q \in 1 \to \mathrm{Cls}</m> (<xref ref="star-258-14" text="custom">*258·14</xref>), and <m>Q</m> and <m>\breve{Q}</m> therefore satisfy the most
+            exacting part of the hypothesis of *257·27<!-- XREF: star-257, *257·27 -->. Also <m>Q</m> and <m>\breve{Q}</m> are Dedekindian
+            relations (<xref ref="star-258-14" text="custom">*258·14</xref>). (They are not series, because they are not connected.)<!-- A speck over the d of "connected"; not part of the text. -->
+        </p>
+
+        <p>
+            An exactly similar argument applies to <m>\hat{M}\hat{N}\,(M \mathrel{\dot{\subset}} N \,.\, M \neq N)</m>. Hence if
+            <m>Q</m> is any one of the above four relations, and if <m>R</m> is a many-one contained in
+            <m>Q</m>, it follows from *257·34<!-- XREF: star-257, *257·34 --> that <m>Q</m> with its field limited to the transfinite
+            posterity of any term is a well-ordered series. If we take <m>Q = \hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta)</m>,
+            and take any initial term <m>\alpha</m>, our series proceeds to continually larger classes,
+            proceeding to the limit by taking the logical sum, <em>i.e.</em> if <m>\kappa</m> is any existent
+            sub-class of the posterity of <m>\alpha</m>, <m>s\desc\kappa = \mathrm{limax}_Q\desc\kappa = \mathrm{limax}\,(Q_{R\alpha})\desc\kappa</m>
+            (<xref ref="star-258-21" text="custom">*258·21</xref><xref ref="star-258-22" text="custom">·22</xref>),
+            where <m>Q_{R\alpha}</m> has the meaning defined in <xref ref="star-257" text="custom">*257</xref>. This process stops with
+            <m>s\desc\{\mathrm{D}\desc R \cap (R \ast Q)\desc x\}</m> if <m>\mathrm{D}\desc R \cap (R \ast Q)\desc x</m> has no maximum; otherwise, it stops
+            with the <m>R</m>-successor of this maximum, which is <m>\mathrm{max}_Q\desc\{C\desc R \cap (R \ast Q)\desc x\}</m>.<!-- A speck over the inverted comma after C; the letter is the italic C of the field, as printed. -->
+            If, on the other hand, we take <m>Q</m> to be the converse of the above, we proceed
+            to continually smaller classes, and the limit of any set of classes <m>\kappa</m> having no
+            last term is <m>p\desc\kappa</m>. In this case, if, starting from <m>\alpha</m>, every existent sub-class of
+            <m>\alpha</m> belongs to <m>\mathrm{D}\desc R</m>, the process of diminution cannot stop short of <m>\Lambda</m>. This is
+            <!-- page 97 (PDF 111) -->
+            the process applied in Zermelo<rsq/>s theorem. We have the e a class <m>\mu</m>,<!-- As printed: "the e a class". --> assumed
+            to be not a unit class, and a selective relation <m>S</m> for existent sub-classes of
+            <m>\mu</m>, <em>i.e.</em> a relation <m>S</m> for which <m>S \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu</m>. Then our relation <m>R</m> is the
+            relation of <m>\alpha</m> to <m>\alpha - \iota\desc S\desc\alpha</m>, <em>i.e.</em> the relation of an existent sub-class of <m>\mu</m> to the
+            class resulting from taking away its <m>S</m>-representative. Thus <m>Q_{R\mu}</m> is a
+            well-ordered series, which starts from <m>\mu</m> and ends with <m>\Lambda</m>. Omitting the
+            final <m>\Lambda</m>, <m>S</m> selects a representative from every member of the field of <m>Q_{R\mu}</m>,
+            and the series of these representatives, <em>i.e.</em> <m>S \pmsemi Q_{R\mu}</m>, is similar to <m>Q_{R\mu}</m> with the
+            final <m>\Lambda</m> omitted. Moreover every member of <m>\mu</m> occurs among these representatives,
+            for, if <m>x</m> be any member of <m>\mu</m>, let <m>\kappa</m> be the class of those members
+            of <m>C\desc Q_{R\mu}</m> of which <m>x</m> is a member. (There are such classes, because <m>\mu \in C\desc Q_{Rx}</m><!-- As printed: the subscript is "Rx" here, "R mu" elsewhere in the passage. -->
+            and <m>x \in \mu</m>.) Then <m>x \in p\desc\kappa</m>, and by what was said earlier, <m>p\desc\kappa</m> is a member of<!-- A speck before p; not part of the text. -->
+            <m>C\desc Q_{R\mu}</m>. Hence, by the definition of <m>\kappa</m>, <m>p\desc\kappa \in \kappa</m>, and therefore <m>p\desc\kappa = \mathrm{max}_Q\desc\kappa</m>.
+            But no class smaller than <m>p\desc\kappa</m> can belong to <m>\kappa</m>, and therefore <m>p\desc\kappa - \iota\desc S\desc p\desc\kappa</m> is
+            not a member of <m>\kappa</m>, and therefore <m>x</m> is not a member of <m>p\desc\kappa - \iota\desc S\desc p\desc\kappa</m>. Hence
+            <m>x = S\desc p\desc\kappa</m>, and therefore <m>x</m> occurs among the representatives of members of
+            <m>C\desc Q_{R\mu}</m>, which was to be proved.<!-- A speck over the comma after Q_{R mu}. --> (The above is an abbreviated rendering of
+            the symbolic proof given below in <xref ref="star-258-301" text="custom">*258·301</xref>.) Hence the field of <m>S \pmsemi Q_{R\mu}</m> is <m>\mu</m>,
+            and therefore there is a well-ordered series having <m>\mu</m> for its field, provided
+            <m>\epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu</m> is not null (<xref ref="star-258-32" text="custom">*258·32</xref>). This is Zermelo<rsq/>s theorem.
+        </p>
+
+        <p>
+            The converse of Zermelo<rsq/>s theorem has been already proved (<xref ref="star-250-51" text="custom">*250·51</xref>).
+            Hence the assumption that a selection can be made from all the existent
+            sub-classes of <m>\mu</m> is equivalent to the assumption that <m>\mu</m> can be well-ordered
+            or is a unit class, <em>i.e.</em>
+            <md>
+                <mrow>\text{*258·36.} \quad \vdash :\, \mu \in C\pdesc\Omega \cup 1 \,.\equiv .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence also, by *88·33<!-- XREF: Volume I, *88·33, not in this book -->, the multiplicative axiom is equivalent to the
+            assumption that all classes except unit classes can be well-ordered, <em>i.e.</em>
+            <md>
+                <mrow>\text{*258·37.} \quad \vdash :\, \mathrm{Mult\,ax} \,.\equiv .\, C\pdesc\Omega \cup 1 = \mathrm{Cls}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence also, in virtue of <xref ref="star-255-73" text="custom">*255·73</xref>, the multiplicative axiom implies that of
+            any two unequal existent cardinals one must be the greater, <em>i.e.</em>
+            <md>
+                <mrow>\text{*258·39.} \quad \vdash ::\, \mathrm{Mult\,ax} \,.\supset :.\, \mu, \nu \in \mathrm{N}_0\mathrm{C} \,.\supset :\, \mu \leqslant \nu \,.\vee .\, \mu \gt \nu</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *258·1 -->
+    <paragraphs xml:id="star-258-1">
+        <title>*258·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, Q = \hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta) \,.\supset :\, s\desc\kappa \in \kappa \,.\supset .\, s\desc\kappa = \mathrm{max}_Q\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*205·101} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, \gamma \mathrel{\mathrm{max}_Q} \kappa \,.\equiv :\, \gamma \in \kappa :\, \alpha \in \kappa \,.\supset_\alpha .\, \sim(\gamma \subset \alpha \,.\, \gamma \neq \alpha) :</mrow>
+                <mrow>\amp [\mathrm{Transp}] \qquad\quad \equiv :\, \gamma \in \kappa :\, \alpha \in \kappa \,.\, \alpha \neq \gamma \,.\supset_\alpha .\, \sim(\gamma \subset \alpha) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*10·1} \,.\supset \vdash ::\, \mathrm{Hp} \,.\, s\desc\kappa \in \kappa \,.\supset :.</mrow>
+                <mrow>\amp \qquad \gamma \mathrel{\mathrm{max}_Q} \kappa \,.\equiv :\, \gamma \in \kappa :\, \alpha \in \kappa \,.\, \alpha \neq \gamma \,.\supset_\alpha .\, \sim(\gamma \subset \alpha) :\, s\desc\kappa \neq \gamma \,.\supset .\, \sim(\gamma \subset s\desc\kappa) :</mrow>
+                <mrow>\amp [\text{*40·13}] \qquad\quad \equiv :\, \gamma \in \kappa :\, \alpha \in \kappa \,.\, \alpha \neq \gamma \,.\supset_\alpha .\, \sim(\gamma \subset \alpha) :\, s\desc\kappa = \gamma :</mrow>
+                <mrow>\amp [\mathrm{Transp} \,.\, \text{*40·13}] \equiv :\, \gamma \in \kappa \,.\, s\desc\kappa = \gamma :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\quad \equiv :\, s\desc\kappa = \gamma ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 98 (PDF 112) -->
+    <!-- Original: *258·101 -->
+    <paragraphs xml:id="star-258-101">
+        <title>*258·101</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\, p\desc\kappa \in \kappa \,.\supset .\, p\desc\kappa = \mathrm{min}_Q\desc\kappa \qquad [\text{Proof as in *258·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·11 -->
+    <paragraphs xml:id="star-258-11">
+        <title>*258·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\, s\desc\kappa \mathrel{\sim\in} \kappa \,.\supset .\, \mathrm{seq}_Q\desc\kappa = s\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*40·53} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, p\desc\overleftarrow{Q}\pdesc\kappa = \hat{\gamma}\,(\alpha \in \kappa \,.\supset_\alpha .\, \alpha \subset \gamma \,.\, \alpha \neq \gamma)</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*40·151} \,.\, \text{*10·29}] \qquad\quad = \hat{\gamma}\,(s\desc\kappa \subset \gamma) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*40·1} \,.\, \text{*22·42·46} \,.\supset \vdash .\, s\desc\kappa = p\desc\hat{\gamma}\,(s\desc\kappa \subset \gamma) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*258·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, s\desc\kappa = \mathrm{min}_Q\desc\hat{\gamma}\,(s\desc\kappa \subset \gamma)</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{seq}_Q\desc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·111 -->
+    <paragraphs xml:id="star-258-111">
+        <title>*258·111</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\, p\desc\kappa \mathrel{\sim\in} \kappa \,.\supset .\, \mathrm{prec}_Q\desc\kappa = p\desc\kappa \qquad [\text{Proof as in *258·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·12 -->
+    <paragraphs xml:id="star-258-12">
+        <title>*258·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\ \text{*258·1} \,.\supset :\, \mathrm{E}!\, \mathrm{max}_Q\desc\kappa \,.\vee .\, \mathrm{E}!\, \mathrm{seq}_Q\desc\kappa :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mathrm{E}!\, \mathrm{min}_Q\desc\kappa \,.\vee .\, \mathrm{E}!\, \mathrm{prec}_Q\desc\kappa \qquad [\text{*258·1·101·11·111}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·13 -->
+    <paragraphs xml:id="star-258-13">
+        <title>*258·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\supset .\, \mathrm{lt}_Q = s \restriction (-\convdom\desc\mathrm{max}_Q)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·1} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\kappa \,.\supset .\, s\desc\kappa \mathrel{\sim\in} \kappa \,.</mrow>
+                <mrow>\amp [\text{*258·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{lt}_Q\desc\kappa = s\desc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·131 -->
+    <paragraphs xml:id="star-258-131">
+        <title>*258·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\supset .\, \mathrm{tl}_Q = p \restriction (-\convdom\desc\mathrm{min}_Q) \qquad [\text{Proof as in *258·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·14 -->
+    <paragraphs xml:id="star-258-14">
+        <title>*258·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\supset .\, Q, \breve{Q} \in \mathrm{Ded} \,.\, \mathrm{lt}_Q, \mathrm{tl}_Q \in 1 \to \mathrm{Cls} \qquad [\text{*258·12·13·131}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·2 -->
+    <paragraphs xml:id="star-258-2">
+        <title>*258·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·1} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\supset .\, Q_{R\alpha} \in \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Hp}\ \text{*257·27} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·34} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·201 -->
+    <paragraphs xml:id="star-258-201">
+        <title>*258·201</title>
+        <p>
+            <!-- A speck in the right margin of this line; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash :\, Q = \hat{\alpha}\hat{\beta}\,(\beta \subset \alpha \,.\, \alpha \neq \beta) \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\supset .\, Q_{R\alpha} \in \Omega</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *258·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·202 -->
+    <paragraphs xml:id="star-258-202">
+        <title>*258·202</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q = \hat{M}\hat{N}\,(M \mathrel{\dot{\subset}} N \,.\, M \neq N) \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\supset .\, Q_{RX} \in \Omega</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·203 -->
+    <paragraphs xml:id="star-258-203">
+        <title>*258·203</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Q = \hat{M}\hat{N}\,(N \mathrel{\dot{\subset}} M \,.\, M \neq N) \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\supset .\, Q_{RX} \in \Omega</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·21 -->
+    <paragraphs xml:id="star-258-21">
+        <title>*258·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·2} \,.\, \kappa \subset (R \ast Q)\desc\alpha \,.\supset .\, s\desc\kappa = \mathrm{limax}_Q\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The l of lt in (1) is broken on the page. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\kappa \,.\supset .\, s\desc\kappa = \mathrm{lt}_Q\desc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*258·2} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \exists!\, \overrightarrow{\mathrm{max}}_Q\desc\kappa \,.\supset :\, (\exists\gamma) :\, \gamma \in \kappa :\, \alpha \in \kappa \,.\supset_\alpha .\, \alpha \subset \gamma :</mrow>
+                <mrow>\amp [\text{*40·151}] \qquad\qquad\qquad\qquad\qquad \supset :\, s\desc\kappa \in \kappa :</mrow>
+                <mrow>\amp [\text{*258·1}] \qquad\qquad\qquad\qquad\qquad\;\; \supset :\, s\desc\kappa = \mathrm{max}_Q\desc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·211 -->
+    <paragraphs xml:id="star-258-211">
+        <title>*258·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·201} \,.\, \kappa \subset (R \ast Q)\desc\alpha \,.\supset .\, p\desc\kappa = \mathrm{limax}_Q\desc\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 99 (PDF 113) -->
+    <!-- Original: *258·22 -->
+    <paragraphs xml:id="star-258-22">
+        <title>*258·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·2} \,.\, \alpha \in \mathrm{D}\desc R \,.\, \kappa \subset (R \ast Q)\desc\alpha \,.\, \exists!\, \kappa \,.\supset .\, s\desc\kappa = \mathrm{limax}\,(Q_{R\alpha})\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Specks over the Q of lt_Q and under the membership sign in the second line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, s\desc\kappa \mathrel{\sim\in} \kappa \,.\supset .\, s\desc\kappa = \mathrm{lt}_Q\desc\kappa \,.</mrow>
+                <mrow>\amp [\text{*257·13}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, s\desc\kappa \in (R \ast Q)\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*210·233}] \qquad\qquad\qquad\qquad\qquad \supset .\, s\desc\kappa = \mathrm{limax}\,(Q_{R\alpha})\desc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·221 -->
+    <paragraphs xml:id="star-258-221">
+        <title>*258·221</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·201} \,.\, \alpha \in \mathrm{D}\desc R \,.\, \kappa \subset (R \ast Q)\desc\alpha \,.\supset .\, p\desc\kappa = \mathrm{limax}\,(Q_{R\alpha})\desc\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·23 -->
+    <paragraphs xml:id="star-258-23">
+        <title>*258·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*258·2} \,.\, \alpha \in \mathrm{D}\desc R \,.\supset .\, Q_{R\alpha} \in \mathrm{Ded} \,.\, s\desc(R \ast Q)\desc\alpha = B\desc\breve{Q}_{R\alpha}</mrow>
+                <mrow>\amp \qquad [\text{*258·2·22} \,.\, \text{*250·23} \,.\, \text{*205·121}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·231 -->
+    <paragraphs xml:id="star-258-231">
+        <title>*258·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·201} \,.\, \alpha \in \mathrm{D}\desc R \,.\supset .\, Q_{R\alpha} \in \mathrm{Ded} \,.\, p\desc(R \ast Q)\desc\alpha = B\desc\breve{Q}_{R\alpha}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·24 -->
+    <paragraphs xml:id="star-258-24">
+        <title>*258·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*258·2} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (R \ast Q)\desc\alpha = \hat{\beta}\,(\alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*258·1·13} \,.\, \text{*257·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc\alpha \subset \hat{\beta}\,(\alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·123} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc(R \ast Q)\desc\alpha \subset (R \ast Q)\desc\alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*258·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \subset (R \ast Q)\desc\alpha \,.\, \exists!\, \mu \,.\supset .\, s\desc\mu \in (R \ast Q)\desc\alpha \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \in (R \ast Q)\desc\alpha \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset</mrow>
+                <!-- As printed: the last term of (5) is (R*Q)'x, with x, where the other lines have alpha. -->
+                <mrow>\amp \vdash :.\, \mathrm{Hp} :\, \alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma :\supset .\, \beta \in (R \ast Q)\desc x \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·241 -->
+    <paragraphs xml:id="star-258-241">
+        <title>*258·241</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*258·201} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (R \ast Q)\desc\alpha = \hat{\beta}\,(\alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, p\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·242 -->
+    <paragraphs xml:id="star-258-242">
+        <title>*258·242</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*258·202} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (R \ast Q)\desc X = \hat{Y}\,(X \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, \dot{s}\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, Y \in \sigma)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·243 -->
+    <paragraphs xml:id="star-258-243">
+        <title>*258·243</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*258·203} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (R \ast Q)\desc X = \hat{Y}\,(X \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, \dot{p}\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, Y \in \sigma)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·3 -->
+    <paragraphs xml:id="star-258-3">
+        <title>*258·3</title>
+        <p>
+            <!-- The minus sign in alpha - iota'S'alpha has a small point at its lower right; read as the plain minus (see notes). -->
+            <md>
+                <mrow>\amp \vdash :\, Q = \hat{\alpha}\hat{\beta}\,(\beta \subset \alpha \,.\, \alpha \neq \beta) \,.\, S \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \,.</mrow>
+                <mrow>\amp \qquad R = \hat{\alpha}\hat{\beta}\,(\alpha \in \mathrm{Cl\,ex}\desc\mu \,.\, \beta = \alpha - \iota\desc S\desc\alpha) \,.\supset .\, Q_{R\mu} \in \Omega \,.\, S \pmsemi Q_{R\mu} \mathrel{\mathrm{smor}} Q_{R\mu} \fieldlim (-\iota\desc\Lambda)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*80·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R \mathrel{\dot{\subset}} Q \,.\, R \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc R = \mathrm{Cl\,ex}\desc\mu \,.\, C\desc R = \mathrm{Cl}\desc\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*258·201} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q_{R\mu} \in \Omega \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·35} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, R \fieldlim C\desc Q_{R\mu} \in 1 \to 1 \,.</mrow>
+                <mrow>\amp [(1) \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\quad\; \supset .\, S \restriction C\desc Q_{R\mu} \in 1 \to 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·14} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q_{R\mu} \subset \mathrm{Cl}\desc\mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*80·14} \,. \qquad\quad\;\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc S = \mathrm{Cl\,ex}\desc\mu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (5) \,. \supset \vdash :\, \mathrm{Hp} \,.\supset .\, S \pmsemi Q_{R\mu} \mathrel{\mathrm{smor}} Q_{R\mu} \fieldlim (-\iota\desc\Lambda) \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 100 (PDF 114) -->
+    <!-- Original: *258·301 -->
+    <paragraphs xml:id="star-258-301">
+        <title>*258·301</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·3} \,.\, x \in \mu \,.\, \kappa = C\desc Q_{R\mu} \cap \overleftarrow{\in}\desc x \,.\supset .\, x = S\desc p\desc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·36} \,. \qquad\quad\;\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \in C\desc Q_{R\mu} \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, \exists!\, \kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*258·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, p\desc\kappa \in (R \ast Q)\desc\mu \,.</mrow>
+                <mrow>\amp [\text{*257·36}] \qquad\qquad\qquad\qquad\quad\;\; \supset .\, p\desc\kappa \in C\desc Q_{R\mu} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*40·1} \,. \qquad\qquad\quad\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in p\desc\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\quad\;\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, p\desc\kappa \in \kappa \,.</mrow>
+                <mrow>\amp [\text{*258·101}] \qquad\qquad\qquad\qquad\quad\; \supset .\, p\desc\kappa = \mathrm{max}_Q\desc\kappa \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,. \qquad\qquad\qquad\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (p\desc\kappa - \iota\desc S\desc p\desc\kappa) \mathrel{\sim\in} \kappa \,.</mrow>
+                <mrow>\amp [\text{*257·121} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\; \supset .\, x \mathrel{\sim\in} (p\desc\kappa - \iota\desc S\desc p\desc\kappa) \tag{5}</mrow>
+                <!-- As printed: two points after (5). -->
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\,. \qquad\quad\;\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in \iota\desc S\desc p\desc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·31 -->
+    <paragraphs xml:id="star-258-31">
+        <title>*258·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·3} \,.\, \mu \mathrel{\sim\in} 1 \,.\supset .\, C\desc S \pmsemi Q_{R\mu} = \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*80·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc S = \mathrm{Cl\,ex}\desc\mu \,.</mrow>
+                <mrow>\amp [\text{*150·36} \,.\, \text{*257·14}] \quad \supset .\, S \pmsemi Q_{R\mu} = S \pmsemi Q_{R\mu} \fieldlim (-\iota\desc\Lambda) \,.\, C\desc Q_{R\mu} \fieldlim (-\iota\desc\Lambda) \subset \convdom\desc S \,.</mrow>
+                <mrow>\amp [\text{*150·22}] \qquad\qquad\quad\;\; \supset .\, C\desc S \pmsemi Q_{R\mu} = S\pdesc C\desc Q_{R\mu} \fieldlim (-\iota\desc\Lambda) \,.</mrow>
+                <mrow>\amp [\text{*202·54} \,.\, \text{*257·125}] \;\; \supset .\, C\desc S \pmsemi Q_{R\mu} = S\pdesc(C\desc Q_{R\mu} - \iota\desc\Lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*83·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, S\pdesc C\desc Q_{R\mu} \subset \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*258·241·301} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mu \,.\supset .\, x \in S\pdesc\{(R \ast Q)\desc\mu - \iota\desc\Lambda\} \,.</mrow>
+                <mrow>\amp [\text{*257·36}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, x \in S\pdesc(C\desc Q_{R\mu} - \iota\desc\Lambda) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, S\pdesc(C\desc Q_{R\mu} - \iota\desc\Lambda) = \mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·32 -->
+    <paragraphs xml:id="star-258-32">
+        <title>*258·32</title>
+        <p>
+            <!-- A speck in the right margin of this line; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, \mu \mathrel{\sim\in} 1 \,.\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \,.\supset .\, \mu \in C\pdesc\Omega \qquad [\text{*258·3·31}]</mrow>
+            </md>
+        </p>
+        <p>
+            This is Zermelo<rsq/>s theorem.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·321 -->
+    <paragraphs xml:id="star-258-321">
+        <title>*258·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·3} \,.\, \beta Q_{R\mu} \alpha \,.\supset .\, S\desc\beta \mathrel{\sim\in} \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The minus sign in beta - iota'S'beta has a small point above its right end; read as the plain minus (see notes). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·242} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \alpha = (\breve{Q}_{R\mu})_1\desc\beta \,.\vee .\, (\breve{Q}_{R\mu})_1\desc\beta \, Q_{R\mu} \alpha :</mrow>
+                <mrow>\amp [\text{*257·35} \,.\, \mathrm{Hp}] \qquad\qquad\quad \supset :\, \alpha \subset \beta - \iota\desc S\desc\beta :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·33 -->
+    <paragraphs xml:id="star-258-33">
+        <title>*258·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*258·3} \,.\, \mu \mathrel{\sim\in} 1 \,.\, P = S \pmsemi Q_{R\mu} \,.\supset .\, S = \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*80·14} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \alpha \subset \mu \,.\, \exists!\, \alpha \,.\supset .\, S\desc\alpha \in \alpha \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*258·321} \,. \qquad\quad\;\; \supset \vdash :\, \mathrm{Hp}\,(1) \,.\, x \in \alpha \,.\supset .\, \sim(\exists\beta) \,.\, \beta Q_{R\mu} \alpha \,.\, x = S\desc\beta \,.</mrow>
+                <mrow>\amp [\text{*150·4} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \sim(x P S\desc\alpha) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*205·1} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, S\desc\alpha \mathrel{\mathrm{min}_P} \alpha \,.</mrow>
+                <mrow>\amp [\text{*258·3}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\;\; \supset .\, S\desc\alpha = \mathrm{min}_P\desc\alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 101 (PDF 115) -->
+    <!-- Original: *258·34 -->
+    <paragraphs xml:id="star-258-34">
+        <title>*258·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu \mathrel{\sim\in} 1 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad S \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \,.\equiv .\, (\exists P) \,.\, P \in \Omega \,.\, C\desc P = \mu \,.\, S = \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc\mu</mrow>
+                <mrow>\amp \qquad [\text{*250·5} \,.\, \text{*258·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·35 -->
+    <paragraphs xml:id="star-258-35">
+        <title>*258·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\pdesc\Omega \,.\equiv .\, \mu \mathrel{\sim\in} 1 \,.\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \qquad [\text{*200·12} \,.\, \text{*250·51} \,.\, \text{*258·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·36 -->
+    <paragraphs xml:id="star-258-36">
+        <title>*258·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\pdesc\Omega \cup 1 \,.\equiv .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\mu \qquad [\text{*258·35} \,.\, \text{*60·37} \,.\, \text{*83·901}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·37 -->
+    <paragraphs xml:id="star-258-37">
+        <title>*258·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Mult\,ax} \,.\equiv .\, C\pdesc\Omega \cup 1 = \mathrm{Cls} \qquad [\text{*258·36} \,.\, \text{*88·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·38 -->
+    <paragraphs xml:id="star-258-38">
+        <title>*258·38</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Mult\,ax} \,.\supset :\, \mathrm{Nc}\desc\alpha \lt \mathrm{Nc}\desc\beta \,.\vee .\, \mathrm{Nc}\desc\alpha = \mathrm{Nc}\desc\beta \,.\vee .\, \mathrm{Nc}\desc\alpha \gt \mathrm{Nc}\desc\beta</mrow>
+                <mrow>\amp \qquad [\text{*255·73} \,.\, \text{*258·37} \,.\, \text{*117·54·55}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *258·39 -->
+    <paragraphs xml:id="star-258-39">
+        <title>*258·39</title>
+        <p>
+            <md>
+                <mrow>\vdash ::\, \mathrm{Mult\,ax} \,.\supset :.\, \mu, \nu \in \mathrm{N}_0\mathrm{C} \,.\supset :\, \mu \leqslant \nu \,.\vee .\, \mu \gt \nu \qquad [\text{*258·38}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
