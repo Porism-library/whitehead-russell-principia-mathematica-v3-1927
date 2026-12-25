@@ -2,7 +2,1202 @@
 <!-- Original: *250. Elementary properties of well-ordered series -->
 <chapter xml:id="star-250" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elementary properties of well-ordered series</title>
+    <!-- page 4 (PDF 18) -->
+    <!-- The scan prints the heading "*250. ELEMENTARY PROPERTIES OF WELL-ORDERED SERIES." -->
+
+    <!-- Original: italic heading "Summary of *250." -->
+    <paragraphs xml:id="star-250-summary">
+        <title>Summary of *250</title>
+
+        <p>
+            A relation is called <q>well-ordered</q> when every existent sub-class of its
+            field has one or more minima. A well-ordered series is defined as a
+            well-ordered relation which is a series. We shall denote the class of well-ordered
+            relations by <q>Bord,</q> which is an abbreviation for <q>bene ordinata</q> or <q>bien
+            ordonnée.</q> The class of well-ordered series will be denoted by <m>\Omega</m>. Thus
+            our definitions are
+            <md>
+                <mrow>\mathrm{Bord} = \hat{P}\,(\mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P) \quad \mathrm{Df},</mrow>
+                <mrow>\Omega = \mathrm{Ser} \cap \mathrm{Bord} \quad \mathrm{Df}.</mrow>
+            </md>
+            Well-ordered relations other than series will be seldom referred to after the
+            present number.
+        </p>
+
+        <p>
+            By applying the definition of <q>Bord</q> to unit classes, it appears that a
+            well-ordered relation must be contained in diversity (<xref ref="star-250-104" text="custom">*250·104</xref>). A
+            well-ordered relation is one whose existent upper sections all have minima
+            (<xref ref="star-250-102" text="custom">*250·102</xref>). Hence by *211·17<!-- XREF: Volume II, *211·17, not in this book -->,
+            <md>
+                <mrow>\text{*250·103.}\quad \vdash :\, P \in \mathrm{Bord} \,.\equiv .\, P_{\mathrm{po}} \in \mathrm{Bord}</mrow>
+            </md>
+            Hence by <xref ref="star-250-104" text="custom">*250·104</xref>,
+            <!-- The inclusion sign here is a C with a dot inside (inclusion of relations); written as a dotted subset sign. -->
+            <md>
+                <mrow>\text{*250·105.}\quad \vdash :\, P \in \mathrm{Bord} \,.\supset .\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J</mrow>
+            </md>
+        </p>
+
+        <p>
+            By considering couples, it can be shown (<xref ref="star-250-111" text="custom">*250·111</xref>) that a well-ordered
+            relation in which no class has more than one minimum is connected; hence
+            by *204·16<!-- XREF: Volume II, *204·16, not in this book --> and <xref ref="star-250-105" text="custom">*250·105</xref>, it is a series. Thus we have
+            <md>
+                <mrow>\text{*250·125.}\quad \vdash :\, P \in \Omega \,.\equiv .\, \mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P,</mrow>
+            </md>
+            <em>I.e.</em> a well-ordered series is a relation such that every existent sub-class
+            of the field has a unique minimum. This might have been taken as the
+            definition of <m>\Omega</m>.
+        </p>
+
+        <p>
+            By the definition of <m>\Omega</m> we have
+            <md>
+                <mrow>\text{*250·121.}\quad \vdash :.\, P \in \Omega \,.\equiv :\, P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+                <mrow>\qquad\qquad \equiv :\, P \in \mathrm{Ser} :\, \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha</mrow>
+            </md>
+            Applying this to <m>C\desc P</m> we have
+            <md>
+                <mrow>\text{*250·13.}\quad \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{E}!\, B\desc P</mrow>
+            </md>
+        </p>
+
+        <!-- page 5 (PDF 19) -->
+        <p>
+            We have also
+            <!-- The sign in "P ... α" has a barb at the top and at the foot: limitation of the field (*36), unlike the restriction sign of *250·5. -->
+            <md>
+                <mrow>\text{*250·141.}\quad \vdash :\, P \in \Omega \,.\supset .\, P \fieldlim \alpha \in \Omega</mrow>
+            </md>
+            <md>
+                <mrow>\text{*250·17.}\quad \vdash :.\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset :\, P \mathrel{\mathrm{smor}} Q \,.\equiv .\, P \fieldlim \convdom\desc P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\desc Q</mrow>
+            </md>
+            This proposition justifies the subtraction of <m>\dot{1}</m> from the beginning, and is
+            useful in the theory of segments of well-ordered series.
+        </p>
+
+        <p>
+            We have next (<xref ref="star-250-2" text="custom">*250·2</xref><mdash/><xref ref="star-250-243" text="custom">·243</xref>) an important set of propositions on <m>P_1</m> when
+            <m>P \in \Omega</m>. The most useful of these is
+            <md>
+                <mrow>\text{*250·21.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_1</mrow>
+            </md>
+            <em>I.e.</em> in a well-ordered series every term except the last (if any) has an
+            immediate successor. (It is not in general the case that every term except
+            the first has an immediate predecessor.) Another useful proposition is
+            <md>
+                <mrow>\text{*250·242.}\quad \vdash :\, P \in \Omega \,.\supset .\, P = P_1 \mathbin{\dot{\cup}} P_1 \mathbin{|} P</mrow>
+            </md>
+        </p>
+
+        <p>
+            The next set of propositions (<xref ref="star-250-3" text="custom">*250·3</xref><mdash/><xref ref="star-250-362" text="custom">·362</xref>) is concerned with <q>transfinite
+            induction.</q> We have
+            <md>
+                <mrow>\text{*250·33.}\quad \vdash .\, \Omega = \mathrm{connex} \cap \hat{P}\,\{\alpha \subset C\desc P \cap \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset_\sigma .\, C\desc P \subset \sigma\}</mrow>
+            </md>
+            <em>I.e.</em> a well-ordered series is a connected relation <m>P</m> such that the whole field
+            of <m>P</m> is contained in every class <m>\sigma</m> which is such that the sequent (if any) of
+            every sub-class of <m>C\desc P \cap \sigma</m> is a member of <m>\sigma</m>.
+            <md>
+                <mrow>\text{*250·35.}\quad \vdash .\, \mathrm{Bord} = \hat{P}\,\{x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset_x .\, x \in \sigma :\supset_\sigma .\, C\desc P \subset \sigma\}</mrow>
+            </md>
+            <em>I.e.</em> a well-ordered relation is a relation <m>P</m> whose field is contained in every
+            class <m>\sigma</m> which contains every member of <m>C\desc P</m> whose predecessors are all
+            contained in <m>\sigma</m>. We may say that a property is <q>transfinitely hereditary</q>
+            in <m>P</m> if it belongs to the sequents of all classes composed of members of <m>C\desc P</m>
+            which possess the property. In virtue of <xref ref="star-250-33" text="custom">*250·33</xref>, if <m>P</m> is well-ordered,
+            every transfinitely hereditary property belongs to every member of <m>C\desc P</m>, and
+            conversely.
+        </p>
+
+        <p>
+            Our next set of propositions (<xref ref="star-250-4" text="custom">*250·4</xref><mdash/><xref ref="star-250-44" text="custom">·44</xref>) is concerned with <m>\dot{\Lambda}</m> and
+            couples. We prove that <m>\dot{\Lambda} \in \Omega</m> (<xref ref="star-250-4" text="custom">*250·4</xref>) and that <m>x \neq y \,.\supset .\, x \downarrow y \in \Omega</m>
+            (<xref ref="star-250-41" text="custom">*250·41</xref>).
+        </p>
+
+        <p>
+            <xref ref="star-250-5" text="custom">*250·5</xref><mdash/><xref ref="star-250-54" text="custom">·54</xref> are concerned with selections. We have
+            <md>
+                <mrow>\text{*250·5.}\quad \vdash :\, P \in \Omega \,.\supset .</mrow>
+                <mrow>\qquad\qquad \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc C\desc P \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc C\desc P \,.\, \iota\desc C\desc P = \mathrm{Prod}\desc\mathrm{Cl\,ex}\desc C\desc P</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\text{*250·51.}\quad \vdash :\, \alpha \in C\pdesc\Omega \,.\supset .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\alpha</mrow>
+            </md>
+            Observe that <m>C\pdesc\Omega</m> is the class of those classes that can be well-ordered.
+            From <xref ref="star-250-51" text="custom">*250·51</xref> we deduce
+            <md>
+                <mrow>\text{*250·54.}\quad \vdash :\, C\pdesc\Omega \cup 1 = \mathrm{Cls} \,.\supset .\, \mathrm{Mult\,ax}</mrow>
+            </md>
+            The converse, which is Zermelo's theorem, is proved in <xref ref="star-258" text="custom">*258</xref>.
+        </p>
+
+        <!-- page 6 (PDF 20) -->
+        <p>
+            <xref ref="star-250-6" text="custom">*250·6</xref><mdash/><xref ref="star-250-67" text="custom">·67</xref> are concerned with consequences of *208<!-- XREF: Volume II, *208, not in this book -->. We show that
+            two well-ordered series cannot have more than one correlator (<xref ref="star-250-6" text="custom">*250·6</xref>); that
+            if <m>P</m> is a well-ordered series, and <m>\beta</m> is contained in a proper section of <m>P</m>,
+            <m>P \fieldlim \beta</m> is not similar to <m>P</m> (<xref ref="star-250-65" text="custom">*250·65</xref>); and that if <m>P</m> is any well-ordered
+            relation, and <m>\alpha</m> is any class such that there are terms in <m>C\desc P</m> which are later
+            than any member of <m>\alpha \cap C\desc P</m>, then <m>P</m> is not similar to <m>P \fieldlim \alpha</m> (<xref ref="star-250-67" text="custom">*250·67</xref>).
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display; -->
+    <!-- each display line of a proof ("Dem.") is set as in the original, with the bracketed     -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the        -->
+    <!-- mathematics are not linked.                                                             -->
     <p>
-        Not yet transcribed (printed pages 4-17).
+        <md>
+            <mrow xml:id="star-250-01">\text{*250·01.}\quad \mathrm{Bord} = \hat{P}\,(\mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P) \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-250-02">\text{*250·02.}\quad \Omega = \mathrm{Ser} \cap \mathrm{Bord} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-250-1">\text{*250·1.}\quad \vdash :\, P \in \mathrm{Bord} \,.\equiv .\, \mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P \qquad \text{[(*250·01)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-250-101">\text{*250·101.}\quad \vdash :.\, P \in \mathrm{Bord} \,.\equiv :\, \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\alpha \qquad \text{[*250·1 . *205·15]}</mrow>
+        </md>
     </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-102">\text{*250·102.}\quad \vdash :\, P \in \mathrm{Bord} \,.\equiv .\, \mathrm{sect}\desc\breve{P} - \iota\desc\Lambda \subset \convdom\desc\mathrm{min}_P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·1} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\supset .\, \mathrm{sect}\desc\breve{P} - \iota\desc\Lambda \subset \convdom\desc\mathrm{min}_P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·19} \,.\supset \vdash .\, \overrightarrow{\mathrm{min}}\,(P_{\mathrm{po}})\desc\alpha \amp = \overrightarrow{\mathrm{min}}\,(P_{\mathrm{po}})\desc\breve{P}_*\pdesc\alpha</mrow>
+            <mrow>\text{[*205·68]}\qquad \amp = \overrightarrow{\mathrm{min}}_P\desc\breve{P}_*\pdesc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*90·331} \,.\, \text{*211·13} \,.\supset \vdash :\, \exists!\, \alpha \cap C\desc P \,.\supset .\, \breve{P}_*\pdesc\alpha \in \mathrm{sect}\desc\breve{P} - \iota\desc\Lambda \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\supset \vdash :.\, \mathrm{sect}\desc\breve{P} - \iota\desc\Lambda \subset \convdom\desc\mathrm{min}_P \,.\supset :\, \exists!\, \alpha \cap C\desc P \,. \amp \supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc(\breve{P}_*\pdesc\alpha) \,.</mrow>
+            <mrow>\text{[(2)]}\qquad \amp \supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}\,(P_{\mathrm{po}})\desc\alpha \,.</mrow>
+            <mrow>\text{[*205·26]}\qquad \amp \supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\alpha :</mrow>
+            <mrow>\text{[*250·101]}\qquad \amp \supset :\, P \in \mathrm{Bord} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-103">\text{*250·103.}\quad \vdash :\, P \in \mathrm{Bord} \,.\equiv .\, P_{\mathrm{po}} \in \mathrm{Bord} \qquad \text{[*250·102 . *211·17]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-104">\text{*250·104.}\quad \vdash .\, \mathrm{Bord} \subset \mathrm{Rl}\desc J</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·1} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\, x \in C\desc P \,. \amp \supset .\, x \in \overrightarrow{\mathrm{min}}_P\desc\iota\desc x \,.</mrow>
+            <mrow>\text{[*205·194]}\qquad \amp \supset .\, \sim(xPx) :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-105">\text{*250·105.}\quad \vdash :\, P \in \mathrm{Bord} \,.\supset .\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \qquad \text{[*250·103·104]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-11">\text{*250·11.}\quad \vdash ::\, P \in \mathrm{connex} \,.\supset :.\, P \in \mathrm{Bord} \,. \amp \equiv :\, \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+            <mrow>\amp \equiv :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha</mrow>
+            <mrow>\text{[*250·1·101 . *205·32]} \amp</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-111">\text{*250·111.}\quad \vdash :.\, P \in \mathrm{Bord} \,.\supset :\, P \in \mathrm{connex} \,.\equiv .\, \mathrm{min}_P \in 1 \rightarrow \mathrm{Cls}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·1} \,.\, \text{*71·1} \,.\supset \amp</mrow>
+            <mrow>\vdash ::\, P \in \mathrm{Bord} \,.\, \mathrm{min}_P \in 1 \rightarrow \mathrm{Cls} \,.\supset :.\, x, y \in C\desc P \,. \amp \supset :\, (\iota\desc x \cup \iota\desc y) - \breve{P}\pdesc(\iota\desc x \cup \iota\desc y) \in 1 :</mrow>
+            <mrow>\text{[*54·4]}\qquad \amp \supset :\, \iota\desc x \cup \iota\desc y - \breve{P}\pdesc(\iota\desc x \cup \iota\desc y) = \iota\desc x \,.\vee .</mrow>
+            <mrow>\amp \qquad \iota\desc x \cup \iota\desc y - \breve{P}\pdesc(\iota\desc x \cup \iota\desc y) = \iota\desc y \tag{1}</mrow>
+        </md>
+        <!-- page 7 (PDF 21) -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\supset \vdash :.\, P \in \mathrm{Bord} \,.\, \mathrm{min}_P \in 1 \rightarrow \mathrm{Cls} \,.\, x, y \in C\desc P \,.\, x \neq y \,.\supset : \amp</mrow>
+            <mrow>\amp \qquad y \in \breve{P}\pdesc(\iota\desc x \cup \iota\desc y) \,.\vee .\, x \in \breve{P}\pdesc(\iota\desc x \cup \iota\desc y) :</mrow>
+            <mrow>\text{[*250·104]}\qquad \amp \supset :\, xPy \,.\vee .\, yPx \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*202·103} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\, \mathrm{min}_P \in 1 \rightarrow \mathrm{Cls} \,.\supset .\, P \in \mathrm{connex} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, \text{*205·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-112">\text{*250·112.}\quad \vdash :\, P \in \mathrm{connex} \cap \mathrm{Bord} \,.\equiv .\, \mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·1·111} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, P \in \mathrm{connex} \cap \mathrm{Bord} \,. \amp \equiv .\, \mathrm{min}_P \in 1 \rightarrow \mathrm{Cls} \,.\, \mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P \,.</mrow>
+            <mrow>\text{[*71·16]}\qquad \amp \equiv .\, \mathrm{E}!!\, \mathrm{min}_P\pdesc\convdom\desc\mathrm{min}_P \,.\, \mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P \,.</mrow>
+            <mrow>\text{[*205·15·16]}\qquad \amp \equiv .\, \mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-113">\text{*250·113.}\quad \vdash .\, \mathrm{connex} \cap \mathrm{Bord} = \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*204·1} \,.\, (\text{*250·02}) \,.\supset \vdash .\, \Omega \subset \mathrm{connex} \cap \mathrm{Bord} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·105} \,.\supset \vdash :\, P \in \mathrm{connex} \cap \mathrm{Bord} \,. \amp \supset .\, P \in \mathrm{connex} \,.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.</mrow>
+            <mrow>\text{[*204·16]}\qquad \amp \supset .\, P \in \mathrm{Ser} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (\text{*250·02}) \,.\supset \vdash :\, P \in \mathrm{connex} \cap \mathrm{Bord} \,.\supset .\, P \in \Omega \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-12">\text{*250·12.}\quad \vdash :\, P \in \Omega \,.\equiv .\, P \in \mathrm{Ser} \cap \mathrm{Bord} \qquad \text{[(*250·02)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-121">\text{*250·121.}\quad \vdash :.\, P \in \Omega \,. \amp \equiv :\, P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+            <mrow>\amp \equiv :\, P \in \mathrm{Ser} :\, \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \qquad \text{[*250·12·11]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The page has two specks near "∃!" and below the line; not part of the formula. -->
+        <md>
+            <mrow xml:id="star-250-122">\text{*250·122.}\quad \vdash :.\, P \in \Omega \,.\equiv :\, P \in \mathrm{Ser} :\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*206·13} \,.\, \text{*250·121} \,.\supset</mrow>
+            <mrow>\vdash :.\, P \in \Omega \,.\supset :\, P \in \mathrm{Ser} :\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*204·62} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, \exists!\, \alpha \cap C\desc P \,. \amp \supset .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc p\desc\overrightarrow{P}\pdesc(\alpha \cap C\desc P) \,.</mrow>
+            <mrow>\text{[*40·62]}\qquad \amp \supset .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\{C\desc P \cap p\desc\overrightarrow{P}\pdesc(\alpha \cap C\desc P)\} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*10·1} \,.\supset \amp</mrow>
+            <mrow>\vdash :.\, P \in \mathrm{Ser} :\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :\supset : \amp</mrow>
+            <mrow>\amp \qquad \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\{C\desc P \cap p\desc\overrightarrow{P}\pdesc(\alpha \cap C\desc P)\} \,.</mrow>
+            <mrow>\text{[*206·131·54]}\qquad \amp \supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp \supset :\, P \in \Omega \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 8 (PDF 22) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-123">\text{*250·123.}\quad \vdash :.\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\equiv :\, P \in \mathrm{Ser} :\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·122} \,.\supset</mrow>
+            <mrow>\vdash :.\, P \in \mathrm{Ser} :\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :\supset .\, P \in \Omega \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*40·6} \,.\, \text{*24·52} \,.\supset \amp</mrow>
+            <mrow>\vdash :.\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :\supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\Lambda \,. \amp</mrow>
+            <mrow>\text{[*206·18]}\qquad \amp \supset .\, \dot{\exists}!\, P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·122} \,.\, \text{*40·62} \,.\supset</mrow>
+            <mrow>\vdash :.\, P \in \Omega \,.\supset :\, P \in \mathrm{Ser} :\, \exists!\, \alpha \cap C\desc P \,.\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*206·14} \,.\supset \vdash :\, \alpha \cap C\desc P = \Lambda \,.\supset .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \amp = \overrightarrow{B}\desc P</mrow>
+            <mrow>\text{[*205·12]}\qquad \amp = \overrightarrow{\mathrm{min}}_P\desc C\desc P \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*33·24} \,.\, \text{*250·121} \,.\supset \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc C\desc P \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, (5) \,.\supset \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\, \alpha \cap C\desc P = \Lambda \,.\supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (6) \,.\supset</mrow>
+            <mrow>\vdash :.\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset :\, P \in \mathrm{Ser} :\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{7}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-124">\text{*250·124.}\quad \vdash :\, P \in \Omega \,.\equiv .\, P \in \mathrm{Ser} \,.\, \mathrm{sect}\desc P - \iota\desc C\desc P \subset \convdom\desc\mathrm{seq}_P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·122} \,.\, \text{*211·703} \,.\supset \vdash :\, P \in \Omega \,.\supset .\, P \in \mathrm{Ser} \,.\, \mathrm{sect}\desc P - \iota\desc C\desc P \subset \convdom\desc\mathrm{seq}_P \tag{1}</mrow>
+        </md>
+        <!-- A speck before "β" on the second line of this step is not part of the formula. -->
+        <md>
+            <mrow>\vdash .\, \text{*211·7} \,. \qquad \supset \vdash :.\, P \in \mathrm{Ser} \,.\, \mathrm{sect}\desc P - \iota\desc C\desc P \subset \convdom\desc\mathrm{seq}_P \,.\supset : \amp</mrow>
+            <mrow>\amp \qquad \beta \in \mathrm{sect}\desc\breve{P} - \iota\desc\Lambda \,.\supset_\beta .\, \mathrm{E}!\, \mathrm{seq}_P\desc(C\desc P - \beta) \,.</mrow>
+            <mrow>\text{[*211·723]}\qquad \amp \supset_\beta .\, \mathrm{E}!\, \mathrm{min}_P\desc\beta :</mrow>
+            <mrow>\text{[*250·102·12]}\qquad \amp \supset :\, P \in \Omega \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-125">\text{*250·125.}\quad \vdash :\, P \in \Omega \,.\equiv .\, \mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P \qquad \text{[*250·112·113]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The above proposition might be demonstrated, independently of
+        <xref ref="star-250-112" text="custom">*250·112</xref>·<xref ref="star-250-113" text="custom">113</xref>, as follows:
+    </p>
+
+    <p>
+        (<em>a</em>) If <m>\mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P</m>, it follows that <m>x \in C\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\iota\desc x</m>,
+        whence <m>x \in C\desc P \,.\supset .\, \sim(xPx)</m>, whence <m>P \mathrel{\dot{\subset}} J</m>.
+    </p>
+
+    <p xml:id="star-250-125-b">
+        (<em>b</em>) If <m>\mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P</m>, it follows that
+        <md>
+            <mrow>x, y \in C\desc P \,.\, x \neq y \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(\iota\desc x \cup \iota\desc y),</mrow>
+        </md>
+        whence it follows that
+        <md>
+            <mrow>xPy \,.\, \sim(yPx) \,.\vee .\, yPx \,.\, \sim(xPy).</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>P \in \mathrm{connex} \,.\, P^2 \mathrel{\dot{\subset}} J.</mrow>
+        </md>
+    </p>
+
+    <p>
+        (<em>c</em>) If <m>\mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P</m>, it follows that
+        <md>
+            <mrow>xPy \,.\, yPz \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(\iota\desc x \cup \iota\desc y \cup \iota\desc z),</mrow>
+        </md>
+        <!-- page 9 (PDF 23) -->
+        whence
+        <md>
+            <mrow>xPy \,.\, yPz \,.\supset .\, \sim(zPx),</mrow>
+        </md>
+        and by <m>P^2 \mathrel{\dot{\subset}} J</m> (which has just been proved)
+        <md>
+            <mrow>xPy \,.\, yPz \,.\supset .\, x \neq z.</mrow>
+        </md>
+        Hence, since, by (<xref ref="star-250-125-b" text="custom">b</xref>), <m>P \in \mathrm{connex}</m>, we must have
+        <md>
+            <mrow>xPy \,.\, yPz \,.\supset .\, xPz, \ \textit{i.e.}\ P \in \mathrm{trans}.</mrow>
+        </md>
+        Hence
+        <md>
+            <mrow>\mathrm{E}!!\, \mathrm{min}_P\pdesc\mathrm{Cl\,ex}\desc C\desc P \,.\supset .\, P \in \mathrm{Ser}.</mrow>
+        </md>
+        Hence the above proposition is obvious.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-126">\text{*250·126.}\quad \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha \,.\, \sim\mathrm{E}!\, \mathrm{seq}_P\desc\alpha \,.\supset .\, B\desc\breve{P} \in \alpha \,.\, B\desc\breve{P} = \mathrm{max}_P\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·123} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \sim\exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.</mrow>
+            <mrow>\text{[*205·65]}\qquad \amp \supset .\, \sim\exists!\, \overleftarrow{P}\desc\mathrm{max}_P\desc\alpha \,.</mrow>
+            <mrow>\text{[*33·4]}\qquad \amp \supset .\, \mathrm{max}_P\desc\alpha \mathrel{\sim\in} \mathrm{D}\desc P \,.</mrow>
+            <mrow>\text{[*93·103]}\qquad \amp \supset .\, \mathrm{max}_P\desc\alpha \in \overrightarrow{B}\desc\breve{P} \,.</mrow>
+            <mrow>\text{[*202·52]}\qquad \amp \supset .\, \mathrm{max}_P\desc\alpha = B\desc\breve{P} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-13">\text{*250·13.}\quad \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{E}!\, B\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*33·24} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \exists!\, C\desc P \,.</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp \supset .\, \mathrm{E}!\, \mathrm{min}_P\desc C\desc P \,.</mrow>
+            <mrow>\text{[*205·12]}\qquad \amp \supset .\, \mathrm{E}!\, B\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-131">\text{*250·131.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \dot{\exists}!\, P \,.\equiv .\, \mathrm{E}!\, B\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*93·102} \,.\, \text{*33·24} \,.\supset \vdash :\, \mathrm{E}!\, B\desc P \,.\supset .\, \dot{\exists}!\, P \tag{1}</mrow>
+        </md>
+        <!-- The implication sign in the next line is damaged in the print; read as ⊃. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*250·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-14">\text{*250·14.}\quad \vdash :\, P \in \mathrm{Bord} \,.\supset .\, \mathrm{Rl}\desc P \subset \mathrm{Bord}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·1} \,.\, \text{*205·26} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, P \in \mathrm{Bord} \,.\, Q \mathrel{\dot{\subset}} P \,. \amp \supset .\, \mathrm{Cl\,ex}\desc C\desc P \subset \convdom\desc\mathrm{min}_P \,.\, \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc C\desc Q \mathrel{\dot{\subset}} \mathrm{min}_Q \,. \tag{1}</mrow>
+            <mrow>\text{[*60·42 . *35·64]} \amp \supset .\, \mathrm{Cl\,ex}\desc C\desc Q \subset \mathrm{Cl\,ex}\desc C\desc P \,.\, \convdom\desc\mathrm{min}_P \cap \mathrm{Cl\,ex}\desc C\desc Q \subset \convdom\desc\mathrm{min}_Q \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, \text{*22·44·621} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\, Q \mathrel{\dot{\subset}} P \,. \amp \supset .\, \mathrm{Cl\,ex}\desc C\desc Q \subset \convdom\desc\mathrm{min}_Q \,.</mrow>
+            <mrow>\text{[*250·1]}\qquad \amp \supset .\, Q \in \mathrm{Bord} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-141">\text{*250·141.}\quad \vdash :\, P \in \Omega \,.\supset .\, P \fieldlim \alpha \in \Omega \qquad \text{[*250·14 . *204·4]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-142">\text{*250·142.}\quad \vdash :\, P \in \mathrm{Bord} \,.\supset .\, \mathrm{Rl}\desc P \cap \mathrm{connex} \subset \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Rl}\desc P \cap \mathrm{connex} \amp \subset \mathrm{Bord} \cap \mathrm{connex}</mrow>
+            <mrow>\text{[*250·113]}\qquad \amp \subset \Omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 10 (PDF 24) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-15">\text{*250·15.}\quad \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, P \in \mathrm{Ded}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·101} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*206·14} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \alpha \cap C\desc P = \Lambda \,.\supset_\alpha .\, \exists!\, \overrightarrow{\mathrm{prec}}_P\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, (\alpha) \,.\, \exists!\, (\overrightarrow{\mathrm{min}}_P\desc\alpha \cup \overrightarrow{\mathrm{prec}}_P\desc\alpha) \,.</mrow>
+            <mrow>\text{[*214·1]}\qquad \amp \supset .\, \breve{P} \in \mathrm{Ded} \,.</mrow>
+            <mrow>\text{[*214·14]}\qquad \amp \supset .\, P \in \mathrm{Ded} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-151">\text{*250·151.}\quad \vdash :\, P \in \Omega \,.\, x \in \convdom\desc P \,.\supset .\, P \fieldlim \overrightarrow{P_*}\desc x \in \mathrm{Ded}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \overrightarrow{P_*}\desc x \in \Omega \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{B}\desc\mathrm{Cnv}\desc(P \fieldlim \overrightarrow{P_*}\desc x) \amp = \overrightarrow{\mathrm{max}}_P\desc\overrightarrow{P_*}\desc x</mrow>
+            <mrow>\text{[*205·197]}\qquad \amp = \iota\desc x \,.</mrow>
+            <mrow>\text{[*53·3]}\qquad \amp \supset .\, \mathrm{E}!\, B\desc\mathrm{Cnv}\desc(P \fieldlim \overrightarrow{P_*}\desc x) \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, \text{*250·15} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-152">\text{*250·152.}\quad \vdash .\, \Omega \subset \mathrm{semi\,Ded} \qquad \text{[*214·7 . *250·124]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-16">\text{*250·16.}\quad \vdash :\, P \in \Omega \,.\, \exists!\, \alpha \cap C\desc P \,.\supset .\, \overrightarrow{P}\desc\mathrm{min}_P\desc\alpha = p\desc\overrightarrow{P}\pdesc(\alpha \cap C\desc P)</mrow>
+            <mrow>\qquad\qquad \text{[*205·65 . *250·121]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-17">\text{*250·17.}\quad \vdash :.\, P, Q \in \Omega - \iota\desc\dot{\Lambda} \,.\supset :\, P \mathrel{\mathrm{smor}} Q \,.\equiv .\, P \fieldlim \convdom\desc P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\desc Q</mrow>
+            <mrow>\qquad\qquad \text{[*204·47 . *250·13]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is useful in connection with the series of segmental
+        relations in a well-ordered series, for the series of proper segmental relations
+        in a well-ordered series is (as will be proved later)
+        <!-- Both limitation signs in this display have a barb at the top and at the foot (limitation of the field). -->
+        <md>
+            <mrow>P \fieldlim ; \overrightarrow{P} ; P \fieldlim \convdom\desc P,</mrow>
+        </md>
+        and this is ordinally similar to <m>P \fieldlim \convdom\desc P</m>. Hence, by the above proposition,
+        two well-ordered series which are not null are ordinally similar when, and
+        only when, the series of their segmental relations are ordinally similar.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-2">\text{*250·2.}\quad \vdash :\, P \in \mathrm{Bord} \,.\supset .\, \mathrm{D}\desc P = \mathrm{D}\desc(P \mathbin{\dot{-}} P^2)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*33·4} \,. \qquad \supset \vdash :\, x \in \mathrm{D}\desc P \,.\equiv .\, \exists!\, \overleftarrow{P}\desc x \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·1} \,.\, \text{*205·16} \,.\supset \vdash :.\, P \in \mathrm{Bord} \,.\supset :\, \exists!\, \overleftarrow{P}\desc x \,. \amp \equiv .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\overleftarrow{P}\desc x \,.</mrow>
+            <mrow>\text{[*205·251]}\qquad \amp \equiv .\, x \in \mathrm{D}\desc(P \mathbin{\dot{-}} P^2) \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 11 (PDF 25) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-21">\text{*250·21.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \qquad \text{[*201·63 . *250·2]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        In virtue of this proposition, every term of a well-ordered series (except
+        the last, if any) has an immediate successor.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-22">\text{*250·22.}\quad \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\supset .\, P \in \Omega - \iota\desc\dot{\Lambda}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*214·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim\mathrm{E}!\, \mathrm{max}_P\desc\alpha \,.\supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*206·45} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{max}_P\desc\alpha \in \mathrm{D}\desc P \,. \amp \supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\overrightarrow{\mathrm{max}}_P\desc\alpha \,.</mrow>
+            <mrow>\text{[*206·46]}\qquad \amp \supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,. \amp \supset :\, \sim(\mathrm{max}_P\desc\alpha = B\desc\breve{P}) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :</mrow>
+            <mrow>\text{[*93·118]}\qquad \amp \supset :\, \sim(B\desc\breve{P} \in \alpha) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :</mrow>
+            <mrow>\text{[*202·511 . *214·5]}\qquad \amp \supset :\, \exists!\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha :</mrow>
+            <mrow>\text{[*250·123]}\qquad \amp \supset :\, P \in \Omega - \iota\desc\dot{\Lambda} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-23">\text{*250·23.}\quad \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\equiv .\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·22} \,.\, \text{*214·5} \,.\supset \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\supset .\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·15·21} \,. \qquad \supset \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The limitation sign has a barb at the top and at the foot (limitation of the field). -->
+        <md>
+            <mrow xml:id="star-250-24">\text{*250·24.}\quad \vdash :\, P \in \Omega \,.\supset .\, P^2 \mathbin{|} \breve{P}_1 = P \fieldlim \mathrm{D}\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*201·1} \,.\, \text{*13·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, xP^2z \,. \amp \supset :\, yPx \,.\supset .\, yP^2z :\, y = x \,.\supset .\, yP^2z :</mrow>
+            <mrow>\text{[Transp]}\qquad \amp \supset :\, \sim(yP^2z) \,.\supset .\, \sim(yPx) \,.\, y \neq x :</mrow>
+            <mrow>\text{[*201·63 . *202·103]}\qquad \amp \supset :\, yP_1z \,.\supset .\, xPy \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*201·63} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, xP^2z \,.\, z\breve{P}_1y \,.\supset .\, xPy \,.\, x, y \in \mathrm{D}\desc P \tag{2}</mrow>
+        </md>
+        <!-- The second line of this step reads "yPz" on the page (checked at 600 dpi); kept as printed. -->
+        <md>
+            <mrow>\vdash .\, \text{*250·21} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, x, y \in \mathrm{D}\desc P \,.\, xPy \,. \amp \supset .\, (\exists z) \,.\, yP_1z \,.</mrow>
+            <mrow>\text{[*201·63]}\qquad \amp \supset .\, (\exists z) \,.\, yPz \,.\, z\breve{P}_1y \,.</mrow>
+            <mrow>\text{[*34·1]}\qquad \amp \supset .\, x\,(P^2 \mathbin{|} \breve{P}_1)\,y \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The sign before the last P is a stroke with a barb at the top left: limitation of the domain (*35), written \upharpoonleft. -->
+        <md>
+            <mrow xml:id="star-250-241">\text{*250·241.}\quad \vdash :\, P \in \Omega \,.\supset .\, \breve{P}_1 \mathbin{|} P^2 = (\convdom\desc P_1) \mathbin{\upharpoonleft} P \qquad \text{[Proof as in *250·24]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-242">\text{*250·242.}\quad \vdash :\, P \in \Omega \,.\supset .\, P = P_1 \mathbin{\dot{\cup}} P_1 \mathbin{|} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*201·63} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, xPy \,. \amp \equiv :\, xP_1y \,.\vee .\, xP^2y :</mrow>
+            <mrow>\text{[*250·21]}\qquad \amp \equiv :\, xP_1y \,.\vee .\, (\exists z) \,.\, xP_1z \,.\, xP^2y :</mrow>
+            <mrow>\text{[*250·241]}\qquad \amp \equiv :\, xP_1y \,.\vee .\, (\exists z) \,.\, xP_1z \,.\, zPy ::\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 12 (PDF 26) -->
+    <!-- The scan cuts off the right edge of this page (tight binding): the ends of three lines are lost; see the comments below. -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-243">\text{*250·243.}\quad \vdash :\, P \in \Omega \,.\supset .\, P \fieldlim \convdom\desc P_1 = (\convdom\desc P_1) \mathbin{\upharpoonleft} (P_1 \mathbin{\dot{\cup}} P \mathbin{|} P_1)</mrow>
+            <mrow>\qquad\qquad \text{[Proof as in *250·242]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- UNREADABLE: PDF page 26, the end of "mathematical" is cut off by the edge of the scan ("mathematic"); supplied. -->
+        The following propositions deal with the extended form of mathematical
+        induction which is characteristic of well-ordered series.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-3">\text{*250·3.}\quad \vdash :.\, P \in \mathrm{Bord} :\, \alpha \subset C\desc P \cap \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset .\, C\desc P \subset \sigma</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·101} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\, \exists!\, C\desc P - \sigma \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc(C\desc P - \sigma) \,. \amp</mrow>
+            <mrow>\text{[*205·14]}\qquad \amp \supset .\, (\exists x) \,.\, x \in C\desc P - \sigma \,.\, \overrightarrow{P}\desc x \subset \sigma</mrow>
+            <mrow>\text{[*206·4 . *250·104]}\qquad \amp \supset .\, (\exists x) \,.\, x \in C\desc P - \sigma \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\, x \mathrel{\mathrm{seq}_P} (\overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\text{[*13·195]}\qquad \amp \supset .\, (\exists x, \alpha) \,.\, \alpha = \overrightarrow{P}\desc x \,.\, \alpha \subset C\desc P \cap \sigma \,.\, x \in \overrightarrow{\mathrm{seq}}_P\desc\alpha - \sigma \,.</mrow>
+            <mrow>\text{[*10·24]}\qquad \amp \supset .\, (\exists \alpha) \,.\, \alpha \subset C\desc P \cap \sigma \,.\, \exists!\, \overrightarrow{\mathrm{seq}}_P\desc\alpha - \sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- UNREADABLE: PDF page 26, the end of the line is cut off by the edge of the scan after the last inclusion sign; "σ" supplied, as the proof's last line (x ∈ σ) requires. -->
+        <md>
+            <mrow xml:id="star-250-301">\text{*250·301.}\quad \vdash :\, P \in \mathrm{connex} \,.\, \sim\exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau \,.\, \sigma = C\desc P - \breve{P}\pdesc\tau \,.\, \alpha \subset \sigma \,.\supset .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*205·122} \,.\, \text{*202·501} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \sigma \subset p\desc\overrightarrow{P}\pdesc\tau \,.</mrow>
+            <mrow>\text{[*40·67]}\qquad \amp \supset .\, \tau \subset p\desc\overleftarrow{P}\pdesc\sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*206·134} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\mathrm{seq}_P} \alpha \,.\supset .\, \overrightarrow{P}\desc x \amp \subset -\, p\desc\overleftarrow{P}\pdesc\alpha</mrow>
+            <mrow>\text{[*40·16]}\qquad \amp \subset -\, p\desc\overleftarrow{P}\pdesc\sigma</mrow>
+            <mrow>\text{[(1)]}\qquad \amp \subset -\, \tau \,.</mrow>
+            <mrow>\text{[*37·462]}\qquad \amp \supset .\, x \mathrel{\sim\in} \breve{P}\pdesc\tau \,.</mrow>
+            <mrow>\text{[*206·18 . Hp]}\qquad \amp \supset .\, x \in \sigma :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- UNREADABLE: PDF page 26, the end of the line is cut off by the edge of the scan after "P ∈"; "Ω" supplied, as the proof's last step (*250·113, connex ∩ Bord = Ω) requires. The α of "seq‘α" in this line is damaged in the print. -->
+        <md>
+            <mrow xml:id="star-250-31">\text{*250·31.}\quad \vdash ::\, P \in \mathrm{connex} :.\, \alpha \subset C\desc P \cap \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset_\sigma .\, C\desc P \subset \sigma :.\supset .\, P \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·301} \,.\supset \amp</mrow>
+            <mrow>\vdash :.\, P \in \mathrm{connex} \,.\, \exists!\, C\desc P \cap \tau \,.\, \sim\exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau \,.\, \sigma = C\desc P - \breve{P}\pdesc\tau \,.\supset : \amp</mrow>
+            <mrow>\amp \qquad \alpha \subset \sigma \,.\supset_\alpha .\, \mathrm{seq}_P\desc\alpha \subset \sigma :\, \exists!\, C\desc P - \sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*10·28} \,.\supset \amp</mrow>
+            <mrow>\vdash :.\, P \in \mathrm{connex} :\, (\exists \tau) \,.\, \exists!\, C\desc P \cap \tau \,.\, \sim\exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau :\supset : \amp</mrow>
+            <mrow>\amp \qquad (\exists \sigma) :\, \alpha \subset \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\, \exists!\, C\desc P - \sigma \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \mathrm{Transp} \,.\supset \amp</mrow>
+            <mrow>\vdash ::\, P \in \mathrm{connex} :.\, \alpha \subset \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset_\sigma .\, C\desc P \subset \sigma :.\supset : \amp</mrow>
+            <mrow>\amp \qquad \exists!\, C\desc P \cap \tau \,.\supset_\tau .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau :</mrow>
+            <mrow>\text{[*250·101]}\qquad \amp \supset :\, P \in \mathrm{Bord} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, \text{*250·113} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 13 (PDF 27) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-32">\text{*250·32.}\quad \vdash ::.\, P \in \mathrm{connex} \,.\supset ::\, P \in \mathrm{Bord} \,.\equiv :.</mrow>
+            <mrow>\qquad\qquad \alpha \subset C\desc P \cap \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset_\sigma .\, C\desc P \subset \sigma \qquad \text{[*250·3·31]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-33">\text{*250·33.}\quad \vdash .\, \Omega = \mathrm{connex} \cap \hat{P}\,\{\alpha \subset C\desc P \cap \sigma \,.\supset_\alpha .\, \overrightarrow{\mathrm{seq}}_P\desc\alpha \subset \sigma :\supset_\sigma .\, C\desc P \subset \sigma\}</mrow>
+            <mrow>\qquad\qquad \text{[*250·32·113]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-34">\text{*250·34.}\quad \vdash :.\, P \in \mathrm{Bord} :\, x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset_x .\, x \in \sigma :\supset .\, C\desc P \subset \sigma</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- The reference in the first line is printed "*250·11" (checked at 600 dpi). -->
+        <md>
+            <mrow>\vdash .\, \text{*250·11} \,.\supset \vdash :\, P \in \mathrm{Bord} \,.\, \exists!\, C\desc P - \sigma \,.\supset .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc(C\desc P - \sigma) \,. \amp</mrow>
+            <mrow>\text{[*205·14]}\qquad \amp \supset .\, (\exists x) \,.\, x \in C\desc P - \sigma \,.\, \overrightarrow{P}\desc x \subset \sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-341">\text{*250·341.}\quad \vdash ::\, x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset_x .\, x \in \sigma :\supset_\sigma .\, C\desc P \subset \sigma :.\supset .\, P \in \mathrm{Bord}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*205·122} \,.\, \text{*37·462} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, \exists!\, C\desc P \cap \tau \,.\, \sim\exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau \,.\, \sigma = C\desc P - \breve{P}\pdesc\tau \,.\, x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset . \amp</mrow>
+            <mrow>\amp \qquad x \mathrel{\sim\in} \breve{P}\pdesc\tau \,.\, \exists!\, C\desc P - \sigma \,.</mrow>
+            <mrow>\text{[Hp]}\qquad \amp \supset .\, x \in \sigma \,.\, \exists!\, C\desc P - \sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*10·28} \,.\supset \vdash :.\, (\exists \tau) \,.\, \exists!\, C\desc P \cap \tau \,.\, \sim\exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau \,.\supset : \amp</mrow>
+            <mrow>\amp \qquad (\exists \sigma) :\, x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset_x .\, x \in \sigma :\, \exists!\, C\desc P - \sigma \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \exists!\, C\desc P \cap \tau \,.\supset_\tau .\, \exists!\, \overrightarrow{\mathrm{min}}_P\desc\tau : \amp</mrow>
+            <mrow>\text{[*250·101]}\qquad \amp \supset :\, P \in \mathrm{Bord} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-35">\text{*250·35.}\quad \vdash .\, \mathrm{Bord} = \hat{P}\,\{x \in C\desc P \,.\, \overrightarrow{P}\desc x \subset \sigma \,.\supset_x .\, x \in \sigma :\supset_\sigma .\, C\desc P \subset \sigma\}</mrow>
+            <mrow>\qquad\qquad \text{[*250·34·341]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-36">\text{*250·36.}\quad \vdash :.\, P \in \Omega :\, \lambda \subset \sigma \,.\, \exists!\, \lambda \cap C\desc P \,.\supset_\lambda .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda \subset \sigma :\supset .\, \breve{P}\pdesc\sigma \subset \sigma</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·121} \,.\supset \vdash :\, P \in \Omega \,.\, \exists!\, \breve{P}\pdesc\sigma - \sigma \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(\breve{P}\pdesc\sigma - \sigma) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·14} \,.\, \text{*37·46} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, x = \mathrm{min}_P\desc(\breve{P}\pdesc\sigma - \sigma) \,. \amp \supset .\, \exists!\, \sigma \cap \overrightarrow{P}\desc x \,.\, \overrightarrow{P}\desc x \cap (\breve{P}\pdesc\sigma - \sigma) = \Lambda \,.</mrow>
+            <mrow>\text{[*24·311]}\qquad \amp \supset .\, \exists!\, \sigma \cap \overrightarrow{P}\desc x \,.\, \overrightarrow{P}\desc x - \sigma \subset -\, \breve{P}\pdesc\sigma \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*202·501} \,.\supset \amp</mrow>
+            <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, x = \mathrm{min}_P\desc(\breve{P}\pdesc\sigma - \sigma) \,. \amp \supset .\, \exists!\, \sigma \cap \overrightarrow{P}\desc x \,.\, \overrightarrow{P}\desc x - \sigma \subset p\desc\overrightarrow{P}\pdesc(\sigma \cap C\desc P) \,.</mrow>
+            <mrow>\text{[*40·16]}\qquad \amp \supset .\, \exists!\, \sigma \cap \overrightarrow{P}\desc x \,.\, \overrightarrow{P}\desc x - \sigma \subset p\desc\overrightarrow{P}\pdesc(\sigma \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\text{[*40·61]}\qquad \amp \supset .\, \overrightarrow{P}\desc x - \sigma \subset P\pdesc(\sigma \cap \overrightarrow{P}\desc x) \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,. \amp \supset .\, \overrightarrow{P}\desc x \subset (\sigma \cap \overrightarrow{P}\desc x) \cup P\pdesc(\sigma \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <!-- page 14 (PDF 28) -->
+            <mrow>\text{[*206·171]}\qquad \amp \supset .\, x = \mathrm{seq}_P\desc(\sigma \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\text{[(2)]}\qquad \amp \supset .\, \exists!\, \sigma \cap \overrightarrow{P}\desc x \,.\, \sigma \cap \overrightarrow{P}\desc x \subset \sigma \,.\, \sim\{\overrightarrow{\mathrm{seq}}_P\desc(\sigma \cap \overrightarrow{P}\desc x) \subset \sigma\} \,.</mrow>
+            <mrow>\text{[*10·24]}\qquad \amp \supset .\, (\exists \lambda) \,.\, \lambda \subset \sigma \,.\, \exists!\, \lambda \cap C\desc P \,.\, \sim(\overrightarrow{\mathrm{seq}}_P\desc\lambda \subset \sigma) \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \sim\mathrm{E}!\, \mathrm{min}_P\desc(\breve{P}\pdesc\sigma - \sigma) \,.</mrow>
+            <mrow>\text{[(1) . Transp]}\qquad \amp \supset .\, \breve{P}\pdesc\sigma - \sigma = \Lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-361">\text{*250·361.}\quad \vdash :.\, P \in \Omega \,.\, \breve{P}_1\pdesc\sigma \subset \sigma :\, \lambda \subset \sigma \,.\, \exists!\, (\lambda \cap C\desc P) \,.\supset_\lambda .\, \overrightarrow{\mathrm{limax}}_P\desc\lambda \subset \sigma :\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \breve{P}\pdesc\sigma \subset \sigma</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*206·46·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset \sigma \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\lambda \,. \amp \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda = \overleftarrow{P}_1\desc\mathrm{max}_P\desc\lambda \,.</mrow>
+            <mrow>\text{[Hp]}\qquad \amp \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda \subset \sigma \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*207·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \subset \sigma \,.\, \exists!\, (\lambda \cap C\desc P) \,.\, \sim\mathrm{E}!\, \mathrm{max}_P\desc\lambda \,. \amp \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda = \overrightarrow{\mathrm{limax}}_P\desc\lambda \,.</mrow>
+            <mrow>\text{[Hp]}\qquad \amp \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda \subset \sigma \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash :.\, \mathrm{Hp} \,. \amp \supset :\, \lambda \subset \sigma \,.\, \exists!\, (\lambda \cap C\desc P) \,.\supset_\lambda .\, \overrightarrow{\mathrm{seq}}_P\desc\lambda \subset \sigma :</mrow>
+            <mrow>\text{[*250·36]}\qquad \amp \supset :\, \breve{P}\pdesc\sigma \subset \sigma :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-362">\text{*250·362.}\quad \vdash :.\, \breve{P} \in \Omega \,.\, P_1\pdesc\sigma \subset \sigma :\, \lambda \subset \sigma \,.\, \exists!\, \lambda \cap C\desc P \,.\supset_\lambda .\, \overrightarrow{\mathrm{limin}}_P\desc\lambda \subset \sigma :\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad P\pdesc\sigma \subset \sigma</mrow>
+            <mrow>\qquad\qquad \left[\text{*250·361}\,\frac{\breve{P}}{P} \,.\, \text{*121·26}\right]</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-4">\text{*250·4.}\quad \vdash .\, \dot{\Lambda} \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*60·33} \,. \qquad \supset \vdash .\, \mathrm{Cl\,ex}\desc C\desc\dot{\Lambda} \subset \convdom\desc\mathrm{min}\,(\dot{\Lambda}) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*250·1} \,.\supset \vdash .\, \dot{\Lambda} \in \mathrm{Bord} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*204·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-41">\text{*250·41.}\quad \vdash :\, x \neq y \,.\supset .\, x \downarrow y \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*60·39} \,. \qquad \supset \vdash .\, \mathrm{Cl\,ex}\desc C\desc(x \downarrow y) = \iota\desc\iota\desc x \cup \iota\desc\iota\desc y \cup \iota\desc(\iota\desc x \cup \iota\desc y) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·18} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, P = x \downarrow y \,.\supset .\, \mathrm{min}_P\desc\iota\desc x = x \,.\, \mathrm{min}_P\desc\iota\desc y = y \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·181} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mathrm{min}_P\desc(\iota\desc x \cup \iota\desc y) = x \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,. \amp \supset .\, \mathrm{Cl\,ex}\desc C\desc(x \downarrow y) \subset \convdom\desc\mathrm{min}_P \,.</mrow>
+            <mrow>\text{[*250·1]}\qquad \amp \supset .\, x \downarrow y \in \mathrm{Bord} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \text{*204·25} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 15 (PDF 29) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-42">\text{*250·42.}\quad \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{E}!\, 2_P \,.\, 2_P = \breve{P}_1\desc B\desc P \,.\, \overrightarrow{P}\desc 2_P = \iota\desc B\desc P \,.\, P \fieldlim \overrightarrow{P}\desc 2_P = \dot{\Lambda}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- In the next line the sign between "2_P" and "x" is read as ≡ (two or three bars run together at every zoom), and the last letter, broken in the print, as P. -->
+        <md>
+            <mrow>\vdash .\, \text{*121·13} \,.\supset \vdash :\, x = 2_P \,.\equiv .\, x = \breve{P}_1\desc B\desc P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·13} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \mathrm{E}!\, B\desc P \,.</mrow>
+            <mrow>\text{[*250·21 . *204·7]}\qquad \amp \supset .\, \mathrm{E}!\, \breve{P}_1\desc B\desc P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \mathrm{E}!\, 2_P \,.\, 2_P = \breve{P}_1\desc B\desc P \tag{3}</mrow>
+            <mrow>\text{[*204·71]}\qquad \amp \supset .\, \overrightarrow{P}\desc 2_P = \iota\desc B\desc P \tag{4}</mrow>
+            <mrow>\text{[*200·35]}\qquad \amp \supset .\, P \fieldlim \overrightarrow{P}\desc 2_P = \dot{\Lambda} \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-43">\text{*250·43.}\quad \vdash .\, 0_r = \Omega \cap \breve{C}\pdesc 0</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*56·104} \,.\supset \vdash :\, P \in 0_r \,. \amp \equiv .\, P = \dot{\Lambda} \,.</mrow>
+            <mrow>\text{[*250·4 . *33·241]}\qquad \amp \equiv .\, P \in \Omega \,.\, C\desc P = \Lambda \,.</mrow>
+            <mrow>\text{[*71·37 . *54·1]}\qquad \amp \equiv .\, P \in \Omega \cap \breve{C}\pdesc 0 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-44">\text{*250·44.}\quad \vdash .\, 2_r = \Omega \cap \breve{C}\pdesc 2</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- The x of "x ↓ y" in the first line is broken in the print (only a stroke like ι remains); read as x. -->
+        <md>
+            <mrow>\vdash .\, \text{*56·11} \,.\supset \vdash :.\, P \in 2_r \,. \amp \equiv :\, (\exists x, y) \,.\, x \neq y \,.\, P = x \downarrow y :</mrow>
+            <mrow>\text{[*250·41]}\qquad \amp \equiv :\, P \in \Omega :\, (\exists x, y) \,.\, x \neq y \,.\, P = x \downarrow y :</mrow>
+            <mrow>\text{[*56·11·38]}\qquad \amp \equiv :\, P \in \Omega \cap \breve{C}\pdesc 2 \,.\, P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda} :</mrow>
+            <mrow>\text{[*204·14]}\qquad \amp \equiv :\, P \in \Omega \cap \breve{C}\pdesc 2 :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-5">\text{*250·5.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{min}_P \restriction \mathrm{Cl\,ex}\desc C\desc P \in \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc C\desc P \,.</mrow>
+            <mrow>\qquad\qquad\qquad \iota\desc C\desc P = \mathrm{Prod}\desc\mathrm{Cl\,ex}\desc C\desc P \qquad \text{[*205·33 . *250·1 . *115·17]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is of great importance, since it gives the existence-theorem
+        for selections from any class of existent classes whose sum can be
+        well-ordered (cf. <xref ref="star-250-53" text="custom">*250·53</xref>, below). Observe that <q><m>\alpha \in C\pdesc\Omega</m></q> means <q><m>\alpha</m> is a
+        class which can be well-ordered.</q>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-51">\text{*250·51.}\quad \vdash :\, \alpha \in C\pdesc\Omega \,.\supset .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\alpha \qquad \text{[*250·5]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-52">\text{*250·52.}\quad \vdash :\, \alpha \in C\pdesc\Omega \,.\, \beta \subset \alpha \,.\supset .\, \exists!\, \epsilon_\Delta\desc\mathrm{Cl\,ex}\desc\beta \qquad \text{[*88·22·2 . *250·51]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-53">\text{*250·53.}\quad \vdash :\, s\desc\kappa \in C\pdesc\Omega \,.\, \Lambda \mathrel{\sim\in} \kappa \,.\supset .\, \exists!\, \epsilon_\Delta\desc\kappa</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*60·23·57} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \kappa \subset \mathrm{Cl\,ex}\desc s\desc\kappa \,.</mrow>
+            <mrow>\text{[*88·22 . *250·51]}\qquad \amp \supset .\, \exists!\, \epsilon_\Delta\desc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-54">\text{*250·54.}\quad \vdash :\, C\pdesc\Omega \cup 1 = \mathrm{Cls} \,.\supset .\, \mathrm{Mult\,ax}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·53} \,.\, \text{*83·4} \,.\supset \vdash :.\, \mathrm{Hp} \,. \amp \supset :\, \Lambda \mathrel{\sim\in} \kappa \,.\supset_\kappa .\, \exists!\, \epsilon_\Delta\desc\kappa :</mrow>
+            <mrow>\text{[*88·37]}\qquad \amp \supset :\, \mathrm{Mult\,ax} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 16 (PDF 30) -->
+    <p>
+        The above proposition states that if every class which is not a unit class
+        is the field of some well-ordered series, then the multiplicative axiom holds.
+        The converse of this proposition has been proved by Zermelo (cf. *258·47<!-- XREF: star-258, *258·47 -->).
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-6">\text{*250·6.}\quad \vdash :\, P, Q \in \Omega \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, P \mathrel{\overline{\mathrm{smor}}} Q \in 1 \qquad \text{[*208·41 . *250·12·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is very useful, since it enables us, when two similar
+        series of similar well-ordered series are given, to pick out the correlators of
+        all the pairs without assuming the multiplicative axiom. <em>I.e.</em> given
+        <m>P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \,.\, S \in P \mathrel{\overline{\mathrm{smor}}} Q \,.\, S \mathrel{\dot{\subset}} \mathrm{smor}</m>, if <m>N \in C\desc Q</m>, the correlator of <m>S\desc N</m>
+        and <m>N</m> will be <m>\breve{\iota}\desc(S\desc N) \mathrel{\overline{\mathrm{smor}}} N</m> if <m>S\desc N, N \in \Omega</m>. This enables us to dispense
+        with the multiplicative axiom in the hypotheses of *164·44<!-- XREF: Volume II, *164·44, not in this book --> and its
+        consequences, whenever the relations concerned have fields whose members are
+        well-ordered series.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-61">\text{*250·61.}\quad \vdash :\, P \in \Omega \,.\supset .\, P \mathrel{\overline{\mathrm{smor}}} P = \iota\desc(I \restriction C\desc P) \qquad \text{[*208·42]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-62">\text{*250·62.}\quad \vdash :\, P \in \mathrm{Bord} \,.\, S \in \mathrm{cror}\desc P \,.\supset .\, \sim(\exists x) \,.\, (S\desc x)\, Px \qquad \text{[*208·43]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-63">\text{*250·63.}\quad \vdash :\, P \in \Omega \cap \mathrm{Cnv}\pdesc\Omega \,.\supset .\, \mathrm{Rl}\desc P \cap \mathrm{Nr}\desc P = \iota\desc P \qquad \text{[*208·45]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition will be useful in showing that a <em>finite</em> series is not
+        similar to any proper part of itself, and is a series which is well-ordered and
+        has a converse which is also well-ordered.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-64">\text{*250·64.}\quad \vdash :\, P \in \mathrm{Bord} \,.\, S \in \mathrm{cror}\desc P \,.\supset .\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc S = \Lambda \qquad \text{[*208·46]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        In virtue of this proposition, a part of a well-ordered series can only be
+        similar to the whole if the part extends to the end of the series. Thus <em>e.g.</em>
+        no proper section of a well-ordered series can be similar to the whole.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-65">\text{*250·65.}\quad \vdash :\, P \in \Omega \,.\, \alpha \in \mathrm{sect}\desc P - \iota\desc C\desc P \,.\, \beta \subset \alpha \,.\supset .\, \sim\{P \mathrel{\mathrm{smor}} P \fieldlim \beta\}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*40·16} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \alpha) \subset p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \beta) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*211·133} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \mathrel{\sim\in} 1 \,. \amp \supset .\, \alpha = C\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[*211·703]}\qquad \amp \supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[(1)]}\qquad \amp \supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \beta) \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*40·6·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \mathrel{\sim\in} 1 \,.\, \dot{\exists}!\, P \,. \amp \supset .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \beta) \,.</mrow>
+            <mrow>\text{[*208·47]}\qquad \amp \supset .\, \sim\{P \mathrel{\mathrm{smor}} (P \fieldlim \beta)\} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*211·1} \,.\, \text{*24·13} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \Lambda \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \mathrm{Transp} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, P \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*200·35} \,.\, \text{*250·104} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\, \alpha \in 1 \,.\supset .\, \sim\{P \mathrel{\mathrm{smor}} (P \fieldlim \beta)\} \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-651">\text{*250·651.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \cap P\mathord{\fieldlim}\pdesc(\mathrm{sect}\desc P - \iota\desc C\desc P) = \Lambda \qquad \text{[*250·65]}</mrow>
+        </md>
+    </p>
+
+    <!-- page 17 (PDF 31) -->
+    <p>
+        <md>
+            <mrow xml:id="star-250-652">\text{*250·652.}\quad \vdash :\, P \in \mathrm{Bord} \,.\, Q \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc Q \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q)</mrow>
+            <mrow>\qquad\qquad \text{[*208·47]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-653">\text{*250·653.}\quad \vdash :\, P \in \mathrm{Bord} \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} P \fieldlim \alpha)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*37·41} \,.\supset \vdash .\, C\desc(P \fieldlim \alpha) \subset \alpha \cap C\desc P \,. \amp</mrow>
+            <mrow>\text{[*40·16]}\quad \amp \supset \vdash .\, p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \subset p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \alpha) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[*250·652]}\qquad \amp \supset .\, \sim\{P \mathrel{\mathrm{smor}} (P \fieldlim \alpha)\} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-66">\text{*250·66.}\quad \vdash :\, P \in \Omega \,.\, \alpha \in \mathrm{sect}\desc P \,.\, P \mathrel{\mathrm{smor}} (P \fieldlim \alpha) \,.\supset .\, \alpha = C\desc P \qquad \text{[*250·65 . Transp]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-67">\text{*250·67.}\quad \vdash :\, P \in \Omega \,.\, x \in C\desc P \,.\supset .\, \sim\{P \mathrel{\mathrm{smor}} (P \fieldlim \overrightarrow{P}\desc x)\}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*211·302} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\desc x \in \mathrm{sect}\desc P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*200·52} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\desc x \neq C\desc P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, \text{*250·65} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-250-7">\text{*250·7.}\quad \vdash :.\, P \in \Omega \,.\equiv :\, x \in C\desc P \,.\supset_x .\, P \fieldlim \overrightarrow{P_*}\desc x \in \Omega :\, P \in \mathrm{Ser}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·141} \,.\supset \vdash :.\, P \in \Omega \,.\supset :\, x \in C\desc P \,.\supset_x .\, P \fieldlim \overrightarrow{P_*}\desc x \in \Omega \tag{1}</mrow>
+        </md>
+        <!-- In the fourth line of the next step the dot group after "⊃_{x,α}" is a full stop with a speck above it (it looks like a colon); read as a full stop, as in the line above. -->
+        <md>
+            <mrow>\vdash .\, \text{*250·121} \,.\supset \amp</mrow>
+            <mrow>\vdash :.\, x \in C\desc P \,.\supset_x .\, P \fieldlim \overrightarrow{P_*}\desc x \in \Omega :\equiv :\, x \in C\desc P \,.\, \exists!\, \alpha \cap C\desc(P \fieldlim \overrightarrow{P_*}\desc x) \,.\supset_{x,\alpha} . \amp</mrow>
+            <mrow>\amp \qquad \mathrm{E}!\, \mathrm{min}\,(P \fieldlim \overrightarrow{P_*}\desc x)\desc\alpha :</mrow>
+            <mrow>\text{[*202·55]} \amp \supset :\, x \in \convdom\desc P \cap \alpha \,.\supset_{x,\alpha} .\, \mathrm{E}!\, \mathrm{min}\,(P \fieldlim \overrightarrow{P_*}\desc x)\desc\alpha :</mrow>
+            <mrow>\text{[*205·27]} \amp \qquad \supset_{x,\alpha} .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+            <mrow>\text{[*10·23]} \amp \supset :\, \exists!\, \convdom\desc P \cap \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·18} \,.\, \text{*202·52} \,.\supset \vdash :\, P \in \mathrm{Ser} \,.\, \alpha = \overrightarrow{B}\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,. \qquad \supset \vdash :.\, x \in C\desc P \,.\supset_x .\, P \fieldlim \overrightarrow{P_*}\desc x \in \Omega :\, P \in \mathrm{Ser} :\supset : \amp</mrow>
+            <mrow>\amp \qquad \exists!\, \alpha \cap C\desc P \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha :</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp \supset :\, P \in \Omega \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is used in proving that the series of ordinals in order of
+        magnitude is well-ordered (*256·3<!-- XREF: star-256, *256·3 -->). We prove first that if <m>P \in \Omega</m>, the
+        ordinals up to and including <m>\mathrm{Nr}\desc P</m> are well-ordered; thence, by the above
+        proposition, it follows that the whole series of ordinals is well-ordered.
+    </p>
+    <!-- The signature mark "R. & W. III." at the foot of the page is not transcribed. -->
 </chapter>
