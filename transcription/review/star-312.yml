@@ -1,0 +1,9 @@
+entry: star-312
+decisions:
+  - pdf_page: 346
+    where: "*312·57, second line of the enunciation: λ Θ_g μ"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "On the 150 dpi page image the subscript of this Θ looks more like q than like the g of Θ_g in *312·56 and *312·58 on the same page. The mathematics needs Θ_g: *312·58 cites *312·57 for λ Θ_g μ, and Θ_q makes no sense here. The transcription keeps Θ_g and has no comment yet. I could not zoom in, because the scan command was not available in this session (Bash was denied). Someone must zoom into the place (about x 450–560, y 485–505 of page 346). If the page prints q, keep \\Theta_q with the comment <!-- As printed: Θ_q, a misprint for Θ_g -->. If it prints g, leave the line as it is."
+summary: "The single finding (*312·57, a possible misprint of Θ_q for Θ_g on PDF 346) is left as a question: I could not zoom in because Bash was denied, and the 150 dpi page leans towards q, while the mathematics needs g. The transcription is unchanged."
