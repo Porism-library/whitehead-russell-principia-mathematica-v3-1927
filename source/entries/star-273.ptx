@@ -2,7 +2,607 @@
 <!-- Original: *273. Rational series -->
 <chapter xml:id="star-273" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Rational series</title>
+    <!-- page 199 (PDF 213) -->
+    <!-- The scan prints the heading "*273. RATIONAL SERIES." -->
+    <!-- Signs: \fieldlim is the sign with a barb at the top and at the foot (limitation of the field,   -->
+    <!-- *36: M_cl ⥏ (Cls induct − ι'Λ), P ⥏ D'W_A); \restriction the single hook (D ↾ (A_W*A)'Λ̇).       -->
+    <!-- \mathrel{\dot{\subset}} is relational inclusion (a C with a point inside); \mathbin{\dot{\cup}}   -->
+    <!-- the cup with a point inside; \pmsemi the semicolon of *150 (T;Q); \overrightarrow and           -->
+    <!-- \overleftarrow the arrows printed over a letter; \breve the converse.                           -->
+
+    <!-- Original: italic heading "Summary of *273." -->
+    <paragraphs xml:id="star-273-summary">
+        <title>Summary of *273</title>
+
+        <p>
+            A <q>rational series</q> is a series ordinally similar to the series of all positive
+            and negative rational numbers in order of magnitude, or, what is equivalent, a series
+            ordinally similar to the series of all rational proper fractions
+            (0 excluded). This characteristic of rational series is not, however, the most
+            convenient for purposes of definition. Following Cantor, we define a rational
+            series as one which is compact, has no beginning or end, and has <m>\aleph_0</m> terms in
+            its field. Thus the field of a rational series can be arranged in a progression,
+            and this is the source of the special properties which distinguish rational
+            series from other compact series.
+        </p>
+
+        <p>
+            <!-- "first" at the end of this paragraph: the dot of the i is displaced in the print ("f.rst"); PDF 213. -->
+            Rational proper fractions can be arranged in a progression in many ways,
+            for example the following: If two fractions (in their lowest terms) have the
+            same denominator, put the one with the smaller numerator first; if they have
+            different denominators, put the one with the smaller denominator first. We
+            thus obtain the series
+            <md>
+                <mrow>\tfrac{1}{2},\ \tfrac{1}{3},\ \tfrac{2}{3},\ \tfrac{1}{4},\ \tfrac{3}{4},\ \tfrac{1}{5},\ \tfrac{2}{5},\ \tfrac{3}{5},\ \tfrac{4}{5},\ \tfrac{1}{6},\ \ldots</mrow>
+            </md>
+            This series is a progression, and contains all rational proper fractions.
+        </p>
+
+        <p>
+            Conversely, the natural numbers can be arranged in a rational series.
+            Take, <em>e.g.</em>, the following arrangement: Express the numbers in the dyadic
+            scale, so that every number is of the form
+            <md>
+                <mrow>\Sigma\, 2^\mu\, (\mu \in \kappa),</mrow>
+            </md>
+            where <m>\kappa</m> is a finite class of integers. The relation of the number to <m>\kappa</m> is
+            one-one. Arrange the various <m>\kappa</m><rsq/>s by the principle of first differences, <em>i.e.</em>
+            form the series <m>M_{\mathrm{cl}} \fieldlim (\mathrm{Cls\,induct} - \iota\desc\Lambda)</m>, where <m>M</m> is the relation <q>less than</q>
+            among finite integers. The resulting series is a rational series; thus the
+            integers are arranged in a rational series by virtue of their correlation with
+            the classes <m>\kappa</m>. This arrangement places all the odd numbers before all the
+            even numbers, all numbers of the form <m>4\nu + 2</m> before all numbers of the
+            form <m>4\nu</m>, and so on. If two numbers are expressed in the dyadic scale,
+            their relative position in the series is determined by the first digit (starting
+            from the right) which is not the same in the two numbers: the one in which
+            this digit is 1 precedes the one in which it is 0.
+        </p>
+
+        <!-- page 200 (PDF 214) -->
+        <p>
+            <!-- "sub-classes" in the third line: an ink blot over the u (PDF 214). -->
+            The two chief propositions in regard to rational series are (1) that any
+            two rational series are ordinally similar, (2) that if <m>R</m> is a progression, its
+            finite existent sub-classes arranged by the principle of first differences form
+            a rational series. The second of these propositions is proved by showing
+            (<em>a</em>) that the finite existent sub-classes arranged by first differences form
+            a compact series, (<em>b</em>) that the finite existent sub-classes arranged by <em>last</em>
+            differences form a progression. By this means, given any progression, we
+            can specify a relation which arranges its terms in a rational series. For if <m>T</m>
+            is a correlator of our progression <m>R</m> with the progression
+            <md>
+                <mrow>R_{\mathrm{lc}} \fieldlim (\mathrm{Cls\,induct} - \iota\desc\Lambda),</mrow>
+            </md>
+            then
+            <md>
+                <mrow>T \pmsemi R_{\mathrm{cl}} \fieldlim (\mathrm{Cls\,induct} - \iota\desc\Lambda)</mrow>
+            </md>
+            is a rational series whose field is <m>C\desc R</m>. Hence rational series exist in any
+            type in which progressions exist.
+        </p>
+
+        <p>
+            The arrangement of the finite sub-classes of a progression, with the
+            resultant existence-theorem for rational series, will be dealt with in the
+            following number. In the present number, we shall be concerned with the
+            proof that any two rational series are ordinally similar.
+        </p>
+
+        <p>
+            The proof of the similarity of any two rational series is due to Cantor.
+            It is long and rather complicated; in outline, it is as follows.
+        </p>
+
+        <p>
+            Let <m>P</m>, <m>Q</m> be two rational series, and <m>R</m>, <m>S</m> two progressions whose fields
+            are <m>C\desc P</m> and <m>C\desc Q</m> respectively. Construct a series of correlations of parts of <m>P</m>
+            with parts of <m>Q</m> on the following plan: Begin with <m>\dot{\Lambda}</m>, and if <m>T</m> is any
+            correlation, let the next be
+            <md>
+                <mrow>T \mathbin{\dot{\cup}} \mathrm{seq}_R\desc\mathrm{D}\desc T \downarrow \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T.</mrow>
+            </md>
+            Then the sum of all the correlations generated from <m>\dot{\Lambda}</m> by this law of
+            succession will be a correlation of <m>P</m> with <m>Q</m>. It will be seen that, if
+            we put
+            <md>
+                <mrow>W = \hat{X}\hat{T}\,\{X = \mathrm{seq}_R\desc\mathrm{D}\desc T \downarrow \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T\},</mrow>
+            </md>
+            the relation which is to be shown to be a correlator of <m>P</m> and <m>Q</m> is <m>W_A</m>, in the
+            sense defined in <xref ref="star-259" text="custom">*259</xref>. Thus we have to prove
+            <md>
+                <mrow>W_A \in 1 \to 1 \,.\, \convdom\desc W_A = C\desc Q \,.\, P = W_A \pmsemi Q.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <m>W_A \in 1 \to 1</m> results immediately from <xref ref="star-259-15" text="custom">*259·15</xref>.
+        </p>
+
+        <p>
+            <m>P \fieldlim \mathrm{D}\desc W_A = W_A \pmsemi Q</m> results immediately from <xref ref="star-259-16" text="custom">*259·16</xref> and *272·51<!-- XREF: star-272, *272·51 -->.
+        </p>
+
+        <p>
+            Thus it remains to prove <m>\mathrm{D}\desc W_A = C\desc P \,.\, \convdom\desc W_A = C\desc Q</m>.
+        </p>
+
+        <p>
+            <m>\mathrm{D}\desc W_A = C\desc P</m> is easily proved. By induction, if <m>T</m> is one of the series
+            of partial correlators, <m>\mathrm{D}\desc T \in \mathrm{Cls\,induct}</m>, and therefore <m>\mathrm{E}!\, \mathrm{seq}_R\desc\mathrm{D}\desc T</m>, by <xref ref="star-263-47" text="custom">*263·47</xref>,
+            and by *272·34<!-- XREF: star-272, *272·34 -->, <m>C\desc P = \mathrm{D}\desc T_{PQ}</m>; hence <m>\exists!\, \overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T</m>, and therefore, by
+            <xref ref="star-250-121" text="custom">*250·121</xref>, <m>\mathrm{E}!\, \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T</m>. Hence <m>T</m> has a successor, which correlates
+            <!-- page 201 (PDF 215) -->
+            <m>\mathrm{seq}_R\desc\mathrm{D}\desc T</m> with <m>\mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T</m>. Hence the successor, in <m>R</m>, of every
+            member of <m>C\desc R</m> which has a correlate, has a correlate; hence by induction
+            every member of <m>C\desc R</m> (<em>i.e.</em> of <m>C\desc P</m>) has a correlate. Hence <m>\mathrm{D}\desc W_A = C\desc P</m>.
+        </p>
+
+        <p>
+            The proof of <m>\convdom\desc W_A = C\desc Q</m> is more difficult. As before, let <m>T</m> be one of the
+            series of partial correlators. We have to prove that there is a correlator which
+            has <m>\mathrm{seq}_S\desc\convdom\desc T</m> in its converse domain; when this is proved, the result follows
+            by induction. To prove this, put
+            <md>
+                <mrow>x = \mathrm{min}_R\desc\overrightarrow{T}_{PQ}\desc\mathrm{seq}_S\desc\convdom\desc T.</mrow>
+            </md>
+            <m>x</m> exists, in virtue of *272·43<!-- XREF: star-272, *272·43 -->. Also since <m>\mathrm{D}\desc W_A = C\desc P</m>, it follows from <xref ref="star-259-13" text="custom">*259·13</xref>
+            that there is a partial correlator <m>U</m> such that
+            <md>
+                <mrow>x = \mathrm{seq}_R\desc\mathrm{D}\desc U.</mrow>
+            </md>
+            We then have to prove
+            <md>
+                <mrow>\mathrm{seq}_S\desc\convdom\desc T = \mathrm{min}_S\desc\overleftarrow{U}_{PQ}\desc x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Put <m>y = \mathrm{seq}_S\desc\convdom\desc T</m>. Then <m>\overrightarrow{S}\desc y \subset \convdom\desc T</m>. Hence, by *272·2<!-- XREF: star-272, *272·2 -->, <m>\overrightarrow{S}\desc y \cap \overleftarrow{U}_{PQ}\desc x = \Lambda</m>.
+            Thus if <m>x U_{PQ} y</m>, it follows that <m>y = \mathrm{min}_S\desc\overleftarrow{U}_{PQ}\desc x</m>. To prove <m>x U_{PQ} y</m>, observe that
+            <md>
+                <mrow>T \mathrel{\dot{\subset}} U \,.\, U_{PQ} \mathrel{\dot{\subset}} T_{PQ} \,.\, P \fieldlim \mathrm{D}\desc U = U \pmsemi Q.</mrow>
+            </md>
+            We have <m>u \in \mathrm{D}\desc U \,.\supset .\sim(u T_{PQ} y)</m>, by *272·2<!-- XREF: star-272, *272·2 -->. Hence, by the definition of <m>T_{PQ}</m>,
+            we have, if <m>u \in \mathrm{D}\desc U</m>,
+            <md>
+                <mrow>(\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\sim(\breve{T}\desc z Q y) \,.\vee .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\sim(y Q \breve{T}\desc z).</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- No full stop is printed after "because xT_PQ y" (PDF 215); kept as printed. -->
+            In the first case, we have <m>(\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\sim(zPx)</m>, because <m>x T_{PQ} y</m>
+            Hence, since <m>x \neq z</m> because <m>x \mathrel{\sim\in} \mathrm{D}\desc T</m>,
+            <md>
+                <mrow>(\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\, xPz.</mrow>
+            </md>
+            Similarly, in the second case,
+            <!-- A speck before the bracket of "(∃z)" in the next display is not part of the text (PDF 215). -->
+            <md>
+                <mrow>(\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\, zPx.</mrow>
+            </md>
+            The second case is incompatible with <m>xPu</m>, and the first with <m>uPx</m>. Hence
+            <md>
+                <mrow>xPu \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, xPz \,.\, zPu : uPx \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\, zPx.</mrow>
+            </md>
+            But, since <m>x T_{PQ} y</m>, <m>xPz \,.\supset .\, yQ(\breve{T}\desc z) \,.\supset .\, yQ(\breve{U}\desc z)</m>, because <m>T \mathrel{\dot{\subset}} U</m>, and since
+            <md>
+                <mrow>P \fieldlim \mathrm{D}\desc U = U \pmsemi Q, \quad zPu \,.\supset .\, (\breve{U}\desc z)\, Q\, (\breve{U}\desc u).</mrow>
+            </md>
+            Hence <m>xPu \,.\supset .\, yQ(\breve{U}\desc u)</m>, and similarly <m>uPx \,.\supset .\, (\breve{U}\desc u)\, Qy</m>. Hence <m>x U_{PQ} y</m>.
+            Hence <m>y = \mathrm{min}_S\desc\overleftarrow{U}_{PQ}\desc x</m>, and therefore <m>y</m> belongs to the converse domain of the
+            next correlator after <m>U</m>. Hence every term of <m>C\desc Q</m> belongs to the converse
+            domain of some correlator, and therefore to <m>\convdom\desc W_A</m>. Hence <m>W_A</m> correlates <m>P</m>
+            and <m>Q</m>, and <m>P</m> and <m>Q</m> are ordinally similar.
+        </p>
+    </paragraphs>
+
+    <!-- page 202 (PDF 216) -->
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display, and its  -->
+    <!-- xml:id on that line; each line of a proof ("Dem.") is set as in the original, with the bracketed -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the mathematics are -->
+    <!-- not linked (as in star-271).                                                                     -->
+
     <p>
-        Not yet transcribed (printed pages 199-206).
+        <md>
+            <mrow xml:id="star-273-01">\amp \text{*273·01.}\quad \eta = \mathrm{Ser} \cap \mathrm{comp} \cap \breve{C}\pdesc\aleph_0 \cap \hat{P}\,(\mathrm{D}\desc P = \convdom\desc P) \quad \mathrm{Df}</mrow>
+        </md>
+        <!-- A speck after the full stop of the next sentence is not part of the text (PDF 216). -->
+        Following Cantor, we use <m>\eta</m> for the class of rational series.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-02">\amp \text{*273·02.}\quad R_{SPQ}\desc T = T \mathbin{\dot{\cup}} \mathrm{seq}_R\desc\mathrm{D}\desc T \downarrow \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T \quad \mathrm{Dft}\ [\text{*273}]</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-03">\amp \text{*273·03.}\quad (RS)_{PQ} = \overrightarrow{(R_{SPQ})_*}\desc\dot{\Lambda} \quad \mathrm{Dft}\ [\text{*273}]</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-04">\amp \text{*273·04.}\quad T_{RSPQ} = \dot{s}\desc(RS)_{PQ} \quad \mathrm{Dft}\ [\text{*273}]</mrow>
+        </md>
+    </p>
+
+    <p>
+        <m>T_{RSPQ}</m> will be shown to be a correlator of <m>P</m> with <m>Q</m> when <m>P</m> and <m>Q</m> are
+        rational series, and <m>R</m> and <m>S</m> are progressions whose fields are <m>C\desc P</m> and <m>C\desc Q</m>
+        respectively.
+    </p>
+
+    <p>
+        <!-- A speck under the point of "273·1" in the label (PDF 216) is not part of the text. -->
+        <md>
+            <mrow xml:id="star-273-1">\amp \text{*273·1.}\quad \vdash :\, P \in \eta \,.\equiv .\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\, C\desc P \in \aleph_0 \,.\, \mathrm{D}\desc P = \convdom\desc P \qquad \text{[(*273·01)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-11">\amp \text{*273·11.}\quad \vdash :.\, P \in \eta \,.\equiv :\, P \in \mathrm{Ser} \cap \mathrm{comp} \,.\, \mathrm{D}\desc P = \convdom\desc P :\, (\exists R) \,.\, R \in \omega \,.\, C\desc P = C\desc R</mrow>
+            <mrow>\amp \qquad\qquad \text{[*273·1 . *263·101]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-2">\amp \text{*273·2.}\quad \vdash :\, W = \hat{X}\hat{T}\,\{X = \mathrm{seq}_R\desc\mathrm{D}\desc T \downarrow \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T\} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad R_{SPQ} = A_W \,.\, (RS)_{PQ} \subset (A_W \ast A)\desc\dot{\Lambda} \,.\, T_{RSPQ} \mathrel{\dot{\subset}} W_A \,.\, T_{RSPQ} \in (A_W \ast A)\desc\dot{\Lambda}</mrow>
+            <mrow>\amp \qquad\qquad \text{[*257·125 . *258·242 . (*273·02·03·04 . *259·02·03)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Here the temporary definitions of <xref ref="star-259" text="custom">*259</xref> are revived.
+    </p>
+
+    <p>
+        The second of the above inclusions might be changed into an equality,
+        but it is not necessary for our purposes to prove this.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-21">\amp \text{*273·21.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\supset .\, \mathrm{D}\desc W_A \subset C\desc R \,.\, \convdom\desc W_A \subset C\desc S</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck under "X ∈" in line (2) is not part of the text (PDF 216). -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*259·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc W_A = s\desc\mathrm{D}\pdesc W\pdesc(A_W \ast A)\desc\dot{\Lambda} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*206·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \in \mathrm{D}\desc W \,.\supset .\, \mathrm{D}\desc X \subset C\desc R \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc W_A \subset C\desc R \tag{3}</mrow>
+            <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc W_A \subset C\desc S \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-211">\amp \text{*273·211.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\, T \in \convdom\desc W \,.\supset .\, \mathrm{D}\desc T \cap \mathrm{D}\desc W\desc T = \Lambda \qquad \text{[*206·2]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A small mark before the first ⊃ ("*273·2 .⊃") is not part of the text (PDF 216). -->
+        <md>
+            <mrow xml:id="star-273-212">\amp \text{*273·212.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\supset .\, W_A \in \mathrm{Cls} \to 1 \,.\, \mathrm{D} \restriction (A_W \ast A)\desc\dot{\Lambda} \in 1 \to 1</mrow>
+            <mrow>\amp \qquad\qquad \text{[*273·211 . *259·141·171]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-22">\amp \text{*273·22.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\, C\desc P = C\desc R \,.\, P \in \mathrm{connex} \,.\, Q \mathrel{\dot{\subset}} J \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad W_A \in 1 \to 1 \,.\, \convdom \restriction (A_W \ast A)\desc\dot{\Lambda} \in 1 \to 1</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Line (2): "Ɑ ↾ (A_W*A) ∈ 1 → 1" is printed without the "'Λ̇" of the statement (PDF 216, confirmed at 600 dpi); kept. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·211·212·21} \,.\, \text{*206·2} \,.\, (\text{*259·03}) \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in (A_W \ast A)\desc\dot{\Lambda} \cap \convdom\desc W \,.\supset .\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \mathrm{seq}_R\desc\mathrm{D}\desc T \mathrel{\sim\in} \mathrm{D}\desc T \,.</mrow>
+            <mrow>\amp \text{[*272·2]} \qquad\qquad\qquad\qquad \supset .\, \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T \mathrel{\sim\in} \convdom\desc T \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in (A_W \ast A)\desc\dot{\Lambda} \cap \convdom\desc W \,.\supset_T .\, \convdom\desc T \cap \convdom\desc W\desc T = \Lambda :</mrow>
+            <mrow>\amp \text{[*259·14·17]} \qquad \supset :\, W_A \in 1 \to \mathrm{Cls} \,.\, \convdom \restriction (A_W \ast A) \in 1 \to 1 \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, \text{*273·212} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 203 (PDF 217) -->
+    <p>
+        <md>
+            <mrow xml:id="star-273-23">\amp \text{*273·23.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\, P, Q \in \mathrm{Ser} \,.\, C\desc P = C\desc R \,.\, C\desc Q = C\desc S \,.\, T \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad P \fieldlim \mathrm{D}\desc T = T \pmsemi Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·51} \,.\, \text{*273·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in \convdom\desc W \,.\supset .\, P \fieldlim \mathrm{D}\desc\breve{A}_W\desc T = (\breve{A}_W\desc T) \pmsemi Q \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*259·16} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-24">\amp \text{*273·24.}\quad \vdash :\, T \in (RS)_{PQ} \,.\supset .\, \mathrm{D}\desc T, \convdom\desc T \in \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*120·251} \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in \mathrm{D}\desc A_W \,.\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \,.\supset .\, \mathrm{D}\desc\breve{A}_W\desc T \in \mathrm{Cls\,induct} :</mrow>
+            <mrow>\amp \text{[*90·112]} \qquad\qquad\qquad \supset :\, \dot{\Lambda}\, (A_W)_* T \,.\supset .\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} :</mrow>
+            <mrow>\amp \text{[*273·2.(*273·03)]} \qquad \supset :\, T \in (RS)_{PQ} \,.\supset .\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \tag{1}</mrow>
+            <mrow>\amp \text{Similarly} \qquad \vdash :.\, \mathrm{Hp} \,.\supset :\, T \in (RS)_{PQ} \,.\supset .\, \convdom\desc T \in \mathrm{Cls\,induct} \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The conclusion reads "D'T_PQ = C'P . Ɑ'T_PQ = C'Q" on the page (PDF 217); kept as printed. -->
+        <md>
+            <mrow xml:id="star-273-25">\amp \text{*273·25.}\quad \vdash :\, P, Q \in \eta \,.\, C\desc P = C\desc R \,.\, C\desc Q = C\desc S \,.\, T \in (RS)_{PQ} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\desc T_{PQ} = C\desc P \,.\, \convdom\desc T_{PQ} = C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·1} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, P, Q \in \mathrm{Ser} \cap \mathrm{comp} \,.\, C\desc P = \mathrm{D}\desc P = \convdom\desc P \,.\, C\desc Q = \mathrm{D}\desc Q = \convdom\desc Q \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·1} \,.\, \text{*263·44} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, Q \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*273·22·23·24} \,.\, \text{*272·43} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-26">\amp \text{*273·26.}\quad \vdash :.\, P, Q \in \eta \,.\, R, S \in \omega \,.\, C\desc P = C\desc R \,.\, C\desc Q = C\desc S \,.\supset :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad T \in (RS)_{PQ} \,.\supset .\, \mathrm{E}!\, \mathrm{seq}_R\desc\mathrm{D}\desc T \,.\, \mathrm{E}!\, \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·21} \,.\, \text{*263·47} \,.\, \text{*273·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in (RS)_{PQ} \,.\supset .\, \exists!\, C\desc R \cap p\desc\overleftarrow{R}\pdesc\mathrm{D}\desc T \,.</mrow>
+            <mrow>\amp \text{[*250·122]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{seq}_R\desc\mathrm{D}\desc T \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*273·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T \,.</mrow>
+            <mrow>\amp \text{[*250·121.*272·1]} \qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{min}_S\desc\overleftarrow{T}_{PQ}\desc\mathrm{seq}_R\desc\mathrm{D}\desc T \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck after "[*273·26]" is not part of the text (PDF 217). -->
+        <md>
+            <mrow xml:id="star-273-27">\amp \text{*273·27.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·2} \,.\, \mathrm{Hp}\ \text{*273·26} \,.\supset .\, (RS)_{PQ} \subset \convdom\desc W \,.\, (RS)_{PQ} \subset \mathrm{D}\desc A_W</mrow>
+            <mrow>\amp \qquad\qquad \text{[*273·26]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-271">\amp \text{*273·271.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\, T \in (RS)_{PQ} \,.\supset .\, \mathrm{seq}_R\desc\mathrm{D}\desc T \in \mathrm{D}\desc T_{RSPQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck under the 2 of "*273·2" in the fifth line is not part of the text (PDF 217). -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}\ \text{*273·2} \,.\supset .\, T \in (RS)_{PQ} \cap \mathrm{D}\desc A_W \,.\supset .\, \breve{A}_W\desc T \in (RS)_{PQ} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·2} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}\ \text{*273·2} \,.\, T \in (RS)_{PQ} \,.\, \mathrm{E}!\, \breve{A}_W\desc T \,.\supset .\, \mathrm{seq}_R\desc\mathrm{D}\desc T \in \mathrm{D}\desc\breve{A}_W\desc T \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*273·27} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}\ \text{*273·2} \,.\supset .\, \breve{A}_W\desc T \in (RS)_{PQ} \,.\, \mathrm{seq}_R\desc\mathrm{D}\desc T \in \mathrm{D}\desc\breve{A}_W\desc T \,.</mrow>
+            <mrow>\amp \text{[*273·2.(*273·04)]} \qquad \supset .\, \mathrm{seq}_R\desc\mathrm{D}\desc T \in \mathrm{D}\desc T_{RSPQ} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 204 (PDF 218) -->
+    <p>
+        <!-- The 6 of "*273·26" in the statement is damaged in the print (it looks like a C); PDF 218. -->
+        <md>
+            <mrow xml:id="star-273-272">\amp \text{*273·272.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\supset .\, \mathrm{D}\pdesc(RS)_{PQ} = \overrightarrow{R}\pdesc C\desc R</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*206·401} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in (RS)_{PQ} \,.\, \mathrm{D}\desc T = \overrightarrow{R}\desc x \,.\, x \in C\desc R \,.\supset .\, x = \mathrm{seq}_R\desc\mathrm{D}\desc T \,.</mrow>
+            <mrow>\amp \text{[*204·71.*250·21]} \qquad \supset .\, \mathrm{D}\desc R_{SPQ}\desc T = \overrightarrow{R}\desc\breve{R}_1\desc x \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*250·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc\dot{\Lambda} = \overrightarrow{R}\desc B\desc R \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*90·131} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T\, (R_{SPQ})_* \dot{\Lambda} \,.\supset .\, \mathrm{D}\desc T \in \overrightarrow{R}\pdesc C\desc R :</mrow>
+            <mrow>\amp \text{[(*273·03)]} \qquad\qquad\qquad\qquad\qquad\quad \supset :\, \mathrm{D}\pdesc(RS)_{PQ} \subset \overrightarrow{R}\pdesc C\desc R \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (\text{*273·03}) \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc R \,.\, \overrightarrow{R}\desc x \in \mathrm{D}\pdesc(RS)_{PQ} \,.\supset .\, \overrightarrow{R}\desc\breve{R}_1\desc x \in \mathrm{D}\pdesc(RS)_{PQ} \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (2) \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{R}\desc B\desc R \in \mathrm{D}\pdesc(RS)_{PQ} \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, \text{*90·112} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in \overleftarrow{(R_1)_*}\desc B\desc R \,.\supset .\, \overrightarrow{R}\desc x \in \mathrm{D}\pdesc(RS)_{PQ} \tag{6}</mrow>
+            <mrow>\amp \vdash .\, \text{*263·43} \,.\, \text{*250·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc R = C\desc R_1 \,.\, B\desc R = B\desc R_1 \tag{7}</mrow>
+            <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, \text{*263·141} \,.\, \text{*122·1·141} \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc R \,.\supset .\, \overrightarrow{R}\desc x \in \mathrm{D}\pdesc(RS)_{PQ} \tag{8}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "Hp *272·26" is printed so (PDF 218, confirmed at 600 dpi), where *273·26 is meant; kept. -->
+        <md>
+            <mrow xml:id="star-273-28">\amp \text{*273·28.}\quad \vdash :\, \mathrm{Hp}\ \text{*272·26} \,.\supset .\, T_{RSPQ} \in 1 \to 1 \,.\, \mathrm{D}\desc T_{RSPQ} = C\desc P \,.\, P = T_{RSPQ} \pmsemi Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·2·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, T_{RSPQ} \in 1 \to 1 \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·272} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc T_{RSPQ} = s\desc\overrightarrow{R}\pdesc C\desc R</mrow>
+            <mrow>\amp \text{[*263·22]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = C\desc R \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·2·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \mathrm{D}\desc T_{RSPQ} = T_{RSPQ} \pmsemi Q \,.</mrow>
+            <mrow>\amp \text{[(2)]} \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P = T_{RSPQ} \pmsemi Q \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        In order to prove <m>T_{RSPQ} \in P \mathrel{\overline{\mathrm{smor}}} Q</m>, it only remains to prove
+        <md>
+            <mrow>\convdom\desc T_{RSPQ} = C\desc Q.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-3">\amp \text{*273·3.}\quad \vdash :.\, \mathrm{Hp}\ \text{*273·2} \,.\, T, U \in (A_W \ast A)\desc\dot{\Lambda} \,.\supset :\, \mathrm{D}\desc T \subset \mathrm{D}\desc U \,.\equiv .\, T \mathrel{\dot{\subset}} U</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*33·263} \,. \qquad \supset \vdash :\, T \mathrel{\dot{\subset}} U \,.\supset .\, \mathrm{D}\desc T \subset \mathrm{D}\desc U \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*259·111} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T \mathrel{\dot{\subset}} U \,.\vee .\, U \mathrel{\dot{\subset}} T \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*33·263} \,. \qquad \supset \vdash :\, U \mathrel{\dot{\subset}} T \,.\, \mathrm{D}\desc T \subset \mathrm{D}\desc U \,.\supset .\, \mathrm{D}\desc T = \mathrm{D}\desc U \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, \text{*273·212} \,.\supset \vdash :\, \mathrm{Hp} \,.\, U \mathrel{\dot{\subset}} T \,.\, \mathrm{D}\desc T \subset \mathrm{D}\desc U \,.\supset .\, T = U \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (4) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{D}\desc T \subset \mathrm{D}\desc U \,.\supset .\, T \mathrel{\dot{\subset}} U \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 205 (PDF 219) -->
+    <p>
+        <md>
+            <mrow xml:id="star-273-31">\amp \text{*273·31.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\, T \in (RS)_{PQ} \,.\, y \in C\desc S - \convdom\desc T \,.\, \overrightarrow{S}\desc y \subset \convdom\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad (\exists x, U) \,.\, x = \mathrm{min}_R\desc\overrightarrow{T}_{PQ}\desc y \,.\, U \in (RS)_{PQ} \,.\, x = \mathrm{seq}_R\desc\mathrm{D}\desc U</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·25} \,.\, \text{*250·121} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists x) \,.\, x = \mathrm{min}_R\desc\overrightarrow{T}_{PQ}\desc y \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·272} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x = \mathrm{min}_R\desc\overrightarrow{T}_{PQ}\desc y \,.\supset .\, (\exists U) \,.\, U \in (RS)_{PQ} \,.\, \mathrm{D}\desc U = \overrightarrow{R}\desc x \,.</mrow>
+            <mrow>\amp \text{[*206·401]} \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\exists U) \,.\, U \in (RS)_{PQ} \,.\, x = \mathrm{seq}_R\desc\mathrm{D}\desc U \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-32">\amp \text{*273·32.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·31} \,.\, x = \mathrm{min}_R\desc\overrightarrow{T}_{PQ}\desc y \,.\, U \in (RS)_{PQ} \,.\, x = \mathrm{seq}_R\desc\mathrm{D}\desc U \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad x U_{PQ} y \,.\, T \mathrel{\dot{\subset}} U</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck over the second 2 of "*272·2·42" in line (2), and a damaged P in "zPu" in line (10), -->
+        <!-- are not part of the text (PDF 219).                                                         -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*205·14} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, uRx \,.\supset :\sim(u T_{PQ} y) :</mrow>
+            <mrow>\amp \text{[*272·13]} \qquad\qquad \supset :\, (\exists z) :\, z \in \mathrm{D}\desc T :\, zPu \,.\sim(\breve{T}\desc z Q y) \,.\vee .\, uPz \,.\sim(y Q \breve{T}\desc z) \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·2·42} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \mathrel{\sim\in} \mathrm{D}\desc T \,. \tag{2}</mrow>
+            <mrow>\amp \text{[*273·272]} \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{D}\desc T \subset \overrightarrow{R}\desc x \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*273·272} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{R}\desc x = \mathrm{D}\desc U \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*273·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, T \mathrel{\dot{\subset}} U \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*272·13} \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, uRx \,.\supset :\, (\exists z) :\, z \in \mathrm{D}\desc T :\, zPu \,.\sim(zPx) \,.\vee .\, uPz \,.\sim(xPz) \tag{6}</mrow>
+            <mrow>\amp \vdash .\, \text{*204·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, uPx \,.\, zPu \,.\supset .\, zPx :\, xPu \,.\, uPz \,.\supset .\, xPz \tag{7}</mrow>
+            <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, (4) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc U \,.\supset :\, uPx \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\sim(xPz) :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad xPu \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\sim(zPx) :</mrow>
+            <mrow>\amp \text{[(2)]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset :\, uPx \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\, zPx :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad xPu \,.\supset .\, (\exists z) \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\, xPz \tag{8}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\, \text{*273·23} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc U \,.\, z \in \mathrm{D}\desc T \,.\, uPz \,.\, zPx \,.\supset .\, (\breve{U}\desc u)\, Q\, (\breve{U}\desc z) \,.\, (\breve{T}\desc z)\, Qy \,.</mrow>
+            <mrow>\amp \text{[(5)]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\breve{U}\desc u)\, Qy \tag{9}</mrow>
+            <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc U \,.\, z \in \mathrm{D}\desc T \,.\, zPu \,.\, xPz \,.\supset .\, yQ\, (\breve{U}\desc u) \tag{10}</mrow>
+            <mrow>\amp \vdash .\, (8) \,.\, (9) \,.\, (10) \,.\supset</mrow>
+            <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc U \,.\supset :\, uPx \,.\supset .\, (\breve{U}\desc u)\, Qy :\, xPu \,.\supset .\, yQ\, (\breve{U}\desc u) \tag{11}</mrow>
+            <mrow>\amp \vdash .\, (11) \,.\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x U_{PQ} y \tag{12}</mrow>
+            <mrow>\amp \vdash .\, (5) \,.\, (12) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 206 (PDF 220) -->
+    <p>
+        <md>
+            <mrow xml:id="star-273-33">\amp \text{*273·33.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·32} \,.\supset .\, y = \mathrm{min}_S\desc\overleftarrow{U}_{PQ}\desc x \,.\, x\, (R_{SPQ}\desc U)\, y</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{S}\desc y \subset \convdom\desc U \,.</mrow>
+            <mrow>\amp \text{[*272·2·42]} \qquad\qquad\qquad\quad \supset .\, \overrightarrow{S}\desc y \cap \overleftarrow{U}_{PQ}\desc x = \Lambda \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*273·32} \,.\, \text{*205·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, y = \mathrm{min}_S\desc\overleftarrow{U}_{PQ}\desc x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (\text{*273·02}) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x\, (R_{SPQ}\desc U)\, y :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-34">\amp \text{*273·34.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·31} \,.\supset .\, y \in \convdom\desc T_{RSPQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- First line: the subscript is printed "SQP" (PDF 220, confirmed at 600 dpi), elsewhere R_SPQ; kept. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·31·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists U) \,.\, U \in (RS)_{PQ} \,.\, y \in \convdom\desc R_{SQP}\desc U \,.</mrow>
+            <mrow>\amp \text{[*90·16.(*273·03)]} \qquad \supset .\, (\exists W) \,.\, W \in (RS)_{PQ} \,.\, y \in \convdom\desc W \,.</mrow>
+            <mrow>\amp \text{[(*273·04)]} \qquad\qquad\qquad \supset .\, y \in \convdom\desc T_{RSPQ} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-35">\amp \text{*273·35.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\supset .\, \convdom\desc T_{RSPQ} = C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in C\desc S \,.\, \overrightarrow{S}\desc y \subset \convdom\desc T_{RSPQ} \,.\supset .\, y \in \convdom\desc T_{RSPQ} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*250·34} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-36">\amp \text{*273·36.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\supset .\, T_{RSPQ} \in P \mathrel{\overline{\mathrm{smor}}} Q \qquad \text{[*273·28·35]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-4">\amp \text{*273·4.}\quad \vdash :\, P, Q \in \eta \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists R, S) \,.\, R, S \in \omega \,.\, C\desc P = C\desc R \,.\, C\desc Q = C\desc S \,.</mrow>
+            <mrow>\amp \text{[*273·36]} \qquad\qquad\qquad \supset .\, (\exists R, S) \,.\, T_{RSPQ} \in P \mathrel{\overline{\mathrm{smor}}} Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-41">\amp \text{*273·41.}\quad \vdash :\, P \in \eta \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \eta</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*270·41} \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q \in \mathrm{Ser} \cap \mathrm{comp} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*151·18} \,.\, \text{*123·321} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q \in \aleph_0 \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*151·5} \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc Q = \convdom\desc Q \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*273·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-42">\amp \text{*273·42.}\quad \vdash :\, P \in \eta \,.\supset .\, \eta = \mathrm{Nr}\desc P \qquad \text{[*273·4·41]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-273-43">\amp \text{*273·43.}\quad \vdash .\, \eta \in \mathrm{NR} \qquad\qquad \text{[*273·42 . *256·54]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The following propositions are easy to prove:
+        <md>
+            <mrow>\vdash :\, Q \in \mathrm{Ser} \cap \breve{C}\pdesc\aleph_0 \,.\, P \in \eta \,.\supset .\, Q \times P \in \eta,</mrow>
+        </md>
+        whence
+        <md>
+            <mrow>\vdash :\, \alpha \in \mathrm{NR} \cap \mathrm{Cl}\desc\mathrm{Ser} \,.\, C\pdesc\alpha = \aleph_0 \,.\supset .\, \alpha \mathbin{\dot{\times}} \eta = \eta;</mrow>
+        </md>
+        and
+        <md>
+            <mrow>\vdash :\, P \in \eta \,.\, Q \in \mathrm{Ser} \cap \breve{C}\pdesc\aleph_0 \,.\, x \in C\desc P \,.\supset .\, x \downarrow \pmsemi Q \in \mathrm{Nr}\desc Q \cap \mathrm{Rl}\desc(Q \times P) \,.\, Q \times P \in \eta,</mrow>
+        </md>
+        whence, from the fact that all <m>\eta</m><rsq/>s are similar,
+        <md>
+            <mrow>\vdash :\, P \in \eta \,.\, Q \in \mathrm{Ser} \cap \breve{C}\pdesc\aleph_0 \,.\supset .\, \exists!\, \mathrm{Nr}\desc Q \cap \mathrm{Rl}\desc P.</mrow>
+        </md>
+        <!-- "Tbus" is printed so (PDF 220, at 600 dpi the second letter is a b, perhaps a damaged h); kept. -->
+        Tbus an <m>\eta</m> contains series of all the order-types composed of <m>\aleph_0</m> terms.
     </p>
 </chapter>
