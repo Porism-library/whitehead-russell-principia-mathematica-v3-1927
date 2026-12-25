@@ -2,7 +2,1464 @@
 <!-- Original: *257. The transfinite ancestral relation -->
 <chapter xml:id="star-257" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The transfinite ancestral relation</title>
-    <p>
-        Not yet transcribed (printed pages 81-95).
-    </p>
+    <!-- page 81 (PDF 95) -->
+    <!-- The scan prints the heading "*257. THE TRANSFINITE ANCESTRAL RELATION." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept as printed text. -->
+    <!-- Notation: the binary sign of R*Q is \ast; inclusion between relations (C-shape with a dot inside) is -->
+    <!-- \mathrel{\dot{\subset}}; limitation of the converse domain (single hook) is \restriction, limitation of the -->
+    <!-- field (hook at top and foot) is \fieldlim; arrows over letters are \overleftarrow, \overrightarrow, \overleftrightarrow. -->
+
+    <!-- Original: italic heading "Summary of *257." -->
+    <paragraphs xml:id="star-257-summary">
+        <title>Summary of *257</title>
+
+        <p>
+            In this number, we are concerned with an extension of the notions of
+            <m>R_*</m> and <m>R_{\mathrm{po}}</m>. This extension requires two relations, <m>R</m> and <m>Q</m>. It is most
+            easily explained by first defining the <q>transfinite posterity</q> of a term <m>x</m> with
+            respect to <m>R</m> and <m>Q</m>; this class is an extension of <m>\overleftarrow{R_*}\desc x</m>. This class is
+            generated as follows. Let us suppose, to aid the imagination, that <m>Q</m> is more
+            or less serial in character, and that <m>R</m> is a many-one relation contained in <m>Q</m>.
+            Then the transfinite posterity of <m>x</m> with respect to <m>R</m> and <m>Q</m> is generated as
+            follows: Starting from <m>x</m>, we travel down the posterity of <m>x</m> with respect to <m>R</m>
+            (<em>i.e.</em> <m>\overleftarrow{R_*}\desc x</m>) as long as we can; if the whole class <m>\overleftarrow{R_*}\desc x</m> has a limit with respect
+            to <m>Q</m>, we begin again with this limit, which is to be included in the transfinite
+            posterity of <m>x</m> with respect to <m>R</m> and <m>Q</m>; if the limit is <m>y</m>, we travel
+            down <m>\overleftarrow{R_*}\desc y</m>, and include the limit of this class with respect to <m>Q</m>, and so on, as
+            long as we still have either terms belonging to <m>\mathrm{D}\desc R</m> or classes belonging to
+            <m>\convdom\desc\mathrm{lt}_Q</m>. The whole of the terms so obtainable constitute the transfinite
+            posterity of <m>x</m> with respect to <m>R</m> and <m>Q</m>, which we will
+            denote<fn>This meaning for <m>R \ast Q</m> has no connection with the meaning temporarily assigned to this
+            symbol in *95<!-- XREF: Volume II, *95, not in this book -->.</fn> by <m>(R \ast Q)\desc x</m>.
+        </p>
+
+        <p>
+            In order to obtain a symbolic definition of this class, let us call a class <m>\sigma</m>
+            <q>transfinitely hereditary</q> when not only <m>\breve{R}\pdesc\sigma \subset \sigma</m>, as in the ordinary
+            hereditary class, but also if we take any existent sub-class <m>\mu</m> of <m>\sigma \cap C\desc Q</m>, if <m>\mu</m>
+            has a limit with respect to <m>Q</m>, that limit is to be a member of <m>\sigma</m>. Thus <m>\sigma</m> is
+            to be such that the <m>R</m>-successor of any member of <m>\sigma</m> belongs to <m>\sigma</m> and the
+            <m>Q</m>-limit of any existent sub-class of <m>\sigma \cap C\desc Q</m> belongs to <m>\sigma</m> (so long as these
+            exist). That is, <m>\breve{R}\pdesc\sigma \subset \sigma</m> and <m>\mu \subset \sigma \,.\, \exists!\, \mu \cap C\desc Q \,.\supset_\mu .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \sigma</m>. Using the
+            notion of the derivative of a class with respect to <m>Q</m>, introduced in *216<!-- XREF: Volume II, *216, not in this book -->, the
+            condition <m>\mu \subset \sigma \,.\, \exists!\, \mu \cap C\desc Q \,.\supset_\mu .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \sigma</m> reduces to <m>\delta_Q\desc\sigma \subset \sigma</m>, in virtue of
+            *216·1<!-- XREF: Volume II, *216·1, not in this book -->. Hence <m>\sigma</m> is transfinitely hereditary with respect to <m>R</m> and <m>Q</m> if
+            <md>
+                <mrow>\breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma.</mrow>
+            </md>
+        </p>
+
+        <!-- page 82 (PDF 96) -->
+        <p>
+            We may now define the transfinite posterity of <m>x</m> with respect to <m>R</m> and <m>Q</m>
+            as all members of <m>C\desc Q</m> which belong to every transfinitely hereditary class to
+            which <m>x</m> belongs, <em>i.e.</em> we put
+            <md>
+                <mrow>(R \ast Q)\desc x = C\desc Q \cap \hat{y}\,\{x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma\} \quad \mathrm{Df}.</mrow>
+            </md>
+            Then the analogue of <m>R_*</m> is <m>\hat{x}\hat{y}\,\{y \in (R \ast Q)\desc x\}</m>. This relation, however, is
+            less important than the analogue of <m>R_{\mathrm{po}}</m> limited to the posterity of <m>x</m>. This
+            analogue, assuming <m>Q</m> to be transitive, will be <m>Q \fieldlim (R \ast Q)\desc x</m>. For this we
+            introduce the two notations <m>Q_{Rx}</m> and <m>Q\,(R, x)</m>, the latter being more convenient
+            when either <m>R</m> or <m>x</m> is replaced by a more complicated expression.
+            Thus we put
+            <md>
+                <mrow>Q_{Rx} = Q\,(R, x) = Q \fieldlim (R \ast Q)\desc x \quad \mathrm{Df}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>Q</m> is a well-ordered series and <m>R = Q_1</m>, <m>Q_{Rx}</m> is merely the series <m>Q</m>
+            beginning with <m>x</m>, and <m>(R \ast Q)\desc x = \overleftarrow{Q_*}\desc x = \overleftarrow{Q}\desc x \cup \iota\desc x</m> if <m>x \in C\desc Q</m>. Thus in this
+            case, if <m>x = B\desc Q</m>, <m>Q_{Rx} = Q</m>. But the importance of <m>Q_{Rx}</m> is in cases where <m>Q</m> is
+            not completely serial, but becomes so when limited to <m>(R \ast Q)\desc x</m>. In these
+            cases, <m>Q</m> will, in applications, almost always be logical inclusion combined with
+            diversity, or the converse of this; <em>i.e.</em> it will be either
+            <md>
+                <mrow>\amp \hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta)</mrow>
+                <mrow>\text{or} \qquad \amp \hat{M}\hat{N}\,(M \mathrel{\dot{\subset}} N \,.\, M \neq N),</mrow>
+            </md>
+            or the converse of one of these. In the case of <m>\hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta)</m>, we have
+            <md>
+                <mrow>\mathrm{lt}_Q = s \restriction (-\convdom\desc\mathrm{max}_Q) \,.\, \mathrm{tl}_Q = p \restriction (-\convdom\desc\mathrm{min}_Q),</mrow>
+            </md>
+            as will be proved in <xref ref="star-258"/>.
+            <!-- The sign of diversity is printed as = with a vertical stroke through it; written \neq. -->
+        </p>
+
+        <p>
+            In the present number, we are concerned in proving that, under certain
+            circumstances, <m>Q_{Rx} \in \Omega</m>. The proof proceeds on the lines of Zermelo's second
+            proof<fn><q>Neuer Beweis für die Möglichkeit einer Wohlordnung,</q> <pubtitle>Math. Annalen</pubtitle>, LXV. p. 107 (1907).
+            His first proof, which was somewhat more complicated, was published in <pubtitle>Math. Annalen</pubtitle>, LIX.
+            p. 514 (1904).</fn> of his theorem that if a selection exists from all the existent sub-classes
+            of a given class, then the given class can be well-ordered.
+            <!-- "existent sub-classes": the page shows a broken hyphen like a small comma after "existent". -->
+            <!-- Footnote: "LXV" and "LIX" are printed in small capitals. -->
+        </p>
+
+        <p>
+            Before proceeding to treat of this subject, however, it is necessary to
+            prove some elementary properties of <m>(R \ast Q)\desc x</m>. These are given in the
+            propositions preceding <xref ref="star-257-2" text="custom">*257·2</xref>.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\text{*257·11.}\quad \vdash :\, x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset .\, (R \ast Q)\desc x \subset \sigma</mrow>
+            </md>
+            Thus in order to prove that <m>(R \ast Q)\desc x</m> is contained in a class <m>\sigma</m>, we have
+            to prove (1) that <m>x</m> belongs to <m>\sigma</m>, (2) that the <m>R</m>-successors of members of <m>\sigma</m>
+            are members of <m>\sigma</m>, <em>i.e.</em> that <m>\sigma</m> is hereditary with respect to <m>R</m>, (3) that the
+            derivative of <m>\sigma</m> with respect to <m>Q</m> is contained in <m>\sigma</m>, <em>i.e.</em> that if <m>\mu</m> is any
+            existent sub-class of <m>\sigma \cap C\desc Q</m> which has a <m>Q</m>-limit, this limit is a member of <m>\sigma</m>.
+        </p>
+
+        <!-- page 83 (PDF 97) -->
+        <p>
+            <md>
+                <mrow>\text{*257·111.}\quad \vdash .\, (R \ast Q)\desc x \subset C\desc Q</mrow>
+                <mrow>\text{*257·12.}\quad \vdash :\, x \in C\desc Q \,.\equiv .\, x \in (R \ast Q)\desc x</mrow>
+                <mrow>\text{*257·123.}\quad \vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \breve{R}\pdesc(R \ast Q)\desc x \subset (R \ast Q)\desc x</mrow>
+            </md>
+            <em>I.e.</em> if <m>R \mathrel{\dot{\subset}} Q</m>, <m>(R \ast Q)\desc x</m> is hereditary with respect to <m>R</m>. The hypothesis
+            <m>R \mathrel{\dot{\subset}} Q</m> is required for most of the properties of <m>(R \ast Q)\desc x</m>.
+            <md>
+                <mrow>\text{*257·125.}\quad \vdash :\, R \mathrel{\dot{\subset}} Q \,.\, x \in C\desc Q \,.\supset .\, \overleftarrow{R_*}\desc x \subset (R \ast Q)\desc x</mrow>
+            </md>
+            Thus if <m>x \in C\desc Q</m>, the <m>R</m>-posterity of <m>x</m> is contained in <m>(R \ast Q)\desc x</m>.
+            <md>
+                <mrow>\text{*257·13.}\quad \vdash :\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset (R \ast Q)\desc x</mrow>
+                <mrow>\text{*257·14.}\quad \vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, (R \ast Q)\desc x \subset \overleftarrow{Q_*}\desc x</mrow>
+            </md>
+            Thus <m>(R \ast Q)\desc x</m> is wholly contained in the <m>Q</m>-posterity of <m>x</m>.
+        </p>
+
+        <p>
+            The following propositions (<xref ref="star-257-2" text="custom">*257·2</xref><mdash/><xref ref="star-257-36" text="custom">·36</xref>) are concerned in proving
+            <m>Q_{Rx} \in \Omega</m>, with a suitable hypothesis. This hypothesis is
+            <!-- The page shows a stray point at the left of the next display. -->
+            <md>
+                <mrow>Q \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\, \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls}.</mrow>
+            </md>
+            We assume, to begin with, only part of this hypothesis, namely,
+            <md>
+                <mrow>Q \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1.</mrow>
+            </md>
+            Thus to prove <m>Q_{Rx} \in \mathrm{Ser}</m>, we only have to prove <m>Q_{Rx} \in \mathrm{connex}</m>, <em>i.e.</em>
+            <md>
+                <mrow>y \in (R \ast Q)\desc x \,.\supset .\, (R \ast Q)\desc x \subset \overleftrightarrow{Q}\desc y,</mrow>
+            </md>
+            or, what comes to the same thing,
+            <md>
+                <mrow>(R \ast Q)\desc x \subset p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x.</mrow>
+            </md>
+            Let us put
+            <md>
+                <mrow>\sigma_1 = (R \ast Q)\desc x \cap p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x.</mrow>
+            </md>
+            Then any member of <m>\sigma_1</m> may be called a <q>connected term,</q> because it is connected
+            by <m>Q</m> or <m>\breve{Q}</m> with every other term of <m>(R \ast Q)\desc x</m>. (A connected relation
+            is then a relation whose field consists entirely of connected terms.) We wish
+            to prove that <m>\sigma_1</m> is a transfinitely hereditary class, and therefore equal to
+            <m>(R \ast Q)\desc x</m>. We do this, not directly, but by combining <m>\sigma_1</m> with another class
+            <m>\sigma_2</m> defined as follows. Consider those members <m>z</m> of <m>(R \ast Q)\desc x</m> which are such
+            that their successors in <m>Q_{Rx}</m> consist of <m>\breve{R}\desc z</m> and its successors in <m>Q_{Rx}</m>, <em>i.e.</em> put
+            <!-- Above: "Let us put" is set at the left margin on the line of the display it introduces; -->
+            <!-- "member of σ1": the page shows a stray mark before σ1. -->
+            <md>
+                <mrow>\tau = (R \ast Q)\desc x \cap \hat{z}\,\{\overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z\}.</mrow>
+            </md>
+            It will be observed that, even when <m>Q</m> is transitive, <m>Q_*</m> and <m>(Q_{Rx})_*</m> are still
+            useful. In this case, <m>(Q_{Rx})_* = Q_{Rx} \cup I \restriction C\desc Q_{Rx}</m>, so that <m>\overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z</m> consists of
+            <m>\breve{R}\desc z</m> and its successors in <m>Q_{Rx}</m>. We then consider the class <m>\sigma_2</m> consisting of
+            those terms <m>y</m> whose predecessors are all members of <m>\tau</m>, <em>i.e.</em> we put
+            <md>
+                <mrow>\sigma_2 = (R \ast Q)\desc x \cap \hat{y}\,\{zQy \,.\, z \in (R \ast Q)\desc x \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z\}.</mrow>
+            </md>
+            Finally we put <m>\sigma = \sigma_1 \cap \sigma_2</m>, <em>i.e.</em>
+            <md>
+                <mrow>\sigma = (R \ast Q)\desc x \cap p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x \cap \hat{y}\,\{zQy \,.\, z \in (R \ast Q)\desc x \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z\}.</mrow>
+            </md>
+            <!-- Last display: the x of the first Q_Rx is broken on the page. -->
+        </p>
+
+        <!-- page 84 (PDF 98) -->
+        <p>
+            The reason for this process is that it is easier to prove that <m>\sigma</m> is a transfinitely
+            hereditary class than it is to prove this directly for <m>\sigma_1</m>; and the result follows
+            immediately for <m>\sigma_1</m> when it has been proved for <m>\sigma</m>.
+        </p>
+
+        <p>
+            We have then to prove
+            <!-- "We have then to prove" is set at the left margin on the line of the display. -->
+            <md>
+                <mrow>\breve{R}\pdesc\sigma \subset \sigma \,.\, \delta_Q\desc\sigma \subset \sigma.</mrow>
+            </md>
+            The first step is to prove
+            <md>
+                <mrow>y \in \sigma \,.\supset .\, \overleftarrow{Q_{Rx}}\desc y = \overleftarrow{Q_{Rx}}\desc\breve{R}\desc y \cup \iota\desc\breve{R}\desc y.</mrow>
+            </md>
+            This is proved by transfinite induction, by showing that
+            <md>
+                <mrow>\overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</mrow>
+            </md>
+            is a transfinitely hereditary class, whence the result, because, by hypothesis,
+            <md>
+                <mrow>(R \ast Q)\desc x = \overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{Q_{Rx}}\desc y.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The proof that <m>\overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</m> is a transfinitely hereditary class is as follows.
+        </p>
+
+        <p>
+            If <m>z \in \overleftarrow{Q_*}\desc\breve{R}\desc y</m>, <m>\breve{R}\desc z \in \overleftarrow{Q_*}\desc\breve{R}\desc y</m>. If <m>z = y</m>, <m>\breve{R}\desc z = \breve{R}\desc y</m>.
+        </p>
+
+        <p>
+            If <m>z \in \overrightarrow{Q_{Rx}}\desc y</m>, then since by the hypothesis <m>\overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z</m>, we have
+            <md>
+                <mrow>y \in \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z, \ \textit{i.e.}\ \breve{R}\desc z \in \overrightarrow{Q_*}\desc y.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence <m>z \in (R \ast Q)\desc x \cap (\overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y) \,.\supset .\, \breve{R}\desc z \in \overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</m>.
+        </p>
+
+        <p>
+            We have next to prove
+            <md>
+                <mrow>\mu \subset (R \ast Q)\desc x \cap (\overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y) \,.\, \exists!\, \mu \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>\exists!\, \mu \cap \overleftarrow{Q_*}\desc\breve{R}\desc y</m>, then <m>\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \overleftarrow{Q_*}\desc\breve{R}\desc y</m>.
+        </p>
+
+        <p>
+            If <m>\mu \subset \overrightarrow{Q_*}\desc y \,.\, y \in \mu</m>, then <m>y \in \overrightarrow{\mathrm{max}}_Q\desc\mu</m>, and <m>\overrightarrow{\mathrm{lt}}_Q\desc\mu = \Lambda</m>.
+        </p>
+
+        <p>
+            If <m>\mu \subset \overrightarrow{Q}\desc y</m>, we have <m>y \in p\desc\overleftarrow{Q}\pdesc\mu</m>, whence <m>w \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, \sim(yQw)</m>, whence, since
+            <m>y</m>, by hypothesis, is a connected term, <m>wQ_*y</m>.
+            <!-- A stray mark in the right margin after "whence, since". -->
+        </p>
+
+        <p>
+            Hence in any case <m>\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</m>. Hence <m>\overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</m> is
+            hereditary, and therefore contains <m>(R \ast Q)\desc x</m>; and hence
+            <!-- A stray point at the left of the next display. -->
+            <md>
+                <mrow>\overleftarrow{Q_{Rx}}\desc y = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \,.\, \overrightarrow{(Q_{Rx})_*}\desc y = \overrightarrow{Q_{Rx}}\desc\breve{R}\desc y.</mrow>
+            </md>
+            This shows that <m>\breve{R}\desc y</m> is a member of <m>\sigma_2</m>. For by hypothesis this holds
+            of all predecessors of <m>y</m>, and we have now shown (1) that it also holds
+            of <m>y</m>, (2) that <m>y</m> is the only predecessor of <m>\breve{R}\desc y</m> which does not precede <m>y</m>.
+            This is the first step towards proving that <m>\sigma</m> is transfinitely hereditary.
+        </p>
+
+        <p>
+            It follows immediately, from what has now been proved, that if <m>y \in \sigma</m>, <m>\breve{R}\desc y</m>
+            (if it exists) is a connected term. For by hypothesis
+            <md>
+                <mrow>(R \ast Q)\desc x \subset \overrightarrow{Q_*}\desc y \cup \overleftarrow{Q}\desc y,</mrow>
+            </md>
+            whence, by what we have just proved,
+            <!-- A stray point at the left of the next display. -->
+            <md>
+                <mrow>(R \ast Q)\desc x \subset \overrightarrow{Q}\desc\breve{R}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y,</mrow>
+            </md>
+            <!-- page 85 (PDF 99) -->
+            whence <m>\breve{R}\desc y</m> is a connected term. Hence <m>\breve{R}\desc y \in \sigma</m>. Hence <m>\breve{R}\pdesc\sigma \subset \sigma</m>.
+        </p>
+
+        <p>
+            It remains to prove
+            <!-- "It remains to prove" is set on the line of the display. -->
+            <md>
+                <mrow>\delta_Q\desc\sigma \subset \sigma.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Just as <m>\breve{R}\pdesc\sigma \subset \sigma</m> was proved by proving <m>\overleftarrow{Q}\desc y = \overleftarrow{Q_*}\desc\breve{R}\desc y</m>, so <m>\delta_Q\desc\sigma \subset \sigma</m> is
+            proved by proving
+            <md>
+                <mrow>p\desc\overleftarrow{Q}\pdesc\mu \subset \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu,</mrow>
+            </md>
+            provided
+            <!-- "provided" is set at the left margin on the line of the display. -->
+            <md>
+                <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu;</mrow>
+            </md>
+            and this is proved by showing that <m>Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m> is a transfinitely hereditary
+            class.
+        </p>
+
+        <p>
+            To show that <m>Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m> is a transfinitely hereditary class if
+            <md>
+                <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu,</mrow>
+            </md>
+            we observe that by hypothesis
+            <!-- A stray point at the left of the next display. -->
+            <md>
+                <mrow>z \in Q_{Rx}\pdesc\mu \,.\supset .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \,.\supset .\, \exists!\, \mu \cap \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z.</mrow>
+            </md>
+            Hence <m>\breve{R}\desc z \in (Q_{Rx})_*\pdesc\mu</m>; and hence, since by hypothesis <m>\mu \subset Q\pdesc\mu</m>,
+            <md>
+                <mrow>\breve{R}\desc z \in Q_{Rx}\pdesc\mu.</mrow>
+            </md>
+            Hence
+            <!-- "Hence", "Also obviously", "Hence putting", "we have" are each set at the left margin on the line of the display. -->
+            <!-- "(Q*R)'x" (twice here, once in the definition of rho) is as printed, where (R*Q)'x is expected. -->
+            <md>
+                <mrow>\breve{R}\pdesc\{(Q \ast R)\desc x \cap Q\pdesc\mu\} \subset (Q \ast R)\desc x \cap Q\pdesc\mu.</mrow>
+            </md>
+            Also obviously
+            <md>
+                <mrow>\breve{R}\pdesc\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
+            </md>
+            Hence putting
+            <md>
+                <mrow>\rho = (Q \ast R)\desc x \cap (Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu),</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\breve{R}\pdesc\rho \subset \rho.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have now to prove
+            <md>
+                <mrow>\delta_Q\desc\rho \subset \rho,</mrow>
+            </md>
+            <em>i.e.</em>
+            <!-- "i.e." is set at the left margin on the line of the display. -->
+            <md>
+                <mrow>\alpha \subset \rho \,.\, \exists!\, \alpha \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\alpha \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\alpha \subset \rho.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>\alpha \subset Q\pdesc\mu</m>, it is obvious (since <m>\mu</m> is composed entirely of connected terms)
+            that <m>\overrightarrow{\mathrm{seq}}_Q\desc\alpha \subset Q\pdesc\mu \cup \overrightarrow{\mathrm{lt}}_Q\desc\mu</m>.
+        </p>
+
+        <p>
+            On the other hand, if <m>\exists!\, \alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, then <m>\alpha \cap Q\pdesc\mu</m>, if it exists, does not
+            affect the value of the limit of <m>\alpha</m>, which is the limit of <m>\alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, which is
+            obviously contained in <m>\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>. Hence <m>\delta_Q\desc\mu \subset \mu</m>. Hence <m>\mu</m> is transfinitely
+            hereditary, and we have
+            <!-- "δQ'μ ⊂ μ" and "Hence μ is" are as printed (600 dpi), where ρ is expected. -->
+            <md>
+                <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\supset .\, (R \ast Q)\desc x \subset Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
+            </md>
+            At this point it is necessary to assume
+            <md>
+                <mrow>\mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls}.</mrow>
+            </md>
+            This being assumed, we have, by what has just been proved,
+            <md>
+                <mrow>\amp \mu \subset \sigma \,.\, \exists!\, \mu \,.\, \exists!\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\supset .\, (R \ast Q)\desc x \subset Q\pdesc\mu \cup \overleftarrow{Q_*}\desc\mathrm{lt}_Q\desc\mu \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad \supset .\, (R \ast Q)\desc x \subset \overrightarrow{Q}\desc\mathrm{lt}_Q\desc\mu \cup \overleftarrow{Q_*}\desc\mathrm{lt}_Q\desc\mu.</mrow>
+            </md>
+            <!-- page 86 (PDF 100) -->
+            Hence <m>\mathrm{lt}_Q\desc\mu</m> is a connected term. Hence
+            <md>
+                <mrow>\delta_Q\desc\sigma \subset p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We only require further
+            <md>
+                <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\, \exists!\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\supset :\, zQ\,\mathrm{lt}_Q\desc\mu \,.\, z \in (R \ast Q)\desc x \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z.</mrow>
+            </md>
+            Now by what we have just proved, <m>zQ\,\mathrm{lt}_Q\desc\mu \,.\equiv .\, z \in Q\pdesc\mu</m>; and by the
+            definition of <m>\sigma</m>, since <m>\mu \subset \sigma</m>, we have
+            <md>
+                <mrow>z \in Q\pdesc\mu \,.\supset .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z.</mrow>
+            </md>
+            Hence we arrive at <m>\delta_Q\desc\sigma \subset \sigma</m>. Since we have already proved <m>\breve{R}\pdesc\sigma \subset \sigma</m>, it
+            follows that <m>\sigma</m> is hereditary, and <m>(R \ast Q)\desc x \subset \sigma</m>, <em>i.e.</em>
+            <md>
+                <mrow>\amp y \in (R \ast Q)\desc x :\supset_y :\, y \in p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x :\, zQ_{Rx}y \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z,</mrow>
+                <mrow>\textit{i.e.} \qquad \amp Q_{Rx} \in \mathrm{connex} :\, z \in \mathrm{D}\desc Q_{Rx} \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z.</mrow>
+            </md>
+            Hence <m>Q_{Rx} \in \mathrm{Ser}</m>. Hence also the immediate successor of every term <m>z</m> in
+            <m>\mathrm{D}\desc Q_{Rx}</m> is <m>\breve{R}\desc z</m>, so that
+            <!-- A stray point in the space after "so that". -->
+            <md>
+                <mrow>\mathrm{D}\desc Q_{Rx} \subset \mathrm{D}\desc R \,.\, (Q_{Rx})_1 = R \fieldlim (R \ast Q)\desc x.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To show that <m>Q_{Rx} \in \Omega</m>, we observe that every class contained in <m>\mathrm{D}\desc Q_{Rx}</m> has
+            a sequent, namely
+            <md>
+                <mrow>\amp \mathrm{seq}\,(Q_{Rx})\desc\Lambda = x,</mrow>
+                <mrow>\amp \alpha \subset \mathrm{D}\desc Q_{Rx} \,.\, \exists!\, \overrightarrow{\mathrm{max}}_Q\desc\alpha \,.\supset .\, \mathrm{seq}\,(Q_{Rx})\desc\alpha = \breve{R}\desc\mathrm{max}_Q\desc\alpha,</mrow>
+                <mrow>\amp \alpha \subset \mathrm{D}\desc Q_{Rx} \,.\, \exists!\, \alpha \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\alpha \,.\supset .\, \mathrm{seq}\,(Q_{Rx})\desc\alpha = \mathrm{lt}_Q\desc\alpha,</mrow>
+            </md>
+            whence
+            <!-- "whence" is set at the left margin on the line of the display. -->
+            <md>
+                <mrow>\alpha \subset \mathrm{D}\desc Q_{Rx} \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\alpha,</mrow>
+            </md>
+            which shows that <m>Q_{Rx} \in \Omega</m>.
+        </p>
+
+        <p>
+            The first derivative of <m>Q_{Rx}</m> is <m>\delta_Q\desc(Q \ast R)\desc x</m>, and its last term, if any, is
+            <!-- "(Q*R)'x" (three times in this paragraph) is as printed, where (R*Q)'x is expected.  A stray mark in the right margin. -->
+            <md>
+                <mrow>\breve{\iota}\desc\{(Q \ast R)\desc x - \mathrm{D}\desc R\}, \ \textit{i.e.}\ \mathrm{lt}_Q\desc\{(Q \ast R)\desc x \cap \mathrm{D}\desc R\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The hypothesis required for <m>Q_{Rx} \in \Omega</m> is the same as for <m>Q_{Rx} \in \mathrm{Ser}</m>, namely,
+            <md>
+                <mrow>Q \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.\, \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            In order that <m>Q_{Rx}</m> may not be null, we require further <m>x \in \mathrm{D}\desc R</m>.
+        </p>
+
+        <p>
+            The next set of propositions (<xref ref="star-257-5" text="custom">*257·5</xref><mdash/><xref ref="star-257-56" text="custom">·56</xref>) are designed to prove that,
+            subject to the above hypothesis together with <m>x \in \mathrm{D}\desc R</m>, <m>Q_{Rx}</m> is the only value
+            of <m>P</m> fulfilling the following conditions:
+            <ol marker="(1)">
+                <li><m>P</m> is transitive.</li>
+                <li><m>C\desc P</m> is contained in <m>(R \ast Q)\desc x</m>.</li>
+                <li>If <m>z</m> is any member of <m>\mathrm{D}\desc P</m>, <m>\breve{R}\desc z</m> is its immediate successor.</li>
+                <li>If <m>\alpha</m> is any existent class contained in <m>C\desc P</m> and having no maximum,
+                <m>\mathrm{lt}_Q\desc\alpha</m> is its <m>P</m>-limit.</li>
+            </ol>
+        </p>
+
+        <!-- page 87 (PDF 101) -->
+        <p>
+            This proposition is essential for what may be called <q>transfinite inductive
+            definitions,</q> <em>i.e.</em> definitions of a series by defining the successor of every term,
+            and the successor of every class having no maximum.
+        </p>
+
+        <p>
+            The following illustration may make this clear. Suppose <m>R</m> is a many-one
+            relation of classes to individuals; suppose we start with some class <m>\alpha</m>, and
+            proceed to <m>\alpha \cup \iota\desc\breve{R}\desc\alpha</m>, <m>\alpha \cup \iota\desc\breve{R}\desc\alpha \cup \iota\desc\breve{R}\desc(\alpha \cup \iota\desc\breve{R}\desc\alpha)</m>, and so on. At the end of
+            this series we put its sum, <em>i.e.</em> its limit with respect to the relation <m>(\subset \mathbin{\dot{\cap}} J)</m>;
+            let the sum be <m>\beta</m>. We then proceed with <m>\beta \cup \iota\desc\breve{R}\desc\beta</m>, and so on, as long as
+            possible. The series ends with a sum which is not a member of <m>\mathrm{D}\desc R</m>, if there
+            is such a sum. It is evident that the series is uniquely determined by the
+            above method of generation; the above-mentioned propositions give symbolic
+            expression to the process expressed in words by <q>and so on, as long as
+            possible.</q>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the definitions. -->
+
+    <!-- Original: *257·01 -->
+    <paragraphs xml:id="star-257-01">
+        <title>*257·01</title>
+        <p>
+            <!-- The last sigma ("y ∈ σ") is broken on the page and looks like an o. -->
+            <md>
+                <mrow>(R \ast Q)\desc x = C\desc Q \cap \hat{y}\,\{x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·02 -->
+    <paragraphs xml:id="star-257-02">
+        <title>*257·02</title>
+        <p>
+            <md>
+                <mrow>Q_{Rx} = Q\,(R, x) = Q \fieldlim (R \ast Q)\desc x \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·1 -->
+    <paragraphs xml:id="star-257-1">
+        <title>*257·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, y \in (R \ast Q)\desc x \,.\equiv :\, y \in C\desc Q :\, x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma</mrow>
+                <mrow>\amp [(\text{*257·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·101 -->
+    <paragraphs xml:id="star-257-101">
+        <title>*257·101</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, y \in (R \ast Q)\desc x \,.\equiv :.\, y \in C\desc Q :.</mrow>
+                <mrow>\amp \qquad\qquad x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \mu \subset \sigma \,.\, \exists!\, \mu \cap C\desc Q \,.\supset_\mu .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \sigma :\supset_\sigma .\, y \in \sigma</mrow>
+                <mrow>\amp [\text{*257·1} \,.\, \text{*216·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·102 -->
+    <paragraphs xml:id="star-257-102">
+        <title>*257·102</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, y \in (R \ast Q)\desc x \,.\equiv :.\, y \in C\desc Q :.</mrow>
+                <mrow>\amp x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \mu \subset \sigma \,.\, \exists!\, \mu \cap C\desc Q \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\supset_\mu .\, \overrightarrow{\mathrm{seq}}_Q\desc\mu \subset \sigma :\supset_\sigma .\, y \in \sigma</mrow>
+                <mrow>\amp [\text{*257·101} \,.\, \text{*207·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·11 -->
+    <paragraphs xml:id="star-257-11">
+        <title>*257·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset .\, (R \ast Q)\desc x \subset \sigma \qquad [\text{*257·1}]</mrow>
+            </md>
+        </p>
+        <p>
+            Almost all proofs of propositions concerning <m>(R \ast Q)\desc x</m> use this proposition.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·111 -->
+    <paragraphs xml:id="star-257-111">
+        <title>*257·111</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (R \ast Q)\desc x \subset C\desc Q \qquad [\text{*257·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·12 -->
+    <paragraphs xml:id="star-257-12">
+        <title>*257·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, x \in C\desc Q \,.\equiv .\, x \in (R \ast Q)\desc x \qquad [\text{*257·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·121 -->
+    <paragraphs xml:id="star-257-121">
+        <title>*257·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\, y \in (R \ast Q)\desc x \,.\supset .\, \overleftarrow{R}\desc y \subset (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, yRz \,.\supset :\, x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma :\, yRz \,.\, z \in C\desc Q :</mrow>
+                <mrow>\amp [\text{*37·1}] \qquad\qquad\qquad\quad \supset :\, z \in C\desc Q :\, x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, z \in \sigma :</mrow>
+                <mrow>\amp [\text{*257·1}] \qquad\qquad\qquad \supset :\, z \in (R \ast Q)\desc x :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 88 (PDF 102) -->
+    <!-- Original: *257·122 -->
+    <paragraphs xml:id="star-257-122">
+        <title>*257·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\, \mu \subset (R \ast Q)\desc x \,.\supset .\, \breve{R}\pdesc\mu \subset (R \ast Q)\desc x \qquad [\text{*257·121}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·123 -->
+    <paragraphs xml:id="star-257-123">
+        <title>*257·123</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \breve{R}\pdesc(R \ast Q)\desc x \subset (R \ast Q)\desc x \qquad [\text{*257·122}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·124 -->
+    <paragraphs xml:id="star-257-124">
+        <title>*257·124</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \breve{R}_*\pdesc(R \ast Q)\desc x \subset (R \ast Q)\desc x \qquad [\text{*257·123}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·125 -->
+    <paragraphs xml:id="star-257-125">
+        <title>*257·125</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\, x \in C\desc Q \,.\supset .\, \overleftarrow{R_*}\desc x \subset (R \ast Q)\desc x \qquad [\text{*257·12·124}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·126 -->
+    <paragraphs xml:id="star-257-126">
+        <title>*257·126</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\, x \in \mathrm{D}\desc R \,.\sim(xRx) \,.\supset .\, (R \ast Q)\desc x \mathrel{\sim\in} 0 \cup 1 \qquad [\text{*257·125}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·13 -->
+    <paragraphs xml:id="star-257-13">
+        <title>*257·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Last line: "y ∈ (R*Q)'μ" is as printed (600 dpi), where (R*Q)'x is expected. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·101} \,.\, \text{*10·1} \,.\, \text{*22·1} \,.\supset \vdash ::\, \mu \subset (R \ast Q)\desc x \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset .\, \mu \subset \sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Fact} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset .\, \mu \subset \sigma \,.\, \exists!\, \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*10·1} \,.\, \text{*257·111} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset :\, \mathrm{Hp} \,.\, \mu \subset \sigma \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in \sigma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash ::\, \mathrm{Hp} \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset :.</mrow>
+                <mrow>\amp \qquad\qquad x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset .\, y \in \sigma \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*10·11·21} \,.\, \text{*257·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in (R \ast Q)\desc\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A stray point after "Hp . ⊃ :." in step (2), and a stray mark after "(3)". -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·131 -->
+    <paragraphs xml:id="star-257-131">
+        <title>*257·131</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \delta_Q\desc(R \ast Q)\desc x \subset (R \ast Q)\desc x \qquad [\text{*257·13} \,.\, \text{*216·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·132 -->
+    <paragraphs xml:id="star-257-132">
+        <title>*257·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \subset \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \,.\supset .\, \mathrm{lt}_Q\pdesc\kappa \subset (R \ast Q)\desc x \qquad [\text{*257·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·14 -->
+    <paragraphs xml:id="star-257-14">
+        <title>*257·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, (R \ast Q)\desc x \subset \overleftarrow{Q_*}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Step (2): the page shows a comma-like speck after the second "⊃ ."; a stray mark in the right margin by "Dem." -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·163} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc\overleftarrow{Q_*}\desc x \subset \overleftarrow{Q_*}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·15} \,.\supset \vdash :\, \mu \subset \overleftarrow{Q_*}\desc x \,.\, z \mathrel{\mathrm{lt}_Q} \mu \,.\, \exists!\, \mu \,.\supset .\, z \in p\desc\overleftarrow{Q}\pdesc\mu \,.\, \exists!\, \mu \,.\, \mu \subset \overleftarrow{Q_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*40·61} \,.\, \text{*90·163}] \qquad\qquad\qquad\qquad\qquad \supset .\, z \in \breve{Q}\pdesc\mu \,.\, \breve{Q}\pdesc\mu \subset \overleftarrow{Q_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*22·46}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, z \in \overleftarrow{Q_*}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*257·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in C\desc Q \,.\supset .\, (R \ast Q)\desc x \subset \overleftarrow{Q_*}\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·261·29} \,.\, \text{*60·33} \,.\, (\text{*216·01}) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc(-C\desc Q) = \Lambda \,.\, \delta_Q\desc(-C\desc Q) = \Lambda \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*257·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} C\desc Q \,.\supset .\, (R \ast Q)\desc x \subset -C\desc Q \,.</mrow>
+                <mrow>\amp [\text{*257·111}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (R \ast Q)\desc x = \Lambda \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·141 -->
+    <paragraphs xml:id="star-257-141">
+        <title>*257·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \breve{R}\pdesc C\desc Q \cup \delta_Q\desc C\desc Q \subset C\desc Q \qquad [\text{*216·111} \,.\, \text{*37·201·16}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 89 (PDF 103) -->
+    <!-- Original: *257·142 -->
+    <paragraphs xml:id="star-257-142">
+        <title>*257·142</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} Q \,.\, x \in C\desc Q \,.\supset .\, (R \ast Q)\desc x = \hat{y}\,\{x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \hat{y}\,\{x \in \sigma \,.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset_\sigma .\, y \in \sigma\} \subset C\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·15 -->
+    <paragraphs xml:id="star-257-15">
+        <title>*257·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, y \in (R \ast Q)\desc x \,.\, z \in (R \ast Q)\desc y \,.\supset .\, z \in (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·1} \,.\supset \vdash :.\, \breve{R}\pdesc\sigma \cup \delta_Q\desc\sigma \subset \sigma \,.\supset :\, x \in \sigma \,.\supset .\, y \in \sigma :\, y \in \sigma \,.\supset .\, z \in \sigma :</mrow>
+                <mrow>\amp [\mathrm{Syll}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, x \in \sigma \,.\supset .\, z \in \sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·16 -->
+    <paragraphs xml:id="star-257-16">
+        <title>*257·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, x \in C\desc Q - \mathrm{D}\desc R \,.\supset .\, (R \ast Q)\desc x = \iota\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray point at the left of the line [*206·42], and one by the line ⊢ . (2) . (4). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·12} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in (R \ast Q)\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·261·29} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc\iota\desc x = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·18} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\iota\desc x \,.\supset .\, xQx \,.</mrow>
+                <mrow>\amp [\text{*206·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \overrightarrow{\mathrm{seq}}_Q\desc\iota\desc x = \Lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*216·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \delta_Q\desc\iota\desc x = \Lambda \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc\iota\desc x \cup \delta_Q\desc\iota\desc x \subset \iota\desc x \,.</mrow>
+                <mrow>\amp [\text{*257·11}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, (R \ast Q)\desc x \subset \iota\desc x \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We now begin the proof (completed in <xref ref="star-257-34" text="custom">*257·34</xref>) that under certain circumstances
+            <m>Q_{Rx} \in \Omega</m>. We first prove that the class <m>\sigma</m> introduced in <xref ref="star-257-2" text="custom">*257·2</xref> is
+            transfinitely hereditary, and this requires as a preliminary the proof that
+            if <m>y \in \sigma</m>, the class <m>\overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y</m> is transfinitely hereditary. This
+            preliminary is provided by <xref ref="star-257-2" text="custom">*257·2</xref><xref ref="star-257-21" text="custom">·21</xref>. The hypothesis of <xref ref="star-257-2" text="custom">*257·2</xref> is not all
+            used in <xref ref="star-257-2" text="custom">*257·2</xref>, but is introduced because it is required in the set of propositions
+            of which this is the first.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·2 -->
+    <paragraphs xml:id="star-257-2">
+        <title>*257·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, Q \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.</mrow>
+                <mrow>\amp \sigma = (R \ast Q)\desc x \cap p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x \cap \hat{y}\,\{zQ_{Rx}y \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z\} \,.\supset :</mrow>
+                <mrow>\amp y \in \sigma \,.\, z \in \overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \,.\, z \in \mathrm{D}\desc R \,.\supset .\, \breve{R}\desc z \in \overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- "*37·62": the 7 is damaged on the page.  The signature mark "7" at the foot of the page is omitted. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·163} \,.\, \text{*37·62} \,.\, \text{*257·123} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, R \mathrel{\dot{\subset}} Q \,.\, \mathrm{E}!\, \breve{R}\desc z \,.\supset :\, z \in \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \,.\supset .\, \breve{R}\desc z \in \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*30·37} \,.\supset \vdash :\, \mathrm{E}!\, \breve{R}\desc z \,.\, z = y \,.\supset .\, \breve{R}\desc z = \breve{R}\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·18} \,.\, \text{*91·52} \,.\, \text{*32·182} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \,.\, z \in \overrightarrow{Q_{Rx}}\desc y \,.\supset .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \,.\, y \in \overleftarrow{Q_{Rx}}\desc z \,.</mrow>
+                <mrow>\amp [\text{*13·13}] \qquad\qquad\qquad\qquad\qquad \supset .\, y \in \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \,.</mrow>
+                <mrow>\amp [\text{*32·182}] \qquad\qquad\qquad\qquad\quad\, \supset .\, \breve{R}\desc z \in \overrightarrow{(Q_{Rx})_*}\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*71·161} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 90 (PDF 104) -->
+    <!-- Original: *257·21 -->
+    <paragraphs xml:id="star-257-21">
+        <title>*257·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\, y \in \sigma \,.\, \mu \subset \overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \,.\, \exists!\, \mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \overrightarrow{Q_*}\desc y \cup \overleftarrow{Q_*}\desc\breve{R}\desc y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*201·14·15} \,.\, \text{*206·134} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mu \cap \overleftarrow{Q_*}\desc\breve{R}\desc y \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \overleftarrow{Q_*}\desc\breve{R}\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·38} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \subset \overrightarrow{Q_*}\desc y \,.\, y \in \mu \,.\supset .\, y \in \overrightarrow{\mathrm{max}}_Q\desc\mu \,.</mrow>
+                <mrow>\amp [\text{*207·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\mu = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*40·55} \,.\, \text{*206·143} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu \subset \overrightarrow{Q}\desc y \,.\, w \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in p\desc\overleftarrow{Q}\pdesc\mu \,.\, w \mathrel{\sim\in} \breve{Q}\pdesc p\desc\overleftarrow{Q}\pdesc\mu \,.</mrow>
+                <mrow>\amp [\text{*37·1}] \qquad\qquad\qquad \supset .\sim(yQw) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·13} \,.\supset \vdash :.\, \mathrm{Hp}\,(3) \,.\, \mathrm{Hp} \,.\supset :\, yQw \,.\vee .\, wQ_*y :</mrow>
+                <mrow>\amp [(3)] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, wQ_*y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·211 -->
+    <paragraphs xml:id="star-257-211">
+        <title>*257·211</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\, y \in \sigma \,.\supset .\, (R \ast Q)\desc x \subset \overrightarrow{(Q_{Rx})_*}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in \overrightarrow{(Q_{Rx})_*}\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·2·21·11} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·22 -->
+    <paragraphs xml:id="star-257-22">
+        <title>*257·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\, y \in \sigma \,.\supset .\, \overleftarrow{Q_{Rx}}\desc y = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \,.\, \overrightarrow{(Q_{Rx})_*}\desc y = \overrightarrow{Q_{Rx}}\desc\breve{R}\desc y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray point after (2), and a stray mark in the right margin. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·211} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y = (R \ast Q)\desc x - \overrightarrow{(Q_{Rx})_*}\desc y</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overleftarrow{Q_{Rx}}\desc y \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{(Q_{Rx})_*}\desc y = \overrightarrow{Q_{Rx}}\desc\breve{R}\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            It is to be understood that <m>\overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y = \Lambda</m> if <m>\sim\mathrm{E}!\, \breve{R}\desc y</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·23 -->
+    <paragraphs xml:id="star-257-23">
+        <title>*257·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\supset .\, \breve{R}\pdesc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·22} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\supset :\, zQ\breve{R}\desc y \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·22·211} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\supset .\, (R \ast Q)\desc x = \overrightarrow{Q_{Rx}}\desc\breve{R}\desc y \cup \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\supset .\, \breve{R}\desc y \in \sigma :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition gives the first stage in the proof that <m>\sigma</m> is transfinitely
+            hereditary. The second stage, similarly, requires as a preliminary
+            the proof that if <m>\mu</m> is an existent sub-class of <m>\sigma</m> having no maximum, then
+            <md>
+                <mrow>Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+            </md>
+            is a transfinitely hereditary class. This proof is provided by <xref ref="star-257-24" text="custom">*257·24</xref><xref ref="star-257-241" text="custom">·241</xref><xref ref="star-257-242" text="custom">·242</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- page 91 (PDF 105) -->
+    <!-- Original: *257·24 -->
+    <paragraphs xml:id="star-257-24">
+        <title>*257·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\, \mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\supset .\, \breve{R}\pdesc Q_{Rx}\pdesc\mu \subset Q_{Rx}\pdesc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*91·52} \,.\, \text{*201·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, z \in Q_{Rx}\pdesc\mu \,.\supset .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \,.</mrow>
+                <mrow>\amp [\text{*37·46} \,.\, \text{*13·12}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\, \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z \cap \mu \,.</mrow>
+                <mrow>\amp [\text{*37·46}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \breve{R}\desc z \in (Q_{Rx})_*\pdesc\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·123} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \subset Q_{Rx}\pdesc\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, z \in Q_{Rx}\pdesc\mu \,.\supset .\, \breve{R}\desc z \in Q_{Rx}\pdesc\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·241 -->
+    <paragraphs xml:id="star-257-241">
+        <title>*257·241</title>
+        <p>
+            <!-- The second sign of inclusion ("Q_Rx''μ ⊂ (Q̆_Rx)*''...") is as printed (600 dpi), where ∪ is expected. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, \breve{R}\pdesc\{Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu\} \subset Q_{Rx}\pdesc\mu \subset (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·164} \,.\supset \vdash :\, R \mathrel{\dot{\subset}} Q \,.\supset .\, \breve{R}\pdesc(\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·242 -->
+    <paragraphs xml:id="star-257-242">
+        <title>*257·242</title>
+        <p>
+            <!-- Second line: the type is smudged on the page ("∃ !α", the comma-like mark after the second α, the ⊃ and the lt); -->
+            <!-- read as the same hypothesis as on PDF 99 ("α ⊂ ρ . ∃!α . ∼∃! max_Q'α . ⊃ . lt_Q'α ⊂ ρ"). -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\, \rho = Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \alpha \subset \rho \,.\, \exists!\, \alpha \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\alpha \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\alpha \subset \rho</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·15} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mu \cap p\desc\overleftarrow{Q}\pdesc\alpha \,.\, w \mathrel{\mathrm{lt}_Q} \alpha \,.\supset .\, \exists!\, \mu - \overrightarrow{Q}\desc w \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·521} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \subset \sigma \,.\supset .\, \mu - \overrightarrow{Q}\desc w \subset \overleftarrow{Q_*}\desc w \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \exists!\, \mu \cap \overleftarrow{Q_*}\desc w \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·123} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \subset Q\pdesc\mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, w \in Q_{Rx}\pdesc\mu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·24} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \mu \subset Q\pdesc\alpha \,.\, \alpha \subset Q\pdesc\mu \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\alpha = \overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*206·15} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \alpha \cap (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\supset .\, \overrightarrow{\mathrm{lt}}_Q\desc\alpha \subset (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·243 -->
+    <paragraphs xml:id="star-257-243">
+        <title>*257·243</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, (R \ast Q)\desc x = Q_{Rx}\pdesc\mu \cup p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \qquad [\text{*40·53} \,.\, \text{*205·123}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·25 -->
+    <paragraphs xml:id="star-257-25">
+        <title>*257·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, (R \ast Q)\desc x = Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \delta_Q\desc\{Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu\} \subset Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·241} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·251 -->
+    <paragraphs xml:id="star-257-251">
+        <title>*257·251</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu = p\desc\overleftarrow{Q_{Rx}}\pdesc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·25·243} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu = Q_{Rx}\pdesc\mu \cup p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.</mrow>
+                <mrow>\amp [\text{*200·53} \,.\, \text{*24·481}] \qquad\qquad\qquad \supset .\, (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu = p\desc\overleftarrow{Q_{Rx}}\pdesc\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 92 (PDF 106) -->
+    <!-- Original: *257·252 -->
+    <paragraphs xml:id="star-257-252">
+        <title>*257·252</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .\, Q_{Rx}\pdesc\mu = p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\, \exists!\, \overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·251} \,.\, \text{*37·29} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{1}</mrow>
+                <mrow>\amp [\text{*200·53} \,.\, \text{*40·62}] \qquad\qquad\qquad\qquad \supset .\, p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset (R \ast Q)\desc x - (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+                <mrow>\amp [\text{*257·251}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \subset (R \ast Q)\desc x - p\desc\overleftarrow{Q_{Rx}}\pdesc\mu</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*10·57} \,.\, \text{*257·243}] \qquad\qquad\qquad\qquad\quad\; \subset Q_{Rx}\pdesc\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·51} \,.\, \text{*40·67} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q_{Rx}\pdesc\mu \subset p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In order to complete the proof that <m>\sigma</m> is a hereditary class, we have to
+            introduce the additional hypothesis
+            <md>
+                <mrow>\mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls}.</mrow>
+            </md>
+            With the help of this hypothesis, the last stage of the proof is provided by
+            the following proposition.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·26 -->
+    <paragraphs xml:id="star-257-26">
+        <title>*257·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·2} \,.\, \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls} \,.\supset .\, \delta_Q\desc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·251·252} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mu \subset \sigma \,.\, \exists!\, \mu \,.\, \exists!\, \overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad (R \ast Q)\desc x = \overrightarrow{Q_{Rx}}\desc\mathrm{lt}_Q\desc\mu \cup \overleftarrow{(Q_{Rx})_*}\desc\mathrm{lt}_Q\desc\mu \,.\, \overrightarrow{Q_{Rx}}\desc\mathrm{lt}_Q\desc\mu = Q_{Rx}\pdesc\mu :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \supset :\, \mathrm{lt}_Q\desc\mu \in p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x :\, yQ_{Rx}\mathrm{lt}_Q\desc\mu \,.\supset_y .\, \overleftarrow{Q_{Rx}}\desc y = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc y :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \supset :\, \mathrm{lt}_Q\desc\mu \in \sigma :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·261 -->
+    <paragraphs xml:id="star-257-261">
+        <title>*257·261</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·26} \,.\supset .\, (R \ast Q)\desc x = \sigma \qquad [\text{*257·11·23·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·27 -->
+    <paragraphs xml:id="star-257-27">
+        <title>*257·27</title>
+        <p>
+            <!-- A stray mark in the right margin by the second line. -->
+            <md>
+                <mrow>\amp \vdash :\, Q \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, R \in \mathrm{Rl}\desc Q \cap \mathrm{Cls} \to 1 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \in 1 \to \mathrm{Cls} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad Q_{Rx} \in \mathrm{Ser} \,.\, Q_{Rx} = (R \mathbin{|} Q_*) \fieldlim (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- "*257·121" in the last bracket has a speck over the 2. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·261} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc x \subset p\desc\overleftrightarrow{Q}\pdesc(R \ast Q)\desc x \cap \hat{y}\,\{zQ_{Rx}y \,.\supset_z .\, \overleftarrow{Q_{Rx}}\desc z = \overleftarrow{(Q_{Rx})_*}\desc\breve{R}\desc z\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, Q_{Rx} \in \mathrm{connex} :.\, z \in \mathrm{D}\desc Q_{Rx} \,.\supset_z :\, zQ_{Rx}w \,.\equiv_w .\, zR \mathbin{|} (Q_{Rx})_* w :.</mrow>
+                <mrow>\amp [\text{*5·32} \,.\, \text{*4·71} \,.\, \text{*257·121}]</mrow>
+                <mrow>\amp \qquad\qquad \supset :.\, Q_{Rx} \in \mathrm{connex} :.\, zQ_{Rx}w \,.\equiv_{z,w} .\, z \in \mathrm{D}\desc Q_{Rx} \,.\, zR \mathbin{|} Q_* w \,.\, w \in C\desc Q_{Rx} :.</mrow>
+                <mrow>\amp [\text{*36·13} \,.\, \text{*257·121}] \supset :.\, Q_{Rx} \in \mathrm{connex} \,.\, Q_{Rx} = (R \mathbin{|} Q_*) \fieldlim (R \ast Q)\desc x ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We have thus proved that <m>Q_{Rx}</m> is a series. No additional hypothesis is
+            required to prove that it is well-ordered, as we shall now show.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·28 -->
+    <paragraphs xml:id="star-257-28">
+        <title>*257·28</title>
+        <p>
+            <!-- Second line: the arrow over the first lt_Q points to the left on the page (464 dpi); kept. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\, \overrightarrow{\mathrm{max}}_Q\desc\mu = \Lambda \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad p\desc\overleftarrow{Q_{Rx}}\pdesc\mu = (\breve{Q}_{Rx})_*\pdesc\overleftarrow{\mathrm{lt}}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \qquad [\text{*257·251·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 93 (PDF 107) -->
+    <!-- Original: *257·281 -->
+    <paragraphs xml:id="star-257-281">
+        <title>*257·281</title>
+        <p>
+            <!-- The page shows a speck over the first μ of the second line. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·28} \,.\, \mathrm{E}!\, \mathrm{lt}_Q\desc\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad p\desc\overleftarrow{Q_{Rx}}\pdesc\mu = \overleftarrow{(Q_{Rx})_*}\desc\mathrm{lt}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = \overrightarrow{Q_{Rx}}\desc\mathrm{lt}_Q\desc\mu \qquad [\text{*257·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·29 -->
+    <paragraphs xml:id="star-257-29">
+        <title>*257·29</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, x \in \mathrm{D}\desc R \,.\supset .\, C\desc Q_{Rx} = (R \ast Q)\desc x \,.\, B\desc Q_{Rx} = x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·27·126} \,.\, \text{*202·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q_{Rx} = (R \ast Q)\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·14} \,. \qquad\qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc x - \iota\desc x \subset \overleftarrow{Q_{Rx}}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·291 -->
+    <paragraphs xml:id="star-257-291">
+        <title>*257·291</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc R \,.\supset .\, Q_{Rx} = \dot{\Lambda} \qquad [\text{*257·16} \,.\, \text{*200·35}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·3 -->
+    <paragraphs xml:id="star-257-3">
+        <title>*257·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\supset .\, \mathrm{D}\desc Q_{Rx} = \mathrm{D}\desc R \cap (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck under the 2 of "*257·141". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·27} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, y \in (R \ast Q)\desc x \,.\supset :\, \exists!\, \overleftarrow{Q}\desc y \,.\equiv .\, \exists!\, \overleftarrow{Q_*}\desc\breve{R}\desc y \,.</mrow>
+                <mrow>\amp [\text{*257·141}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mathrm{E}!\, \breve{R}\desc y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·31 -->
+    <paragraphs xml:id="star-257-31">
+        <title>*257·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{seq}\,(Q_{Rx})\desc\mu = \mathrm{lt}_Q\desc\mu \qquad [\text{*257·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·32 -->
+    <paragraphs xml:id="star-257-32">
+        <title>*257·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{seq}\,(Q_{Rx})\desc\mu = \breve{R}\desc\mathrm{max}\,(Q_{Rx})\desc\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \subset \mathrm{D}\desc R \,.</mrow>
+                <mrow>\amp [\text{*257·27} \,.\, \mathrm{Transp}] \qquad \supset .\, \overrightarrow{Q_*}\desc\mathrm{max}\,(Q_{Rx})\desc\mu = \overrightarrow{Q}\desc\breve{R}\desc\mathrm{max}\,(Q_{Rx})\desc\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·33 -->
+    <paragraphs xml:id="star-257-33">
+        <title>*257·33</title>
+        <p>
+            <!-- A stray point at the right end of the bracket line. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\mu</mrow>
+                <mrow>\amp [\text{*257·31·32}]</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition together with <xref ref="star-257-27" text="custom">*257·27</xref> shows that <m>Q_{Rx}</m> is well-ordered,
+            in virtue of *250·123<!-- XREF: star-250, *250·123 -->.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·34 -->
+    <paragraphs xml:id="star-257-34">
+        <title>*257·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\supset .\, Q_{Rx} \in \Omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Step (2): "seq_P" is as printed (600 dpi), where seq (Q_Rx) is expected.  A stray mark beside (3). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·291} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc R \,.\supset .\, Q_{Rx} \in \Omega \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·29} \,.\, \text{*206·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset .\, \mathrm{seq}_P\desc\Lambda = x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*257·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset :\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset_\mu .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\mu :</mrow>
+                <mrow>\amp [\text{*257·29} \,.\, \text{*206·131}] \supset :\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc(\mu \cap C\desc Q_{Rx}) \,.\supset_\mu .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\mu :</mrow>
+                <mrow>\amp [\text{*250·123} \,.\, \text{*257·27}] \supset :\, Q_{Rx} \in \Omega \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 94 (PDF 108) -->
+    <!-- Original: *257·35 -->
+    <paragraphs xml:id="star-257-35">
+        <title>*257·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\supset .\, R \fieldlim (R \ast Q)\desc x = (Q_{Rx})_1 \,.\, R \fieldlim (R \ast Q)\desc x \in 1 \to 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Step (1): the page shows a speck over the ι of "ι'y". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·32} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, y \in \mathrm{D}\desc Q_{Rx} \,.\supset .\, \mathrm{seq}\,(Q_{Rx})\desc\iota\desc y = \breve{R}\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*206·43} \,.\, \text{*204·7} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·36 -->
+    <paragraphs xml:id="star-257-36">
+        <title>*257·36</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, x \in \mathrm{D}\desc R \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad C\desc Q_{Rx} = (R \ast Q)\desc x \,.\, \convdom\desc Q_{Rx} = (R \ast Q)\desc x - \iota\desc x \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad B\desc Q_{Rx} = x \,.\, \overrightarrow{B}\desc\breve{Q}_{Rx} = (R \ast Q)\desc x - \mathrm{D}\desc R \qquad [\text{*257·29·3}]</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are concerned in showing that a relation <m>P</m>
+            which satisfies the hypothesis of <xref ref="star-257-5" text="custom">*257·5</xref> is identical with <m>Q_{Rx}</m>, thus showing
+            that this hypothesis is sufficient to determine <m>P</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·5 -->
+    <paragraphs xml:id="star-257-5">
+        <title>*257·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, P \in \mathrm{trans} \,.\, C\desc P \subset (R \ast Q)\desc x \,.\, P \mathbin{\dot{-}} P^2 = R \fieldlim (R \ast Q)\desc x \,.</mrow>
+                <mrow>\amp \mathrm{lt}_P \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x = \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x \,.\supset .\, P \mathrel{\dot{\subset}} J \,.\, C\desc P = (R \ast Q)\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            The above hypothesis is not all necessary for the present proposition,
+            but it is necessary for the series of propositions of which this is the first.
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark in the right margin by the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*37·41} \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{D}\desc(P \mathbin{\dot{-}} P^2) = R\pdesc(R \ast Q)\desc x \cap (R \ast Q)\desc x</mrow>
+                <mrow>\amp [\text{*257·36}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (R \ast Q)\desc x \cap \mathrm{D}\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*32·14} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{lt}}_P\desc\{(R \ast Q)\desc x \cap \mathrm{D}\desc R\} = \overrightarrow{\mathrm{lt}}_Q\desc\{(R \ast Q)\desc x \cap \mathrm{D}\desc R\}</mrow>
+                <mrow>\amp [\text{*257·36}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (R \ast Q)\desc x - \mathrm{D}\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc x \subset C\desc P \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad \supset .\, (R \ast Q)\desc x = C\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset :\, x \in \mathrm{D}\desc P \,.\supset .\, xP \mathbin{\dot{-}} P^2(\breve{R}\desc x) \,.</mrow>
+                <mrow>\amp [\text{*34·5} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad\qquad \supset .\sim(xPx) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·51 -->
+    <paragraphs xml:id="star-257-51">
+        <title>*257·51</title>
+        <p>
+            <!-- A stray point after the number "*257·51." on the page. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·5} \,.\supset .\, C\desc P = \overleftarrow{P_*}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Last line: a speck over the 2 of "*257·5". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·123} \,.\, \text{*90·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc\overleftarrow{P_*}\desc x \subset \overleftarrow{P_*}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*90·13} \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{lt}_Q\pdesc\mathrm{Cl\,ex}\desc\overleftarrow{P_*}\desc x = \mathrm{lt}_P\pdesc\mathrm{Cl\,ex}\desc\overleftarrow{P_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*90·163} \,.\, \text{*40·61}] \qquad\qquad\qquad\qquad \supset .\, \mathrm{lt}_Q\pdesc\mathrm{Cl\,ex}\desc\overleftarrow{P_*}\desc x \subset \overleftarrow{P_*}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc x \subset \overleftarrow{P_*}\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*257·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In order to prove <m>P = Q_{Rx}</m> we first prove <m>P \in \Omega</m>. The proof proceeds as
+            for <m>Q_{Rx}</m>, but in some points it is easier. It is merely outlined below, as it
+            closely resembles the proof for <m>Q_{Rx}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·52 -->
+    <paragraphs xml:id="star-257-52">
+        <title>*257·52</title>
+        <p>
+            <!-- Second line: a stray comma-like mark before σ; the second sign of intersection is filled in (damaged) on the -->
+            <!-- page and is read as ∩.  The class is printed in parentheses, not braces. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·5} \,.</mrow>
+                <mrow>\amp \qquad \sigma = C\desc P \cap p\desc\overleftrightarrow{P}\pdesc C\desc P \cap \hat{y}\,(zPy \,.\supset_z .\, \overleftarrow{P}\desc z = \overleftarrow{P_*}\desc\breve{R}\desc z) \,.\supset .\, \breve{R}\pdesc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <!-- page 95 (PDF 109) -->
+        <p>
+            <em>Dem.</em>
+            <!-- First line: the point in "*201·18" is missing on the page ("*201 18"). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*34·5} \,.\, \mathrm{Transp} \,.\, \text{*201·18} \,.\supset \vdash :.\, P_1 = R \fieldlim (R \ast Q)\desc x \,.\, y \in p\desc\overleftrightarrow{P}\pdesc C\desc P \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad zP(\breve{R}\desc y) \,.\supset .\sim(yPz) :\, zP_*y \,.\supset .\, zP(\breve{R}\desc y) :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad \supset :\, zP(\breve{R}\desc y) \,.\equiv .\, zP_*y \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            As in <xref ref="star-257-2" text="custom">*257·2</xref><xref ref="star-257-21" text="custom">·21</xref>, using <m>\mathrm{lt}_P \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x = \mathrm{lt}_Q \restriction \mathrm{Cl\,ex}\desc(R \ast Q)\desc x</m>, we prove
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\, \rho = \overrightarrow{P_*}\desc y \cup \overleftarrow{P_*}\desc\breve{R}\desc y \,.\supset .\, \breve{R}\pdesc\rho \subset \rho \,.\, \delta_Q\desc\rho \subset \rho \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (R \ast Q)\desc x = \overrightarrow{P_*}\desc y \cup \overleftarrow{P_*}\desc\breve{R}\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\supset .\, \overleftarrow{P}\desc y = \overleftarrow{P_*}\desc\breve{R}\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \cap \mathrm{D}\desc R \,.\supset .\, \breve{R}\desc y \in \sigma :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·521 -->
+    <paragraphs xml:id="star-257-521">
+        <title>*257·521</title>
+        <p>
+            <!-- The last μ is damaged on the page. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·52} \,.\, \mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_P\desc\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (R \ast Q)\desc x = P\pdesc\mu \cup \breve{P}_*\pdesc\overrightarrow{\mathrm{lt}}_P\desc\mu</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *257·25, by similar stages}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·53 -->
+    <paragraphs xml:id="star-257-53">
+        <title>*257·53</title>
+        <p>
+            <!-- The second P carries a stray mark on the page. -->
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,\text{*257·5} \,.\supset :\, P \in \mathrm{Ser} :\, z \in \mathrm{D}\desc P \,.\supset_z .\, \overleftarrow{P}\desc z = \overleftarrow{P_*}\desc\breve{R}\desc z</mrow>
+                <mrow>\amp [\text{Proof as in *257·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·54 -->
+    <paragraphs xml:id="star-257-54">
+        <title>*257·54</title>
+        <p>
+            <!-- A stray point at the left of the number. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·5} \,.\supset .\, P \in \Omega \qquad [\text{Proof as in *257·34}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·55 -->
+    <paragraphs xml:id="star-257-55">
+        <title>*257·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·5} \,.\, \sigma = \hat{y}\,(\overrightarrow{P}\desc y = \overrightarrow{Q_{Rx}}\desc y) \,.\supset .\, \breve{R}\pdesc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·53} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in C\desc P \,.\supset .\, \overrightarrow{P}\desc\breve{R}\desc y = C\desc P - \overleftarrow{P_*}\desc\breve{R}\desc y</mrow>
+                <mrow>\amp [\text{*257·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = C\desc P - \overleftarrow{P}\desc y</mrow>
+                <mrow>\amp [\text{*257·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{P}\desc y \cup \iota\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, y \in \sigma \,.\supset .\, \overrightarrow{P}\desc\breve{R}\desc y = \overrightarrow{Q_{Rx}}\desc y \cup \iota\desc y</mrow>
+                <mrow>\amp [\text{*257·22}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{Q_{Rx}}\desc\breve{R}\desc y :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·551 -->
+    <paragraphs xml:id="star-257-551">
+        <title>*257·551</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·55} \,.\supset .\, \delta_Q\desc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·53} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \subset \sigma \,.\, \exists!\, \mu \,.\, z = \mathrm{lt}_Q\desc\mu \,.\supset .\, \overrightarrow{P}\desc z = \{(R \ast Q)\desc x \cap \mu\} \cup P\pdesc\mu</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; = \{(R \ast Q)\desc x \cap \mu\} \cup Q_{Rx}\pdesc\mu</mrow>
+                <mrow>\amp [\text{*257·27}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{Q_{Rx}}\desc z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *257·56 -->
+    <paragraphs xml:id="star-257-56">
+        <title>*257·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·5} \,.\supset .\, P = Q_{Rx}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*257·51·54} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\desc x = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*257·36}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \overrightarrow{P}\desc x = \overrightarrow{Q_{Rx}}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*257·55·551} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, y \in C\desc P \,.\supset_y .\, \overrightarrow{P}\desc y = \overrightarrow{Q_{Rx}}\desc y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            This proves that the conditions in the hypothesis of <xref ref="star-257-5" text="custom">*257·5</xref> are sufficient
+            to determine <m>P</m>.
+        </p>
+    </paragraphs>
 </chapter>
