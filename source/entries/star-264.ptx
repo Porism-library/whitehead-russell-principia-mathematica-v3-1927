@@ -2,7 +2,1237 @@
 <!-- Original: *264. Derivatives of well-ordered series -->
 <chapter xml:id="star-264" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Derivatives of well-ordered series</title>
-    <p>
-        Not yet transcribed (printed pages 156-168).
-    </p>
+    <!-- page 156 (PDF 170) -->
+    <!-- The scan prints the heading "*264. DERIVATIVES OF WELL-ORDERED SERIES." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-262.  References inside the formulae (the brackets of a proof) are kept as text. -->
+    <!-- Signs: the derivative is \nabla (∇‘P); the sign with a barb at the top and at the foot (P ⫡ α, P ⫡ ; κ) is the book's -->
+    <!-- \fieldlim, as in star-253; the hook of domain limitation printed after a class (α ↿ P) is \upharpoonleft, as in star-261. -->
+    <!-- The interval signs are the book's \ivlboth (x ⊢⊣ y) and \ivlright (x ⊣ y); the open interval P(x − y) is a plain minus. -->
+
+    <!-- Original: italic heading "Summary of *264." -->
+    <paragraphs xml:id="star-264-summary">
+        <title>Summary of *264</title>
+
+        <p>
+            The principal purpose of the present number is to show that every
+            infinite well-ordered series is the sum of a series of progressions followed
+            by a finite tag, which may be null. For this purpose, we proceed as follows:
+            If <m>x</m> is any member of <m>C\desc P</m>, it must belong to the family, with respect
+            to <m>P_1</m>, of some member of <m>C\desc P - \convdom\desc P_1</m>, unless <m>x = B\desc\breve{P}</m> and <m>B\desc\breve{P} \mathrel{\sim\in} \convdom\desc P_1</m>.
+            Assuming that we have either <m>\sim\mathrm{E}!\, B\desc\breve{P}</m> or <m>B\desc\breve{P} \in \convdom\desc P_1</m>, and assuming
+            further that <m>P</m> is an infinite well-ordered series other than a progression,
+            it follows that every member of <m>C\desc P</m> belongs to the family, with respect
+            to <m>P_1</m>, of some member of <m>C\desc\nabla\desc P</m>, because, by *216·611<!-- XREF: Volume II, *216·611, not in this book -->, <m>C\desc\nabla\desc P = \mathrm{D}\desc P_1 - \convdom\desc P_1</m>
+            in the circumstances contemplated (<xref ref="star-264-15" text="custom">*264·15</xref>). Now <m>P</m> limited to any one
+            family with respect to <m>P_1</m> is a progression, unless that family includes <m>B\desc\breve{P}</m>;
+            and if it includes <m>B\desc\breve{P}</m>, it is finite. Hence our proposition follows.
+            <!-- A speck after "tag" makes the comma look doubled; not part of the text. -->
+        </p>
+
+        <p>
+            An important consequence of the above proposition is that every cardinal
+            which is not inductive and is applicable to classes that can be well-ordered is
+            a multiple of <m>\aleph_0</m> (<xref ref="star-264-48" text="custom">*264·48</xref>).
+        </p>
+
+        <p>
+            For the purposes of this number we need a notation for the series of
+            series each of which consists of the family of some member of <m>C\desc\nabla\desc P</m>. We
+            therefore put
+            <md>
+                <mrow>P_{\mathrm{pr}} = P \fieldlim \pmsemi \overleftarrow{(P_1)_*} \pmsemi \nabla\desc P \quad \mathrm{Dft}\ [\text{*264}].</mrow>
+            </md>
+            Here <q>pr</q> is intended to suggest <q>progression.</q> When <m>P \in \Omega\,\mathrm{infin} - \omega</m>,
+            <m>P_{\mathrm{pr}}</m> is the series of progressions (possibly ending in a finite tag) whose
+            sum is <m>P</m> (or <m>P \fieldlim \mathrm{D}\desc P</m>, in one case). Before using this definition, some
+            preliminary considerations are necessary. <m>\nabla\desc P</m> is the series of limit-points
+            of <m>P</m>, including <m>B\desc P</m>. In order that <m>\nabla\desc P</m> may exist, there must be at
+            least one limit-point besides <m>B\desc P</m>. Now the limit-points of a series are
+            <m>C\desc P - \convdom\desc P_1</m>, <em>i.e.</em> the limit-points other than <m>B\desc P</m> are <m>\convdom\desc P - \convdom\desc P_1</m> (*216·21<!-- XREF: Volume II, *216·21, not in this book -->).
+            Hence when <m>B\desc P</m> exists and <m>\convdom\desc P - \convdom\desc P_1</m> exists, <m>\nabla\desc P</m> exists. Hence by
+            *263·49<!-- XREF: star-263, *263·49 -->,
+            <md>
+                <mrow>\text{*264·13.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \dot{\exists}!\, \nabla\desc P \,.\equiv .\, P \in \Omega\,\mathrm{infin} - \omega</mrow>
+            </md>
+            <!-- page 157 (PDF 171) -->
+            <em>I.e.</em> a well-ordered series whose derivative exists is one which is infinite
+            and not a progression. We have similarly
+            <md>
+                <mrow>\text{*264·14.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\supset .\, C\desc\nabla\desc P = C\desc P - \convdom\desc P_1</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\text{*264·12.}\quad \vdash :\, P \in \Omega \,.\supset .\, \convdom\desc\nabla\desc P = \convdom\desc P - \convdom\desc P_1</mrow>
+            </md>
+        </p>
+
+        <p>
+            We next proceed (<xref ref="star-264-2" text="custom">*264·2</xref><mdash/><xref ref="star-264-261" text="custom">·261</xref>) to study the posterity of a term <m>x</m>
+            with respect to <m>P_1</m>, <em>i.e.</em> the series <m>P \fieldlim \overleftarrow{(P_1)_*}\desc x</m>. We show that if this series
+            has a last term, it is finite (<xref ref="star-264-21" text="custom">*264·21</xref>), and ends with <m>B\desc\breve{P}</m> (<xref ref="star-264-2" text="custom">*264·2</xref>), while
+            if not, and if <m>x \in C\desc P_1</m>, <em>i.e.</em> if <m>x</m> has either an immediate successor or an
+            immediate predecessor, the series is a progression (<xref ref="star-264-22" text="custom">*264·22</xref>). Hence we have
+            <md>
+                <mrow>\amp \text{*264·23.}\quad \vdash :.\, P \in \Omega \,.\, x \in C\desc\nabla\desc P \cap C\desc P_1 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\equiv .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Moreover, if <m>x \in C\desc P_1</m>, the ancestry of <m>x</m> with respect to <m>P_1</m> must end with
+            a member of the derivative of <m>P</m>, <em>i.e.</em>
+            <md>
+                <mrow>\text{*264·233.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, x \in C\desc P_1 \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \in C\desc\nabla\desc P</mrow>
+            </md>
+        </p>
+
+        <p>
+            We thus arrive at the result that if <m>P</m> has a last term, so has <m>\nabla\desc P</m>
+            (<xref ref="star-264-24" text="custom">*264·24</xref>), and if <m>x</m> is any member of the derivative except the last, the
+            series <m>P \fieldlim \overleftarrow{(P_1)_*}\desc x</m> is a progression (<xref ref="star-264-25" text="custom">*264·25</xref>), while if <m>x</m> is the last term of
+            the derivative, and the series <m>P</m> has a last term, then <m>P \fieldlim \overleftarrow{(P_1)_*}\desc x</m> is finite
+            (<xref ref="star-264-252" text="custom">*264·252</xref>). Moreover the supposition that <m>P</m> ends with a member of the
+            derivative is equivalent to the supposition that <m>P</m> ends with a term which
+            has no immediate predecessor (<xref ref="star-264-26" text="custom">*264·26</xref>).
+        </p>
+
+        <p>
+            We now proceed (<xref ref="star-264-3" text="custom">*264·3</xref><mdash/><xref ref="star-264-403" text="custom">·403</xref>) to consider the relation <m>P_{\mathrm{pr}}</m> defined
+            above. If we take any term <m>y</m> in a well-ordered series, there is some term
+            <m>x</m> belonging to <m>C\desc P - \convdom\desc P_1</m> such that the family of <m>y</m> with respect to <m>P_1</m>
+            is the posterity of <m>x</m>. This results from <xref ref="star-264-233" text="custom">*264·233</xref> above. Thus we may
+            divide the field of <m>P</m> into mutually exclusive stretches, each of which is the
+            posterity of some member of <m>C\desc P - \convdom\desc P_1</m> with respect to <m>P_1</m>. The series of
+            series thus obtained is <m>P_{\mathrm{pr}}</m>. There is an exceptional case, when the series
+            ends in a term having no immediate predecessor, for then the posterity of
+            this term with respect to <m>P_1</m> is null, and therefore <m>P_{\mathrm{pr}}</m> omits this term.
+            Otherwise, we shall have <m>\Sigma\desc P_{\mathrm{pr}} = P</m>; <em>i.e.</em> we have
+            <md>
+                <mrow>\amp \text{*264·39.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\supset .\, \Sigma\desc P_{\mathrm{pr}} = P</mrow>
+                <mrow>\amp \text{*264·391.}\quad \vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, \Sigma\desc P_{\mathrm{pr}} = P \fieldlim \mathrm{D}\desc P</mrow>
+            </md>
+            Moreover we have
+            <md>
+                <mrow>\text{*264·36.}\quad \vdash :\, P \in \Omega \,.\supset .\, P_{\mathrm{pr}} \mathrel{\mathrm{smor}} \nabla\desc P \,.\, P_{\mathrm{pr}} \in \mathrm{Rel}^2\,\mathrm{excl}</mrow>
+            </md>
+        </p>
+
+        <!-- page 158 (PDF 172) -->
+        <p>
+            From what was proved earlier we know that, assuming <m>P \in \Omega</m>, we have
+            <m>\mathrm{D}\desc P_{\mathrm{pr}} \subset \omega</m> (<xref ref="star-264-401" text="custom">*264·401</xref>); if <m>P</m> has no last term, <m>C\desc P_{\mathrm{pr}} \subset \omega</m>; if <m>P</m> is infinite and
+            has a last term, <m>B\desc\breve{P}_{\mathrm{pr}}</m> is finite, and if the last term of <m>P</m> belongs to <m>C\desc\nabla\desc P</m>,
+            <m>B\desc\breve{P}_{\mathrm{pr}} = \dot{\Lambda}</m>. Hence, using *251·63<!-- XREF: star-251, *251·63 -->, which assures us that, in virtue of
+            <xref ref="star-264-36" text="custom">*264·36</xref> above, if <m>C\desc P_{\mathrm{pr}} \subset \omega</m>, <m>\Sigma\desc P_{\mathrm{pr}}</m> is a multiple of <m>\omega</m>, we find (<xref ref="star-264-44" text="custom">*264·44</xref>) that
+            every well-ordered series has an ordinal number of the form <m>(\alpha \mathbin{\dot{\times}} \omega) \dot{+} \beta</m>,
+            where <m>\alpha</m> and <m>\beta</m> may be any ordinals, including <m>0_r</m> and <m>\dot{1}</m> (putting <m>\dot{1} \mathbin{\dot{\times}} \alpha = \alpha</m> to
+            avoid exceptional cases). The above account omits the exceptional cases,
+            which require special treatment and render the proof long; but in the end
+            the above simple result is obtained.
+        </p>
+
+        <p>
+            Since a multiple of <m>\aleph_0</m> is not increased by the addition of an inductive
+            cardinal, it follows (<xref ref="star-264-44" text="custom">*264·44</xref>) that the cardinal number of the field of an
+            infinite well-ordered series is always a multiple of <m>\aleph_0</m> (<xref ref="star-264-47" text="custom">*264·47</xref>). Hence
+            if all classes can be well-ordered, all cardinals which are not inductive are
+            multiples of <m>\aleph_0</m>. In virtue of Zermelo's theorem, the same result follows if
+            the multiplicative axiom is true.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *264·01 -->
+    <paragraphs xml:id="star-264-01">
+        <title>*264·01</title>
+        <p>
+            <md>
+                <mrow>P_{\mathrm{pr}} = P \fieldlim \pmsemi \overleftarrow{(P_1)_*} \pmsemi \nabla\desc P \quad \mathrm{Dft}\ [\text{*264}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·11 -->
+    <paragraphs xml:id="star-264-11">
+        <title>*264·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, \dot{\exists}!\, \mathrm{sgm}\desc P \,.\equiv .\, P \in \Omega\,\mathrm{infin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*263·51} \,. \qquad\qquad \supset \vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, \dot{\exists}!\, \mathrm{sgm}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*212·152} \,.\, \text{*211·41} \,.\supset \vdash :\, P \in \Omega \,.\, \dot{\exists}!\, \mathrm{sgm}\desc P \,.\supset .\, \exists!\, \mathrm{sect}\desc P - \iota\desc\Lambda - \convdom\desc\mathrm{max}_P \,.</mrow>
+                <mrow>\amp [\text{*261·28} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad\qquad \supset .\, P \in \Omega\,\mathrm{infin} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·12 -->
+    <paragraphs xml:id="star-264-12">
+        <title>*264·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \convdom\desc\nabla\desc P = \convdom\desc P - \convdom\desc P_1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*216·61} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \convdom\desc\nabla\desc P = \convdom\desc P - \convdom\desc P_1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*216·612} \,.\, \text{*33·241} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, \convdom\desc\nabla\desc P = \Lambda \,.\, \convdom\desc P - \convdom\desc P_1 = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·13 -->
+    <paragraphs xml:id="star-264-13">
+        <title>*264·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, \dot{\exists}!\, \nabla\desc P \,.\equiv .\, P \in \Omega\,\mathrm{infin} - \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, \nabla\desc P \,.\equiv .\, \exists!\, \convdom\desc P - \convdom\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*263·49}] \qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, P \in \Omega\,\mathrm{infin} - \omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·14 -->
+    <paragraphs xml:id="star-264-14">
+        <title>*264·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\supset .\, C\desc\nabla\desc P = C\desc P - \convdom\desc P_1 \qquad [\text{*264·13} \,.\, \text{*216·611}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·15 -->
+    <paragraphs xml:id="star-264-15">
+        <title>*264·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega\,\mathrm{infin} - \omega :\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\vee .\, B\desc\breve{P} \in \convdom\desc P_1 :\supset .\, C\desc\nabla\desc P = \overrightarrow{B}\desc P_1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·14} \,.\, \text{*93·103} \,.\supset \vdash :\, \mathrm{Hp} \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc\nabla\desc P = C\desc P - \convdom\desc P_1 \,.\, C\desc P = \mathrm{D}\desc P \,.</mrow>
+                <mrow>\amp [\text{*93·101} \,.\, \text{*250·21}] \qquad\qquad\qquad\qquad\quad \supset .\, C\desc\nabla\desc P = \overrightarrow{B}\desc P_1 \tag{1}</mrow>
+            </md>
+            <!-- page 159 (PDF 173) -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*93·101} \,. \qquad \supset \vdash :\, B\desc\breve{P} \in \convdom\desc P_1 \,.\supset .\, C\desc P - \convdom\desc P_1 \subset \mathrm{D}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*264·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \in \convdom\desc P_1 \,.\supset .\, C\desc\nabla\desc P = \mathrm{D}\desc P - \convdom\desc P_1</mrow>
+                <mrow>\amp [\text{*93·101} \,.\, \text{*250·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{B}\desc P_1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·2 -->
+    <paragraphs xml:id="star-264-2">
+        <title>*264·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\supset .\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x = B\desc\breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·42·46} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{seq}}_P\desc\overleftarrow{(P_1)_*}\desc x = \overleftarrow{P_1}\desc\mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*90·16}] \qquad\qquad\qquad\quad \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\overleftarrow{(P_1)_*}\desc x \subset \overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*206·2}] \qquad\qquad\qquad\quad \supset .\, \overrightarrow{\mathrm{seq}}_P\desc\overleftarrow{(P_1)_*}\desc x = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*250·126}] \qquad\qquad\quad\ \ \supset .\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x = B\desc\breve{P} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·21 -->
+    <paragraphs xml:id="star-264-21">
+        <title>*264·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \Omega\,\mathrm{fin} \,.\, P\,(x \ivlboth B\desc\breve{P}) \in \mathrm{Cls\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*200·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \overleftarrow{(P_1)_*}\desc x = \iota\desc x \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x = \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \overleftarrow{(P_1)_*}\desc x \neq \iota\desc x \,.\supset .\, x P_{\mathrm{fn}}\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*260·11}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P\,\{x \ivlboth \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x\} \in \mathrm{Cls\,induct} \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*205·2}] \qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, C\desc P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*264·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·22 -->
+    <paragraphs xml:id="star-264-22">
+        <title>*264·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\sim\mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\, x \in C\desc P_1 \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·32·34·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{P \fieldlim \overleftarrow{(P_1)_*}\desc x\}_1 = \{\overleftarrow{(P_1)_*}\desc x\} \upharpoonleft P_1 \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*122·52}] \qquad\qquad\qquad\qquad\quad\ \supset .\, \{P \fieldlim \overleftarrow{(P_1)_*}\desc x\}_1 \in \mathrm{Prog} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*260·33} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, [\{P \fieldlim \overleftarrow{(P_1)_*}\desc x\}_1]_{\mathrm{po}} = P \fieldlim \overleftarrow{(P_1)_*}\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*263·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·221 -->
+    <paragraphs xml:id="star-264-221">
+        <title>*264·221</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, x\,(\nabla\desc P)\,y \,.\supset .\, P\,(x - y) \mathrel{\sim\in} \mathrm{Cls\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*207·34} \,.\, \text{*216·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x P^2 y \,.\, y = \mathrm{lt}_P\desc\overrightarrow{P}\desc y \,.</mrow>
+                <mrow>\amp [\text{*207·25}] \qquad\qquad\qquad\qquad\qquad \supset .\, x P^2 y \,.\, y = \mathrm{lt}_P\desc(\overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y) \,.</mrow>
+                <mrow>\amp [\text{*207·13}] \qquad\qquad\qquad\qquad\qquad \supset .\, x P^2 y \,.\sim\mathrm{E}!\, \mathrm{max}_P\desc(\overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y) \,.</mrow>
+                <mrow>\amp [\text{*261·26}] \qquad\qquad\qquad\qquad\qquad \supset .\, \overleftarrow{P}\desc x \cap \overrightarrow{P}\desc y \mathrel{\sim\in} \mathrm{Cls\,induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·222 -->
+    <paragraphs xml:id="star-264-222">
+        <title>*264·222</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \overleftarrow{P}\desc x \in \mathrm{Cls\,induct} \,.\supset .\, x \mathrel{\sim\in} \mathrm{D}\desc\nabla\desc P \qquad [\text{*264·221} \,.\, \mathrm{Transp}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 160 (PDF 174) -->
+    <!-- Original: *264·223 -->
+    <paragraphs xml:id="star-264-223">
+        <title>*264·223</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, P\,(x - y) \mathrel{\sim\in} \mathrm{Cls\,induct} \,.\supset .\, \exists!\, \convdom\desc\nabla\desc P \cap P\,(x \ivlright y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*261·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha) \,.\, \alpha \subset P\,(x - y) \,.\, \exists!\, \alpha \,.\sim\mathrm{E}!\, \mathrm{max}_P\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*250·122}] \qquad\quad \supset .\, (\exists\alpha) \,.\, \alpha \subset P\,(x - y) \,.\, \exists!\, \alpha \,.\, \mathrm{E}!\, \mathrm{lt}_P\desc\alpha \,.</mrow>
+                <mrow>\amp [\text{*206·213}] \qquad\quad \supset .\, (\exists\alpha) \,.\, \alpha \subset P\,(x - y) \,.\, \exists!\, \alpha \,.\, \mathrm{lt}_P\desc\alpha \in P\,(x \ivlright y) \,.</mrow>
+                <mrow>\amp [\text{*206·181}] \qquad\quad \supset .\, \exists!\, \mathrm{D}\desc\mathrm{lt}_P \cap \convdom\desc P \cap P\,(x \ivlright y) \,.</mrow>
+                <mrow>\amp [\text{*216·602}] \qquad\quad \supset .\, \exists!\, \convdom\desc\nabla\desc P \cap P\,(x \ivlright y) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A blot over the end of "Prop" in the last line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·224 -->
+    <paragraphs xml:id="star-264-224">
+        <title>*264·224</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \overleftarrow{P}\desc x \in \mathrm{Cls\,induct}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*264·223} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x - B\desc\breve{P}) \in \mathrm{Cls\,induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·225 -->
+    <paragraphs xml:id="star-264-225">
+        <title>*264·225</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, x \in C\desc P_1 \,.\supset :\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\equiv .\, \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct}</mrow>
+                <mrow>\amp \qquad [\text{*264·21·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·23 -->
+    <paragraphs xml:id="star-264-23">
+        <title>*264·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, x \in C\desc\nabla\desc P \cap C\desc P_1 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\equiv .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·2} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\supset .\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·21·222} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, x \mathrel{\sim\in} \mathrm{D}\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*93·103}] \qquad\qquad\qquad\qquad\quad \supset .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·224} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \overleftarrow{P}\desc x \in \mathrm{Cls\,induct} \,.</mrow>
+                <mrow>\amp [\text{*120·481·251}] \qquad\qquad\qquad\quad \supset .\, \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct} \,.</mrow>
+                <mrow>\amp [\text{*90·12} \,.\, \mathrm{Hp} \,.\, \text{*261·26}] \qquad\quad \supset .\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·231 -->
+    <paragraphs xml:id="star-264-231">
+        <title>*264·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, x \in C\desc\nabla\desc P - C\desc P_1 \,.\supset .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P = B\desc\breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \mathrel{\sim\in} \mathrm{D}\desc P \,.</mrow>
+                <mrow>\amp [\text{*93·103}] \qquad\qquad\quad \supset .\, x = B\desc\breve{P} \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*216·6}] \qquad\qquad\quad\ \ \supset .\, x \mathrel{\sim\in} \mathrm{D}\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*93·103}] \qquad\qquad\quad \supset .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·232 -->
+    <paragraphs xml:id="star-264-232">
+        <title>*264·232</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, x \in C\desc\nabla\desc P \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct} \,.\equiv .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            This proposition differs from <xref ref="star-264-23" text="custom">*264·23</xref> by not assuming that <m>x \in C\desc P_1</m>.
+            If <m>B\desc\breve{P}</m> has no immediate predecessor, <m>B\desc\breve{P} \in C\desc\nabla\desc P - C\desc P_1</m>, so that <m>B\desc\breve{P}</m>
+            satisfies the hypothesis of <xref ref="star-264-232" text="custom">*264·232</xref>, but not that of <xref ref="star-264-23" text="custom">*264·23</xref>.
+        </p>
+        <!-- page 161 (PDF 175) -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·13} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \overleftarrow{(P_1)_*}\desc x = \Lambda \,.\supset .\, x \mathrel{\sim\in} C\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·231}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*120·212} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·225} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \exists!\, \overleftarrow{(P_1)_*}\desc x \,.\supset :\, \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,induct} \,.\equiv .\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*264·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·233 -->
+    <paragraphs xml:id="star-264-233">
+        <title>*264·233</title>
+        <p>
+            <!-- A speck beside the dot after ω makes it look like ".‘"; read as a single dot. -->
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, x \in C\desc P_1 \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \in C\desc\nabla\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·121} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*90·172} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, y\,(P_1)_*\,x \,.\, z P_1 y \,.\supset .\, z \in \overrightarrow{(P_1)_*}\desc x \cap \overrightarrow{P}\desc y \,.</mrow>
+                <mrow>\amp [\text{*205·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, y \neq \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \,.\supset .\, y \mathrel{\sim\in} \convdom\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, y \in C\desc\nabla\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·24 -->
+    <paragraphs xml:id="star-264-24">
+        <title>*264·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{E}!\, B\desc\mathrm{Cnv}\desc\nabla\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc P_1 \,.\supset .\, B\desc\breve{P} \in C\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*216·6}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, B\desc\breve{P} = B\desc\mathrm{Cnv}\desc\nabla\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·233} \,.\, \text{*263·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \in C\desc P_1 \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc B\desc\breve{P} \in C\desc\nabla\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*205·55} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, x = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc B\desc\breve{P} \,.\supset .\, B\desc\breve{P} = \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*264·23} \,.\, (2)] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·25 -->
+    <paragraphs xml:id="star-264-25">
+        <title>*264·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, x \in \mathrm{D}\desc\nabla\desc P \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·232} \,.\, \text{*250·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{(P_1)_*}\desc x \mathrel{\sim\in} \mathrm{Cls\,induct} \,.\, x \in \mathrm{D}\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·225}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\sim\mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\, x \in \mathrm{D}\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·22}] \qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·251 -->
+    <paragraphs xml:id="star-264-251">
+        <title>*264·251</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\, x \in C\desc\nabla\desc P \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in \mathrm{D}\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·23} \,.\, \mathrm{Hp}] \qquad\quad \supset .\sim\mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.\, x \in \mathrm{D}\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·22}] \qquad\qquad\qquad \supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 162 (PDF 176) -->
+    <!-- Original: *264·252 -->
+    <paragraphs xml:id="star-264-252">
+        <title>*264·252</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\, x = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \Omega\,\mathrm{fin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in C\desc P_1 \,.\supset .\, \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*264·21}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x \in \Omega\,\mathrm{fin} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*90·14} \,. \quad \supset \vdash :\, x \mathrel{\sim\in} C\desc P_1 \,.\supset .\, P \fieldlim \overleftarrow{(P_1)_*}\desc x = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·26 -->
+    <paragraphs xml:id="star-264-26">
+        <title>*264·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\equiv .\, \mathrm{E}!\, B\desc\breve{P} \,.\, B\desc\breve{P} \mathrel{\sim\in} \convdom\desc P_1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*14·21} \,. \quad\ \supset \vdash :\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, B\desc\breve{P} \mathrel{\sim\in} \convdom\desc P_1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \mathrel{\sim\in} \convdom\desc P_1 \,.\supset .\, B\desc\breve{P} \in C\desc\nabla\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·261 -->
+    <paragraphs xml:id="star-264-261">
+        <title>*264·261</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P \in \Omega \,.\supset :\, \sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\equiv .\, C\desc P = C\desc P_1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·26} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, \sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\equiv :\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\vee .\, B\desc\breve{P} \in \convdom\desc P_1 :</mrow>
+                <mrow>\amp [\text{*202·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv :\, \overrightarrow{B}\desc\breve{P} \subset \convdom\desc P_1 :</mrow>
+                <mrow>\amp [\text{*250·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv :\, C\desc P \subset C\desc P_1 :</mrow>
+                <mrow>\amp [\text{*121·322}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv :\, C\desc P = C\desc P_1 ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·3 -->
+    <paragraphs xml:id="star-264-3">
+        <title>*264·3</title>
+        <p>
+            <!-- In the last factor the asterisk of (P_1)_* stands almost level with the letter (also in *264·321, line (3)); read as the subscript. -->
+            <md>
+                <mrow>\amp \vdash :\, Q P_{\mathrm{pr}} R \,.\equiv .\, (\exists x, y) \,.\, x\,(\nabla\desc P)\,y \,.\, Q = P \fieldlim \overleftarrow{(P_1)_*}\desc x \,.\, R = P \fieldlim \overleftarrow{(P_1)_*}\desc y</mrow>
+                <mrow>\amp \qquad [(\text{*264·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·31 -->
+    <paragraphs xml:id="star-264-31">
+        <title>*264·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, Q P_{\mathrm{pr}} R \,.\equiv .</mrow>
+                <mrow>\amp \qquad (\exists x, y) \,.\, x, y \in C\desc P - \convdom\desc P_1 \,.\, xPy \,.\, Q = P \fieldlim \overleftarrow{(P_1)_*}\desc x \,.\, R = P \fieldlim \overleftarrow{(P_1)_*}\desc y</mrow>
+                <mrow>\amp \qquad [\text{*207·35} \,.\, \text{*264·3} \,.\, \text{*216·6}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·32 -->
+    <paragraphs xml:id="star-264-32">
+        <title>*264·32</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, C\desc P_{\mathrm{pr}} = P \fieldlim \pdesc \overleftarrow{(P_1)_*} \pdesc C\desc\nabla\desc P \qquad [\text{*150·22} \,.\, (\text{*264·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·321 -->
+    <paragraphs xml:id="star-264-321">
+        <title>*264·321</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, x \in C\desc\nabla\desc P \,.\supset .\, \overleftarrow{(P_1)_*}\desc x \mathrel{\sim\in} 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*216·611} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x \in C\desc P - \convdom\desc P_1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*90·14} \,. \quad\ \supset \vdash :\, x \mathrel{\sim\in} C\desc P_1 \,.\supset .\, \overleftarrow{(P_1)_*}\desc x = \Lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·305} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc P_1 \,.\supset .\, \exists!\, \overleftarrow{(P_1)_*}\desc x - \iota\desc x \,.</mrow>
+                <mrow>\amp [\text{*90·12}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \overleftarrow{(P_1)_*}\desc x \mathrel{\sim\in} 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·33 -->
+    <paragraphs xml:id="star-264-33">
+        <title>*264·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \mathrm{Ser} \,.\supset .\, C\pdesc C\desc P_{\mathrm{pr}} = \overleftarrow{(P_1)_*}\pdesc C\desc\nabla\desc P</mrow>
+                <mrow>\amp \qquad [\text{*264·321} \,.\, \text{*202·55} \,.\, \text{*264·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 163 (PDF 177) -->
+    <!-- Original: *264·34 -->
+    <paragraphs xml:id="star-264-34">
+        <title>*264·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, x, y \in C\desc P \,.\, P \fieldlim \overleftarrow{(P_1)_*}\desc x = P \fieldlim \overleftarrow{(P_1)_*}\desc y \,.\supset .\, x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·321} \,.\, \text{*202·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{(P_1)_*}\desc x = \overleftarrow{(P_1)_*}\desc y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*90·12} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, x \in C\desc P_1 \,.\supset .\, x\,(P_1)_*\,y \,.\, y\,(P_1)_*\,x \,.</mrow>
+                <mrow>\amp [\text{*260·22} \,.\, \text{*91·541}] \qquad\qquad\qquad\qquad\quad \supset .\, x = y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·21} \,. \qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} C\desc P_1 \,.\supset .\, x = B\desc\breve{P} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*90·12·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} C\desc P_1 \,.\supset .\, y \mathrel{\sim\in} C\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*250·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, y = B\desc\breve{P} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} C\desc P_1 \,.\supset .\, x = y \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·341 -->
+    <paragraphs xml:id="star-264-341">
+        <title>*264·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, x, y \in C\desc\nabla\desc P \,.\, x\,(P_1)_*\,y \,.\supset .\, x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*216·611} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, y \mathrel{\sim\in} \convdom\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*91·504}] \qquad\qquad\qquad\quad\ \supset .\sim\{x\,(P_1)_{\mathrm{po}}\,y\} \,.</mrow>
+                <mrow>\amp [\text{*91·54}] \qquad\qquad\qquad\quad\ \ \supset .\, x = y :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·35 -->
+    <paragraphs xml:id="star-264-35">
+        <title>*264·35</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, x, y \in C\desc\nabla\desc P \,.\, \exists!\, \overleftarrow{(P_1)_*}\desc x \cap \overleftarrow{(P_1)_*}\desc y \,.\supset .\, x = y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*96·302} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x\,(P_1)_*\,y \,.\vee .\, y\,(P_1)_*\,x :</mrow>
+                <mrow>\amp [\text{*264·341}] \qquad\qquad\qquad\ \supset :\, x = y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·36 -->
+    <paragraphs xml:id="star-264-36">
+        <title>*264·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, P_{\mathrm{pr}} \mathrel{\mathrm{smor}} \nabla\desc P \,.\, P_{\mathrm{pr}} \in \mathrm{Rel}^2\,\mathrm{excl} \qquad [\text{*264·34·35}]</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions lead up to <xref ref="star-264-39" text="custom">*264·39</xref><xref ref="star-264-391" text="custom">·391</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·37 -->
+    <paragraphs xml:id="star-264-37">
+        <title>*264·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\supset .\, \dot{s}\desc C\desc P_{\mathrm{pr}} = P_{\mathrm{fn}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·32} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x\,(\dot{s}\desc C\desc P_{\mathrm{pr}})\,y \,.\equiv .\, (\exists a) \,.\, a \in C\desc\nabla\desc P \,.\, x, y \in \overleftarrow{(P_1)_*}\desc a \,.\, xPy \,.</mrow>
+                <mrow>\amp [\text{*260·32·27}] \qquad\quad \equiv .\, (\exists a) \,.\, a \in C\desc\nabla\desc P \,.\, x, y \in \overleftarrow{(P_1)_*}\desc a \,.\, x P_{\mathrm{fn}} y \,.</mrow>
+                <mrow>\amp [\text{*264·233·35}] \qquad \equiv .\, (\exists a) \,.\, a = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \,.\, x P_{\mathrm{fn}} y \,.</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad \equiv .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \,.\, x P_{\mathrm{fn}} y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x P_{\mathrm{fn}} y \,.\supset .\, \overrightarrow{(P_1)_*}\desc x \subset \overrightarrow{(P_1)_*}\desc y \,.</mrow>
+                <mrow>\amp [\text{*205·5}] \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x\,(\dot{s}\desc C\desc P_{\mathrm{pr}})\,y \,.\equiv .\, x P_{\mathrm{fn}} y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck after the last factor of line (2); not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·371 -->
+    <paragraphs xml:id="star-264-371">
+        <title>*264·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\, a\,(\nabla\desc P)\,b \,.\supset .\, \overleftarrow{(P_1)_*}\desc a \subset \overrightarrow{P}\desc b</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*216·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, a \in \overrightarrow{P}\desc b \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*204·71} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xPb \,.\, x P_1 y \,.\sim(yPb) \,.\supset .\, y = b \,.</mrow>
+                <mrow>\amp [\text{*33·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, b \in \convdom\desc P_1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,.\, \text{*216·611} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, xPb \,.\, x P_1 y \,.\supset .\, yPb \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*90·112} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, a\,(P_1)_*\,x \,.\supset .\, xPb :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the last 1 of "*216·611" in line (3); not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 164 (PDF 178) -->
+    <!-- Original: *264·372 -->
+    <paragraphs xml:id="star-264-372">
+        <title>*264·372</title>
+        <p>
+            <!-- The inclusion is the C-shape with a dot inside (relations), the minus has a dot over it (zoom at 600 dpi). -->
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Ser} \,.\supset .\, F \pmsemi P_{\mathrm{pr}} \mathrel{\dot{\subset}} P \mathbin{\dot{-}} P_{\mathrm{fn}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·3·321} \,.\, \text{*202·55} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, x\,(F \pmsemi P_{\mathrm{pr}})\,y \,.\equiv .\, (\exists a, b) \,.\, a\,(\nabla\desc P)\,b \,.\, x \in \overleftarrow{(P_1)_*}\desc a \,.\, y \in \overleftarrow{(P_1)_*}\desc b \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*264·371}] \qquad\qquad\quad \supset .\, xPy \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a\,(\nabla\desc P)\,b \,.\, x \in \overleftarrow{(P_1)_*}\desc a \,.\, y \in \overleftarrow{(P_1)_*}\desc b \,.\supset .\, y \mathrel{\sim\in} \overleftarrow{(P_1)_*}\desc a \,.</mrow>
+                <mrow>\amp [\text{*90·17}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, y \mathrel{\sim\in} \overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*260·27}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\sim(x P_{\mathrm{fn}} y) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, F \pmsemi P_{\mathrm{pr}} \mathrel{\dot{\subset}} P \mathbin{\dot{-}} P_{\mathrm{fn}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·373 -->
+    <paragraphs xml:id="star-264-373">
+        <title>*264·373</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\supset .\, P \mathbin{\dot{-}} P_{\mathrm{fn}} \mathrel{\dot{\subset}} F \pmsemi P_{\mathrm{pr}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In line (4) the asterisk of the second (P_1)_* stands almost level with the letter; read as the subscript. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·261·233} \,.\, \text{*263·49} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x\,(P \mathbin{\dot{-}} P_{\mathrm{fn}})\,y \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \in C\desc\nabla\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*96·301} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x = \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \,.\supset :\, x\,(P_1)_*\,y \,.\vee .\, y\,(P_1)_*\,x :</mrow>
+                <mrow>\amp [\text{*260·27}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, x = y \,.\vee .\, x P_{\mathrm{fn}} y \,.\vee .\, y P_{\mathrm{fn}} x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \neq \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*264·371} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \mathrel{P} \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \,.\supset .\, yPx \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \mathrm{Transp} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\sim\{\mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \mathrel{P} \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x\} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x \mathrel{P} \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, (\exists a, b) \,.\, a\,(\nabla\desc P)\,b \,.\, x \in \overleftarrow{(P_1)_*}\desc a \,.\, y \in \overleftarrow{(P_1)_*}\desc b \,.</mrow>
+                <mrow>\amp [\text{*264·3·321} \,.\, \text{*202·55}] \qquad \supset .\, x\,(F \pmsemi P_{\mathrm{pr}})\,y :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·38 -->
+    <paragraphs xml:id="star-264-38">
+        <title>*264·38</title>
+        <p>
+            <!-- A speck over the star of the number "*264·38"; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\supset .\, F \pmsemi P_{\mathrm{pr}} = P \mathbin{\dot{-}} P_{\mathrm{fn}} \qquad [\text{*264·372·373}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·381 -->
+    <paragraphs xml:id="star-264-381">
+        <title>*264·381</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, F \pmsemi P_{\mathrm{pr}} = P \fieldlim \mathrm{D}\desc P \mathbin{\dot{-}} P_{\mathrm{fn}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, s\desc C\pdesc C\desc P_{\mathrm{pr}} \subset C\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·26} \,.\, \text{*42·2}] \qquad\quad \supset .\, B\desc\breve{P} \mathrel{\sim\in} C\desc F \pmsemi P_{\mathrm{pr}} \,.</mrow>
+                <mrow>\amp [\text{*264·372}] \qquad\qquad\quad\ \ \supset .\, F \pmsemi P_{\mathrm{pr}} \mathrel{\dot{\subset}} P \fieldlim \mathrm{D}\desc P \mathbin{\dot{-}} P_{\mathrm{fn}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*250·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x\,(P \fieldlim \mathrm{D}\desc P \mathbin{\dot{-}} P_{\mathrm{fn}})\,y \,.\supset .\, x, y \in C\desc P_1 \,.</mrow>
+                <mrow>\amp [\text{*264·233} \,.\, \text{*263·49}] \supset .\, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc x, \mathrm{min}_P\desc\overrightarrow{(P_1)_*}\desc y \in C\desc\nabla\desc P \tag{2}</mrow>
+            </md>
+            Thence as in the proof of <xref ref="star-264-373" text="custom">*264·373</xref>,
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x\,(P \fieldlim \mathrm{D}\desc P \mathbin{\dot{-}} P_{\mathrm{fn}})\,y \,.\supset .\, x\,(F \pmsemi P_{\mathrm{pr}})\,y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 165 (PDF 179) -->
+    <!-- Original: *264·39 -->
+    <paragraphs xml:id="star-264-39">
+        <title>*264·39</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\sim(B\desc\breve{P} \in C\desc\nabla\desc P) \,.\supset .\, \Sigma\desc P_{\mathrm{pr}} = P</mrow>
+                <mrow>\amp \qquad [\text{*264·37·38} \,.\, \text{*260·12} \,.\, \text{*162·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·391 -->
+    <paragraphs xml:id="star-264-391">
+        <title>*264·391</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, \Sigma\desc P_{\mathrm{pr}} = P \fieldlim \mathrm{D}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \in \Omega\,\mathrm{infin} - \omega \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{fn}} = P_{\mathrm{fn}} \fieldlim C\desc P_1</mrow>
+                <mrow>\amp [\text{*264·26}] \qquad\qquad\qquad\qquad\qquad\quad\ \ = P_{\mathrm{fn}} \fieldlim \mathrm{D}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*264·37} \,.\, \text{*260·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc C\desc P_{\mathrm{pr}} = P_{\mathrm{fn}} \,.\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} P \fieldlim \mathrm{D}\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*264·381} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·4 -->
+    <paragraphs xml:id="star-264-4">
+        <title>*264·4</title>
+        <p>
+            <!-- A speck over the star of the number "*264·4"; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc P_{\mathrm{pr}} \subset \omega \qquad [\text{*264·251·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·401 -->
+    <paragraphs xml:id="star-264-401">
+        <title>*264·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc P_{\mathrm{pr}} \subset \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*151·5} \,.\, \text{*264·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P_{\mathrm{pr}} = P \fieldlim \pdesc \overleftarrow{(P_1)_*} \pdesc \mathrm{D}\desc\nabla\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*264·25} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·402 -->
+    <paragraphs xml:id="star-264-402">
+        <title>*264·402</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, B\desc\breve{P}_{\mathrm{pr}} \in \Omega\,\mathrm{fin}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, B\desc\mathrm{Cnv}\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*151·5} \,.\, \text{*264·34}] \qquad \supset .\, B\desc\breve{P}_{\mathrm{pr}} = P \fieldlim \overleftarrow{(P_1)_*}\desc B\desc\mathrm{Cnv}\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*264·252}] \qquad\qquad\quad\ \ \supset .\, B\desc\breve{P}_{\mathrm{pr}} \in \Omega\,\mathrm{fin} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·403 -->
+    <paragraphs xml:id="star-264-403">
+        <title>*264·403</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, B\desc\breve{P}_{\mathrm{pr}} = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·26·231} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, B\desc\breve{P} \mathrel{\sim\in} C\desc P_1 \,.\, B\desc\breve{P} = B\desc\mathrm{Cnv}\desc\nabla\desc P \,.</mrow>
+                <mrow>\amp [\text{*90·14}] \qquad\qquad\qquad\qquad\quad \supset .\, \overleftarrow{(P_1)_*}\desc B\desc\mathrm{Cnv}\desc\nabla\desc P = \Lambda \,.</mrow>
+                <mrow>\amp [\text{*151·5} \,.\, \text{*264·34}] \qquad\quad \supset .\, B\desc\breve{P}_{\mathrm{pr}} = \dot{\Lambda} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions deal with the various different cases that arise.
+            Their net result is expressed in <xref ref="star-264-44" text="custom">*264·44</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·41 -->
+    <paragraphs xml:id="star-264-41">
+        <title>*264·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc\nabla\desc P \mathbin{\dot{\times}} \omega</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·36·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{pr}} \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\desc\nabla\desc P \,.\, C\desc P_{\mathrm{pr}} \subset \omega \,.</mrow>
+                <mrow>\amp [\text{*251·63}] \qquad\qquad\qquad \supset .\, \Sigma\desc P_{\mathrm{pr}} \in \mathrm{Nr}\desc\nabla\desc P \mathbin{\dot{\times}} \omega \,.</mrow>
+                <mrow>\amp [\text{*264·39}] \qquad\qquad\qquad \supset .\, P \in \mathrm{Nr}\desc\nabla\desc P \mathbin{\dot{\times}} \omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 166 (PDF 180) -->
+    <!-- Original: *264·42 -->
+    <paragraphs xml:id="star-264-42">
+        <title>*264·42</title>
+        <p>
+            <!-- The sign of identity after "Nr‘P" is broken (it looks doubled); read as =. -->
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\, \nabla\desc P \in 2_r \,.\supset .\, \mathrm{Nr}\desc P = \omega \dot{+} \mathrm{Nr}\desc B\desc\breve{P}_{\mathrm{pr}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{pr}} = (B\desc P_{\mathrm{pr}}) \downarrow (B\desc\breve{P}_{\mathrm{pr}}) \,.</mrow>
+                <mrow>\amp [\text{*162·3} \,.\, \text{*264·39·13}] \quad \supset .\, P = B\desc P_{\mathrm{pr}} \relsum B\desc\breve{P}_{\mathrm{pr}} \,.</mrow>
+                <mrow>\amp [\text{*264·36·401}] \qquad\qquad\quad \supset .\, \mathrm{Nr}\desc P = \omega \dot{+} B\desc\breve{P}_{\mathrm{pr}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·421 -->
+    <paragraphs xml:id="star-264-421">
+        <title>*264·421</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\, \nabla\desc P \in 2_r \,.\supset .\, \mathrm{Nr}\desc P = \omega \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·36} \,.\supset :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{pr}} = (B\desc P_{\mathrm{pr}}) \downarrow (B\desc\breve{P}_{\mathrm{pr}}) \,.</mrow>
+                <mrow>\amp [\text{*162·3} \,.\, \text{*264·391·13}] \supset .\, P \fieldlim \mathrm{D}\desc P = B\desc P_{\mathrm{pr}} \relsum B\desc\breve{P}_{\mathrm{pr}}</mrow>
+                <mrow>\amp [\text{*264·403} \,.\, \text{*160·21}] \qquad\qquad\qquad\quad = B\desc P_{\mathrm{pr}} \,.</mrow>
+                <mrow>\amp [\text{*264·401}] \qquad\qquad\qquad\quad \supset .\, P \fieldlim \mathrm{D}\desc P \in \omega \,.</mrow>
+                <mrow>\amp [\text{*204·461}] \qquad\qquad\qquad\quad \supset .\, P \in \omega \dot{+} \dot{1} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·422 -->
+    <paragraphs xml:id="star-264-422">
+        <title>*264·422</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{Nr}\desc P = \{\mathrm{Nr}\desc(\nabla\desc P) \fieldlim (\mathrm{D}\desc\nabla\desc P) \mathbin{\dot{\times}} \omega\} \dot{+} \mathrm{Nr}\desc B\desc\breve{P}_{\mathrm{pr}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·36} \,.\, \text{*204·272} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P_{\mathrm{pr}} \mathrel{\sim\in} 1 \,.</mrow>
+                <mrow>\amp [\text{*204·461} \,.\, \text{*264·24·36}] \qquad\qquad \supset .\, P_{\mathrm{pr}} = P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}} \addterm B\desc\breve{P}_{\mathrm{pr}} \,.</mrow>
+                <mrow>\amp [\text{*162·43} \,.\, \text{*264·39}] \qquad\qquad\quad\ \supset .\, P = \Sigma\desc(P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}}) \relsum B\desc\breve{P}_{\mathrm{pr}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·36·401} \,.\, \text{*251·63} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc\Sigma\desc(P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}}) = \mathrm{Nr}\desc(\nabla\desc P) \fieldlim (\mathrm{D}\desc\nabla\desc P) \mathbin{\dot{\times}} \omega \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*264·36} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·423 -->
+    <paragraphs xml:id="star-264-423">
+        <title>*264·423</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P = \{\mathrm{Nr}\desc(\nabla\desc P) \fieldlim (\mathrm{D}\desc\nabla\desc P) \mathbin{\dot{\times}} \omega\} \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            As in <xref ref="star-264-422" text="custom">*264·422</xref>,
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{pr}} = P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}} \addterm B\desc\breve{P}_{\mathrm{pr}} \,.</mrow>
+                <mrow>\amp [\text{*162·43} \,.\, \text{*264·391}] \supset .\, P \fieldlim \mathrm{D}\desc P = \Sigma\desc(P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}}) \relsum B\desc\breve{P}_{\mathrm{pr}}</mrow>
+                <mrow>\amp [\text{*264·403}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = \Sigma\desc(P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}}) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·36·401} \,.\, \text{*251·63} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc\Sigma\desc(P_{\mathrm{pr}} \fieldlim \mathrm{D}\desc P_{\mathrm{pr}}) = \mathrm{Nr}\desc(\nabla\desc P) \fieldlim (\mathrm{D}\desc\nabla\desc P) \mathbin{\dot{\times}} \omega \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*204·461} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc(P \fieldlim \mathrm{D}\desc P) \dot{+} \dot{1} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the P of the last "Prop"; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 167 (PDF 181) -->
+    <!-- Original: *264·429 -->
+    <paragraphs xml:id="star-264-429">
+        <title>*264·429</title>
+        <p>
+            <md>
+                <mrow>\dot{1} \mathbin{\dot{\times}} \alpha = \alpha \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+        <p>
+            This definition is merely intended to enable us to include <m>\dot{1}</m> with ordinals
+            in general formulae.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·44 -->
+    <paragraphs xml:id="star-264-44">
+        <title>*264·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, (\exists\alpha, \beta) \,.\, \alpha \in \mathrm{NO} \cup \iota\desc\dot{1} \,.\, \beta \in \mathrm{NO\,fin} \cup \iota\desc\dot{1} \,.\, \mathrm{Nr}\desc P = (\alpha \mathbin{\dot{\times}} \omega) \dot{+} \beta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*160·22} \,.\, \text{*166·13} \,.\supset \vdash :\, P \in \Omega\,\mathrm{fin} \,.\supset .\, \mathrm{Nr}\desc P = (0_r \mathbin{\dot{\times}} \omega) \dot{+} \mathrm{Nr}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*160·21} \,. \qquad\qquad\quad \supset \vdash :\, P = \omega \,.\supset .\, \mathrm{Nr}\desc P = (\dot{1} \mathbin{\dot{\times}} \omega) \dot{+} 0_r \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·41} \,.\, \text{*160·21} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, (\exists\alpha) \,.\, \alpha \in \mathrm{NO} \,.\, \mathrm{Nr}\desc P = (\alpha \mathbin{\dot{\times}} \omega) \dot{+} 0_r \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·42·402} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\, \nabla\desc P \in 2_r \,.\supset .\, (\exists\beta) \,.\, \beta \in \mathrm{NO\,fin} \,.\, \mathrm{Nr}\desc P = (\dot{1} \mathbin{\dot{\times}} \omega) \dot{+} \beta \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·421} \,. \quad\ \supset \vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\, \nabla\desc P \in 2_r \,.\supset .\, \mathrm{Nr}\desc P = (\dot{1} \mathbin{\dot{\times}} \omega) \dot{+} \dot{1} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·422·402} \,.\supset \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists\alpha, \beta) \,.\, \alpha \in \mathrm{NO} \,.\, \beta \in \mathrm{NO\,fin} \,.\, \mathrm{Nr}\desc P = (\alpha \mathbin{\dot{\times}} \omega) \dot{+} \beta \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·423} \,.\supset \vdash :\, P \in \Omega \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists\alpha) \,.\, \alpha \in \mathrm{NO} \,.\, \mathrm{Nr}\desc P = (\alpha \mathbin{\dot{\times}} \omega) \dot{+} \dot{1} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions apply the above results to the cardinal number
+            of the field of a well-ordered series.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·45 -->
+    <paragraphs xml:id="star-264-45">
+        <title>*264·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \nabla\desc P \in 2_r \,.\supset .\, \mathrm{Nc}\desc C\desc P = \aleph_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·42·402} \,.\, \text{*180·71} \,.\, \text{*152·7} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\supset .\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} \,.\, \mathrm{Nc}\desc C\desc P = C\pdesc\omega +_{\mathrm{c}} \mu \,.</mrow>
+                <mrow>\amp [\text{*263·101} \,.\, \text{*123·41}] \qquad \supset .\, \mathrm{Nc}\desc C\desc P = \aleph_0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·421} \,.\, \text{*181·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, \mathrm{Nc}\desc C\desc P = C\pdesc\omega +_{\mathrm{c}} 1</mrow>
+                <mrow>\amp [\text{*263·101} \,.\, \text{*123·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \aleph_0 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·451 -->
+    <paragraphs xml:id="star-264-451">
+        <title>*264·451</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·41} \,.\, \text{*184·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} C\pdesc\omega</mrow>
+                <mrow>\amp [\text{*263·101}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·452 -->
+    <paragraphs xml:id="star-264-452">
+        <title>*264·452</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\, B\desc\breve{P} \mathrel{\sim\in} C\desc\nabla\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·422} \,.\, \text{*184·5} \,.\, \text{*180·71} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} \,.\, \mathrm{Nc}\desc C\desc P = (\mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0) +_{\mathrm{c}} \mu \tag{1}</mrow>
+            </md>
+            <!-- page 168 (PDF 182) -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*123·43} \,.\, \text{*117·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \in \mathrm{NC\,induct} \,.\supset .\, \mu \lt \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 \,.</mrow>
+                <mrow>\amp [\text{*117·561}] \supset .\, (\mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0) +_{\mathrm{c}} \mu \leqslant (\mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0) +_{\mathrm{c}} (\mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0)</mrow>
+                <mrow>\amp [\text{*123·421} \,.\, \text{*113·43}] \qquad\qquad\qquad\qquad \leqslant \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*117·6·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·453 -->
+    <paragraphs xml:id="star-264-453">
+        <title>*264·453</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            As in <xref ref="star-264-452" text="custom">*264·452</xref>,
+            <md>
+                <mrow>\amp \vdash .\, \text{*264·423} \,.\supset \vdash :\, \mathrm{Hp} \,.\, B\desc\breve{P} \in C\desc\nabla\desc P \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc\mathrm{D}\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*264·452} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·46 -->
+    <paragraphs xml:id="star-264-46">
+        <title>*264·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} - \omega \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In line (3) a speck under the "×" after "(μ +c 1)" looks like an underline; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*123·421} \,.\, \text{*264·45} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nabla\desc P \in 2_r \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*264·453} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\, \nabla\desc P \mathrel{\sim\in} 2_r \,.\, \mathrm{Nc}\desc C\desc\nabla\desc P = \mu +_{\mathrm{c}} 1 \,.\supset .\, \mathrm{Nc}\desc C\desc P = \mu \times_{\mathrm{c}} \aleph_0</mrow>
+                <mrow>\amp [\text{*123·421} \,.\, \text{*113·43}] = (\mu \times_{\mathrm{c}} \aleph_0) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \aleph_0) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·571·6} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \times_{\mathrm{c}} \aleph_0 \leqslant (\mu +_{\mathrm{c}} 1) \times_{\mathrm{c}} \aleph_0 \,.\, (\mu +_{\mathrm{c}} 1) \times_{\mathrm{c}} \aleph_0 \leqslant (\mu \times_{\mathrm{c}} \aleph_0) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \aleph_0) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc C\desc P = (\mu +_{\mathrm{c}} 1) \times_{\mathrm{c}} \aleph_0</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = \mathrm{Nc}\desc C\desc\nabla\desc P \times_{\mathrm{c}} \aleph_0 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*264·451} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·47 -->
+    <paragraphs xml:id="star-264-47">
+        <title>*264·47</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, (\exists\mu) \,.\, \mu \in \mathrm{NC} - \iota\desc 0 \,.\, \mathrm{Nc}\desc C\desc P = \mu \times_{\mathrm{c}} \aleph_0 \qquad [\text{*264·46}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *264·48 -->
+    <paragraphs xml:id="star-264-48">
+        <title>*264·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \alpha \in C\pdesc\Omega - \mathrm{Cls\,induct} \,.\supset .\, \mathrm{Nc}\desc\alpha \in \mathrm{D}\desc(\times_{\mathrm{c}} \aleph_0) \qquad [\text{*264·47}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
