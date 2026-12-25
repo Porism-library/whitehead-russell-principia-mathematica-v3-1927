@@ -2,7 +2,769 @@
 <!-- Original: *301. Numerically defined powers of relations -->
 <chapter xml:id="star-301" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Numerically defined powers of relations</title>
-    <p>
-        Not yet transcribed (printed pages 244-250).
-    </p>
+    <!-- page 244 (PDF 258) -->
+    <!-- The scan prints the heading "*301. NUMERICALLY DEFINED POWERS OF RELATIONS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept as printed text. -->
+    <!-- Signs: \fieldlim is the bracket-like sign with a barb at the top and at the foot (U ⫡ t³‘R, (+c ξ) ⫡ C‘U); -->
+    <!-- \restriction the hook with a barb at the top only (I ↾ C‘R); \mathbin{|} the relative product, \mathbin{\|} the -->
+    <!-- double bar of *43; \mathrel{\dot{\subset}} relational inclusion (a C with a point inside, R ⋐ I); +_c, -_c, \times_c -->
+    <!-- the cardinal operations, with a small upright c below, as in star-262; \mathbin{\dot{\cup}} the cup with a point. -->
+
+    <!-- Original: italic heading "Summary of *301." -->
+    <paragraphs xml:id="star-301-summary">
+        <title>Summary of *301</title>
+
+        <p>
+            In this number, we have to exhibit the powers of a relation <m>R</m>, <em>i.e.</em> the
+            various members of <m>\mathrm{Potid}\desc R</m>, as of the form <m>R^\sigma</m>, where <m>\sigma</m> is an inductive
+            cardinal. We have already had <m>R^2 = R \mathbin{|} R</m> and <m>R^3 = R^2 \mathbin{|} R</m>. What we need
+            is a definition which shall give
+            <md>
+                <mrow>R^{\sigma +_{\mathrm{c}} 1} = R^\sigma \mathbin{|} R.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now <m>R^\sigma</m> is a function of <m>R</m> and <m>\sigma</m>; thus we have to exhibit <m>R^\sigma</m> in the form
+            <m>S\desc\sigma</m>, where <m>S</m> will be a function of <m>R</m>. That is, we have to define the relation
+            <m>S</m> as a relation of <m>R^\sigma</m> to <m>\sigma</m>, and <m>S</m> must be such that, if it holds between
+            <m>R^\sigma</m> and <m>\sigma</m>, it holds between <m>R^{\sigma +_{\mathrm{c}} 1}</m> and <m>\sigma +_{\mathrm{c}} 1</m>. Thus we may take <m>S</m> as a sum
+            of couples, such that if one couple is <m>R^\sigma \downarrow \sigma</m>, the next is <m>(R^\sigma \mathbin{|} R) \downarrow (\sigma +_{\mathrm{c}} 1)</m>,
+            <em>i.e.</em> such that, if one couple is <m>Q \downarrow \sigma</m>, the next is <m>(Q \mathbin{|} R) \downarrow (\sigma +_{\mathrm{c}} 1)</m>. Now
+            <md>
+                <mrow>(Q \mathbin{|} R) \downarrow (\sigma +_{\mathrm{c}} 1) = \{(\mathbin{|} R) \mathbin{\|} (-_{\mathrm{c}} 1)\}\desc(Q \downarrow \sigma).</mrow>
+            </md>
+            <!-- A speck under the R of "(Q | R)"; not part of the text. -->
+            Hence, since we want to have <m>R^0 = I \restriction C\desc R</m>, our class of couples is
+            <md>
+                <mrow>\hat{M}\,[M\, \{(\mathbin{|} R) \mathbin{\|} (-_{\mathrm{c}} 1)\}_*\, \{(I \restriction C\desc R) \downarrow 0\}].</mrow>
+            </md>
+            Calling this class <m>\mathrm{num}\,(R)</m>, we may therefore put
+            <md>
+                <mrow>R^\sigma = \{\dot{s}\desc\mathrm{num}\,(R)\}\desc\sigma \quad \mathrm{Df}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            If we put <m>(\mathbin{|} R) \mathbin{\|} (-_{\mathrm{c}} 1) = R_p</m>, the above definitions are
+            <md>
+                <mrow>\amp \mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow 0\} \quad \mathrm{Dft},</mrow>
+                <mrow>\amp R^\sigma = \{\dot{s}\desc\mathrm{num}\,(R)\}\desc\sigma \qquad\qquad\quad \mathrm{Df}.</mrow>
+            </md>
+            But the above definition of <m>R_p</m> requires some modification before it can be
+            considered quite correct. With the above definition, we have
+            <md>
+                <mrow xml:id="star-301-summary-eq-1">R_p\desc(Q \downarrow \sigma) = (Q \mathbin{|} R) \downarrow (\sigma +_{\mathrm{c}} 1) \tag{1}</mrow>
+            </md>
+            <!-- The page prints a full stop after the label: "(1)." -->
+            Now since <m>\mathrm{num}\,(R)</m> is defined by means of <m>(R_p)_*</m>, and since the definition
+            of <m>R_*</m> contains the hypothesis <m>\breve{R}\pdesc\mu \subset \mu</m>, it follows that, if <m>\mathrm{num}\,(R)</m> is to be
+            significant, the relation <m>-_{\mathrm{c}} 1</m> which appears in the definition of <m>R_p</m> must
+            be homogeneous, so that, in <xref ref="star-301-summary-eq-1" text="custom">(1)</xref>, <m>\sigma</m> and <m>\sigma +_{\mathrm{c}} 1</m> must be of the same type.
+            Hence <m>\sigma</m>, though typically ambiguous, cannot be typically indefinite;
+            <!-- page 245 (PDF 259) -->
+            therefore, if the axiom of infinity is not true, we shall sooner or later arrive
+            at <m>\sigma = \Lambda</m> as we travel up the inductive cardinals. In that case, we shall have
+            <md>
+                <mrow>R^{\sigma -_{\mathrm{c}} 1} \downarrow (\sigma -_{\mathrm{c}} 1) \in \mathrm{num}\,(R) \,.\, (R^{\sigma -_{\mathrm{c}} 1} \mathbin{|} R) \downarrow \Lambda \in \mathrm{num}\,(R),</mrow>
+                <mrow>(R^{\sigma -_{\mathrm{c}} 1} \mathbin{|} R \mathbin{|} R) \downarrow \Lambda \in \mathrm{num}\,(R), \text{ etc.}</mrow>
+            </md>
+            Now if (for example) <m>R</m> is a cyclic relation, such as that of an angle of
+            a polygon to the next angle to the left, we shall not have
+            <md>
+                <mrow>R^{\sigma -_{\mathrm{c}} 1} = R^{\sigma -_{\mathrm{c}} 1} \mathbin{|} R \text{ or } R^{\sigma -_{\mathrm{c}} 1} \mathbin{|} R = R^{\sigma -_{\mathrm{c}} 1} \mathbin{|} R \mathbin{|} R.</mrow>
+            </md>
+            Hence <m>\dot{s}\desc\mathrm{num}\,(R)</m> will fail to be one-many, and <m>R^\sigma</m> will fail to exist. Hence
+            it becomes desirable to restrict <m>\sigma</m> to cardinals which exist in some assigned
+            type, <em>i.e.</em> to replace <m>-_{\mathrm{c}} 1</m> by <m>(-_{\mathrm{c}} 1) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</m>, <em>i.e.</em> by <m>\breve{U}_1</m>.
+        </p>
+
+        <p>
+            Thus we now put
+            <md>
+                <mrow>R_p = (\mathbin{|} R) \mathbin{\|} \breve{U}_1 \quad \mathrm{Dft}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            But even this definition is not quite complete, because the type of <m>U</m> is
+            not assigned. It makes some difference how the type of <m>U</m> is assigned, for
+            if we take as the type of <m>C\desc U</m> a type lower than that of <m>t\desc\mathrm{N}_0\mathrm{c}\desc t\desc R</m>, we may
+            find that our numbers become <m>\Lambda</m> before we have ceased to obtain fresh
+            powers of <m>R</m>.
+        </p>
+
+        <p>
+            For example, suppose the total number of individuals were four, and that
+            these were <m>a, x, y, z</m>. Let us write <m>x \downarrow (a, y, \ldots)</m> for <m>x \downarrow a \mathbin{\dot{\cup}} x \downarrow y \mathbin{\dot{\cup}} \ldots</m>. Then
+            consider the relation <m>R = x \downarrow (a, y) \mathbin{\dot{\cup}} a \downarrow y \mathbin{\dot{\cup}} y \downarrow (x, z)</m>. Then
+            <md>
+                <mrow>\amp R^2 = x \downarrow (x, y, z) \mathbin{\dot{\cup}} a \downarrow (x, z) \mathbin{\dot{\cup}} y \downarrow (a, y),</mrow>
+                <mrow>\amp R^3 = x \downarrow (a, y, x, z) \mathbin{\dot{\cup}} a \downarrow (a, y) \mathbin{\dot{\cup}} y \downarrow (x, y, z),</mrow>
+                <mrow>\amp R^4 = x \downarrow (y, x, z, a) \mathbin{\dot{\cup}} a \downarrow (y, x, z) \mathbin{\dot{\cup}} y \downarrow (a, y, x, z),</mrow>
+                <mrow>\amp R^5 = x \downarrow (a, x, y, z) \mathbin{\dot{\cup}} a \downarrow (a, x, y, z) \mathbin{\dot{\cup}} y \downarrow (a, x, y, z).</mrow>
+            </md>
+            <!-- A speck after the a of the last "(a, x, y, z)"; not part of the text. -->
+            After this, <m>R^5 = R^5 \mathbin{|} R = R^5 \mathbin{|} R^2 = \text{etc.}</m> But up to <m>R^5</m>, each power of <m>R</m> is
+            different from all its predecessors. If we take <m>t\desc C\desc U = t\desc\mathrm{N}_0\mathrm{c}\desc t\desc C\desc R</m>, <m>C\desc U</m>
+            consists only of the numbers 0, 1, 2, 3, 4, and is thus inadequate to deal with
+            <m>R^5</m>. Hence the type in which we take <m>U</m> must be a sufficiently high type,
+            which must increase with the type of <m>R</m>. Hence we take <m>C\desc U</m> in the type of
+            <m>t\desc\mathrm{N}_0\mathrm{c}\desc t\desc R</m>, <em>i.e.</em> in the type of <m>t^3\desc R</m>. This is secured by writing <m>U \fieldlim t^3\desc R</m> in
+            place of <m>U</m> in the definition of <m>R_p</m>. Hence the final definitions for <m>R^\sigma</m> are:
+            <!-- The three exponents of "R⁵ = R⁵ | R = R⁵ | R²" are alike on the page (read at 600 dpi). -->
+            <md>
+                <mrow>\amp \text{*301·01.}\quad R_p = (\mathbin{|} R) \mathbin{\|} (\breve{U}_1 \fieldlim t^3\desc R) \amp\amp \mathrm{Dft}\ [\text{*301}]</mrow>
+                <mrow>\amp \text{*301·02.}\quad \mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow (0 \cap t^2\desc R)\} \amp\amp \mathrm{Dft}\ [\text{*301}]</mrow>
+                <mrow>\amp \text{*301·03.}\quad R^\sigma = \{\dot{s}\desc\mathrm{num}\,(R)\}\desc\sigma \amp\amp \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The two temporary definitions <xref ref="star-301-01" text="custom">*301·01</xref><xref ref="star-301-02" text="custom">·02</xref> are only to extend to the
+            present number.
+        </p>
+
+        <!-- page 246 (PDF 260) -->
+        <p>
+            With the above definitions we have
+            <md>
+                <mrow>\amp \text{*301·16.}\quad \vdash :\, \mu \in C\desc U \cap t^3\desc R \,.\equiv .\, \mathrm{E}!\, R^\mu</mrow>
+                <mrow>\amp \text{*301·2.}\quad \vdash .\, R^0 = I \restriction C\desc R \,.\, R^1 = R</mrow>
+                <mrow>\amp \text{*301·21.}\quad \vdash :\, \nu \in \convdom\desc U \cap t^3\desc R \,.\supset .\, R^{\nu +_{\mathrm{c}} 1} = R^\nu \mathbin{|} R</mrow>
+                <mrow>\amp \text{*301·23.}\quad \vdash :\, \mu +_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \,.\supset .\, R^{\mu +_{\mathrm{c}} \nu} = R^\mu \mathbin{|} R^\nu = R^\nu \mathbin{|} R^\mu</mrow>
+                <mrow>\amp \text{*301·26.}\quad \vdash :\, P \in \mathrm{Potid}\desc R \,.\equiv .\, (\exists\sigma) \,.\, P = R^\sigma</mrow>
+            </md>
+            <em>I.e.</em> the powers of <m>R</m> are the various relations <m>R^\sigma</m>. This proposition might
+            have been not universally true if we had taken <m>U</m> in a lower type.
+            <md>
+                <mrow>\text{*301·3.}\quad \vdash :\, R \mathrel{\dot{\subset}} I \,.\, \sigma \in C\desc U \cap t^3\desc R \,.\supset .\, R^\sigma = R = R_0 = I \restriction C\desc R</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is largely for the sake of this proposition that we require powers
+            of relations in dealing with ratio, rather than <m>\mathrm{finid}\desc R</m>. For we have
+            <m>R \mathrel{\dot{\subset}} I \,.\, \sigma \neq 0 \,.\supset .\, R_\sigma = \dot{\Lambda}</m>, so that <m>R_\sigma</m> does not give what is wanted if
+            <m>R \mathrel{\dot{\subset}} I</m>. On the other hand (<xref ref="star-301-41" text="custom">*301·41</xref>), if <m>R \in \mathrm{Rel\,num}</m>, we have <m>R^\sigma = R_\sigma</m>
+            if <m>\sigma \in C\desc U \cap t^3\desc R</m>. Thus as applied to numerical relations, <m>R_\sigma</m> may always
+            replace <m>R^\sigma</m>.
+        </p>
+
+        <p>
+            We have, whatever <m>R</m> may be,
+            <md>
+                <mrow>\text{*301·504.}\quad \vdash :\, \mu, \nu \in C\desc U \cap t^2\desc C\desc R \,.\, \nu \neq 0 \,.\supset .\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu}</mrow>
+            </md>
+            <!-- A speck over the 5 of the number "*301·504"; not part of the text. -->
+        </p>
+
+        <p>
+            The importance of this number will appear in connection with ratios.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *301·01 -->
+    <paragraphs xml:id="star-301-01">
+        <title>*301·01</title>
+        <p>
+            <md>
+                <mrow>R_p = (\mathbin{|} R) \mathbin{\|} (\breve{U}_1 \fieldlim t^3\desc R) \quad \mathrm{Dft}\ [\text{*301}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·02 -->
+    <paragraphs xml:id="star-301-02">
+        <title>*301·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{num}\,(R) = \overrightarrow{(R_p)_*}\desc\{(I \restriction C\desc R) \downarrow (0 \cap t^2\desc R)\} \quad \mathrm{Dft}\ [\text{*301}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·03 -->
+    <paragraphs xml:id="star-301-03">
+        <title>*301·03</title>
+        <p>
+            <md>
+                <mrow>R^\sigma = \{\dot{s}\desc\mathrm{num}\,(R)\}\desc\sigma \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·1 -->
+    <paragraphs xml:id="star-301-1">
+        <title>*301·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\supset .\, R_p\desc(Q \downarrow \sigma) = (Q \mathbin{|} R) \downarrow \{(\sigma +_{\mathrm{c}} 1) \cap t^2\desc R\}</mrow>
+                <mrow>\amp [\text{*55·61} \,.\, (\text{*301·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·101 -->
+    <paragraphs xml:id="star-301-101">
+        <title>*301·101</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, \sigma \in \convdom\desc U \cap t^3\desc R \,.\equiv .\, \sigma \in \convdom\desc U \,.\, \sigma \subset t^2\desc R</mrow>
+                <mrow>\amp [\text{*63·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·102 -->
+    <paragraphs xml:id="star-301-102">
+        <title>*301·102</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists\lambda) \,.\, \lambda \in \mathrm{Cls\,induct} \,.\, \exists!\, -\lambda \,.\, R \in t_0\desc\lambda \,.\, \sigma = \mathrm{N}_0\mathrm{c}\desc\lambda</mrow>
+                <mrow>\amp [\text{*300·14} \,.\, \text{*103·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·103 -->
+    <paragraphs xml:id="star-301-103">
+        <title>*301·103</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists\lambda) \,.\, \lambda \in \mathrm{Cls\,induct} \,.\, \exists!\, -\lambda \,.\, R \in \lambda \,.\, \sigma = \mathrm{N}_0\mathrm{c}\desc\lambda</mrow>
+                <mrow>\amp [\text{*301·102} \,.\, \text{*73·71·72}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·104 -->
+    <paragraphs xml:id="star-301-104">
+        <title>*301·104</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, (\sigma +_{\mathrm{c}} 1) \cap t^2\desc R \in \mathrm{NC\,induct} - \iota\desc\Lambda</mrow>
+                <mrow>\amp [\text{*301·101} \,.\, \text{*300·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·105 -->
+    <paragraphs xml:id="star-301-105">
+        <title>*301·105</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, (\exists\lambda) \,.\, \lambda \in \mathrm{Cls\,induct} \,.\, R \in \lambda \,.\, \sigma +_{\mathrm{c}} 1 = \mathrm{N}_0\mathrm{c}\desc\lambda</mrow>
+                <mrow>\amp [\text{*301·104}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 247 (PDF 261) -->
+    <!-- Original: *301·106 -->
+    <paragraphs xml:id="star-301-106">
+        <title>*301·106</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, (\exists\lambda) \,.\, \lambda \in \mathrm{Cls\,induct} \,.\, R \in t_0\desc\lambda \,.\, \sigma +_{\mathrm{c}} 1 = \mathrm{N}_0\mathrm{c}\desc\lambda</mrow>
+                <mrow>\amp [\text{*301·104}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·107 -->
+    <paragraphs xml:id="star-301-107">
+        <title>*301·107</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, \sigma \in \mathrm{NC\,ind} \,.\, R \in s\desc(\sigma +_{\mathrm{c}} 1)</mrow>
+                <mrow>\amp [\text{*301·106} \,.\, \text{*126·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·11 -->
+    <paragraphs xml:id="star-301-11">
+        <title>*301·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sigma \in \convdom\desc(U \fieldlim t^3\desc R) \,.\equiv .\, \mathrm{E}!\, R_p\desc(Q \downarrow \sigma) \qquad [\text{*301·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·12 -->
+    <paragraphs xml:id="star-301-12">
+        <title>*301·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, M \in \mathrm{num}\,(R) \,.\supset .\, (\exists P, \sigma) \,.\, P \in \mathrm{Potid}\desc R \,.\, \sigma \in C\desc U \cap t^3\desc R \,.\, M = P \downarrow \sigma</mrow>
+                <mrow>\amp [\text{*95·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·13 -->
+    <paragraphs xml:id="star-301-13">
+        <title>*301·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \downarrow 0 \in \mathrm{num}\,(R) \,.\supset .\, P = I \restriction C\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·31} \,.\, (\text{*301·02}) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, P \downarrow \mu \in \mathrm{num}\,(R) - \iota\desc\{(I \restriction C\desc R) \downarrow 0\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (P \downarrow \mu)\, \{(R_p)_* \mathbin{|} R_p\}\, \{(I \restriction C\desc R) \downarrow 0\} \,.</mrow>
+                <mrow>\amp [\text{*30·33} \,.\, \text{*301·1}] \supset .\, (P \downarrow \mu)\, (R_p)_*\, (R \downarrow 1) \,.</mrow>
+                <mrow>\amp [\text{*95·22}] \qquad\qquad\ \supset .\, \mu\, U_*\, 1 \,.</mrow>
+                <mrow>\amp [\text{*300·24}] \qquad\qquad \supset .\, \mu \neq 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks in the margins beside this demonstration; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·14 -->
+    <paragraphs xml:id="star-301-14">
+        <title>*301·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \downarrow \mu,\ Q \downarrow \mu \in \mathrm{num}\,(R) \,.\supset .\, P = Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·124} \,.\, \text{*90·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \{S \downarrow (\mu +_{\mathrm{c}} 1)\}\, (R_p)_*\, \{(I \restriction C\desc R) \downarrow 0\} \,.\supset .</mrow>
+                <mrow>\amp \quad \{S \downarrow (\mu +_{\mathrm{c}} 1)\}\, \{R_p \mathbin{|} (R_p)_*\}\, \{(I \restriction C\desc R) \downarrow 0\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (\text{*301·02}) \,.\, \text{*301·12} \,.\, \text{*300·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, S \downarrow (\mu +_{\mathrm{c}} 1) \in \mathrm{num}\,(R) \,.\supset .\, S \downarrow (\mu +_{\mathrm{c}} 1) \in R_p\pdesc\mathrm{num}\,(R) \,.\, \exists!\, \mu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*301·1}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists P, \nu) \,.\, P \downarrow \nu \in \mathrm{num}\,(R) \,.\, S \downarrow (\mu +_{\mathrm{c}} 1) = (P \mathbin{|} R) \downarrow (\nu +_{\mathrm{c}} 1) \,.\, \exists!\, \mu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*55·202} \,.\, \text{*120·311}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists P) \,.\, P \downarrow \mu \in \mathrm{num}\,(R) \,.\, S \downarrow (\mu +_{\mathrm{c}} 1) = (P \mathbin{|} R) \downarrow (\mu +_{\mathrm{c}} 1) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\supset \vdash :.\, P \downarrow \mu,\ Q \downarrow \mu \in \mathrm{num}\,(R) \,.\supset_{P, Q} .\, P = Q :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad S \downarrow (\mu +_{\mathrm{c}} 1),\ T \downarrow (\mu +_{\mathrm{c}} 1) \in \mathrm{num}\,(R) \,.\supset_{S, T} .\, S = T \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*301·12·13} \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·141 -->
+    <paragraphs xml:id="star-301-141">
+        <title>*301·141</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \convdom\desc\dot{s}\desc\mathrm{num}\,(R) = C\desc U \cap t^3\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sigma \in \convdom\desc U \cap t^3\desc R \,.\, \sigma \in \convdom\desc\dot{s}\desc\mathrm{num}\,(R) \,.\supset .\, (\sigma +_{\mathrm{c}} 1) \in \convdom\desc\dot{s}\desc\mathrm{num}\,(R) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·14} \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 248 (PDF 262) -->
+    <!-- Original: *301·15 -->
+    <paragraphs xml:id="star-301-15">
+        <title>*301·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \dot{s}\desc\mathrm{num}\,(R) \in 1 \to \mathrm{Cls}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·14} \,.\supset \vdash :\, M, N \in \mathrm{num}\,(R) \,.\, \exists!\, \convdom\desc M \cap \convdom\desc N \,.\supset .\, M = N \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*72·32} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·16 -->
+    <paragraphs xml:id="star-301-16">
+        <title>*301·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc U \cap t^3\desc R \,.\equiv .\, \mathrm{E}!\, R^\mu \qquad [\text{*301·141·15} \,.\, (\text{*301·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·2 -->
+    <paragraphs xml:id="star-301-2">
+        <title>*301·2</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, R^0 = I \restriction C\desc R \,.\, R^1 = R \qquad [\text{*301·13·16·1} \,.\, (\text{*301·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·201 -->
+    <paragraphs xml:id="star-301-201">
+        <title>*301·201</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\nu \downarrow \nu) \in \mathrm{num}\,(R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·16} \,.\, (\text{*301·03}) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R^\nu\, \{\dot{s}\desc\mathrm{num}\,(R)\}\, \nu \,.</mrow>
+                <mrow>\amp [\text{*41·11}] \quad\ \supset .\, (\exists M) \,.\, M \in \mathrm{num}\,(R) \,.\, R^\nu M \nu \,.</mrow>
+                <mrow>\amp [\text{*301·12}] \supset .\, (\exists M, P, \sigma) \,.\, M \in \mathrm{num}\,(R) \,.\, M = P \downarrow \sigma \,.\, R^\nu M \nu \,.</mrow>
+                <mrow>\amp [\text{*55·13}] \quad\ \supset .\, (R^\nu \downarrow \nu) \in \mathrm{num}\,(R) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck in the left margin beside the third line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·21 -->
+    <paragraphs xml:id="star-301-21">
+        <title>*301·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in \convdom\desc U \cap t^3\desc R \,.\supset .\, R^{\nu +_{\mathrm{c}} 1} = R^\nu \mathbin{|} R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·1·201} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R^{\nu +_{\mathrm{c}} 1} \downarrow (\nu +_{\mathrm{c}} 1),\ (R^\nu \mathbin{|} R) \downarrow (\nu +_{\mathrm{c}} 1) \in \mathrm{num}\,(R) \,.</mrow>
+                <mrow>\amp [\text{*301·14}] \qquad\qquad\qquad\qquad\qquad \supset .\, R^{\nu +_{\mathrm{c}} 1} = R^\nu \mathbin{|} R :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·22 -->
+    <paragraphs xml:id="star-301-22">
+        <title>*301·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{E}!\, R^\nu \,.\supset .\, R^\nu \in \mathrm{Potid}\desc R \qquad [\text{*301·201·12·16}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·23 -->
+    <paragraphs xml:id="star-301-23">
+        <title>*301·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu +_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \,.\supset .\, R^{\mu +_{\mathrm{c}} \nu} = R^\mu \mathbin{|} R^\nu = R^\nu \mathbin{|} R^\mu</mrow>
+                <mrow>\amp [\text{*301·21} \,.\, \mathrm{Induct}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·24 -->
+    <paragraphs xml:id="star-301-24">
+        <title>*301·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \sigma \in \mathrm{NC\,ind} :\, \mu \leqslant \sigma \,.\, \nu \lt \mu \,.\supset_{\mu, \nu} .\, R^\mu \neq R^\nu :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \hat{P}\{(\exists\mu) \,.\, \mu \leqslant \sigma \,.\, P = R^\mu\} \in \sigma +_{\mathrm{c}} 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·442} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \sigma \,.\, \nu \leqslant \sigma \,.\, R^\mu = R^\nu \,.\supset .\, \mu = \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*73·14} \,.\, \text{*301·15} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc\hat{P}\{(\exists\mu) \,.\, \mu \leqslant \sigma \,.\, P = R^\mu\} = \mathrm{Nc}\desc\hat{\mu}(\mu \leqslant \sigma) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*120·57} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- The hypothesis of the proposition has ν &lt; μ; line (1) has ν ⩽ σ.  Both as printed. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·241 -->
+    <paragraphs xml:id="star-301-241">
+        <title>*301·241</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\ \text{*301·24} \,.\supset .\, \sigma \cap t^2\desc R \in \convdom\desc(U \fieldlim t^3\desc R) \,.\, R^{\sigma +_{\mathrm{c}} 1} = R^\sigma \mathbin{|} R</mrow>
+                <mrow>\amp [\text{*301·24·104·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·242 -->
+    <paragraphs xml:id="star-301-242">
+        <title>*301·242</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sigma \in C\desc U \cap t^3\desc R \,.\, \mu \leqslant \sigma \,.\, \nu \lt \mu \,.\, R^\mu = R^\nu \,.\supset .\, R^\sigma \mathbin{|} R = R^{\sigma -_{\mathrm{c}} \mu +_{\mathrm{c}} \nu +_{\mathrm{c}}}</mrow>
+            </md>
+            <!-- As printed: the exponent ends "+c" at the right margin with no 1 (read at 600 dpi); the last line of the -->
+            <!-- demonstration has σ −c μ +c ν +c 1. -->
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·412·416} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sigma = (\sigma -_{\mathrm{c}} \mu) +_{\mathrm{c}} \mu \,.</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad \supset .\, R^\sigma = R^{\sigma -_{\mathrm{c}} \mu} \mathbin{|} R^\mu \,.</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*301·21}] \qquad\qquad\qquad\ \ \supset .\, R^\sigma \mathbin{|} R = R^{\sigma -_{\mathrm{c}} \mu} \mathbin{|} R^{\nu +_{\mathrm{c}} 1}</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = R^{\sigma -_{\mathrm{c}} \mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 249 (PDF 263) -->
+    <!-- Original: *301·25 -->
+    <paragraphs xml:id="star-301-25">
+        <title>*301·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\exists\sigma) \,.\, P = R^\sigma \,.\supset .\, (\exists\tau) \,.\, P \mathbin{|} R = R^\tau \qquad [\text{*301·16·241·242}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·26 -->
+    <paragraphs xml:id="star-301-26">
+        <title>*301·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \mathrm{Potid}\desc R \,.\equiv .\, (\exists\sigma) \,.\, P = R^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·25·2} \,.\, \mathrm{Induct} \,.\supset \vdash :\, P \in \mathrm{Potid}\desc R \,.\supset .\, (\exists\sigma) \,.\, P = R^\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*301·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·3 -->
+    <paragraphs xml:id="star-301-3">
+        <title>*301·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R \mathrel{\dot{\subset}} I \,.\, \sigma \in C\desc U \cap t^3\desc R \,.\supset .\, R^\sigma = R = R_0 = I \restriction C\desc R</mrow>
+                <mrow>\amp [\text{*300·312} \,.\, \text{*301·16·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·31 -->
+    <paragraphs xml:id="star-301-31">
+        <title>*301·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \mathrel{\dot{\subset}} I \,.\, \sigma \neq 0 \,.\supset .\, R_\sigma = \dot{\Lambda} \qquad [\text{*300·48}]</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition is the same as *300·48<!-- XREF: star-300, *300·48 -->, but is repeated here to
+            show the relations of <m>R_\sigma</m> and <m>R^\sigma</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·32 -->
+    <paragraphs xml:id="star-301-32">
+        <title>*301·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, R \mathrel{\dot{\subset}} I \,.\, \dot{\exists}!\, R \,.\supset :\, \dot{\exists}!\, R_\sigma \,.\equiv .\, \sigma = 0 \qquad [\text{*300·311} \,.\, \text{*301·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·4 -->
+    <paragraphs xml:id="star-301-4">
+        <title>*301·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R \in \mathrm{Rel\,num} \,.\, \sigma \in C\desc U \cap t^3\desc R \,.\supset .\, R_\sigma = R^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·2} \,.\, \text{*121·302} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R_0 = R^0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·21} \,.\, \text{*121·332} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \sigma \in \convdom\desc U \cap t^3\desc R \,.\supset :\, R_\sigma = R^\sigma \,.\supset .\, R_{\sigma +_{\mathrm{c}} 1} = R^{\sigma +_{\mathrm{c}} 1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks before the second and third lines and in the right margin; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·41 -->
+    <paragraphs xml:id="star-301-41">
+        <title>*301·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R, S \in \mathrm{Rel\,num} \,.\, \dot{\exists}!\, R^\mu \mathbin{\dot{\cap}} R^\nu \,.\supset .\, \mu = \nu \,.\, \exists!\, (\mu +_{\mathrm{c}} 1) \cap t\desc C\desc R</mrow>
+                <mrow>\amp [\text{*301·4·16} \,.\, \text{*300·55}]</mrow>
+            </md>
+            <!-- As printed: "R, S ∈ Rel num" in the hypothesis, then R^μ and R^ν (read at 600 dpi). -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·5 -->
+    <paragraphs xml:id="star-301-5">
+        <title>*301·5</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \times_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\supset .\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*117·62·32} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu, \nu \in C\desc U \cap t^3\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*301·16·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (R^\mu)^1 = R^{\mu \times_{\mathrm{c}} 1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·23} \,. \qquad\quad \supset \vdash :\, \nu +_{\mathrm{c}} 1 \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\mu)^{\nu +_{\mathrm{c}} 1} = (R^\mu)^\nu \mathbin{|} R^\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*301·23} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, (\mu \times_{\mathrm{c}} \nu) +_{\mathrm{c}} \mu \in C\desc U \cap t^3\desc R \,.\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu} \,.\supset .\, (R^\mu)^{\nu +_{\mathrm{c}} 1} = R^{(\mu \times_{\mathrm{c}} \nu) +_{\mathrm{c}} \mu} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*113·671} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu} \,.\supset :\, \mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1) \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\mu)^{\nu +_{\mathrm{c}} 1} = R^{\mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1)} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·571·32} \,.\supset \vdash :\, \mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1) \in C\desc U \cap t^3\desc R \,.\supset .\, \mu \times_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\supset \vdash :.\, \mu \times_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu} :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1) \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\mu)^{\nu +_{\mathrm{c}} 1} = R^{\mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1)} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (7) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·501 -->
+    <paragraphs xml:id="star-301-501">
+        <title>*301·501</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu = 0 \,.\, \nu \in C\desc U \cap t^3\desc R \,.\supset .\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu} \qquad [\text{*301·2·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·502 -->
+    <paragraphs xml:id="star-301-502">
+        <title>*301·502</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu \in C\desc U \cap t^2\desc C\desc R \,.\supset .\, \mu \times_{\mathrm{c}} \nu \in C\desc U \cap t^3\desc R \,.\, (\mu \times_{\mathrm{c}} \nu) \cap t^2\desc R \in C\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·14} \,.\, \text{*120·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, (\mu \times_{\mathrm{c}} \nu) \cap t^2\desc R \,.\supset .\, (\mu \times_{\mathrm{c}} \nu) \cap t^2\desc R \in C\desc U \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*300·14} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha, \beta) \,.\, \alpha \in \mu \,.\, \beta \in \nu \,.\, \alpha, \beta \in t\desc C\desc R \,.</mrow>
+                <mrow>\amp [\text{*113·251}] \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists\alpha, \beta) \,.\, \alpha \times \beta \in \mu \times_{\mathrm{c}} \nu \,.\, \alpha, \beta \in t\desc C\desc R \,.</mrow>
+                <mrow>\amp [\text{*113·17} \,.\, \text{*64·61}] \qquad\qquad\qquad \supset .\, (\exists\alpha, \beta) \,.\, \alpha \times \beta \in (\mu \times_{\mathrm{c}} \nu) \cap t^2\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*65·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- The signature mark "17" at the foot of this page is left out. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 250 (PDF 264) -->
+    <!-- Original: *301·503 -->
+    <paragraphs xml:id="star-301-503">
+        <title>*301·503</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in \mathrm{NC\,ind} \,.\, \nu \cap t\desc C\desc R \in C\desc U \fieldlim (t^2\desc C\desc R) \,.\supset .\, \nu \cap t^2\desc R \in C\desc(U \fieldlim t^3\desc R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*300·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\alpha) \,.\, \alpha \in \nu \cap t\desc C\desc R \,.</mrow>
+                <mrow>\amp [\text{*106·2}] \qquad\qquad\qquad\qquad \supset .\, (\exists x, \alpha) \,.\, {\downarrow}\, x\pdesc\alpha \in \nu \cap t^2\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·504 -->
+    <paragraphs xml:id="star-301-504">
+        <title>*301·504</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu \in C\desc U \cap t^2\desc C\desc R \,.\, \nu \neq 0 \,.\supset .\, (R^\mu)^\nu = R^{\mu \times_{\mathrm{c}} \nu}</mrow>
+                <mrow>\amp [\text{*301·5·501·502·503}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·505 -->
+    <paragraphs xml:id="star-301-505">
+        <title>*301·505</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \xi \in \mathrm{D}\desc U \,.\supset :\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \,.\equiv .\, \xi \times_{\mathrm{c}} \nu \in C\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·452} \,.\supset \vdash :\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \,.\equiv .\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \,.\, \xi \in C\desc U \,.</mrow>
+                <mrow>\amp [\text{*300·232}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\ \equiv .\, \dot{\exists}!\, (U_\xi)^\nu \,.\, \xi \in C\desc U \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*300·52} \,.\, \text{*301·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \,.\equiv .\, \dot{\exists}!\, (U_\xi)_\nu \,.\, \xi \in C\desc U \,.</mrow>
+                <mrow>\amp [\text{*300·572}] \qquad\qquad\qquad\qquad\qquad\quad\ \equiv .\, \xi \times_{\mathrm{c}} \nu \in C\desc U :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·51 -->
+    <paragraphs xml:id="star-301-51">
+        <title>*301·51</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \xi, \eta \in \mathrm{D}\desc U \,.\supset :\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \mathbin{\dot{\cap}} \{(+_{\mathrm{c}}\, \eta) \fieldlim C\desc U\}^\mu \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·505} \,.\, \text{*300·232} \,.\, \text{*301·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, \{(+_{\mathrm{c}}\, \xi) \fieldlim C\desc U\}^\nu \mathbin{\dot{\cap}} \{(+_{\mathrm{c}}\, \eta) \fieldlim C\desc U\}^\mu \,.\equiv .\, \dot{\exists}!\, (U_\xi)_\nu \mathbin{\dot{\cap}} (U_\eta)_\mu \,.</mrow>
+                <mrow>\amp [\text{*300·571}] \qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, \xi \times_{\mathrm{c}} \nu \in C\desc U \,.\, \xi \times_{\mathrm{c}} \nu = \eta \times_{\mathrm{c}} \mu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *301·52 -->
+    <paragraphs xml:id="star-301-52">
+        <title>*301·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \in \mathrm{D}\desc U \cap t^3\desc R \,.\supset .\, (\times_{\mathrm{c}}\, \mu)^\nu = \times_{\mathrm{c}}\, (\mu^\nu)</mrow>
+            </md>
+            <!-- As printed: D‘U (domain) here, the reversed D (converse domain) in lines (2) and (3) of the demonstration. -->
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·2} \,.\, \text{*113·204} \,.\, \text{*116·204·321} \,.\supset \vdash .\, (\times_{\mathrm{c}}\, \mu)^1 = \times_{\mathrm{c}}\, (\mu^1) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·21} \,.\supset \vdash :\, \nu \in \convdom\desc U \cap t^3\desc R \,.\supset .\, (\times_{\mathrm{c}}\, \mu)^{\nu +_{\mathrm{c}} 1} = (\times_{\mathrm{c}}\, \mu)^\nu \mathbin{|} (\times_{\mathrm{c}}\, \mu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\supset \vdash :\, \nu \in \convdom\desc U \cap t^3\desc R \,.\, (\times_{\mathrm{c}}\, \mu)^\nu = \times_{\mathrm{c}}\, (\mu^\nu) \,.\supset .\, (\times_{\mathrm{c}}\, \mu)^{\nu +_{\mathrm{c}} 1} = \times_{\mathrm{c}}\, (\mu^\nu) \mathbin{|} (\times_{\mathrm{c}}\, \mu)</mrow>
+                <mrow>\amp [\text{*116·52·321}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \times_{\mathrm{c}}\, (\mu^{\nu +_{\mathrm{c}} 1}) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
