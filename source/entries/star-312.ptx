@@ -2,7 +2,713 @@
 <!-- Original: *312. Algebraic addition of real numbers -->
 <chapter xml:id="star-312" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Algebraic addition of real numbers</title>
-    <p>
-        Not yet transcribed (printed pages 327-332).
-    </p>
+    <!-- page 327 (PDF 341) -->
+    <!-- The scan prints the heading "*312. ALGEBRAIC ADDITION OF REAL NUMBERS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-308 and star-310.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: the bold Theta of the real numbers is \Theta; the sum and difference of real numbers of *311 and *312 are -->
+    <!-- \mathbin{+_p}, \mathbin{-_p}, the algebraic sum \mathbin{+_a}; the cup with a dot inside, between relations, is -->
+    <!-- \mathbin{\dot{\cup}} (as in star-307, star-308), the plain cup of *312·02 and *312·3 is \cup; "|Cnv" is \mathbin{|}\mathrm{Cnv}; -->
+    <!-- the inverted iota of descriptions is the book's \tiota. -->
+
+    <!-- Original: italic heading "Summary of *312." -->
+    <paragraphs xml:id="star-312-summary">
+        <title>Summary of *312</title>
+
+        <p>
+            In this number we extend the definition of addition so as to apply to real
+            numbers of opposite sign. As in <xref ref="star-308" text="custom">*308</xref>, this requires a previous definition of
+            subtraction. We define subtraction as follows: If there is a <m>\lambda</m> such that
+            <m>\nu \mathbin{+_p} \lambda = \mu</m>, then <m>\mu \mathbin{-_p} \nu</m> is <m>\lambda</m>; if there is a <m>\lambda</m> such that <m>\mu \mathbin{+_p} \lambda = \nu</m>, then <m>\mu \mathbin{-_p} \nu</m> is
+            <m>\mathbin{|}\mathrm{Cnv}\pdesc\lambda</m>, <em>i.e.</em> the negative of <m>\lambda</m>; in any other case, <m>\mu \mathbin{-_p} \nu = \Lambda</m>. The formal
+            definition is:
+            <!-- A speck stands over the nu of "λ, μ, ν ε". -->
+            <md>
+                <mrow>\amp \text{*312·01.}\quad \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) :\, \lambda, \mu, \nu \in C\desc\Theta_g :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence assuming the axiom of infinity we have
+            <!-- A speck stands below the "m" of "axiom". -->
+            <md>
+                <mrow>\amp \nu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\mu \,.\supset .\, \mu \mathbin{-_p} \nu = (\tiota\lambda)(\nu \mathbin{+_p} \lambda = \mu) \quad (\text{*312·18}),</mrow>
+                <mrow>\amp \mu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\nu \,.\supset .\, \mu \mathbin{-_p} \nu = (\tiota\lambda)(\mu \mathbin{+_p} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \nu) \quad (\text{*312·181}),</mrow>
+                <mrow>\amp \qquad \lambda \in C\desc\Theta_g \,.\supset .\, \lambda \mathbin{-_p} \lambda = \iota\desc 0_q \quad (\text{*312·191}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The algebraic sum of <m>\mu</m> and <m>\nu</m> is defined as <m>\mu \mathbin{+_p} \nu</m> if <m>\mu</m> and <m>\nu</m> are of the
+            same sign, and as <m>\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu</m> if <m>\mu</m> and <m>\nu</m> are of opposite signs; <em>i.e.</em> we put
+            <!-- The subscript of the first plus is printed with a broken, tailed "a"; read as a, as in *312·02 below and throughout. -->
+            <md>
+                <mrow>\text{*312·02.}\quad \mu \mathbin{+_a} \nu = (\mu \mathbin{+_p} \nu) \cup (\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            This definition is justified because either <m>\mu \mathbin{+_p} \nu</m> or <m>\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu</m> must
+            always be <m>\Lambda</m>. Thus we have
+            <md>
+                <mrow>\text{*312·32.}\quad \vdash :\, \mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \mu \mathbin{+_p} \nu</mrow>
+            </md>
+            <md>
+                <mrow>\text{*312·33.}\quad \vdash :\, \sim\mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu</mrow>
+            </md>
+        </p>
+
+        <p>
+            The propositions proved are analogous to those of previous numbers, and
+            offer no difficulty.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *312·01 -->
+    <paragraphs xml:id="star-312-01">
+        <title>*312·01</title>
+        <p>
+            <md>
+                <mrow>\amp \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) :\, \lambda, \mu, \nu \in C\desc\Theta_g :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·02 -->
+    <paragraphs xml:id="star-312-02">
+        <title>*312·02</title>
+        <p>
+            <md>
+                <mrow>\mu \mathbin{+_a} \nu = (\mu \mathbin{+_p} \nu) \cup (\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 328 (PDF 342) -->
+    <!-- Original: *312·1 -->
+    <paragraphs xml:id="star-312-1">
+        <title>*312·1</title>
+        <p>
+            <!-- As printed: the reference is "[(*311·01)]", where the definition used is *312·01. -->
+            <md>
+                <mrow>\amp \vdash :.\, X \in \mu \mathbin{-_p} \nu \,.\equiv :\, \mu, \nu \in C\desc\Theta_g :\, (\exists\lambda) :\, \lambda \in C\desc\Theta_g :</mrow>
+                <mrow>\amp \qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \qquad [(\text{*311·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·11 -->
+    <paragraphs xml:id="star-312-11">
+        <title>*312·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim\mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{-_p} \nu = \Lambda \qquad [\text{*311·1·27·42·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·12 -->
+    <paragraphs xml:id="star-312-12">
+        <title>*312·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \nu \Theta \mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) \,.\, \lambda \in C\desc\Theta \,.\, \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda\} = (\tiota\lambda)(\nu \mathbin{+_p} \lambda = \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·1·65} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(\exists\lambda) \,.\, \mu \mathbin{+_p} \lambda = \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*312·1} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) \,.\, \lambda \in C\desc\Theta \,.\, \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda\} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*311·74} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·13 -->
+    <paragraphs xml:id="star-312-13">
+        <title>*312·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mu \Theta \nu \,.\supset .</mrow>
+                <mrow>\amp \qquad \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) \,.\, \lambda \in C\desc\Theta \,.\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda\}</mrow>
+                <mrow>\amp \qquad\qquad\quad = \mathbin{|}\mathrm{Cnv}\pdesc(\tiota\lambda)(\mu \mathbin{+_p} \lambda = \nu) \qquad [\text{Proof as in *312·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·14 -->
+    <paragraphs xml:id="star-312-14">
+        <title>*312·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \nu \Theta_n \mu \,.\supset .</mrow>
+                <mrow>\amp \qquad \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) \,.\, \lambda \in C\desc\Theta_n \,.\, \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda\}</mrow>
+                <mrow>\amp \qquad\qquad\quad = (\tiota\lambda)(\nu \mathbin{+_p} \lambda = \mu) \qquad\qquad [\text{Proof as in *312·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·15 -->
+    <paragraphs xml:id="star-312-15">
+        <title>*312·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mu \Theta_n \nu \,.\supset .</mrow>
+                <mrow>\amp \qquad \mu \mathbin{-_p} \nu = \hat{X}\,\{(\exists\lambda) \,.\, \lambda \in C\desc\Theta_n \,.\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda\}</mrow>
+                <mrow>\amp \qquad\qquad\quad = \mathbin{|}\mathrm{Cnv}\pdesc(\tiota\lambda)(\mu \mathbin{+_p} \lambda = \nu) \qquad [\text{Proof as in *312·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·16 -->
+    <paragraphs xml:id="star-312-16">
+        <title>*312·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc\Theta_g \,.\supset .\, \mu \mathbin{-_p} \iota\desc 0_q = \mu \qquad [\text{*312·1} \,.\, \text{*311·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·17 -->
+    <paragraphs xml:id="star-312-17">
+        <title>*312·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in C\desc\Theta_g \,.\supset .\, \iota\desc 0_q \mathbin{-_p} \mu = \mathbin{|}\mathrm{Cnv}\pdesc\mu \qquad [\text{*312·1} \,.\, \text{*311·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·18 -->
+    <paragraphs xml:id="star-312-18">
+        <title>*312·18</title>
+        <p>
+            <!-- Specks stand over the opening bracket after nu and over the final 4 of the reference. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \nu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\mu \,.\supset .\, \mu \mathbin{-_p} \nu = (\tiota\lambda)(\nu \mathbin{+_p} \lambda = \mu) \qquad [\text{*312·12·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·181 -->
+    <paragraphs xml:id="star-312-181">
+        <title>*312·181</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\nu \,.\supset .\, \mu \mathbin{-_p} \nu = \mathbin{|}\mathrm{Cnv}\pdesc(\tiota\lambda)(\mu \mathbin{+_p} \lambda = \nu)</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad = (\tiota\lambda)(\mu \mathbin{+_p} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \nu) \qquad [\text{*312·13·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·19 -->
+    <paragraphs xml:id="star-312-19">
+        <title>*312·19</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu) \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \lambda = \mu</mrow>
+                <mrow>\amp [\text{*312·18} \,.\, \text{*311·65·66·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·191 -->
+    <paragraphs xml:id="star-312-191">
+        <title>*312·191</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \lambda \in C\desc\Theta_g \,.\supset .\, \lambda \mathbin{-_p} \lambda = \iota\desc 0_q \qquad [\text{*311·52·53·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·2 -->
+    <paragraphs xml:id="star-312-2">
+        <title>*312·2</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathbin{|}\mathrm{Cnv}\pdesc(\mu \mathbin{-_p} \nu) = \mathbin{|}\mathrm{Cnv}\pdesc\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·1} \,.\, \text{*310·16} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu \,.\equiv :\, \mu, \nu \in C\desc\Theta_g :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists\lambda) :\, \lambda \in C\desc\Theta_g :\, \mathbin{|}\mathrm{Cnv}\pdesc\nu \mathbin{+_p} \lambda = \mathbin{|}\mathrm{Cnv}\pdesc\mu \,.\, X \in \lambda \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathbin{|}\mathrm{Cnv}\pdesc\mu \mathbin{+_p} \lambda = \mathbin{|}\mathrm{Cnv}\pdesc\nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda :</mrow>
+                <mrow>\amp [\text{*311·32}] \equiv :\, \mu, \nu \in C\desc\Theta_g :\, (\exists\lambda) :\, \lambda \in C\desc\Theta_g :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \nu \mathbin{+_p} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda :</mrow>
+                <mrow>\amp [\text{*312·1} \,.\, \text{*310·16}] \equiv :\, X \in \mathbin{|}\mathrm{Cnv}\pdesc(\mu \mathbin{-_p} \nu) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·201 -->
+    <paragraphs xml:id="star-312-201">
+        <title>*312·201</title>
+        <p>
+            <!-- A speck stands below the assertion sign. -->
+            <md>
+                <mrow>\vdash .\, \mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu = \mathbin{|}\mathrm{Cnv}\pdesc(\mathbin{|}\mathrm{Cnv}\pdesc\mu \mathbin{-_p} \nu) \qquad [\text{*312·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 329 (PDF 343) -->
+    <!-- Original: *312·21 -->
+    <paragraphs xml:id="star-312-21">
+        <title>*312·21</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathbin{|}\mathrm{Cnv}\pdesc(\nu \mathbin{-_p} \mu) = \mu \mathbin{-_p} \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The dots after the first "C‘Θ_g" are a colon and a period (":."), with a further dot set higher above them, read as a speck. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·1} \,.\supset \vdash ::\, X \in \mathbin{|}\mathrm{Cnv}\pdesc(\nu \mathbin{-_p} \mu) \,.\equiv :.\, (\exists Y) :.\, \mu, \nu \in C\desc\Theta_g :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists\lambda) :\, \lambda \in C\desc\Theta_g :\, \mu \mathbin{+_p} \lambda = \nu \,.\, Y \in \lambda \,.\, X = Y \mathbin{|} \mathrm{Cnv} \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, Y \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \,.\, X = Y \mathbin{|} \mathrm{Cnv} :.</mrow>
+                <mrow>\amp [\text{*310·16}] \equiv :.\, \mu, \nu \in C\desc\Theta_g :.\, (\exists\lambda) :\, \lambda \in C\desc\Theta_g :\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda :.</mrow>
+                <mrow>\amp [\text{*312·1}] \equiv :.\, X \in \mu \mathbin{-_p} \nu ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·211 -->
+    <paragraphs xml:id="star-312-211">
+        <title>*312·211</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu = \nu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\mu \qquad [\text{*312·201·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·22 -->
+    <paragraphs xml:id="star-312-22">
+        <title>*312·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \nu\,(\Theta \mathbin{\dot{\cup}} \breve{\Theta}_n)\,\mu \,.\supset .\, \mu \mathbin{-_p} \nu \in C\desc\Theta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The opening bracket of "[*310·16]" is printed broken, like a brace. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·65} \,.\, \text{*312·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \Theta \mu \,.\supset .\, \mu \mathbin{-_p} \nu \in C\desc\Theta \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*311·66} \,.\, \text{*312·15} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \Theta_n \nu \,.\supset .\, \mathbin{|}\mathrm{Cnv}\pdesc(\mu \mathbin{-_p} \nu) \in C\desc\Theta_n \,.</mrow>
+                <mrow>\amp [\text{*310·16}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu \mathbin{-_p} \nu \in C\desc\Theta \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·23 -->
+    <paragraphs xml:id="star-312-23">
+        <title>*312·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mu\,(\Theta \mathbin{\dot{\cup}} \breve{\Theta}_n)\,\nu \,.\supset .\, \mu \mathbin{-_p} \nu \in C\desc\Theta_n \qquad [\text{*312·21·22} \,.\, \text{*310·16}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·3 -->
+    <paragraphs xml:id="star-312-3">
+        <title>*312·3</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \mathbin{+_a} \nu = (\mu \mathbin{+_p} \nu) \cup (\mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \qquad [(\text{*312·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·31 -->
+    <paragraphs xml:id="star-312-31">
+        <title>*312·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim(\mu, \nu \in C\desc\Theta_g) \,.\supset .\, \mu \mathbin{+_a} \nu = \Lambda \qquad [\text{*312·3·11} \,.\, \text{*311·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·32 -->
+    <paragraphs xml:id="star-312-32">
+        <title>*312·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \mu \mathbin{+_p} \nu \qquad [\text{*312·3·11} \,.\, \text{*311·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·33 -->
+    <paragraphs xml:id="star-312-33">
+        <title>*312·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sim\mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \mu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\nu \qquad [\text{*312·3} \,.\, \text{*311·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·34 -->
+    <paragraphs xml:id="star-312-34">
+        <title>*312·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mu, \nu \in C\desc\Theta_g \,.\supset .\, \mu \mathbin{+_a} \nu \in C\desc\Theta_g</mrow>
+                <mrow>\amp [\text{*312·32·33·22·23} \,.\, \text{*311·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·41 -->
+    <paragraphs xml:id="star-312-41">
+        <title>*312·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mu \mathbin{+_a} \nu = \nu \mathbin{+_a} \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·32} \,.\, \text{*311·12} \,.\supset \vdash :\, \mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \nu \mathbin{+_a} \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·33·21} \,. \qquad\quad \supset \vdash :\, \sim\mathrm{concord}(\mu, \nu) \,.\supset .\, \mu \mathbin{+_a} \nu = \mathbin{|}\mathrm{Cnv}\pdesc(\mathbin{|}\mathrm{Cnv}\pdesc\nu \mathbin{-_p} \mu)</mrow>
+                <mrow>\amp [\text{*312·201}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \nu \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc\mu</mrow>
+                <mrow>\amp [\text{*312·33}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \nu \mathbin{+_a} \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·42 -->
+    <paragraphs xml:id="star-312-42">
+        <title>*312·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu, \nu) \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} (\lambda \mathbin{+_p} \nu) = \mu \mathbin{-_p} \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·27·42·43} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{concord}(\lambda \mathbin{+_p} \mu, \lambda \mathbin{+_p} \nu, \lambda, \mu, \nu) :</mrow>
+                <mrow>\amp [\text{*311·75}] \qquad\qquad\qquad\qquad \supset :\, \lambda \mathbin{+_p} \rho = \mu \,.\equiv .\, (\lambda \mathbin{+_p} \rho) \mathbin{+_p} \nu = \mu \mathbin{+_p} \nu \,.</mrow>
+                <mrow>\amp [\text{*311·12·121}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, (\lambda \mathbin{+_p} \nu) \mathbin{+_p} \rho = \mu \mathbin{+_p} \nu \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \mathbin{+_p} \rho = \lambda \,.\equiv .\, (\mu \mathbin{+_p} \nu) \mathbin{+_p} \rho = \lambda \mathbin{+_p} \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*312·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 330 (PDF 344) -->
+    <!-- Original: *312·43 -->
+    <paragraphs xml:id="star-312-43">
+        <title>*312·43</title>
+        <p>
+            <!-- A speck stands below the colon after the assertion sign; the period of "Dem." is faint. -->
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu, \nu) \,.\, \nu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{+_p} (\mu \mathbin{-_p} \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·65·66} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\rho) \,.\, \rho \in C\desc\Theta_g \,.\, \mu = \nu \mathbin{+_p} \rho \,.</mrow>
+                <mrow>\amp [\text{*312·12·13·19}] \supset .\, (\exists\rho) \,.\, \rho \in C\desc\Theta_g \,.\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{+_p} \rho \,.\, \mu \mathbin{-_p} \nu = \rho :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·44 -->
+    <paragraphs xml:id="star-312-44">
+        <title>*312·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu, \nu) \,.\, \mu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\nu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{-_p} (\nu \mathbin{-_p} \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·65·66} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists\rho) \,.\, \rho \in C\desc\Theta_g \,.\, \nu = \mu \mathbin{+_p} \rho \,.</mrow>
+                <mrow>\amp [\text{*312·42·19}] \supset .\, (\exists\rho) \,.\, \rho \in C\desc\Theta_g \,.\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{-_p} \rho \,.\, \rho = \nu \mathbin{-_p} \mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·45 -->
+    <paragraphs xml:id="star-312-45">
+        <title>*312·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu) \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \mu = \lambda \mathbin{+_p} (\mu \mathbin{-_p} \mu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·19} \,.\, \text{*311·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu \mathbin{-_p} \mu = \iota\desc 0_q \,.</mrow>
+                <mrow>\amp [\text{*311·43}] \qquad\qquad\qquad\qquad\qquad \supset .\, \lambda \mathbin{+_p} (\mu \mathbin{-_p} \mu) = \lambda</mrow>
+                <mrow>\amp [\text{*312·19}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·451 -->
+    <paragraphs xml:id="star-312-451">
+        <title>*312·451</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu, \nu) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\mu \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{+_p} (\mu \mathbin{-_p} \nu)</mrow>
+                <mrow>\amp [\text{*312·33}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_p} (\mu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu)</mrow>
+                <mrow>\amp [\text{*312·32·12·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·44} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu\,(\Theta \mathbin{\dot{\cup}} \Theta_n)\,\nu \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{-_p} (\nu \mathbin{-_p} \mu)</mrow>
+                <mrow>\amp [\text{*312·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{-_p} \mathbin{|}\mathrm{Cnv}\pdesc(\mu \mathbin{-_p} \nu)</mrow>
+                <mrow>\amp [\text{*312·33·12·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\mu \mathbin{-_p} \nu)</mrow>
+                <mrow>\amp [\text{*312·33}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·45} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = \nu \,.\supset .\, (\lambda \mathbin{+_p} \mu) \mathbin{-_p} \nu = \lambda \mathbin{+_p} (\mu \mathbin{-_p} \nu)</mrow>
+                <mrow>\amp [\text{*312·33·32}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\nu) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*312·32} \,.\, \text{*311·43} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·46 -->
+    <paragraphs xml:id="star-312-46">
+        <title>*312·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu) \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·32} \,.\, \text{*311·65·66·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{concord}(\lambda, \mu, \nu) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = (\lambda \mathbin{+_p} \mu) \mathbin{+_p} \nu \,.\, \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) = \lambda \mathbin{+_p} (\mu \mathbin{+_p} \nu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·451} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{concord}(\lambda, \mu, \mathbin{|}\mathrm{Cnv}\pdesc\nu) \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·31} \,.\supset \vdash :\, \nu \mathrel{\sim\in} C\desc\Theta_g \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \Lambda \,.\, \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) = \Lambda \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*311·121} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 331 (PDF 345) -->
+    <!-- Original: *312·461 -->
+    <paragraphs xml:id="star-312-461">
+        <title>*312·461</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\mu, \nu) \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·46} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\nu \mathbin{+_a} \mu) \mathbin{+_a} \lambda = \nu \mathbin{+_a} (\mu \mathbin{+_a} \lambda) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*312·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·47 -->
+    <paragraphs xml:id="star-312-47">
+        <title>*312·47</title>
+        <p>
+            <!-- A speck stands after the closing bracket. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \nu) \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·461} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu \mathbin{+_a} \lambda) \mathbin{+_a} \nu = \mu \mathbin{+_a} (\lambda \mathbin{+_a} \nu) \,.</mrow>
+                <mrow>\amp [\text{*312·41}] \qquad\qquad\qquad\quad \supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \mu \mathbin{+_a} (\lambda \mathbin{+_a} \nu)</mrow>
+                <mrow>\amp [\text{*312·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\lambda \mathbin{+_a} \nu) \mathbin{+_a} \mu</mrow>
+                <mrow>\amp [\text{*312·46}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\nu \mathbin{+_a} \mu)</mrow>
+                <mrow>\amp [\text{*312·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·48 -->
+    <paragraphs xml:id="star-312-48">
+        <title>*312·48</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·31} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sim\{\lambda, \mu, \nu \in C\desc\Theta_g\} \,.\supset .\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \Lambda \,.\, \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*310·12} \,.\supset \vdash :.\, \lambda, \mu, \nu \in C\desc\Theta_g \,.\supset :\, \mathrm{concord}(\lambda, \mu) \,.\vee .\, \mathrm{concord}(\lambda, \nu) :</mrow>
+                <mrow>\amp [\text{*312·46·47}] \qquad\qquad\qquad\qquad \supset :\, (\lambda \mathbin{+_a} \mu) \mathbin{+_a} \nu = \lambda \mathbin{+_a} (\mu \mathbin{+_a} \nu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·51 -->
+    <paragraphs xml:id="star-312-51">
+        <title>*312·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in C\desc\Theta_g \,.\supset .\, \lambda \mathbin{+_a} \iota\desc 0_q = \lambda \qquad [\text{*312·32} \,.\, \text{*311·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·52 -->
+    <paragraphs xml:id="star-312-52">
+        <title>*312·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \lambda \in C\desc\Theta_g \,.\supset .\, \lambda \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \iota\desc 0_q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \lambda \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\lambda = \lambda \mathbin{-_p} \lambda</mrow>
+                <mrow>\amp [\text{*312·191}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \iota\desc 0_q :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·53 -->
+    <paragraphs xml:id="star-312-53">
+        <title>*312·53</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\, \lambda, \mu, \nu \in C\desc\Theta_g \,.\supset :\, \lambda \mathbin{+_a} \mu = \nu \,.\equiv .\, \lambda = \nu \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\mu</mrow>
+                <mrow>\amp [\text{*312·48·51·52}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·54 -->
+    <paragraphs xml:id="star-312-54">
+        <title>*312·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Infin\,ax} \,.\, \lambda, \mu \in C\desc\Theta_g \,.\supset .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta_g \,.\, \lambda \mathbin{+_a} \sigma = \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·48·51·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \lambda \mathbin{+_a} (\mathbin{|}\mathrm{Cnv}\pdesc\lambda \mathbin{+_a} \mu) = \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·34} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathbin{|}\mathrm{Cnv}\pdesc\lambda \mathbin{+_a} \mu \in C\desc\Theta_g \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·55 -->
+    <paragraphs xml:id="star-312-55">
+        <title>*312·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Infin\,ax} \,.\, \lambda, \mu, \nu \in C\desc\Theta_g \,.\supset :\, \lambda \mathbin{+_a} \mu = \lambda \mathbin{+_a} \nu \,.\equiv .\, \mu = \nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: "Cuv" (a turned n) for "Cnv" in the second line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·41·53} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \lambda \mathbin{+_a} \mu = \lambda \mathbin{+_a} \nu \,.\equiv .\, \mu = (\lambda \mathbin{+_a} \nu) \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\lambda \,.</mrow>
+                <mrow>\amp [\text{*312·41·48}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu = \nu \mathbin{+_a} (\lambda \mathbin{+_a} \mathbin{|}\mathrm{Cuv}\pdesc\lambda) \,.</mrow>
+                <mrow>\amp [\text{*312·51·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu = \nu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 332 (PDF 346) -->
+    <!-- Original: *312·56 -->
+    <paragraphs xml:id="star-312-56">
+        <title>*312·56</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Infin\,ax} \,.\, \mathrm{concord}(\lambda, \mu) \,.\supset :\, \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands below the period before the first "≡" of the fourth line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·65} \,.\, \text{*312·32} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \lambda, \mu \in C\desc\Theta \,.\supset :\, \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*311·66} \,.\, \text{*310·16} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \lambda, \mu \in C\desc\Theta_n \,.\supset :\, \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \mu \mathbin{+_p} \mathbin{|}\mathrm{Cnv}\pdesc\sigma = \lambda \,.</mrow>
+                <mrow>\amp [\text{*312·53·32}] \qquad\qquad\qquad\qquad\qquad \equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·51} \,. \quad\; \supset \vdash :.\, \mathrm{Hp} \,.\, \lambda = \iota\desc 0_q \,.\supset :\, \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·53·51} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mu = \iota\desc 0_q \,.\supset :\, \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·57 -->
+    <paragraphs xml:id="star-312-57">
+        <title>*312·57</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\, \lambda, \mu \in C\desc\Theta_g \,.\, \sim\mathrm{concord}(\lambda, \mu) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*312·48·51·52} \,. \qquad \supset \vdash :\, \lambda \in C\desc\Theta_n \,.\, \mu \in C\desc\Theta \,.\supset .\, \mu = \lambda \mathbin{+_a} (\mathbin{|}\mathrm{Cnv}\pdesc\lambda \mathbin{+_a} \mu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·32} \,.\, \text{*311·27} \,.\supset \vdash :\, \mathrm{Hp}(1) \,.\supset .\, (\mathbin{|}\mathrm{Cnv}\pdesc\lambda \mathbin{+_a} \mu) \in C\desc\Theta \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\qquad\qquad \supset \vdash :\, \lambda \in C\desc\Theta_n \,.\, \mu \in C\desc\Theta \,.\supset .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*312·32} \,.\, \text{*311·27} \,.\, \text{*310·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \lambda \in C\desc\Theta \,.\, \mu \in C\desc\Theta_n \,.\supset .\, \sim(\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \lambda \in C\desc\Theta_n \,.\, \mu \in C\desc\Theta \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *312·58 -->
+    <paragraphs xml:id="star-312-58">
+        <title>*312·58</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Infin\,ax} \,.\, \lambda, \mu \in C\desc\Theta_g \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \lambda \Theta_g \mu \,.\equiv .\, (\exists\sigma) \,.\, \sigma \in C\desc\Theta \,.\, \lambda \mathbin{+_a} \sigma = \mu \qquad [\text{*312·56·57}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
