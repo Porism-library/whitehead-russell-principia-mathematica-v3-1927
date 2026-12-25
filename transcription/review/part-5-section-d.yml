@@ -1,0 +1,18 @@
+entry: part-5-section-d
+decisions:
+  - pdf_page: 15
+    pdf_pages: [15, 17]
+    where: "every \\sim in the entry (Λ ∼ε κ on PDF 15; μ ∼ε 1 in *258·34 on PDF 17)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: the page prints the swung-dash negation sign before ε (not a member of); \\mathrel{\\sim\\in} is right. Added a rule to conventions.md for ∼ and ∼ε (see PDF 15, 17)."
+  - pdf_page: 17
+    where: "paragraph beginning 'In *256 we deal with the series of ordinals', line 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints a clean full stop ('series. and'), a misprint; the transcription had set a comma. Restored the full stop, with a comment saying it is a misprint kept as printed."
+summary: "One real error: a misprinted full stop on PDF 17 had been corrected to a comma; it is now kept as printed with a comment. The \\sim check was a false alarm: it is the negation sign in ∼ε, and conventions.md now has a rule for it."

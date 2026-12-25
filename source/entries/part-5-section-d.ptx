@@ -131,7 +131,7 @@
 
         <p>
             In <xref ref="star-256" text="custom">*256</xref> we deal with the series of ordinals in order of magnitude. We
-            show that this is a well-ordered series,<!-- The page shows a low dot like a full stop here ("series. and"), probably a comma with its tail broken off. --> and that the series of all ordinals of
+            show that this is a well-ordered series.<!-- Misprint kept as printed: the page has a full stop before the lowercase "and"; a comma is meant. --> and that the series of all ordinals of
             a given type has an ordinal number which is greater than any of the ordinals
             of the given type. This constitutes the solution of Burali-Forti's paradox
             concerning the greatest ordinal: there is no greatest ordinal in any one
