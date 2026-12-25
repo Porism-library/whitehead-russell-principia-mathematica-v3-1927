@@ -2,7 +2,569 @@
 <!-- Original: *272. Similarity of position -->
 <chapter xml:id="star-272" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Similarity of position</title>
+    <!-- page 191 (PDF 205) -->
+    <!-- The scan prints the heading "*272. SIMILARITY OF POSITION." -->
+    <!-- Signs, each read on a zoom: \mathrel{\dot{\subset}} is the C with a point inside (inclusion of -->
+    <!-- relations, T;Q ⋐ P), \subset the plain C (inclusion of classes); \mathbin{\dot{\cup}} the cup -->
+    <!-- with a point (T ∪̇ x↓y); \fieldlim the bracket with barbs at top and foot (P ⫿ D‘T), -->
+    <!-- \mathbin{\upharpoonleft} the stroke with a barb at the top left ((D‘T) ↿ T_PQ, C‘P ↿ T), -->
+    <!-- \restriction the hook with a barb at the top right only (T ↾ C‘Q, *272·161); \pmsemi the -->
+    <!-- semicolon of T;Q (*150); \tdesc the triple inverted commas of Q‘‘‘.  The arrow of the left- -->
+    <!-- pointing T_PQ stands over the T: \overleftarrow{T}_{PQ}.  References inside the formulae -->
+    <!-- are kept as printed text, without links. -->
+
+    <!-- Original: italic heading "Summary of *272." -->
+    <paragraphs xml:id="star-272-summary">
+        <title>Summary of *272</title>
+
+        <p>
+            If <m>P</m>, <m>Q</m> are two serial relations, and <m>T</m> is a correlator which correlates
+            some terms of <m>C\desc P</m> with some terms of <m>C\desc Q</m>, we say that two terms <m>x</m> and <m>y</m>,
+            of which <m>x</m> belongs to <m>C\desc P</m> and <m>y</m> to <m>C\desc Q</m>, have similar positions with respect
+            to <m>T</m> if <m>y</m> comes after the correlates of all members of <m>\mathrm{D}\desc T</m> which <m>x</m> comes
+            after, and <m>y</m> comes before the correlates of all members of <m>\mathrm{D}\desc T</m> which <m>x</m> comes
+            before. This notion is useful for inductive definitions of correlations. If we
+            start by correlating any two terms <m>x_1</m>, <m>y_1</m>, and take another term <m>x_2</m> coming
+            (say) after <m>x_1</m>, a term <m>y_2</m> having similarity of position with respect to <m>x_1 \downarrow y_1</m>
+            must come after <m>y_1</m>. Suppose now we take <m>x_3</m> between <m>x_1</m> and <m>x_2</m>. Then
+            a term <m>y_3</m> having similarity of position with respect to <m>x_1 \downarrow y_1 \mathbin{\dot{\cup}} x_2 \downarrow y_2</m> must
+            come between <m>y_1</m> and <m>y_2</m>; and so on. A correlation <m>T</m> constructed in this way
+            will be such that <m>T \pmsemi Q \mathrel{\dot{\subset}} P \,.\, \breve{T} \pmsemi P \mathrel{\dot{\subset}} Q</m>. If the whole of <m>C\desc P</m> and <m>C\desc Q</m> can be
+            obtained by prolonging the construction long enough, <m>T</m> will at last become
+            a correlator of <m>P</m> and <m>Q</m>. This is the principle of Cantor's proof that any two
+            rational series are similar.
+        </p>
+
+        <p>
+            As a rule, when the notion of similarity of position is useful, the relation
+            <m>T</m> will be one-one, but this is not assumed in the definition. We write
+            <q><m>xT_{PQ}y</m></q> for <q><m>x</m> and <m>y</m> have similar positions in <m>P</m> and <m>Q</m> respectively with
+            respect to <m>T</m>,</q> or, as we may express it more shortly, <q>the <m>P</m>-position of <m>x</m> is
+            <m>T</m>-similar to the <m>Q</m>-position of <m>y</m>.</q> The definition is
+            <md>
+                <mrow>\amp T_{PQ} = \hat{x}\hat{y}\,\{x \in C\desc P \,.\, y \in C\desc Q \,.\, \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \subset T\pdesc\overrightarrow{Q}\desc y \,.\, \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \subset T\pdesc\overleftarrow{Q}\desc y \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\desc T \cap \iota\desc x \subset \overrightarrow{T}\desc y\} \quad \mathrm{Df}</mrow>
+            </md>
+            This definition states that the predecessors of <m>x</m> which have <m>T</m>-correlates are
+            to be correlated with predecessors of <m>y</m>, the successors of <m>x</m> which have
+            <m>T</m>-correlates are to be correlated with successors of <m>y</m>, and if <m>x</m> itself has
+            a <m>T</m>-correlate, <m>y</m> is to be a <m>T</m>-correlate of <m>x</m>.
+        </p>
+
+        <p>
+            When <m>T</m> is a many-one relation, the definition becomes somewhat simpler.
+            We then have
+            <md>
+                <mrow>\amp \text{*272·13.}\quad \vdash ::\, T \in \mathrm{Cls} \to 1 \,.\supset :.\, xT_{PQ}y \,.\equiv :</mrow>
+                <mrow>\amp \quad x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, yQ\breve{T}\desc z :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \in \mathrm{D}\desc T \,.\supset .\, y = \breve{T}\desc x</mrow>
+            </md>
+        </p>
+
+        <!-- page 192 (PDF 206) -->
+        <p>
+            We have
+            <md>
+                <mrow>\text{*272·16.}\quad \vdash .\, (\mathrm{D}\desc T) \mathbin{\upharpoonleft} T_{PQ} \mathrel{\dot{\subset}} T</mrow>
+            </md>
+        </p>
+
+        <p>
+            That is, a term which has a correlate cannot have similarity of position with
+            any term except one with which it is correlated. A member of <m>C\desc P \cap \mathrm{D}\desc T</m>
+            will have similarity of position with its correlate (assuming <m>T \in \mathrm{Cls} \to 1</m>) if
+            <m>P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, \breve{T}\pdesc C\desc P \subset C\desc Q</m> (<xref ref="star-272-18" text="custom">*272·18</xref>).
+        </p>
+
+        <p>
+            Under ordinary circumstances, a term which is not a member of <m>\mathrm{D}\desc T</m>
+            cannot have similarity of position with any member of <m>\convdom\desc T</m> (<xref ref="star-272-2" text="custom">*272·2</xref>). When
+            <m>T</m> is many-one and its domain is contained in <m>C\desc P</m>, and <m>P</m> and <m>Q</m> are series,
+            and <m>x</m> has no <m>T</m>-correlate, we have (<xref ref="star-272-21" text="custom">*272·21</xref>)
+            <md>
+                <mrow>xT_{PQ}y \,.\equiv :\, x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\equiv_z .\, \breve{T}\desc zQy,</mrow>
+            </md>
+            <em>i.e.</em> in this case, <m>x</m> and <m>y</m> have similar positions if the predecessors of <m>x</m> which
+            have correlates are the terms whose correlates precede <m>y</m>. In this case, if
+            <m>x \in C\desc P</m>, we have (<xref ref="star-272-212" text="custom">*272·212</xref>)
+            <md>
+                <mrow>\overleftarrow{T}_{PQ}\desc x = C\desc Q \cap \hat{y}\,(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x = T\pdesc\overrightarrow{Q}\desc y) = C\desc Q \cap \hat{y}\,(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x = T\pdesc\overleftarrow{Q}\desc y).</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- A speck under the "=" of "C‘P = D‘T_PQ"; not part of the text. -->
+            We next investigate the condition for <m>C\desc P = \mathrm{D}\desc T_{PQ}</m>, <em>i.e.</em> the condition
+            required in order that every member of <m>C\desc P</m> may have similarity of position
+            with some member of <m>C\desc Q</m>. A sufficient condition is
+            <md>
+                <mrow>\amp P, Q \in \mathrm{Ser} \,.\, Q \in \mathrm{comp} \,.\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \,.\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, \dot{\exists}!\, Q \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{T}\pdesc C\desc P \subset \mathrm{D}\desc Q \cap \convdom\desc Q</mrow>
+            </md>
+            as is proved in <xref ref="star-272-34" text="custom">*272·34</xref>.
+        </p>
+
+        <p>
+            We next consider the reversibility of <m>T_{PQ}</m>, <em>i.e.</em> the condition that the
+            converse of <m>T_{PQ}</m> should be <m>(\breve{T})_{QP}</m>. A sufficient condition is
+            <md>
+                <mrow>P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \quad (\text{*272·42}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Finally, we have two propositions on the addition of another couple <m>x \downarrow y</m> to
+            <m>T</m>. With the above-mentioned hypothesis of <xref ref="star-272-42" text="custom">*272·42</xref>, if <m>xT_{PQ}y</m> and <m>T \pmsemi Q \mathrel{\dot{\subset}} P</m>,
+            putting <m>W = T \mathbin{\dot{\cup}} x \downarrow y</m>, we shall have <m>P \fieldlim \mathrm{D}\desc W = W \pmsemi Q</m> (<xref ref="star-272-51" text="custom">*272·51</xref>), so that the
+            hypothesis we had for <m>T</m> still holds for <m>W</m>.
+        </p>
+
+        <p>
+            The propositions of this number are in the nature of lemmas for
+            Cantor's proof that any two rational series are similar, which is given
+            in <xref ref="star-273" text="custom">*273</xref>.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
     <p>
-        Not yet transcribed (printed pages 191-198).
+        <md>
+            <mrow xml:id="star-272-01">\amp \text{*272·01.}\quad T_{PQ} = \hat{x}\hat{y}\,\{x \in C\desc P \,.\, y \in C\desc Q \,.\, \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \subset T\pdesc\overrightarrow{Q}\desc y \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \subset T\pdesc\overleftarrow{Q}\desc y \,.\, \mathrm{D}\desc T \cap \iota\desc x \subset \overrightarrow{T}\desc y\} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-1">\amp \text{*272·1.}\quad \vdash :\, xT_{PQ}y \,.\equiv .\, x \in C\desc P \,.\, y \in C\desc Q \,.\, \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \subset T\pdesc\overrightarrow{Q}\desc y \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \subset T\pdesc\overleftarrow{Q}\desc y \,.\, \mathrm{D}\desc T \cap \iota\desc x \subset \overrightarrow{T}\desc y \qquad \text{[(*272·01)]}</mrow>
+        </md>
+    </p>
+
+    <!-- page 193 (PDF 207) -->
+    <p>
+        <md>
+            <mrow xml:id="star-272-11">\amp \text{*272·11.}\quad \vdash :\, x \in C\desc P \,.\supset .</mrow>
+            <mrow>\amp \qquad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap p\desc\breve{Q}\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \cap p\desc Q\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x)</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad \cap\, p\desc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \iota\desc x)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .</mrow>
+            <mrow>\amp \quad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap \hat{y}\,\{z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, zT \mathbin{|} Qy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, zT \mathbin{|} \breve{Q}y :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad z \in \mathrm{D}\desc T \cap \iota\desc x \,.\supset_z .\, zTy\}</mrow>
+            <mrow>\amp [\text{*40·51·53}] \quad = C\desc Q \cap p\desc\breve{Q}\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \cap p\desc Q\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x)</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \cap\, p\desc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \iota\desc x) :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-111">\amp \text{*272·111.}\quad \vdash :\, x \in C\desc P \,.\supset .</mrow>
+            <mrow>\amp \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap p\desc\{\breve{Q}\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \cup Q\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x) \cup \overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \iota\desc x)\}</mrow>
+            <mrow>\amp \qquad \text{[*272·11 . *40·18]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-12">\amp \text{*272·12.}\quad \vdash ::\, xT_{PQ}y \,.\equiv :.\, x \in C\desc P \,.\, y \in C\desc Q :.\, z \in \mathrm{D}\desc T \,.\supset_z :\, zPx \,.\supset .\, zT \mathbin{|} Qy :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad z\breve{P}x \,.\supset .\, zT \mathbin{|} \breve{Q}y :\, z = x \,.\supset .\, zTy \qquad \text{[*272·1]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-13">\amp \text{*272·13.}\quad \vdash ::\, T \in \mathrm{Cls} \to 1 \,.\supset :.\, xT_{PQ}y \,.\equiv :\, x \in C\desc P \,.\, y \in C\desc Q :</mrow>
+            <mrow>\amp z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, yQ\breve{T}\desc z :\, x \in \mathrm{D}\desc T \,.\supset .\, y = \breve{T}\desc x</mrow>
+            <mrow>\amp \qquad \text{[*272·12 . *71·701]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-131">\amp \text{*272·131.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, x \in C\desc P \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap p\desc\{\overleftarrow{Q}\pdesc\breve{T}\pdesc\overrightarrow{P}\desc x \cup \overrightarrow{Q}\pdesc\breve{T}\pdesc\overleftarrow{P}\desc x \cup \overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \iota\desc x)\}</mrow>
+            <mrow>\amp \qquad \text{[*272·111 . *71·613]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-14">\amp \text{*272·14.}\quad \vdash :\, x \in C\desc P - \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap p\desc\breve{Q}\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \cap p\desc Q\tdesc\overleftarrow{T}\pdesc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x)</mrow>
+            <mrow>\amp \qquad \text{[*272·111 . *40·18]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-141">\amp \text{*272·141.}\quad \vdash :\, x \in C\desc P - \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap \hat{y}\,(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x \subset T\pdesc\overrightarrow{Q}\desc y \,.\, \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \subset T\pdesc\overleftarrow{Q}\desc y)</mrow>
+            <mrow>\amp \qquad \text{[*272·1]}</mrow>
+        </md>
+        <!-- A speck under the second cap of *272·15; not part of the text. -->
+        <md>
+            <mrow xml:id="star-272-15">\amp \text{*272·15.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, x \in C\desc P - \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap p\desc\overleftarrow{Q}\pdesc\breve{T}\pdesc\overrightarrow{P}\desc x \cap p\desc\overrightarrow{Q}\pdesc\breve{T}\pdesc\overleftarrow{P}\desc x</mrow>
+            <mrow>\amp \qquad \text{[*272·131 . *40·18]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-16">\text{*272·16.}\quad \vdash .\, (\mathrm{D}\desc T) \mathbin{\upharpoonleft} T_{PQ} \mathrel{\dot{\subset}} T</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*272·12} \,.\supset \vdash :\, x \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset .\, xTy :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 194 (PDF 208) -->
+    <p>
+        <md>
+            <mrow xml:id="star-272-161">\text{*272·161.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\supset .\, (\mathrm{D}\desc T) \mathbin{\upharpoonleft} T_{PQ} = C\desc P \mathbin{\upharpoonleft} T \restriction C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*150·41} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, z \in \mathrm{D}\desc T \,.\, zPx \,.\, xTy \,.\supset .\, \breve{T}\desc zQy \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*150·41} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, z \in \mathrm{D}\desc T \,.\, xPz \,.\, xTy \,.\supset .\, yQ\breve{T}\desc z \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xTy \,.\, x \in C\desc P \,.\, y \in C\desc Q \,.\supset .\, xT_{PQ}y \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, \text{*272·16} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-17">\amp \text{*272·17.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad T = (\mathrm{D}\desc T) \mathbin{\upharpoonleft} T_{PQ} \qquad \text{[*272·161]}</mrow>
+        </md>
+        The hypothesis of <xref ref="star-272-17" text="custom">*272·17</xref> is satisfied in all the important uses of <m>T_{PQ}</m>.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-171">\text{*272·171.}\quad \vdash :\, \mathrm{Hp}\,\text{*272·17} \,.\, x \in \mathrm{D}\desc T \,.\supset .\, \overleftarrow{T}_{PQ}\desc x = \iota\desc\breve{T}\desc x \qquad \text{[*272·17]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-18">\amp \text{*272·18.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, \breve{T}\pdesc C\desc P \subset C\desc Q \,.\, x \in C\desc P \cap \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{T}_{PQ}\desc x = \breve{T}\desc x</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*150·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, (\breve{T}\desc z)\, Q\, (\breve{T}\desc x) \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*150·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, (\breve{T}\desc x)\, Q\, (\breve{T}\desc z) \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*37·61} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{T}\desc x \in C\desc Q \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, xT_{PQ}\, (\breve{T}\desc x) \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset .\, y = \breve{T}\desc x \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-2">\amp \text{*272·2.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, P \in \mathrm{connex} \,.\, Q \mathrel{\dot{\subset}} J \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{T}_{PQ}\desc x \cap \convdom\desc T = \Lambda</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset .\, \breve{T}\desc z \neq y \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset .\, \breve{T}\desc z \neq y \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\, z \in \mathrm{D}\desc T \,.\supset .\, \breve{T}\desc z \neq y :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-201">\amp \text{*272·201.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, P \in \mathrm{connex} \,.\, \exists!\, \mathrm{D}\desc T_{PQ} - \mathrm{D}\desc T \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \convdom\desc T \subset C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*202·104} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, z \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\supset :\, zPx \,.\vee .\, xPz :</mrow>
+            <mrow>\amp [\text{*272·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset :\, \breve{T}\desc zQy \,.\vee .\, yQ\,(\breve{T}\desc z) :</mrow>
+            <mrow>\amp [\text{*33·132}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset :\, \breve{T}\desc z \in C\desc Q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-21">\amp \text{*272·21.}\quad \vdash ::\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, P, Q \in \mathrm{Ser} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\supset :.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad xT_{PQ}y \,.\equiv :\, x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\equiv_z .\, \breve{T}\desc zQy</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·2} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, z \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset :\, x \neq z \,.\, y \neq \breve{T}\desc z :</mrow>
+            <mrow>\amp [\text{*204·3} \,.\, \text{*272·201}] \qquad \supset :\, xPz \,.\equiv .\sim (zPx) :\, yQ\,(\breve{T}\desc z) \,.\equiv .\sim \{(\breve{T}\desc z)\, Qy\} \tag{1}</mrow>
+            <!-- page 195 (PDF 209) -->
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*272·13} \,.\supset \vdash ::.\, \mathrm{Hp} \,.\supset ::\, xT_{PQ}y \,.\equiv :.</mrow>
+            <mrow>\amp \quad x \in C\desc P \,.\, y \in C\desc Q :.\, z \in \mathrm{D}\desc T \,.\supset_z :\, zPx \,.\supset .\, \breve{T}\desc zQy :\sim (zPx) \,.\supset .\sim (\breve{T}\desc z)\, Qy \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, xT_{PQ}y \,.\equiv :\, x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \,.\, zPx \,.\equiv_z .\, \breve{T}\desc zQy ::</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-211">\amp \text{*272·211.}\quad \vdash ::\, \mathrm{Hp}\,\text{*272·21} \,.\supset :.\, xT_{PQ}y \,.\equiv :</mrow>
+            <mrow>\amp \qquad x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\equiv_z .\, yQ\,(\breve{T}\desc z) \qquad \text{[Proof as in *272·21]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-272-212">\amp \text{*272·212.}\quad \vdash :\, \mathrm{Hp}\,\text{*272·21} \,.\, x \in C\desc P \,.\supset .</mrow>
+            <mrow>\amp \overleftarrow{T}_{PQ}\desc x = C\desc Q \cap \hat{y}\,(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x = T\pdesc\overrightarrow{Q}\desc y) = C\desc Q \cap \hat{y}\,(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x = T\pdesc\overleftarrow{Q}\desc y)</mrow>
+            <mrow>\amp \qquad \text{[*272·21·211]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-22">\amp \text{*272·22.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, P, Q \in \mathrm{trans} \,.\, xT_{PQ}y \,.\, z, w \in \mathrm{D}\desc T \,.\, x \in P(z - w) \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad y \in Q\,(\breve{T}\desc z - \breve{T}\desc w)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{T}\desc zQy \,.\, yQ\breve{T}\desc w :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "z, w ∈ D‘T" is printed on the next line, at the right, under the end of the formula; -->
+        <!-- probably the subscript of the main implication, set below for want of room.  Kept where printed. -->
+        <md>
+            <mrow xml:id="star-272-221">\amp \text{*272·221.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, P, Q \in \mathrm{trans} \,.\, \exists!\, \mathrm{D}\desc T_{PQ} \cap P(z - w) \,.\supset .\, (\breve{T}\desc z)\, Q\, (\breve{T}\desc w)</mrow>
+            <mrow>\amp \qquad \text{[*272·22]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad z, w \in \mathrm{D}\desc T</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-23">\amp \text{*272·23.}\quad \vdash :.\, T \in \mathrm{Cls} \to 1 \,.\, P, Q \in \mathrm{trans} :</mrow>
+            <mrow>\amp \qquad z\,(P \fieldlim \mathrm{D}\desc T)\, w \,.\supset_{z,w} .\, \exists!\, \mathrm{D}\desc T_{PQ} \cap P(z - w) :\supset .\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·221} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, z\,(P \fieldlim \mathrm{D}\desc T)\, w \,.\supset .\, (\breve{T}\desc z)\, Q\, (\breve{T}\desc w) \,.</mrow>
+            <mrow>\amp [\text{*150·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, z\,(T \pmsemi Q)\, w :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck under the implication sign; not part of the text. -->
+        <md>
+            <mrow xml:id="star-272-24">\text{*272·24.}\quad \vdash :\, \mathrm{D}\desc T \cap C\desc P = \Lambda \,.\supset .\, T_{PQ} = C\desc P \uparrow C\desc Q \qquad \text{[*272·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-3">\text{*272·3.}\quad \vdash :\, T \in \mathrm{Cls} \to 1 \,.\, S \mathrel{\dot{\subset}} T \,.\supset .\, T_{PQ} \mathrel{\dot{\subset}} S_{PQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- In the last line the page prints "⊃ xS_PQy" with no point after the implication sign (600-dpi zoom). -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset :\, z \in \mathrm{D}\desc T \,.\, zPx \,.\supset .\, \breve{T}\desc zQy :</mrow>
+            <mrow>\amp [\text{*72·9}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, z \in \mathrm{D}\desc S \,.\, zPx \,.\supset .\, \breve{S}\desc zQy \tag{1}</mrow>
+            <mrow>\amp \text{Similarly} \qquad \vdash :.\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset :\, z \in \mathrm{D}\desc S \,.\, xPz \,.\supset .\, yQ\breve{S}\desc z \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset :\, z \in \mathrm{D}\desc T \,.\, z = x \,.\supset .\, \breve{T}\desc z = y :</mrow>
+            <mrow>\amp [\text{*72·9}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, z \in \mathrm{D}\desc S \,.\, z = x \,.\supset .\, \breve{S}\desc z = y \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset xS_{PQ}y :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The following propositions lead up to <xref ref="star-272-34" text="custom">*272·34</xref>.
+    </p>
+
+    <p>
+        <!-- A raised speck between "D‘T" and the inclusion sign in the second line; not part of the text. -->
+        <md>
+            <mrow xml:id="star-272-31">\amp \text{*272·31.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in \mathrm{Cls} \to 1 \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\, z = \mathrm{max}_P\desc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \,.</mrow>
+            <mrow>\amp \qquad w = \mathrm{min}_P\desc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x) \,.\, P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\supset .\, \overleftarrow{T}_{PQ}\desc x = Q\,(\breve{T}\desc z - \breve{T}\desc w)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*205·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x - \iota\desc z \,.\supset .\, uPz \,.</mrow>
+            <mrow>\amp [\text{*150·41} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \breve{T}\desc uQ\breve{T}\desc z \tag{1}</mrow>
+            <!-- page 196 (PDF 210) -->
+            <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in Q\,(\breve{T}\desc z - \breve{T}\desc w) \,.\, u \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset .\, \breve{T}\desc uQy \tag{2}</mrow>
+            <mrow>\amp \text{Similarly}\ \vdash :\, \mathrm{Hp} \,.\, y \in Q\,(\breve{T}\desc z - \breve{T}\desc w) \,.\, u \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset .\, yQ\breve{T}\desc u \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*272·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in Q\,(\breve{T}\desc z - \breve{T}\desc w) \,.\supset .\, xT_{PQ}y \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·22} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{T}_{PQ}\desc x \subset Q\,(\breve{T}\desc z - \breve{T}\desc w) \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-32">\amp \text{*272·32.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset \overrightarrow{P}\desc x \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, z = \mathrm{max}_P\desc\mathrm{D}\desc T \,.\supset .\, \overleftarrow{T}_{PQ}\desc x = \overleftarrow{Q}\desc\breve{T}\desc z</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, xT_{PQ}y \,.\equiv :\, u \in \mathrm{D}\desc T \,.\supset_u .\, \breve{T}\desc uQy \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*205·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, u \in \mathrm{D}\desc T - \iota\desc z \,.\supset .\, uPz \,.</mrow>
+            <mrow>\amp [\text{*150·41} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \breve{T}\desc uQ\breve{T}\desc z \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\, y \in \overleftarrow{Q}\desc\breve{T}\desc z \,.\supset :\, u \in \mathrm{D}\desc T \,.\supset_u .\, \breve{T}\desc uQy :</mrow>
+            <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset :\, xT_{PQ}y \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, xT_{PQ}y \,.\supset .\, \breve{T}\desc zQy \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-321">\amp \text{*272·321.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset \overleftarrow{P}\desc x \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\, w = \mathrm{min}_P\desc\mathrm{D}\desc T \,.\supset .\, \overleftarrow{T}_{PQ}\desc x = \overrightarrow{Q}\desc\breve{T}\desc w</mrow>
+            <mrow>\amp \qquad\qquad \text{[Proof as in *272·32]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-33">\amp \text{*272·33.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, Q \in \mathrm{comp} \,.\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad P \fieldlim \mathrm{D}\desc T \mathrel{\dot{\subset}} T \pmsemi Q \,.\supset .\, (P\pdesc\mathrm{D}\desc T \cap \breve{P}\pdesc\mathrm{D}\desc T) - \mathrm{D}\desc T \subset \mathrm{D}\desc T_{PQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*261·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset .\, \mathrm{E}!\, \mathrm{max}_P\desc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*261·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x) \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*205·11·111} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\, z = \mathrm{max}_P\desc(\mathrm{D}\desc T \cap \overrightarrow{P}\desc x) \,.\, w = \mathrm{min}_P\desc(\mathrm{D}\desc T \cap \overleftarrow{P}\desc x) \,.\supset .\, zPw \,.</mrow>
+            <mrow>\amp [\text{*150·41}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \breve{T}\desc zQ\breve{T}\desc w \,.</mrow>
+            <mrow>\amp [\text{*270·11}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \exists!\, Q\,(\breve{T}\desc z - \breve{T}\desc w) \,.</mrow>
+            <mrow>\amp [\text{*272·31}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \exists!\, \overleftarrow{T}_{PQ}\desc x \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\, \exists!\, \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\, \exists!\, \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset .\, x \in \mathrm{D}\desc T_{PQ} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 197 (PDF 211) -->
+    <p>
+        <md>
+            <mrow xml:id="star-272-331">\text{*272·331.}\quad \vdash :\, \mathrm{Hp}\,\text{*272·33} \,.\, \dot{\exists}!\, Q \,.\, \breve{T}\pdesc C\desc P \subset \mathrm{D}\desc Q \,.\supset .\, C\desc P \cap p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc T \subset \mathrm{D}\desc T_{PQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*261·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, \mathrm{D}\desc T \cap C\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{max}_P\desc\mathrm{D}\desc T \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc T \,.\, z = \mathrm{max}_P\desc\mathrm{D}\desc T \,.\supset .\, \overleftarrow{T}_{PQ}\desc x = \overleftarrow{Q}\desc\breve{T}\desc z \,.</mrow>
+            <mrow>\amp [\text{*33·4}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \exists!\, \overleftarrow{T}_{PQ}\desc x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in p\desc\overleftarrow{P}\pdesc\mathrm{D}\desc T \,.\, \exists!\, \mathrm{D}\desc T \cap C\desc P \,.\supset .\, x \in \mathrm{D}\desc T_{PQ} \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*35·85} \,.\, \text{*272·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{D}\desc T \cap C\desc P = \Lambda \,.\supset .\, C\desc P \subset \mathrm{D}\desc T_{PQ} \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The T after "∃̇! Q ." has no breve here (zoom at 433 dpi), where *272·331 and *272·34 have T̆. -->
+        <!-- A speck under the P of "p‘P‘‘D‘T"; not part of the text. -->
+        <md>
+            <mrow xml:id="star-272-332">\amp \text{*272·332.}\quad \vdash :\, \mathrm{Hp}\,\text{*272·33} \,.\, \dot{\exists}!\, Q \,.\, T\pdesc C\desc P \subset \convdom\desc Q \,.\supset .\, C\desc P \cap p\desc\overrightarrow{P}\pdesc\mathrm{D}\desc T \subset \mathrm{D}\desc T_{PQ}</mrow>
+            <mrow>\amp \qquad\qquad \text{[Proof as in *272·331]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-34">\amp \text{*272·34.}\quad \vdash :\, \mathrm{Hp}\,\text{*272·33} \,.\, \dot{\exists}!\, Q \,.\, \breve{T}\pdesc C\desc P \subset \mathrm{D}\desc Q \cap \convdom\desc Q \,.\supset .\, C\desc P = \mathrm{D}\desc T_{PQ}</mrow>
+            <mrow>\amp \qquad\qquad \text{[*272·33·331·332·18 . *202·505]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The following propositions are lemmas for <xref ref="star-272-42" text="custom">*272·42</xref>.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-4">\amp \text{*272·4.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \mathrel{\sim\in} \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset .\, y(\breve{T})_{QP}x</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·21} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc P \,.\, y \in C\desc Q :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\equiv_z .\, \breve{T}\desc zQy :</mrow>
+            <mrow>\amp [\text{*72·243}] \qquad\qquad\qquad \supset :\, x \in C\desc P \,.\, y \in C\desc Q :\, (T\desc w)\, Px \,.\equiv_w .\, w \in \convdom\desc T \,.\, wQy :</mrow>
+            <mrow>\amp [\text{*272·21}] \qquad\qquad\qquad \supset :\, y(\breve{T})_{QP}x :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The P of "C‘P" in the first line is damaged in the print (OCR "C‘I'"); read as P. -->
+        <!-- The subscripts of the two "≡_z" in the lines [*72·243] and [*71·362] are printed z -->
+        <!-- (600-dpi zoom), where the bound variable is w; kept as printed. -->
+        <md>
+            <mrow xml:id="star-272-41">\amp \text{*272·41.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset .\, y(\breve{T})_{QP}x</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :</mrow>
+            <mrow>\amp \qquad\qquad z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, yQ(\breve{T}\desc z) :.</mrow>
+            <mrow>\amp [\text{*204·3}] \qquad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :\, z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :</mrow>
+            <mrow>\amp \qquad\qquad z \in \mathrm{D}\desc T - \iota\desc x - \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc z \neq y \,.\sim \{(\breve{T}\desc z)Qy\} :.</mrow>
+            <mrow>\amp [\mathrm{Transp}] \qquad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, z \in \mathrm{D}\desc T - \iota\desc x \,.\supset_z :\, zPx \,.\equiv .\, (\breve{T}\desc z)Qy :.</mrow>
+            <mrow>\amp [\text{*204·1}] \qquad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, z \in \mathrm{D}\desc T \,.\supset_z :\, zPx \,.\equiv .\, (\breve{T}\desc z)\, Qy :.</mrow>
+            <mrow>\amp [\text{*72·243}] \quad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, (T\desc w)\, Px \,.\equiv_z .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
+            <mrow>\amp [\text{*71·362}] \quad \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, (T\desc w)\, Px \,.\equiv_z .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
+            <mrow>\amp [\text{*14·21} \,.\, \text{*33·43}] \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, w \in \convdom\desc T \,.\supset_w :\, (T\desc w)\, Px \,.\equiv .\, wQy :.</mrow>
+            <mrow>\amp [\text{*204·3}] \qquad \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, w \in \convdom\desc T \cap \overrightarrow{Q}\desc y \,.\supset_w .\, T\desc wPx :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad w \in \convdom\desc T \cap \overleftarrow{Q}\desc y \,.\supset_w .\, xP(T\desc w) :.</mrow>
+            <mrow>\amp [\text{*272·13}] \qquad \supset :.\, y(\breve{T})_{QP}x ::\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 198 (PDF 212) -->
+    <p>
+        <md>
+            <mrow xml:id="star-272-42">\text{*272·42.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.\supset .\, (\breve{T})_{QP} = \breve{T}_{PQ}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·4·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{T}_{PQ} \mathrel{\dot{\subset}} (\breve{T})_{QP} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1)\, \frac{\breve{T}, Q, P}{T, P, Q} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Cnv}\desc(\breve{T})_{QP} \mathrel{\dot{\subset}} T_{PQ} \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The P of "ꓷ‘P" at the end of the first line is damaged in the print; read as P. -->
+        <md>
+            <mrow xml:id="star-272-43">\amp \text{*272·43.}\quad \vdash :\, P, Q \in \mathrm{Ser} \cap \mathrm{comp} - \iota\desc\dot{\Lambda} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset \mathrm{D}\desc P \cap \convdom\desc P \,.</mrow>
+            <mrow>\amp \qquad\qquad \convdom\desc T \subset \mathrm{D}\desc Q \cap \convdom\desc Q \,.\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \,.\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad \mathrm{D}\desc T_{PQ} = C\desc P \,.\, \convdom\desc T_{PQ} = C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- In the third line the page prints "⊢ . (2) .  ⊢ : Hp" with no implication sign before the -->
+        <!-- second assertion sign; kept as printed.  A speck over the point after the first ⊢ of the -->
+        <!-- last line; not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc T_{PQ} = C\desc P \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*150·36} \,.\supset \vdash .\, T \pmsemi Q = T \pmsemi Q \fieldlim \convdom\desc T \,.\, \breve{T} \pmsemi P = \breve{T} \pmsemi P \fieldlim \mathrm{D}\desc T \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (2) \,. \qquad\qquad \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \fieldlim \convdom\desc T \,.</mrow>
+            <mrow>\amp [\text{*151·25}] \qquad\qquad\qquad\qquad\qquad \supset .\, Q \fieldlim \convdom\desc T = \breve{T} \pmsemi P \fieldlim \mathrm{D}\desc T</mrow>
+            <mrow>\amp [(2)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{T} \pmsemi P \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*120·214} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc T \in \mathrm{Cls\,induct} \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*272·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q = \mathrm{D}\desc(\breve{T})_{QP}</mrow>
+            <mrow>\amp [\text{*272·42}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \convdom\desc T_{PQ} \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-5">\amp \text{*272·5.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in \mathrm{Cls} \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, xT_{PQ}y \,.\, T \pmsemi Q \mathrel{\dot{\subset}} P \,.\supset .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (T \mathbin{\dot{\cup}} x \downarrow y) \pmsemi Q \mathrel{\dot{\subset}} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*150·75} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (T \mathbin{\dot{\cup}} x \downarrow y) \pmsemi Q = T \pmsemi Q \mathbin{\dot{\cup}} T\pdesc\overrightarrow{Q}\desc y \uparrow \iota\desc x \mathbin{\dot{\cup}} \iota\desc x \uparrow T\pdesc\overleftarrow{Q}\desc y \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·212} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\supset .\, T\pdesc\overrightarrow{Q}\desc y \subset \overrightarrow{P}\desc x \,.\, T\pdesc\overleftarrow{Q}\desc y \subset \overleftarrow{P}\desc x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc T \,.\supset .\, (T \mathbin{\dot{\cup}} x \downarrow y) \pmsemi Q \mathrel{\dot{\subset}} P \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·16} \,. \quad \supset \vdash :\, x \in \mathrm{D}\desc T \,.\supset .\, T \mathbin{\dot{\cup}} x \downarrow y = T \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-272-51">\amp \text{*272·51.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.</mrow>
+            <mrow>\amp \qquad\qquad xT_{PQ}y \,.\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \,.\, W = T \mathbin{\dot{\cup}} x \downarrow y \,.\supset .\, P \fieldlim \mathrm{D}\desc W = W \pmsemi Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck over the ⊢ of line (1); not part of the text. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*272·5} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, W \pmsemi Q \mathrel{\dot{\subset}} P \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*272·42} \,. \qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, y(\breve{T})_{QP}x \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*150·36} \,.\, \text{*151·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{T} \pmsemi P = Q \fieldlim \convdom\desc T \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*272·5} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{W} \pmsemi P \mathrel{\dot{\subset}} Q \tag{4}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*150·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, W \pmsemi Q \mathrel{\dot{\subset}} P \fieldlim \mathrm{D}\desc W \,.\, \breve{W} \pmsemi (P \fieldlim \mathrm{D}\desc W) \mathrel{\dot{\subset}} Q \,.</mrow>
+            <mrow>\amp [\text{*151·26}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \fieldlim \mathrm{D}\desc W = W \pmsemi Q :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
     </p>
 </chapter>
