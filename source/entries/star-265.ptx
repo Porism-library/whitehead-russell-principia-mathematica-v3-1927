@@ -2,7 +2,840 @@
 <!-- Original: *265. The series of alephs -->
 <chapter xml:id="star-265" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The series of alephs</title>
+    <!-- page 169 (PDF 183) -->
+    <!-- The scan prints the heading "*265. THE SERIES OF ALEPHS." -->
+    <!-- Signs: \lessdot is the ordinal "less than" (< with a point inside its angle), \lesseqdot the same -->
+    <!-- sign with a slanted bar below (as in star-256).  \fieldlim is the bracket-like sign with a barb at -->
+    <!-- the top and at the foot (*36); \restriction the upright stroke with a barb at the top only        -->
+    <!-- (*265·45, *265·5).  \mathrel{\dot{\subset}} is the C with a point inside (relational inclusion).  -->
+    <!-- \dot{+} is the dotted plus (ordinal sum).  N_\varsigma is the N with the final-sigma subscript.   -->
+    <!-- \ivlleft is the interval sign of *260 (x with a stroke at the left of the dash, then y).        -->
+
+    <!-- Original: italic heading "Summary of *265." -->
+    <paragraphs xml:id="star-265-summary">
+        <title>Summary of *265</title>
+
+        <p>
+            In the present number, we shall confine ourselves to the most elementary
+            properties of the ordinals and cardinals considered. The most important
+            propositions to be proved are the existence-theorems. These all depend
+            upon the axiom of infinity; moreover, as the numbers concerned grow
+            greater, the existence-theorems require continually higher types.
+        </p>
+
+        <p>
+            In virtue of the definition in <xref ref="star-262" text="custom">*262</xref>, <m>(\aleph_0)_r</m> is the class of well-ordered series
+            whose fields have <m>\aleph_0</m> terms. This is not an ordinal number, but the logical
+            sum of a certain class of ordinal numbers, namely of <m>\mathrm{Nr}\pdesc(\aleph_0)_r</m>.
+        </p>
+
+        <p>
+            <!-- A stray mark after the first omega_1 on PDF 183 is not part of the text. -->
+            <m>\omega_1</m> is the smallest ordinal whose field has more than <m>\aleph_0</m> terms. We do
+            not, however, take this as the definition of <m>\omega_1</m>: we define <m>\omega_1</m> as the class of
+            relations <m>P</m> such that the relations less than <m>P</m> (in the sense of <xref ref="star-254" text="custom">*254</xref>) are
+            those well-ordered series which are finite or have <m>\aleph_0</m> terms in their fields, <em>i.e.</em>
+            <md>
+                <mrow>\omega_1 = \hat{P}\,\{\overrightarrow{\mathrm{less}}\desc P = (\aleph_0)_r \cup \Omega\,\mathrm{fin}\} \quad \mathrm{Df}.</mrow>
+            </md>
+            By *254·401<!-- XREF: star-254, *254·401 --> it follows immediately that if <m>P \in \omega_1</m>, <m>P</m> is a well-ordered
+            series and <m>\omega_1</m> is its ordinal number (<xref ref="star-265-11" text="custom">*265·11</xref>). Hence <m>\omega_1</m> is an ordinal number
+            (<xref ref="star-265-12" text="custom">*265·12</xref>), though we need the axiom of infinity to show that <m>\omega_1</m> exists.
+        </p>
+
+        <p>
+            <!-- No full stop is printed after "terms" at the end of the line on PDF 183; kept as printed. -->
+            Assuming the axiom of infinity, the existence-theorem for <m>\omega_1</m> is derived
+            from the series of ordinals which are finite or belong to series of <m>\aleph_0</m> terms
+            For notational convenience, we temporarily define this series as <m>N</m>; thus
+            <md>
+                <mrow>N = (\lessdot) \fieldlim \{\mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r\} \quad \mathrm{Dft}\ [\text{*265}].</mrow>
+            </md>
+            It is also convenient temporarily to write <m>M</m> for <q><m>\lessdot</m></q>: thus
+            <md>
+                <mrow>M = \lessdot \quad \mathrm{Dft}\ [\text{*265}].</mrow>
+            </md>
+            It is easy to prove that if <m>\aleph_0</m> exists, <m>N</m> is an <m>\omega_1</m> (<xref ref="star-265-25" text="custom">*265·25</xref>). Hence we
+            obtain the existence-theorem for <m>\omega_1</m> in either of the forms:
+            <!-- A speck under omega_1 in *265·27 on PDF 183 is not part of the text. -->
+            <md>
+                <mrow>\text{*265·27.}\quad \vdash :\, \exists!\, \aleph_0 \cap t\desc\alpha \,.\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t_{00}\desc\alpha</mrow>
+            </md>
+            <md>
+                <mrow>\text{*265·28.}\quad \vdash :\, \mathrm{Infin\,ax}\,(x) \,.\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t^{33}\desc x</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is easy to prove that <m>\omega_1</m> is greater than the ordinal number of any
+            series of <m>\aleph_0</m> terms (<xref ref="star-265-3" text="custom">*265·3</xref>), and that if <m>\omega_1</m> exists,
+            <md>
+                <mrow>\overrightarrow{M}\desc\omega_1 = \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \qquad (\text{*265·35}),</mrow>
+            </md>
+            <!-- The i of "i.e." and the n of "than" are broken in the print on PDF 183 ("..e.", "thar"). -->
+            <em>i.e.</em> the ordinals less than <m>\omega_1</m> are those that apply to series of <m>\aleph_0</m> terms or of
+            a finite number of terms.
+        </p>
+
+        <!-- page 170 (PDF 184) -->
+        <p>
+            We define <m>\aleph_1</m> as <m>C\pdesc\omega_1</m>, <em>i.e.</em> as the class of those classes which can be
+            arranged in a series whose ordinal number is <m>\omega_1</m>. It follows from *152·71<!-- XREF: Volume II, *152·71, not in this book -->
+            that <m>\aleph_1</m> so defined is a cardinal number (<xref ref="star-265-33" text="custom">*265·33</xref>), and that if <m>\aleph_0</m> exists,
+            <m>\aleph_1 > \aleph_0</m> (<xref ref="star-265-34" text="custom">*265·34</xref>).
+        </p>
+
+        <p>
+            In a precisely analogous fashion we can put
+            <!-- A speck above "Df," on PDF 184 is not part of the text. -->
+            <md>
+                <mrow>\omega_2 \amp = \hat{P}\,\{\overrightarrow{\mathrm{less}}\desc P = (\aleph_1)_r \cup (\aleph_0)_r \cup \Omega\,\mathrm{fin}\} \quad \mathrm{Df},</mrow>
+                <mrow>\aleph_2 \amp = C\pdesc\omega_2 \quad \mathrm{Df}.</mrow>
+            </md>
+            <!-- A stray mark after "number." on PDF 184 is not part of the text. -->
+            Theorems similar to those mentioned above can be proved for <m>\omega_2</m> and <m>\aleph_2</m>
+            by similar methods. We can proceed to <m>\omega_\nu</m> and <m>\aleph_\nu</m>, where <m>\nu</m> is any ordinal
+            number. But our methods of proving existence-theorems fail if <m>\nu</m> is not
+            finite, since at each stage the existence-theorem is proved in a higher type
+            and we know of no meaning that can be assigned to types whose order
+            is not finite.
+        </p>
+
+        <p>
+            It is easy to prove that the sum of two ordinals which are less than <m>\omega_1</m> is
+            less than <m>\omega_1</m>. Much of the accepted theory of <m>(\aleph_0)_r</m> and <m>\omega_1</m> depends upon the
+            proposition that the limit of any progression of ordinals less than <m>\omega_1</m> is less
+            than <m>\omega_1</m>, so that in the series <m>N</m>, every progression has a limit within the series.
+            This proposition<mdash/>or at any rate the current proof of it<mdash/>depends upon the
+            multiplicative axiom. The proof, in outline, is as follows:
+        </p>
+
+        <p>
+            It is easy to prove that an ordinal which has <m>\aleph_0</m> predecessors must be
+            a member of <m>\mathrm{Nr}\pdesc(\aleph_0)_r</m>, <em>i.e.</em> must be, in Cantor<rsq/>s language, an ordinal of the
+            second class. Now consider any progression <m>P</m> contained in <m>N</m>, <em>i.e.</em> consider
+            a series <m>\alpha_1, \alpha_2, \ldots\, \alpha_\nu, \ldots</m> of increasing ordinals of the second class. The interval
+            between any two consecutive terms of this series is either finite or has <m>\aleph_0</m>
+            terms. Hence <m>N\pdesc C\desc P</m>, <em>i.e.</em> the class of ordinals preceding the limit of our
+            series, is the sum of <m>\aleph_0</m> classes each of which is finite or has <m>\aleph_0</m> terms. It is
+            then argued that, because <m>\aleph_0 \times_{\mathrm{c}} \aleph_0 = \aleph_0</m>, the whole class <m>N\pdesc C\desc P</m> must consist
+            of <m>\aleph_0</m> terms. This conclusion, however, except in special cases, requires the
+            multiplicative axiom, since it depends upon *113·32<!-- XREF: Volume II, *113·32, not in this book -->, <em>i.e.</em>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Mult\,ax} \,.\supset :\, \mu, \nu \in \mathrm{NC} \,.\, \kappa \in \nu \cap \mathrm{Cl\,excl}\desc\mu \,.\supset .\, s\desc\kappa \in \mu \times_{\mathrm{c}} \nu.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It follows that, unless for those who regard the multiplicative axiom as
+            certain, it cannot be regarded as proved that <m>\omega_1</m> is not the limit of a
+            progression of smaller ordinals. With this, much of the recognized theory of
+            ordinals of the second class becomes doubtful. For example, Cantor
+            proceeds to define a host of ordinals of the second class as the limits of given
+            series of such ordinals. It is probable that, in regard to all the ordinals which
+            he has defined in this way, a proof that they belong to the second class can
+            be found, by actually arranging the finite integers in a series of the specified
+            type. But the mere fact that they are limits of progressions of numbers of
+            <!-- page 171 (PDF 185) -->
+            the second class does not, of itself, suffice to prove that they are of the second
+            class.
+        </p>
+
+        <p>
+            As another example we may mention the very interesting work of
+            Hausdorff<!-- Original: footnote * --><fn><pubtitle>Untersuchungen über Ordnungstypen</pubtitle>. <pubtitle>Berichte der mathematisch-physischen Klasse der
+            Königlich Sächsischen Gesellschaft der Wissenschaften zu Leipzig</pubtitle>, Feb. 1906 and Feb. 1907.</fn><!-- The footnote prints the title of the paper in italic and the name of the journal in roman. -->,
+            much of which is based upon the proposition that a term which
+            is the limit of an <m>\omega_1</m> chosen out of a given series cannot be the limit of an
+            <m>\omega</m> chosen out of the same series. This proposition is a consequence of the
+            proposition that <m>\omega_1</m> is not the limit of a progression of smaller ordinals, and
+            must therefore be regarded as doubtful. Hausdorff constructs by means of
+            it many remarkable series, for example, compact series in which no
+            progression or regression has a limit. The existence of such series appears,
+            however, to be open to question, unless the multiplicative axiom is assumed.
+        </p>
+
+        <p>
+            It is not improbable that a proof, independent of the multiplicative axiom,
+            can be found for the proposition that <m>\omega_1</m> is not the limit of a progression; but
+            until such a proof is forthcoming, the proposition cannot be regarded as
+            certain.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display, and its -->
+    <!-- xml:id on that line; each line of a proof ("Dem.") is set as in the original, with the bracketed -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the mathematics are -->
+    <!-- not linked (as in star-263).                                                                     -->
+
     <p>
-        Not yet transcribed (printed pages 169-178).
+        <!-- A speck before "Df" of *265·01 on PDF 185 is not part of the text. -->
+        <md>
+            <mrow xml:id="star-265-01">\text{*265·01.}\quad \omega_1 = \hat{P}\,\{\overrightarrow{\mathrm{less}}\desc P = (\aleph_0)_r \cup \Omega\,\mathrm{fin}\} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-265-02">\text{*265·02.}\quad \aleph_1 = C\pdesc\omega_1 \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-265-03">\text{*265·03.}\quad \omega_2 = \hat{P}\,\{\overrightarrow{\mathrm{less}}\desc P = (\aleph_1)_r \cup (\aleph_0)_r \cup \Omega\,\mathrm{fin}\} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-265-04">\text{*265·04.}\quad \aleph_2 = C\pdesc\omega_2 \quad \mathrm{Df}</mrow>
+        </md>
+        etc.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-05">\text{*265·05.}\quad M = \lessdot \quad \mathrm{Dft}\ [\text{*265}]</mrow>
+        </md>
+        This definition is revived from <xref ref="star-256" text="custom">*256</xref>.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-06">\text{*265·06.}\quad N = M \fieldlim \{\mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r\} \quad \mathrm{Dft}\ [\text{*265}]</mrow>
+        </md>
+        The existence-theorem for <m>\omega_1</m> is derived from <m>N</m>, since, if <m>\aleph_0</m> exists, <m>N \in \omega_1</m>.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-1">\text{*265·1.}\quad \vdash :.\, P \in \omega_1 \,.\equiv :\, Q \mathrel{\mathrm{less}} P \,.\equiv_Q .\, Q \in \Omega \,.\, C\desc Q \in \mathrm{Cls\,induct} \cup \aleph_0</mrow>
+            <mrow>\qquad\qquad \text{[(*265·01)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-11">\text{*265·11.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \omega_1 = \mathrm{Nr}\desc P \,.\, P \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·1} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \dot{\Lambda} \mathrel{\mathrm{less}} P \,.</mrow>
+            <mrow>\text{[*254·1]}\qquad \amp\supset .\, P \in \Omega \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*254·401} \,.\, (1) \,.\, (\text{*265·01}) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \omega_1 \,.\supset .\, Q \mathrel{\mathrm{smor}} P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*254·401} \,.\, (1) \,.\, (\text{*265·01}) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \mathrel{\mathrm{smor}} P \,. \amp\supset .\, \overrightarrow{\mathrm{less}}\desc Q = (\aleph_0)_r \cup \Omega\,\mathrm{fin} \,.</mrow>
+            <mrow>\text{[(*265·01)]}\qquad \amp\supset .\, Q \in \omega_1 \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 172 (PDF 186) -->
+    <p>
+        <md>
+            <mrow xml:id="star-265-12">\text{*265·12.}\quad \vdash .\, \omega_1 \in \mathrm{NO} \qquad \text{[*265·11 . *256·54]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-13">\text{*265·13.}\quad \vdash :\, \alpha \in \mathrm{NO\,infin} \,.\supset .\, M \fieldlim \overrightarrow{M}\desc\alpha \in \alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*256·202} \,.\supset \vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, \mathrm{Nr}\desc M \fieldlim (\overrightarrow{M}\desc\mathrm{Nr}\desc P) \amp = \mathrm{Nr}\desc(P \fieldlim \convdom\desc P)</mrow>
+            <mrow>\text{[*262·112]}\qquad \amp = \mathrm{Nr}\desc P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*262·11} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-2">\text{*265·2.}\quad \vdash .\, \convdom\desc N = \mathrm{NO\,fin} - \iota\desc 0_r \cup \mathrm{Nr}\pdesc(\aleph_0)_r = \overleftarrow{N}\desc 0_r \qquad \text{[*255·51]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A raised point follows the last N of the statement on PDF 186; a speck, not a full stop. -->
+        <md>
+            <mrow xml:id="star-265-21">\text{*265·21.}\quad \vdash :\, \exists!\, \aleph_0 \,.\, \alpha \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,.\supset .</mrow>
+            <mrow>\qquad\qquad M \fieldlim \overrightarrow{M}\desc\alpha \mathrel{\mathrm{less}} N \,.\, \alpha M (\mathrm{Nr}\desc N) \,.\, \alpha \subset \overrightarrow{\mathrm{less}}\desc N</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*253·13} \,.\, \text{*265·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,. \amp\supset .\, M \fieldlim \overrightarrow{M}\desc\alpha \in \mathrm{D}\desc N_\varsigma \,.</mrow>
+            <mrow>\text{[*254·182]}\qquad \amp\supset .\, M \fieldlim \overrightarrow{M}\desc\alpha \mathrel{\mathrm{less}} N \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*265·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{Nr}\pdesc(\aleph_0)_r \,.\supset .\, \alpha M (\mathrm{Nr}\desc N) \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*263·31·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{NO\,fin} \,. \amp\supset .\, \alpha M \omega \,.\, \omega M (\mathrm{Nr}\desc N) \,.</mrow>
+            <mrow>\text{[*256·1]}\qquad \amp\supset .\, \alpha M (\mathrm{Nr}\desc N) \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,. \amp\supset .\, \alpha M (\mathrm{Nr}\desc N) \,. \tag{4}</mrow>
+            <mrow>\text{[*255·17]}\qquad \amp\supset .\, \alpha \subset \overrightarrow{\mathrm{less}}\desc N \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The Omega of "Omega fin" is printed with a damaged foot on PDF 186; read as Omega. -->
+        <md>
+            <mrow xml:id="star-265-22">\text{*265·22.}\quad \vdash :\, \exists!\, \aleph_0 \,.\supset .\, \Omega\,\mathrm{fin} \cup (\aleph_0)_r \subset \overrightarrow{\mathrm{less}}\desc N \qquad \text{[*265·21]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-23">\text{*265·23.}\quad \vdash :\, P \in \mathrm{D}\desc N_\varsigma \,.\supset .\, (\exists\alpha) \,.\, \alpha \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,.\, P = M \fieldlim \overrightarrow{M}\desc\alpha \,.\, \mathrm{Nr}\desc P = \alpha</mrow>
+            <mrow>\qquad\qquad \text{[*265·2 . *253·13 . *265·13 . *262·7 . *120·429]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-24">\text{*265·24.}\quad \vdash :\, P \in \mathrm{D}\desc N_\varsigma \,.\supset .\, P \in \Omega\,\mathrm{fin} \cup (\aleph_0)_r \qquad \text{[*265·23]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-25">\text{*265·25.}\quad \vdash :\, \exists!\, \aleph_0 \,.\supset .\, N \in \omega_1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*254·41·12} \,.\supset \vdash :\, P \mathrel{\mathrm{less}} N \,. \amp\supset .\, (\exists Q) \,.\, Q \in \mathrm{D}\desc N_\varsigma \,.\, P \mathrel{\mathrm{smor}} Q \,.</mrow>
+            <mrow>\text{[*265·24.*261·18.*151·18]}\qquad \amp\supset .\, P \in \Omega\,\mathrm{fin} \cup (\aleph_0)_r \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*265·22} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \overrightarrow{\mathrm{less}}\desc N = \Omega\,\mathrm{fin} \cup (\aleph_0)_r \,.</mrow>
+            <mrow>\text{[*265·1]}\qquad \amp\supset .\, N \in \omega_1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-26">\text{*265·26.}\quad \vdash :\, \alpha \in \aleph_0 \,.\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\alpha) \in \omega_1 \,.\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\alpha) = N</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*254·431} \,.\, \text{*150·37} \,.\supset</mrow>
+            <mrow>\vdash .\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\alpha) = (\mathrm{N}_0\mathrm{r} \pmsemi \mathrm{less}) \fieldlim \mathrm{N}_0\mathrm{r}\pdesc(\Omega \cap \breve{C}\pdesc\mathrm{Cl}\desc\alpha) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*123·16} \,.\supset \vdash :\, \alpha \in \aleph_0 \,.\supset .\, \mathrm{N}_0\mathrm{r}\pdesc(\Omega \cap \breve{C}\pdesc\mathrm{Cl}\desc\alpha) \subset \mathrm{NO\,fin} \cup \mathrm{N}_0\mathrm{r}\pdesc(\aleph_0)_r \tag{2}</mrow>
+        </md>
+        <!-- page 173 (PDF 187) -->
+        <md>
+            <mrow>\vdash .\, \text{*123·14} \,.\, \text{*262·18·21} \,.\supset \vdash :\, \alpha \in \aleph_0 \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 \,.\supset .\, \exists!\, \mu_r \cap \breve{C}\pdesc\mathrm{Cl}\desc\alpha :</mrow>
+            <mrow>\text{[*262·25]}\qquad \supset \vdash :\, \alpha \in \aleph_0 \,.\, \nu \in \mathrm{NO\,fin} \,.\supset .\, \exists!\, \nu \cap \breve{C}\pdesc\mathrm{Cl}\desc\alpha \,.</mrow>
+            <mrow>\text{[*152·45]}\qquad\qquad\qquad\qquad \supset .\, \nu \in \mathrm{N}_0\mathrm{r}\pdesc\breve{C}\pdesc\mathrm{Cl}\desc\alpha \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*152·7} \,.\supset \vdash :\, P \in (\aleph_0)_r \,.\, \alpha \in \aleph_0 \,. \amp\supset .\, \alpha \in C\pdesc\mathrm{N}_0\mathrm{r}\desc P \,.</mrow>
+            <mrow>\text{[*60·34]}\qquad \amp\supset .\, \mathrm{Nr}\desc P \in \mathrm{N}_0\mathrm{r}\pdesc\breve{C}\pdesc\mathrm{Cl}\desc\alpha \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \alpha \in \aleph_0 \,.\supset .\, \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \subset \mathrm{N}_0\mathrm{r}\pdesc(\breve{C}\pdesc\mathrm{Cl}\desc\alpha \cap \Omega) \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (5) \,.\supset \vdash :\, \alpha \in \aleph_0 \,.\supset .\, \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r = \mathrm{N}_0\mathrm{r}\pdesc(\breve{C}\pdesc\mathrm{Cl}\desc\alpha \cap \Omega) \tag{6}</mrow>
+        </md>
+        <!-- The C of the last line is broken in the print on PDF 187 (it looks like a U with a breve); read as the converse C of the line above. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (6) \,.\, (\text{*255·01} \,.\, \text{*265·05·06}) \,.\supset \vdash :\, \alpha \in \aleph_0 \,. \amp\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\alpha) = N \,.</mrow>
+            <mrow>\text{[*265·25]}\qquad \amp\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\alpha) \in \omega_1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-27">\text{*265·27.}\quad \vdash :\, \exists!\, \aleph_0 \cap t\desc\alpha \,.\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t_{00}\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*64·55} \,.\supset \vdash :\, \beta \in t\desc\alpha \,.\, C\desc P \subset \beta \,.\supset .\, P \in t_{00}\desc\alpha \tag{1}</mrow>
+        </md>
+        <!-- A speck under the sign of implication in the line [*155·12.*63·5] on PDF 187 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\supset \vdash :\, \beta \in t\desc\alpha \,. \amp\supset .\, \breve{C}\pdesc\mathrm{Cl}\desc\beta \subset t_{00}\desc\alpha \,.</mrow>
+            <mrow>\text{[*155·12.*63·5]}\qquad \amp\supset .\, \mathrm{N}_0\mathrm{r}\pdesc\breve{C}\pdesc\mathrm{Cl}\desc\beta \subset t\desc t_{00}\desc\alpha \,.</mrow>
+            <mrow>\text{[*64·57]}\qquad \amp\supset .\, \mathrm{N}_0\mathrm{r} \pmsemi (\mathrm{less} \fieldlim \breve{C}\pdesc\mathrm{Cl}\desc\beta) \in t^{11}\desc t_{00}\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*265·26} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-28">\text{*265·28.}\quad \vdash :\, \mathrm{Infin\,ax}\,(x) \,.\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t^{33}\desc x</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*123·37} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \exists!\, \aleph_0 \cap t\desc t^{3}\desc x \,.</mrow>
+            <mrow>\text{[*265·27]}\qquad \amp\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t_{00}\desc t^{3}\desc x \,.</mrow>
+            <mrow>\text{[*64·312]}\qquad \amp\supset .\, \exists!\, \omega_1 \cap t^{11}\desc t^{33}\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Propositions concerning <m>\aleph_2</m> and <m>\omega_2</m>, and generally <m>\aleph_\nu</m> and <m>\omega_\nu</m>, where <m>\nu</m> is
+        an inductive cardinal, are proved precisely as the above propositions are
+        proved. There is not, however, so far as we know, any proof of the existence
+        of Alephs and Omegas with infinite suffixes, owing to the fact that the type
+        increases with each successive existence-theorem, and that infinite types
+        appear to be meaningless.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-3">\text{*265·3.}\quad \vdash :\, \alpha \in \mathrm{Nr}\pdesc(\aleph_0)_r \,.\supset .\, \alpha \lessdot \omega_1 \qquad \text{[*265·22·25]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-31">\text{*265·31.}\quad \vdash :\, \exists!\, \aleph_0 \,.\supset .\, \aleph_1 \geqslant \aleph_0</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·25} \,. \amp\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc N \in \aleph_1 \tag{1}</mrow>
+            <mrow>\vdash .\, \text{*265·2} \,. \amp\supset \vdash .\, \mathrm{NO\,fin} - \iota\desc 0_r \subset C\desc N \tag{2}</mrow>
+            <mrow>\vdash .\, \text{*262·19·21} \,.\, \text{*123·27} \,. \amp\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{NO\,fin} - \iota\desc 0_r \in \aleph_0 \tag{3}</mrow>
+            <mrow>\vdash .\, (2) \,.\, (3) \,. \amp\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc C\desc N \geqslant \aleph_0 \tag{4}</mrow>
+            <mrow>\vdash .\, (1) \,.\, (4) \,. \amp\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 174 (PDF 188) -->
+    <p>
+        <md>
+            <mrow xml:id="star-265-32">\text{*265·32.}\quad \vdash :\, \exists!\, \aleph_0 \,.\supset .\, \aleph_0 \neq \aleph_1 \,.\, \aleph_0 \cap \aleph_1 = \Lambda</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·3} \,.\supset \vdash :\, P \in \Omega \,.\, C\desc P \in \aleph_0 \,. \amp\supset .\, P \mathrel{\sim\in} \omega_1 \,.</mrow>
+            <mrow>\text{[(*265·02)]}\qquad \amp\supset .\, C\desc P \mathrel{\sim\in} \aleph_1 \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*262·18} \,.\, (\text{*265·02}) \,.\supset \vdash .\, \aleph_0 \cap \aleph_1 = \Lambda \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-33">\text{*265·33.}\quad \vdash .\, \aleph_1 \in \mathrm{NC} \qquad \text{[*152·71 . *265·12]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-34">\text{*265·34.}\quad \vdash :\, \exists!\, \aleph_0 \,.\supset .\, \aleph_1 \gt \aleph_0 \qquad \text{[*265·31·32·33 . *255·74]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-35">\text{*265·35.}\quad \vdash :\, \exists!\, \omega_1 \,.\supset .\, \overrightarrow{M}\desc\omega_1 = \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·3} \,.\, \text{*263·31} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \subset \overrightarrow{M}\desc\omega_1 \tag{1}</mrow>
+        </md>
+        <!-- The assertion sign that begins the next line is broken in the print on PDF 188 (it looks like "+"); read as the assertion sign. -->
+        <md>
+            <mrow>\vdash .\, \text{*265·11} \,.\supset \vdash :\, P \in \omega_1 \,.\, \mathrm{Nr}\desc Q \in \overrightarrow{M}\desc\omega_1 \,. \amp\supset .\, Q \mathrel{\mathrm{less}} P \,.</mrow>
+            <mrow>\text{[*265·1]}\qquad \amp\supset .\, \mathrm{Nr}\desc Q \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-351">\text{*265·351.}\quad \vdash :\, P \in \omega_1 \,.\equiv .\, \exists!\, \omega_1 \,.\, \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma = \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*256·11} \,.\, \text{*265·35} \,.\supset</mrow>
+            <mrow>\vdash :\, \exists!\, \omega_1 \,.\, \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma = \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,. \amp\equiv .\, \exists!\, \omega_1 \,.\, \overrightarrow{M}\desc\mathrm{Nr}\desc P = \overrightarrow{M}\desc\omega_1 \,.</mrow>
+            <mrow>\text{[*256·1.*204·34]}\qquad \amp\equiv .\, P \in \omega_1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-352">\text{*265·352.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \mathrm{Nr}\pdesc\mathrm{D}\desc P_\varsigma = \overrightarrow{M}\desc\omega_1 \qquad \text{[*265·35·351]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-36">\text{*265·36.}\quad \vdash :\, \alpha, \beta \in \mathrm{Nr}\pdesc(\aleph_0)_r \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{Nr}\pdesc(\aleph_0)_r</mrow>
+        </md>
+        <!-- The D of "Dem." is broken in the print on PDF 188 (it looks like a capital Gamma). -->
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*180·71} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\pdesc(\alpha \dot{+} \beta) \amp= C\pdesc\alpha +_{\mathrm{c}} C\pdesc\beta</mrow>
+            <mrow>\text{[*262·12]}\qquad \amp= \aleph_0 +_{\mathrm{c}} \aleph_0</mrow>
+            <mrow>\text{[*123·421]}\qquad \amp= \aleph_0 \,.</mrow>
+            <mrow>\text{[*262·12]}\qquad \amp\supset .\, \alpha \dot{+} \beta \in \mathrm{Nr}\pdesc(\aleph_0)_r :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-361">\text{*265·361.}\quad \vdash .\, \alpha, \beta \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r \,.\supset .\, \alpha \dot{+} \beta \in \mathrm{NO\,fin} \cup \mathrm{Nr}\pdesc(\aleph_0)_r</mrow>
+            <mrow>\qquad\qquad \text{[Proof as in *265·36, using *120·45 and *123·41]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The inclusion sign of "alpha C C'P" has a stray mark under it on PDF 188; read as the inclusion sign, as in *265·401. -->
+        <md>
+            <mrow xml:id="star-265-4">\text{*265·4.}\quad \vdash :\, P \in \omega_1 \,.\, \alpha \subset C\desc P \,.\, P_{\ast}\pdesc\alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \,.\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·1} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, (P \fieldlim P_{\ast}\pdesc\alpha) \mathrel{\mathrm{less}} P \,.</mrow>
+            <mrow>\text{[*254·51]}\qquad \amp\supset .\, P_{\ast}\pdesc\alpha \neq C\desc P \,.</mrow>
+            <mrow>\text{[*202·504]}\qquad \amp\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-401">\text{*265·401.}\quad \vdash :\, P \in \omega_1 \,.\, \alpha \subset C\desc P \,.\, P\pdesc\alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \,.\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*205·131} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, P_{\ast}\pdesc\alpha = P\pdesc\alpha \cup \overrightarrow{\mathrm{max}}_P\desc\alpha \,.</mrow>
+            <mrow>\text{[*205·3.*120·251.*123·4]} \amp\supset .\, P_{\ast}\pdesc\alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \,.</mrow>
+            <mrow>\text{[*265·4]}\qquad \amp\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\alpha :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 175 (PDF 189) -->
+    <p>
+        <md>
+            <mrow xml:id="star-265-41">\text{*265·41.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \overrightarrow{P}\pdesc C\desc P \subset \aleph_0 \cup \mathrm{Cls\,induct} \,.\, \overrightarrow{P}_{\ast}\pdesc C\desc P \subset \aleph_0 \cup \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*254·182} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc P \,. \amp\supset .\, (P \fieldlim \overrightarrow{P}\desc x) \mathrel{\mathrm{less}} P \,.</mrow>
+            <mrow>\text{[*265·1]}\qquad \amp\supset .\, \overrightarrow{P}\desc x \in \aleph_0 \cup \mathrm{Cls\,induct} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*120·251} \,.\, \text{*123·4} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc P \,.\supset .\, \overrightarrow{P}_{\ast}\desc x \in \aleph_0 \cup \mathrm{Cls\,induct} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-42">\text{*265·42.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \convdom\desc P \subset \mathrm{D}\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·4·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \convdom\desc P \,. \amp\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\iota\desc x \,.</mrow>
+            <mrow>\text{[*53·01·31]}\qquad \amp\supset .\, x \in \mathrm{D}\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-43">\text{*265·43.}\quad \vdash :\, P \in \omega_1 \,.\, x \in C\desc P \,.\supset .\, P \fieldlim \overleftarrow{P}_{\mathrm{fn}}\desc x \in \omega \,.\, \mathrm{E}!\, \mathrm{lt}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*264·2} \,.\, \text{*265·42} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \sim \mathrm{E}!\, \mathrm{max}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x \,. \tag{1}</mrow>
+            <mrow>\text{[*264·22]}\qquad \amp\supset .\, P \fieldlim \overleftarrow{P}_{\mathrm{fn}}\desc x \in \omega \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*265·41} \,.\, \text{*123·421} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, P\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc x \in \aleph_0 \,.</mrow>
+            <mrow>\text{[*265·401]}\qquad \amp\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc x \,.</mrow>
+            <mrow>\text{[(1).*250·123]}\qquad \amp\supset .\, \mathrm{E}!\, \mathrm{lt}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-431">\text{*265·431.}\quad \vdash :\, P \in \omega_1 \,.\, Q \mathrel{\dot{\subset}} P \,.\, x \in C\desc Q \,.\, \overleftarrow{Q}\desc x \subset \overleftarrow{P}_{\mathrm{fn}}\desc x \,.\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc Q \subset \overrightarrow{P}\desc\mathrm{lt}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-44">\text{*265·44.}\quad \vdash :\, P \in \omega_1 \,.\, x \in C\desc P \,.\supset .\, P \fieldlim \overleftarrow{P}_{\ast}\desc x \in \omega_1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*253·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc(P \fieldlim \overleftarrow{P}_{\ast}\desc x)_\varsigma = \hat{R}\,\{(\exists y) \,.\, x P_{\ast} y \,.\, R = P \fieldlim P(x \ivlleft y)\} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*254·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x P_{\ast} y \,. \amp\supset .\, \mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \lesseqdot \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc y \,.</mrow>
+            <mrow>\text{[*265·352]}\qquad \amp\supset .\, \mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \in \overrightarrow{M}\desc\omega_1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*265·352} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \in \overrightarrow{M}\desc\omega_1 \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, \text{*265·361·35} \,.\supset</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,.\, \alpha \in \overrightarrow{M}\desc\omega_1 \,. \amp\supset .\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha \in \overrightarrow{M}\desc\omega_1 \,.</mrow>
+            <mrow>\text{[*265·351]}\qquad \amp\supset .\, (\exists y) \,.\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha = \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc y \,.</mrow>
+            <mrow>\text{[*253·47·11]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha = \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc y \,.</mrow>
+            <!-- page 176 (PDF 190) -->
+            <mrow>\text{[*204·45]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha = \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \,.</mrow>
+            <!-- "Nr'P ... (x |- y)": no P is printed between the limiting sign and the interval on PDF 190; kept as printed. -->
+            <mrow>\text{[*255·564]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \alpha = \mathrm{Nr}\desc P \fieldlim (x \ivlleft y) \,.</mrow>
+            <mrow>\text{[(1)]}\qquad \amp\supset .\, \alpha \in \mathrm{Nr}\pdesc\mathrm{D}\desc(P \fieldlim \overleftarrow{P}_{\ast}\desc x)_\varsigma \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \mathrm{Nr}\pdesc\mathrm{D}\desc(P \fieldlim \overleftarrow{P}_{\ast}\desc x)_\varsigma = \overrightarrow{M}\desc\omega_1 \,.</mrow>
+            <mrow>\text{[*265·35·351]}\qquad \amp\supset .\, P \fieldlim \overleftarrow{P}_{\ast}\desc x \in \omega_1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-441">\text{*265·441.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, Q, R \in \omega \cap \mathrm{Rl}\desc P \,.\, R \mathrel{\dot{\subset}} Q \,.\supset .</mrow>
+            <mrow>\qquad\qquad P\pdesc C\desc R = P\pdesc C\desc Q \,.\, Q\pdesc C\desc R = C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*263·27} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, \sim \mathrm{E}!\, \mathrm{max}_Q\desc C\desc R \,.</mrow>
+            <mrow>\text{[*205·123]}\qquad \amp\supset .\, C\desc R \subset Q\pdesc C\desc R \,. \tag{1}</mrow>
+            <mrow>\text{[*37·2]}\qquad \amp\supset .\, P\pdesc C\desc R \subset P\pdesc Q\pdesc C\desc R</mrow>
+            <mrow>\text{[*37·15·2]}\qquad \amp\phantom{\supset .\,} \subset P\pdesc C\desc Q \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*263·47} \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, p\desc\overleftarrow{Q}\pdesc C\desc R = \Lambda \,.</mrow>
+            <mrow>\text{[(1).*202·51]}\qquad \amp\supset .\, C\desc Q = Q\pdesc C\desc R \,. \tag{3}</mrow>
+            <mrow>\text{[*201·5.Hp]}\qquad \amp\supset .\, P\pdesc C\desc Q \subset P\pdesc C\desc R \,.</mrow>
+            <mrow>\text{[(2)]}\qquad \amp\supset .\, P\pdesc C\desc R = P\pdesc C\desc Q \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-45">\text{*265·45.}\quad \vdash :.\, P \in \omega_1 \,.\, Q \mathrel{\dot{\subset}} P :\, x \in C\desc Q \,.\supset_x .\, \exists!\, \overleftarrow{Q}\desc x - \overleftarrow{P}_{\mathrm{fn}}\desc x :\, Q \in \omega \,.</mrow>
+            <mrow>\qquad\qquad S = \hat{x}\hat{y}\,\{x \in C\desc Q \,.\, y = \mathrm{min}_Q\desc(\overleftarrow{Q}\desc x - \overleftarrow{P}_{\mathrm{fn}}\desc x)\} \,.\, R = S \restriction \overleftarrow{S}_{\ast}\desc B\desc Q :\supset .</mrow>
+            <mrow>\qquad\qquad R_{\mathrm{po}} \in \omega \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} Q \,.\, P\pdesc C\desc R_{\mathrm{po}} = P\pdesc C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*32·181} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, S \mathrel{\dot{\subset}} Q \,. \tag{1}</mrow>
+            <mrow>\text{[*91·59.*201·18]}\qquad \amp\supset .\, R_{\mathrm{po}} \mathrel{\dot{\subset}} Q \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*263·11} \,.\supset \vdash :.\, \mathrm{Hp} \,. \amp\supset :\, x \in C\desc Q \,.\supset_x .\, \mathrm{E}!\, \breve{S}\desc x :</mrow>
+            <mrow>\text{[*71·571]}\qquad \amp\supset :\, S \in \mathrm{Cls} \to 1 \,.\, C\desc Q \subset \mathrm{D}\desc S :</mrow>
+            <mrow>\text{[(1)]}\qquad \amp\supset :\, S \in \mathrm{Cls} \to 1 \,.\, \convdom\desc S \subset \mathrm{D}\desc S :</mrow>
+            <mrow>\text{[*122·51.*96·21]}\qquad \amp\supset :\, R \in \mathrm{Prog} :</mrow>
+            <mrow>\text{[*263·1]}\qquad \amp\supset :\, R_{\mathrm{po}} \in \omega \tag{3}</mrow>
+        </md>
+        <!-- Step (4) has P"C'R where the proposition has P"C'R_po; kept as printed (PDF 190). -->
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\, \text{*265·441} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc C\desc R = P\pdesc C\desc Q \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-451">\text{*265·451.}\quad \vdash :.\, \mathrm{Hp}\,\text{*265·45} \,.\supset :\, x \in C\desc R \,.\supset .\, P(x \ivlleft \breve{R}_1\desc x) \in \aleph_0</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·45} \,.\, \text{*263·14} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc R \,. \amp\supset .\, \breve{R}_1\desc x = \breve{S}\desc x \,.</mrow>
+            <mrow>\text{[Hp]}\qquad \amp\supset .\, \breve{R}_1\desc x \in \overleftarrow{P}\desc x - \overleftarrow{P}_{\mathrm{fn}}\desc x \,.</mrow>
+            <mrow>\text{[*260·131]}\qquad \amp\supset .\, P(x \ivlleft \breve{R}_1\desc x) \mathrel{\sim\in} \mathrm{Cls\,induct} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*265·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc R \,.\supset .\, P(x \ivlleft \breve{R}_1\desc x) \in \aleph_0 \cup \mathrm{Cls\,induct} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 177 (PDF 191) -->
+    <p>
+        <md>
+            <mrow xml:id="star-265-452">\text{*265·452.}\quad \vdash :\, \mathrm{Hp}\,\text{*265·45} \,.\, \exists!\, P(x \ivlleft \breve{R}_1\desc x) \cap P(y \ivlleft \breve{R}_1\desc y) \,.\supset .\, x = y</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*201·18} \,.\supset \vdash :.\, \mathrm{Hp} \,. \amp\supset :\, x P (\breve{R}_1\desc y) \,.\, y P (\breve{R}_1\desc x) :</mrow>
+            <mrow>\text{[*14·21]}\qquad \amp\supset :\, x, y \in C\desc R \,.\, x P (\breve{R}_1\desc y) \,.\, y P (\breve{R}_1\desc x) :</mrow>
+            <mrow>\text{[*204·41.*265·45]}\qquad \amp\supset :\, x R_{\mathrm{po}} (\breve{R}_1\desc y) \,.\, y R_{\mathrm{po}} (\breve{R}_1\desc x) :</mrow>
+            <mrow>\text{[*204·71]}\qquad \amp\supset :\, x = y \,.\vee .\, x R_{\mathrm{po}} y :\, y = x \,.\vee .\, y R_{\mathrm{po}} x :</mrow>
+            <mrow>\text{[*4·41]}\qquad \amp\supset :\, x = y \,.\vee .\, x R_{\mathrm{po}} y \,.\, y R_{\mathrm{po}} x :</mrow>
+            <mrow>\text{[*204·13.*265·45]}\qquad \amp\supset :\, x = y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-453">\text{*265·453.}\quad \vdash :\, \mathrm{Hp}\,\text{*265·45} \,.\, \kappa = \hat{\alpha}\,\{(\exists x) \,.\, x \in C\desc R \,.\, \alpha = P(x \ivlleft \breve{R}_1\desc x)\} \,.\supset .</mrow>
+            <mrow>\qquad\qquad \kappa \in \aleph_0 \cap \mathrm{Cl\,excl}\desc\aleph_0 \,.\, s\desc\kappa = P\pdesc C\desc R \cap \breve{P}_{\ast}\pdesc C\desc R \qquad \text{[*265·451·452]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-454">\text{*265·454.}\quad \vdash :.\, \mathrm{Hp}\,\text{*265·453} :\, \kappa \in \aleph_0 \cap \mathrm{Cl\,excl}\desc\aleph_0 \,.\supset_\kappa .\, s\desc\kappa \in \aleph_0 :\supset .</mrow>
+            <mrow>\qquad\qquad P\pdesc C\desc R \cap \breve{P}_{\ast}\pdesc C\desc R \in \aleph_0 \qquad \text{[*265·453]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The number is printed "*265·46:" on PDF 191, with a colon-like mark for the point; read as "*265·46." -->
+        <md>
+            <mrow xml:id="star-265-46">\text{*265·46.}\quad \vdash :.\, P \in \omega_1 \,.\, Q \in \omega \cap \mathrm{Rl}\desc P :\, x \in C\desc Q \,.\supset_x .\, \exists!\, \overleftarrow{Q}\desc x - \overleftarrow{P}_{\mathrm{fn}}\desc x :</mrow>
+            <mrow>\qquad\qquad \kappa \in \aleph_0 \cap \mathrm{Cl\,excl}\desc\aleph_0 \,.\supset_\kappa .\, s\desc\kappa \in \aleph_0 :\supset .\, P\pdesc C\desc Q \in \aleph_0</mrow>
+            <mrow>\qquad\qquad \text{[*265·41·454 . *123·421]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-461">\text{*265·461.}\quad \vdash :\, \mathrm{Hp}\,\text{*265·46} \,.\supset .\, \exists!\, p\desc\overleftarrow{P}\pdesc C\desc Q \qquad \text{[*265·46·401]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-47">\text{*265·47.}\quad \vdash :.\, P \in \omega_1 \,.\, Q \in \omega \cap \mathrm{Rl}\desc P :\, \kappa \in \aleph_0 \cap \mathrm{Cl\,excl}\desc\aleph_0 \,.\supset_\kappa .\, s\desc\kappa \in \aleph_0 :\supset .</mrow>
+            <mrow>\qquad\qquad \exists!\, p\desc\overleftarrow{P}\pdesc C\desc Q \qquad \text{[*265·461·431]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The point after the last sign of implication is printed low and broken on PDF 191; read as the usual dot. -->
+        <md>
+            <mrow xml:id="star-265-48">\text{*265·48.}\quad \vdash :.\, \kappa \in \aleph_0 \cap \mathrm{Cl\,excl}\desc\aleph_0 \,.\supset_\kappa .\, s\desc\kappa \in \aleph_0 :\supset :\, P \in \omega_1 \,.\, Q \in \omega \cap \mathrm{Rl}\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{lt}_P\desc C\desc Q</mrow>
+            <mrow>\qquad\qquad \text{[*265·47 . *250·123]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-481">\text{*265·481.}\quad \vdash :\, \mathrm{Mult\,ax} \,.\supset .\, \mathrm{Hp}\,\text{*265·48} \qquad \text{[*113·32 . *123·52]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-49">\text{*265·49.}\quad \vdash :.\, \mathrm{Mult\,ax} \,.\supset :\, P \in \omega_1 \,.\, Q \in \omega \cap \mathrm{Rl}\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{lt}_P\desc C\desc Q \qquad \text{[*265·48·481]}</mrow>
+        </md>
+        This proposition shows that, assuming the multiplicative axiom, any
+        progression of ordinals of the second class (<em>i.e.</em> consisting of series having <m>\aleph_0</m>
+        terms) has a limit in the second class, because <m>N \in \omega_1</m>.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-5">\text{*265·5.}\quad \vdash :\, P \in \omega_1 \,.\, Q \in \omega \,.\, C\desc Q \subset C\desc P \,.\, \sim \mathrm{E}!\, \mathrm{max}_P\desc C\desc Q \,.</mrow>
+            <mrow>\qquad\qquad R = \hat{x}\hat{y}\,\{x \in C\desc Q \,.\, y = \mathrm{min}_Q\desc(\overleftarrow{P}\desc x \cap \overleftarrow{Q}\desc x)\} \,.\, S = R \restriction \overleftarrow{R}_{\ast}\desc B\desc Q \,.\supset .</mrow>
+            <mrow>\qquad\qquad S_{\mathrm{po}} \in \omega \,.\, S_{\mathrm{po}} \mathrel{\dot{\subset}} P \,.\, P\pdesc C\desc S_{\mathrm{po}} = P\pdesc C\desc Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*205·11} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, R \mathrel{\dot{\subset}} P \,.\, R \mathrel{\dot{\subset}} Q \,. \tag{1}</mrow>
+            <mrow>\text{[*201·18]}\qquad \amp\supset .\, S_{\mathrm{po}} \mathrel{\dot{\subset}} P \,.\, S_{\mathrm{po}} \mathrel{\dot{\subset}} Q \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*205·197} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in C\desc Q \,.\, \overleftarrow{Q}_{\ast}\desc x \subset \overrightarrow{P}_{\ast}\desc x \,.\supset .\, x = \mathrm{max}_P\desc\overleftarrow{Q}_{\ast}\desc x \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*263·412} \,.\, \text{*261·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \convdom\desc Q \,.\supset .\, \mathrm{E}!\, \mathrm{max}_P\desc\overrightarrow{Q}\desc x \tag{4}</mrow>
+        </md>
+        <!-- page 178 (PDF 192) -->
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\, \text{*205·193} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in C\desc Q \,.\, \overleftarrow{Q}_{\ast}\desc x \subset \overrightarrow{P}_{\ast}\desc x \,.\supset .\, \mathrm{E}!\, \mathrm{max}_P\desc C\desc Q \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (5) \,.\, \mathrm{Transp} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc Q \,. \amp\supset .\, \exists!\, \overleftarrow{Q}_{\ast}\desc x - \overrightarrow{P}_{\ast}\desc x \,.</mrow>
+            <mrow>\text{[*91·542.*202·103]}\qquad \amp\supset .\, \exists!\, \overleftarrow{Q}\desc x \cap \overleftarrow{P}\desc x \,.</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp\supset .\, \mathrm{E}!\, \breve{R}\desc x \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (6) \,.\, \text{*122·51} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp\supset .\, S \in \mathrm{Prog} \,.</mrow>
+            <mrow>\text{[*263·1]}\qquad \amp\supset .\, S_{\mathrm{po}} \in \omega \tag{7}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (7) \,.\, \text{*265·441} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc C\desc S_{\mathrm{po}} = P\pdesc C\desc Q \tag{8}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-51">\text{*265·51.}\quad \vdash :\, \mathrm{Hp}\,\text{*265·48} \,.\, P \in \omega_1 \,.\, \alpha \in \aleph_0 \cap \mathrm{Cl}\desc C\desc P \,.\, \sim \mathrm{E}!\, \mathrm{max}_P\desc\alpha \,.\supset .\, \mathrm{E}!\, \mathrm{lt}_P\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*265·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists S) \,.\, S \in \omega \cap \mathrm{Rl}\desc P \,.\, P\pdesc C\desc S = \alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*265·48} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        The following propositions follow easily.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-52">\text{*265·52.}\quad \vdash :.\, \mathrm{Hp}\,\text{*265·48} \,.\, P \in \omega_1 \,.\supset :</mrow>
+            <mrow>\qquad\qquad \alpha \cap C\desc P \in \aleph_0 \cup \mathrm{Cls\,induct} \,.\equiv .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P) \qquad \text{[*265·51·41]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-53">\text{*265·53.}\quad \vdash ::\, \mathrm{Hp}\,\text{*265·48} \,.\supset :.\, P \in \omega_1 \,.\equiv :</mrow>
+            <mrow>\qquad\qquad P \in \Omega :\, \alpha \cap C\desc P \in \aleph_0 \cup \mathrm{Cls\,induct} \,.\equiv_\alpha .\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc(\alpha \cap C\desc P)</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-54">\text{*265·54.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \convdom\desc\nabla\desc P \subset \mathrm{lt}_P\pdesc C\pdesc(\omega \cap \mathrm{Rl}\desc P) \qquad \text{[*265·5]}</mrow>
+        </md>
+        <em>I.e.</em> every limit-point in an <m>\omega_1</m> is the limit of a progression, which is what
+        (following Hausdorff) may be conveniently called an <m>\omega</m>-limit.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-265-55">\text{*265·55.}\quad \vdash :\, P \in \omega_1 \,.\supset .\, \convdom\desc\nabla\desc P = \mathrm{lt}_P\pdesc C\pdesc(\omega \cap \mathrm{Rl}\desc P) \qquad \text{[*265·54 . *216·602]}</mrow>
+        </md>
+        This proposition does not, like <xref ref="star-265-48" text="custom">*265·48</xref>, assert that every progression in
+        <m>P</m> has a limit, and therefore it does not require the hypothesis of <xref ref="star-265-48" text="custom">*265·48</xref>.
     </p>
 </chapter>
