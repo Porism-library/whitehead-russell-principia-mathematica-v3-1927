@@ -2,7 +2,747 @@
 <!-- Original: *306. Addition of simple ratios -->
 <chapter xml:id="star-306" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Addition of simple ratios</title>
+    <!-- page 289 (PDF 303) -->
+    <!-- The scan prints the heading "*306. ADDITION OF SIMPLE RATIOS." below a blank upper third of the page. -->
+    <!-- Each proposition and definition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-303 and star-304.  References inside the formulae (the brackets of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: the sum and product of ratios are +_{\mathrm{s}}, \times_{\mathrm{s}} (printed with a small subscript s), beside the -->
+    <!-- cardinal +_{\mathrm{c}}, \times_{\mathrm{c}}, -_{\mathrm{c}}; the struck sign of identity is \neq; the slanted sign is \leqslant; -->
+    <!-- "less than" among ratios is \lt_r; dotted existence, null relation and dotted inclusion are \dot{\exists}!, \dot{\Lambda}, -->
+    <!-- \dot{\subset}; the hook before t_00'mu (limitation of the converse domain) is \restriction. -->
+
+    <!-- Original: italic heading "Summary of *306." -->
+    <paragraphs xml:id="star-306-summary">
+        <title>Summary of *306</title>
+
+        <p>
+            The addition of simple ratios is treated in a way analogous to that in
+            which their multiplication is treated. We wish to secure that the sum of
+            <m>\lambda/\nu</m> and <m>\mu/\nu</m> shall be <m>(\lambda +_{\mathrm{c}} \mu)/\nu</m>, and that the sum of <m>\mu/\nu</m> and <m>\rho/\sigma</m> shall be
+            <m>\{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma)</m>. This is secured by the definition
+            <!-- A speck under the 6 of "*306·01"; not part of the label. -->
+            <md>
+                <mrow>\amp \text{*306·01.}\quad X +_{\mathrm{s}} Y = \hat{R}\hat{S}\,[(\exists \mu, \nu, \rho) \,.\, \mu, \nu, \rho \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\nu \,.\, R\,\{(\mu +_{\mathrm{c}} \rho)/\nu\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+            whence we obtain
+            <md>
+                <mrow>\text{*306·13.}\quad \vdash :\, \nu \neq 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\nu = (\mu +_{\mathrm{c}} \rho)/\nu</mrow>
+            </md>
+            <md>
+                <mrow>\text{*306·14.}\quad \vdash :\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+            </md>
+        </p>
+
+        <p>
+            Our definition is so framed that <m>\infty_q +_{\mathrm{s}} \infty_q = \dot{\Lambda}</m>. This is on the whole
+            convenient, though we could, of course, frame our definition so as to have
+            <m>\infty_q +_{\mathrm{s}} \infty_q = \infty_q</m>.
+        </p>
+
+        <p>
+            In applications, if <m>R</m>, <m>S</m>, <m>T</m> are members of a suitable vector-family, we
+            want to have
+            <md>
+                <mrow>R\,(\mu/\nu)\,T \,.\, S\,(\rho/\sigma)\,T \,.\supset .\, (R \mid S)\,(\mu/\nu +_{\mathrm{s}} \rho/\sigma)\,T,</mrow>
+            </md>
+            <em>e.g.</em> if a vector <m>R</m> is <m>2/3</m> of <m>T</m>, and a vector <m>S</m> is <m>5/7</m> of <m>T</m>, we want the vector
+            which consists of first travelling a distance <m>R</m> and then travelling a distance
+            <m>S</m> to be <m>(2/3 +_{\mathrm{s}} 5/7)</m> of <m>T</m>. We shall show in <xref ref="part-6-section-c" text="custom">Section C</xref> that our definition of
+            addition fulfils this requirement.
+        </p>
+
+        <p>
+            As in the case of products, the sum of two ratios is a ratio (<xref ref="star-306-22" text="custom">*306·22</xref>), and
+            the sum of two ratios which exist in a given type exists in the next type
+            (<xref ref="star-306-64" text="custom">*306·64</xref>). A ratio is unchanged by the addition of <m>0_q</m> (<xref ref="star-306-24" text="custom">*306·24</xref>), and a sum
+            of two ratios is only <m>0_q</m> if both the summands are <m>0_q</m> (<xref ref="star-306-2" text="custom">*306·2</xref>). No difficulty
+            is offered by the formal laws: we prove the commutative law (<xref ref="star-306-11" text="custom">*306·11</xref>), the
+            associative law (<xref ref="star-306-31" text="custom">*306·31</xref>), and the distributive law (<xref ref="star-306-41" text="custom">*306·41</xref>).
+        </p>
+
+        <p>
+            An important proposition is
+            <md>
+                <mrow>\text{*306·52.}\quad \vdash :.\, X \lt_r Y \,.\equiv :\, X \in \mathrm{Rat} :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X +_{\mathrm{s}} Z = Y</mrow>
+            </md>
+            When the axiom of infinity is assumed, this proposition becomes
+            <md>
+                <mrow>XH'Y \,.\equiv :\, X \in C\desc H' :\, (\exists Z) \,.\, Z \in C\desc H \,.\, X +_{\mathrm{s}} Z = Y.</mrow>
+            </md>
+        </p>
+
+        <!-- page 290 (PDF 304) -->
+        <p>
+            We prove also the proposition upon which subtraction depends, namely
+            <md>
+                <mrow>\text{*306·54.}\quad \vdash :.\, X, Y \in \mathrm{Rat} \,.\supset :\, X +_{\mathrm{s}} Y = X +_{\mathrm{s}} Z \,.\equiv .\, Y = Z</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *306·01 -->
+    <paragraphs xml:id="star-306-01">
+        <title>*306·01</title>
+        <p>
+            <md>
+                <mrow>\amp X +_{\mathrm{s}} Y = \hat{R}\hat{S}\,[(\exists \mu, \nu, \rho) \,.\, \mu, \nu, \rho \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\nu \,.\, R\,\{(\mu +_{\mathrm{c}} \rho)/\nu\}\, S] \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·1 -->
+    <paragraphs xml:id="star-306-1">
+        <title>*306·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, R\,(X +_{\mathrm{s}} Y)\, S \,.\equiv .\, (\exists \mu, \nu, \rho) \,.\, \mu, \nu, \rho \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\nu \,.\, R\,\{(\mu +_{\mathrm{c}} \rho)/\nu\}\, S \quad [(\text{*306·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·11 -->
+    <paragraphs xml:id="star-306-11">
+        <title>*306·11</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X +_{\mathrm{s}} Y = Y +_{\mathrm{s}} X \qquad [\text{*306·1} \,.\, \text{*110·51}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·12 -->
+    <paragraphs xml:id="star-306-12">
+        <title>*306·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, (X +_{\mathrm{s}} Y) \,.\supset .\, X, Y \in \mathrm{Rat} \quad [\text{*306·1} \,.\, \text{*303·7}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·121 -->
+    <paragraphs xml:id="star-306-121">
+        <title>*306·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu/\nu = \mu'/\nu' \,.\, \rho/\nu = \rho'/\nu' \,.\supset .\, (\mu +_{\mathrm{c}} \rho)/\nu = (\mu' +_{\mathrm{c}} \rho')/\nu'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the second line the point before "rho x_c nu'" is set low, like a comma; read as the point. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu, \nu, \rho, \mu', \nu', \rho' \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \nu' \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} \nu' = \mu' \times_{\mathrm{c}} \nu \,.\, \rho \times_{\mathrm{c}} \nu' = \rho' \times_{\mathrm{c}} \nu \,.</mrow>
+                <mrow>\amp [\text{*113·43}] \quad \supset .\, (\mu +_{\mathrm{c}} \rho) \times_{\mathrm{c}} \nu' = (\mu' +_{\mathrm{c}} \rho') \times_{\mathrm{c}} \nu \,.</mrow>
+                <mrow>\amp [\text{*303·39}] \quad \supset .\, (\mu +_{\mathrm{c}} \rho)/\nu = (\mu' +_{\mathrm{c}} \rho')/\nu' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*303·181} \,.\, \text{*302·36} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \sim (\mu, \nu, \rho, \mu', \nu', \rho' \in \mathrm{NC\,ind}) \,.\supset .\, (\mu +_{\mathrm{c}} \rho)/\nu = \dot{\Lambda} \,.\, (\mu' +_{\mathrm{c}} \rho')/\nu' = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*303·67} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·13 -->
+    <paragraphs xml:id="star-306-13">
+        <title>*306·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \neq 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\nu = (\mu +_{\mathrm{c}} \rho)/\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The inclusion sign is a C with a dot inside (inclusion of relations), as in star-303 and star-304. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu +_{\mathrm{c}} \rho)/\nu \mathrel{\dot{\subset}} \mu/\nu +_{\mathrm{s}} \rho/\nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·121} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu/\nu = \mu'/\nu' \,.\, \rho/\nu = \rho'/\nu' \,.\, X\,\{(\mu' +_{\mathrm{c}} \rho')/\nu'\}\, Y \,.\supset .\, X\,\{(\mu +_{\mathrm{c}} \rho)/\nu\}\, Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*306·1} \,.\supset \vdash .\, \mu/\nu +_{\mathrm{s}} \rho/\nu \mathrel{\dot{\subset}} (\mu +_{\mathrm{c}} \rho)/\nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·14 -->
+    <paragraphs xml:id="star-306-14">
+        <title>*306·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\supset .\, \mu/\nu = (\mu \times_{\mathrm{c}} \sigma)/(\nu \times_{\mathrm{c}} \sigma) \,.\, \rho/\sigma = (\nu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) \,.</mrow>
+                <mrow>\amp [\text{*306·13}] \qquad\qquad\qquad \supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·12} \,.\, \text{*303·11} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sim (\mu, \nu, \rho, \sigma \in \mathrm{NC\,ind}) \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \dot{\Lambda} \,.\, \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·141 -->
+    <paragraphs xml:id="star-306-141">
+        <title>*306·141</title>
+        <p>
+            <!-- A speck before the second "=" ("sigma = 0"); not part of the formula. -->
+            <md>
+                <mrow>\vdash :.\, \nu = 0 \,.\vee .\, \sigma = 0 :\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \dot{\Lambda} \quad [\text{*306·12} \,.\, \mathrm{Transp} \,.\, \text{*303·7}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 291 (PDF 305) -->
+    <!-- Original: *306·15 -->
+    <paragraphs xml:id="star-306-15">
+        <title>*306·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = 0_q \,.\equiv .\, \mu = \rho = 0 \,.\, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A stray mark after "[*303·66]"; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·14} \,.\, \text{*303·66} \,.\supset \vdash :\, \mu = \rho = 0 \,.\, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = 0_q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·12} \,. \qquad \supset \vdash :\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = 0_q \,.\supset .\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·141} \,. \qquad \supset \vdash :\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = 0_q \,.\supset .\, \nu \neq 0 \,.\, \sigma \neq 0 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*306·14} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma) = 0_q \,.</mrow>
+                <mrow>\amp [\text{*303·66}] \qquad\qquad\qquad\qquad \supset .\, (\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) = 0 \,.\, \nu \times_{\mathrm{c}} \sigma \neq 0 \,.</mrow>
+                <mrow>\amp [\text{*110·62} \,.\, \text{*113·602}] \qquad\quad \supset .\, \mu = \rho = 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·16 -->
+    <paragraphs xml:id="star-306-16">
+        <title>*306·16</title>
+        <p>
+            <!-- The page sets bars (vincula) over "mu x_c sigma", "nu x_c rho" and "nu x_c sigma"; kept as overlines. -->
+            <md>
+                <mrow>\amp \vdash .\, X +_{\mathrm{s}} Y = \hat{R}\hat{S}\,[(\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, R\,\{(\overline{\mu \times_{\mathrm{c}} \sigma} +_{\mathrm{c}} \overline{\nu \times_{\mathrm{c}} \rho})/\overline{\nu \times_{\mathrm{c}} \sigma}\}\, S]</mrow>
+                <mrow>\amp [\text{*306·14·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·17 -->
+    <paragraphs xml:id="star-306-17">
+        <title>*306·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu = 0 \,.\, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \rho/\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck under the point of "*303·6"; not part of the formula. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu = 0/\sigma \,.</mrow>
+                <mrow>\amp [\text{*306·13}] \qquad\qquad \supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = (0 +_{\mathrm{c}} \rho)/\sigma :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·2 -->
+    <paragraphs xml:id="star-306-2">
+        <title>*306·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X +_{\mathrm{s}} Y = 0_q \,.\equiv .\, X = 0_q \,.\, Y = 0_q \quad [\text{*306·15·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·22 -->
+    <paragraphs xml:id="star-306-22">
+        <title>*306·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X +_{\mathrm{s}} Y \in \mathrm{Rat} \,.\equiv .\, X, Y \in \mathrm{Rat}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·16} \,.\, \text{*303·7} \,.\supset \vdash :\, X +_{\mathrm{s}} Y \in \mathrm{Rat} \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, \nu \times_{\mathrm{c}} \sigma \neq 0 \,.</mrow>
+                <mrow>\amp [\text{*113·602}] \equiv .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.</mrow>
+                <mrow>\amp [\text{*303·7}] \quad \equiv .\, X, Y \in \mathrm{Rat} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·23 (printed without a point after the number) -->
+    <paragraphs xml:id="star-306-23">
+        <title>*306·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X +_{\mathrm{s}} Y \in \mathrm{Rat} - \iota\desc 0_q \,.\equiv .\, X, Y \in \mathrm{Rat} \,.\, \sim (X = Y = 0_q)</mrow>
+                <mrow>\amp [\text{*306·22} \,.\, \text{*303·7} \,.\, \text{*306·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·24 -->
+    <paragraphs xml:id="star-306-24">
+        <title>*306·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, X +_{\mathrm{s}} 0_q = X \quad [\text{*306·17·11}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·25 -->
+    <paragraphs xml:id="star-306-25">
+        <title>*306·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, X +_{\mathrm{s}} Y \in \mathrm{Rat} \,.\equiv .\, \dot{\exists}!\, (X +_{\mathrm{s}} Y) \,.\equiv .\, X, Y \in \mathrm{Rat}</mrow>
+                <mrow>\amp [\text{*306·12·22} \,.\, \text{*303·26} \,.\, \text{*306·14}]</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>X +_{\mathrm{s}} Y</m> must be taken in a sufficiently high type, otherwise <m>X +_{\mathrm{s}} Y</m>
+            may be null when <m>X, Y \in \mathrm{Rat}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·3 -->
+    <paragraphs xml:id="star-306-3">
+        <title>*306·3</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\lambda/\mu +_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} \sigma/\tau = \lambda/\mu +_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The inner pair of brackets in the [*113·43] line is set heavier: "((nu x_c tau) +_c (rho x_c sigma))". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·14} \,.\supset \vdash :\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, \tau \neq 0 \,.\supset :\, (\lambda/\mu +_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} \sigma/\tau</mrow>
+                <mrow>\amp \qquad\qquad = \{(\lambda \times_{\mathrm{c}} \rho) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu)\}/(\mu \times_{\mathrm{c}} \rho) +_{\mathrm{s}} \sigma/\tau</mrow>
+                <mrow>\amp [\text{*306·14}] = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*113·43}] = [\{\lambda \times_{\mathrm{c}} (\rho \times_{\mathrm{c}} \tau)\} +_{\mathrm{c}} \{\mu \times_{\mathrm{c}} ((\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma))\}]/\{\mu \times_{\mathrm{c}} (\rho \times_{\mathrm{c}} \tau)\}</mrow>
+                <mrow>\amp [\text{*306·14}] = \lambda/\mu +_{\mathrm{s}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}/(\rho \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*306·14}] = \lambda/\mu +_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*306·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 292 (PDF 306) -->
+    <!-- Original: *306·31 -->
+    <paragraphs xml:id="star-306-31">
+        <title>*306·31</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (X +_{\mathrm{s}} Y) +_{\mathrm{s}} Z = X +_{\mathrm{s}} (Y +_{\mathrm{s}} Z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·3} \,.\supset \vdash :\, X = \lambda/\mu \,.\, Y = \nu/\rho \,.\, Z = \sigma/\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (X +_{\mathrm{s}} Y) +_{\mathrm{s}} Z = X +_{\mathrm{s}} (Y +_{\mathrm{s}} Z) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·25} \,.\supset \vdash :\, \sim (\exists \lambda, \mu, \nu, \rho, \sigma, \tau) \,.\, X = \lambda/\mu \,.\, Y = \nu/\rho \,.\, Z = \sigma/\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (X +_{\mathrm{s}} Y) +_{\mathrm{s}} Z = \dot{\Lambda} \,.\, X +_{\mathrm{s}} (Y +_{\mathrm{s}} Z) = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·4 -->
+    <paragraphs xml:id="star-306-4">
+        <title>*306·4</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \lambda/\mu \times_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) = (\lambda/\mu \times_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} (\lambda/\mu \times_{\mathrm{s}} \sigma/\tau)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: the hypothesis of the first line reads "mu =|= 0 . nu =|= 0 . sigma =|= 0" (checked on the zoom), -->
+            <!-- although the denominators are mu, rho, tau. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·14} \,.\supset \vdash :\, \lambda, \mu, \nu, \rho, \sigma, \tau \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad \lambda/\mu \times_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) = \lambda/\mu \times_{\mathrm{s}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}/(\rho \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*305·14}] = [\lambda \times_{\mathrm{c}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}]/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*303·23}] = [\lambda \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}]/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*113·43}] = \{(\lambda \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*306·14}] = (\lambda \times_{\mathrm{c}} \nu)/(\mu \times_{\mathrm{c}} \rho) +_{\mathrm{s}} (\lambda \times_{\mathrm{c}} \sigma)/(\mu \times_{\mathrm{c}} \tau)</mrow>
+                <mrow>\amp [\text{*305·14}] = (\lambda/\mu \times_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} (\lambda/\mu \times_{\mathrm{s}} \sigma/\tau) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·2} \,.\, \text{*306·22} \,.\supset \vdash :\, \dot{\exists}!\, \lambda/\mu \times_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) \,.\supset .\, \lambda/\mu, \nu/\rho, \sigma/\tau \in \mathrm{Rat} \,.</mrow>
+                <mrow>\amp [\text{*303·7}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{Hp}\,(1) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·12} \,.\, \text{*305·143} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \dot{\exists}!\, \{(\lambda/\mu \times_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} (\lambda/\mu \times_{\mathrm{s}} \sigma/\tau)\} \,.\supset .\, \lambda/\mu, \nu/\rho, \sigma/\tau \in \mathrm{Rat} \,.</mrow>
+                <mrow>\amp [\text{*303·7}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{Hp}\,(1) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \sim \mathrm{Hp}\,(1) \,.\supset .\, \lambda/\mu \times_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) = \dot{\Lambda} = (\lambda/\mu \times_{\mathrm{s}} \nu/\rho) +_{\mathrm{s}} (\lambda/\mu \times_{\mathrm{s}} \sigma/\tau) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·41 -->
+    <paragraphs xml:id="star-306-41">
+        <title>*306·41</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X \times_{\mathrm{s}} (Y +_{\mathrm{s}} Z) = (X \times_{\mathrm{s}} Y) +_{\mathrm{s}} (X \times_{\mathrm{s}} Z) \quad [\text{*306·4·25} \,.\, \text{*305·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·51 -->
+    <paragraphs xml:id="star-306-51">
+        <title>*306·51</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, X +_{\mathrm{s}} (\nu/1 \times_{\mathrm{s}} X) = (\nu +_{\mathrm{c}} 1)/1 \times_{\mathrm{s}} X</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the first line the comma after X is set high, like a semicolon; read as a comma.  In the line [*113·671] -->
+            <!-- a speck follows "=", and the + of "nu +_c 1" is broken; read as "= {(nu +_c 1) x_c rho}/sigma". -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·12} \,.\supset \vdash :.\, \dot{\exists}!\, \{X +_{\mathrm{s}} (\nu/1 \times_{\mathrm{s}} X)\} \,.\supset :\, X, \nu/1 \times_{\mathrm{s}} X \in \mathrm{Rat} :</mrow>
+                <mrow>\amp [\text{*305·3} \,.\, \text{*303·7}] \supset :\, \nu \in \mathrm{NC\,ind} :\, (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \sigma \neq 0 \,.\, X = \rho/\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·2} \,.\supset \vdash :.\, \dot{\exists}!\, \{(\nu +_{\mathrm{c}} 1)/1 \times_{\mathrm{s}} X\} \,.\supset :\, (\nu +_{\mathrm{c}} 1)/1, X \in \mathrm{Rat} :</mrow>
+                <mrow>\amp [\text{*303·7} \,.\, \text{*126·31}] \supset :\, \nu \in \mathrm{NC\,ind} :\, (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \sigma \neq 0 \,.\, X = \rho/\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·142} \,.\supset \vdash :\, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \sigma \neq 0 \,.\supset .\, \nu/1 \times_{\mathrm{s}} \rho/\sigma = (\nu \times_{\mathrm{c}} \rho)/\sigma \,.</mrow>
+                <mrow>\amp [\text{*306·13}] \supset .\, \rho/\sigma +_{\mathrm{s}} (\nu/1 \times_{\mathrm{s}} \rho/\sigma) = \{\rho +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/\sigma</mrow>
+                <mrow>\amp [\text{*113·671}] \qquad\qquad\qquad\qquad\qquad\quad = \{(\nu +_{\mathrm{c}} 1) \times_{\mathrm{c}} \rho\}/\sigma</mrow>
+                <mrow>\amp [\text{*305·14}] \qquad\qquad\qquad\qquad\qquad\quad\; = (\nu +_{\mathrm{c}} 1)/1 \times_{\mathrm{s}} \rho/\sigma \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 293 (PDF 307) -->
+    <!-- Original: *306·52 -->
+    <paragraphs xml:id="star-306-52">
+        <title>*306·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X \lt_r Y \,.\equiv :\, X \in \mathrm{Rat} :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X +_{\mathrm{s}} Z = Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·13} \,.\, \text{*119·34} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, X = \mu/\nu \,.\, Y = \rho/\sigma \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.</mrow>
+                <mrow>\amp \qquad \xi = (\nu \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \sigma) \,.\, Z = \xi/(\nu \times_{\mathrm{c}} \sigma) \,.\supset .\, X +_{\mathrm{s}} Z = (\nu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)</mrow>
+                <mrow>\amp [\text{*303·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \rho/\sigma</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*304·1·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, X \lt_r Y \,.\supset :\, X \in \mathrm{Rat} :\, (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X +_{\mathrm{s}} Z = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, X = \mu/\nu \,.\, Z = \rho/\sigma \,.\, Y = X +_{\mathrm{s}} Z \,.\supset .</mrow>
+                <mrow>\amp Y = \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\}/(\nu \times_{\mathrm{c}} \sigma) \,.\, [\{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\} \times_{\mathrm{c}} \nu] \gt \mu \times_{\mathrm{c}} (\nu \times_{\mathrm{c}} \sigma) \,.</mrow>
+                <mrow>\amp [\text{*304·1}] \supset .\, X \lt_r Y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*304·1} \,.\supset \vdash :\, X \in \mathrm{Rat} \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X +_{\mathrm{s}} Z = Y \,.\supset .\, X \lt_r Y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The above proposition requires that <m>X</m> and <m>Y</m> should be taken in a
+            sufficiently high type, namely at least in a type in which, if <m>X = \mu/\nu</m> and
+            <m>Y = \rho/\sigma</m>, where <m>\mu \,\mathrm{Prm}\, \nu</m> and <m>\rho \,\mathrm{Prm}\, \sigma</m>, <m>(\nu \times_{\mathrm{c}} \rho) +_{\mathrm{c}} 1</m> and <m>(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} 1</m> are not
+            null. Otherwise there may be no <m>Z</m> such that <m>X +_{\mathrm{s}} Z = Y</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·53 -->
+    <paragraphs xml:id="star-306-53">
+        <title>*306·53</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, \eta \neq 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mu/\nu +_{\mathrm{s}} \rho/\sigma = \mu/\nu +_{\mathrm{s}} \xi/\eta \,.\equiv .\, \rho/\sigma = \xi/\eta</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \mu/\nu +_{\mathrm{s}} \xi/\eta \,.\, \sim (\rho, \sigma \in \mathrm{NC\,ind}) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mu/\nu +_{\mathrm{s}} \xi/\eta = \dot{\Lambda} \,.\, \rho/\sigma = \dot{\Lambda} \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*306·25}] \qquad\qquad \supset .\, \sim \{\mu/\nu, \xi/\eta \in \mathrm{Rat}\} \,.</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*303·7}] \qquad \supset .\, \sim (\xi, \eta \in \mathrm{NC\,ind}) \,.</mrow>
+                <mrow>\amp [\text{*303·11} \,.\, (1)] \qquad \supset .\, \xi/\eta = \rho/\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \mu/\nu +_{\mathrm{s}} \xi/\eta \,.\, \rho, \sigma \in \mathrm{NC\,ind} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \xi, \eta \in \mathrm{NC\,ind} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*306·14} \,.\, \text{*303·39} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)\} \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \eta = \{(\mu \times_{\mathrm{c}} \eta) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \xi)\} \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \sigma \,.</mrow>
+                <mrow>\amp [\text{*113·43}]</mrow>
+                <mrow>\amp \qquad \supset .\, (\mu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \eta) +_{\mathrm{c}} (\nu^2 \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \eta) = (\mu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \eta) +_{\mathrm{c}} (\nu^2 \times_{\mathrm{c}} \xi \times_{\mathrm{c}} \sigma) \,.</mrow>
+                <mrow>\amp [\text{*126·4}] \quad \supset .\, \nu^2 \times_{\mathrm{c}} (\rho \times_{\mathrm{c}} \eta) = \nu^2 \times_{\mathrm{c}} (\xi \times_{\mathrm{c}} \sigma) \,.</mrow>
+                <mrow>\amp [\text{*303·39}] \supset .\, \rho/\sigma = \xi/\eta \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \mu/\nu +_{\mathrm{s}} \xi/\eta \,.\supset .\, \rho/\sigma = \xi/\eta \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·1} \,.\supset \vdash :\, \rho/\sigma = \xi/\eta \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\sigma = \mu/\nu +_{\mathrm{s}} \xi/\eta \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 294 (PDF 308) -->
+    <!-- Original: *306·54 -->
+    <paragraphs xml:id="star-306-54">
+        <title>*306·54</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, X, Y \in \mathrm{Rat} \,.\supset :\, X +_{\mathrm{s}} Y = X +_{\mathrm{s}} Z \,.\equiv .\, Y = Z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·25} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, X +_{\mathrm{s}} Y \in \mathrm{Rat} :</mrow>
+                <mrow>\amp [\text{*306·25}] \qquad\qquad\quad \supset :\, X +_{\mathrm{s}} Y = X +_{\mathrm{s}} Z \,.\supset .\, Z \in \mathrm{Rat} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*306·53} \,.\, \text{*303·7} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·55 -->
+    <paragraphs xml:id="star-306-55">
+        <title>*306·55</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, Y \lt_r X \,.\supset .\, \sim (\exists Z) \,.\, X +_{\mathrm{s}} Z = Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*117·291} \,.\, \text{*304·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim (X \lt_r Y) \,.</mrow>
+                <mrow>\amp [\text{*306·52}] \qquad\qquad\qquad\qquad \supset .\, \sim (\exists Z) \,.\, Z \in \mathrm{Rat} - \iota\desc 0_q \,.\, X +_{\mathrm{s}} Z = Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·24} \,.\, \text{*304·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim (X +_{\mathrm{s}} 0_q = Y) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·25} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, X +_{\mathrm{s}} Z = Y \,.\supset .\, Z \in \mathrm{Rat} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
     <p>
-        Not yet transcribed (printed pages 289-295).
+        The following propositions are concerned with the existence of <m>X +_{\mathrm{s}} Y</m> in
+        definite types. It will be shown that if <m>X, Y</m> exist in a given type, <m>X +_{\mathrm{s}} Y</m>
+        exists in the next type, <em>i.e.</em> if <m>X \restriction t_{11}\desc\mu</m> and <m>Y \restriction t_{11}\desc\mu</m> exist, then <m>(X +_{\mathrm{s}} Y) \restriction t_{00}\desc\mu</m>
+        exists, where <m>X, Y</m> are rationals.
     </p>
+
+    <!-- Original: *306·6 -->
+    <paragraphs xml:id="star-306-6">
+        <title>*306·6</title>
+        <p>
+            <!-- The comma after the first mu is set low and hooked; read as a comma. -->
+            <md>
+                <mrow>\vdash :\, \mu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu +_{\mathrm{c}} \rho) \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \rho \,.\supset .\, \mu +_{\mathrm{c}} \rho \lt 2^{\rho +_{\mathrm{c}} 1} \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\, \rho \leqslant \mu \,.\supset .\, \mu +_{\mathrm{c}} \rho \lt 2^{\mu +_{\mathrm{c}} 1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*116·72} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·61 -->
+    <paragraphs xml:id="star-306-61">
+        <title>*306·61</title>
+        <p>
+            <!-- As printed: the sign before t_00'mu here and in *306·62 is a cap (as in "(mu +_c rho) cap t'mu"), -->
+            <!-- where *306·63 to *306·67 and the prose above print the hook (\restriction); checked on the zoom. -->
+            <md>
+                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·13·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\nu = (\mu +_{\mathrm{c}} \rho)/\nu \,.\, (\mu +_{\mathrm{c}} \rho) \cap t\desc\mu, \nu \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U \,.</mrow>
+                <mrow>\amp [\text{*303·71}] \qquad\qquad\quad \supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·62 -->
+    <paragraphs xml:id="star-306-62">
+        <title>*306·62</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\rho) \cap t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\rho = \mu/\nu +_{\mathrm{s}} \nu/\nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*306·61} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·621 -->
+    <paragraphs xml:id="star-306-621">
+        <title>*306·621</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \sigma \in \mathrm{NC\,ind} \,.\supset .\, \sigma^2 -_{\mathrm{c}} \sigma +_{\mathrm{c}} 1 \leqslant 2^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*116·301·311} \,. \qquad \supset \vdash .\, 0^2 -_{\mathrm{c}} 0 +_{\mathrm{c}} 1 \leqslant 2^0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*116·321·331} \,. \qquad \supset \vdash .\, 1^2 -_{\mathrm{c}} 1 +_{\mathrm{c}} 1 \leqslant 2^1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*117·55} \,.\, \text{*126·5} \,.\supset \vdash .\, 2^2 -_{\mathrm{c}} 2 +_{\mathrm{c}} 1 \leqslant 2^2 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*305·231} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \gt 1 \,.\, \sigma^2 -_{\mathrm{c}} \sigma +_{\mathrm{c}} 1 \leqslant 2^\sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (\sigma +_{\mathrm{c}} 1)^2 -_{\mathrm{c}} (\sigma +_{\mathrm{c}} 1) +_{\mathrm{c}} 1 \leqslant 2^\sigma +_{\mathrm{c}} (2 \times_{\mathrm{c}} \sigma) \,.</mrow>
+                <mrow>\amp [\text{*117·652} \,.\, \text{*116·52}] \supset .\, (\sigma +_{\mathrm{c}} 1)^2 -_{\mathrm{c}} (\sigma +_{\mathrm{c}} 1) +_{\mathrm{c}} 1 \leqslant 2^{\sigma +_{\mathrm{c}} 1} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 295 (PDF 309) -->
+    <!-- Original: *306·622 -->
+    <paragraphs xml:id="star-306-622">
+        <title>*306·622</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\mu -_{\mathrm{c}} 1)^2 = \mu^2 -_{\mathrm{c}} (2 \times_{\mathrm{c}} \mu) +_{\mathrm{c}} 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The assertion sign at the start of each of the four lines is cut off at the inner margin of the scan (only its foot -->
+            <!-- shows); supplied.  The fraction after *305·231 is the substitution (mu -_c 1 for sigma), set as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*305·231}\, \dfrac{\mu -_{\mathrm{c}} 1}{\mu} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu -_{\mathrm{c}} 1)^2 +_{\mathrm{c}} \{2 \times_{\mathrm{c}} (\mu -_{\mathrm{c}} 1)\} +_{\mathrm{c}} 1 = \mu^2 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·43} \,.\, \text{*120·416} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{2 \times_{\mathrm{c}} (\mu -_{\mathrm{c}} 1)\} +_{\mathrm{c}} 2 = 2 \times_{\mathrm{c}} \mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu -_{\mathrm{c}} 1)^2 +_{\mathrm{c}} (2 \times_{\mathrm{c}} \mu) = \mu^2 +_{\mathrm{c}} 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*119·32} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·623 -->
+    <paragraphs xml:id="star-306-623">
+        <title>*306·623</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{NC\,ind} \,.\, \nu \lt \mu \,.\, \rho \leqslant \mu \,.\supset .\, (\mu \times_{\mathrm{c}} \mu) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) \lt 2^{\mu +_{\mathrm{c}} 1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*120·429} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu \times_{\mathrm{c}} \mu) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) \leqslant \mu^2 +_{\mathrm{c}} (\mu -_{\mathrm{c}} 1)^2 \,.</mrow>
+                <mrow>\amp [\text{*120·429} \,.\, \text{*306·622}] \qquad \supset .\, (\mu \times_{\mathrm{c}} \mu) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) \lt (2 \times_{\mathrm{c}} \mu^2) -_{\mathrm{c}} (2 \times_{\mathrm{c}} \mu) +_{\mathrm{c}} 2</mrow>
+                <mrow>\amp [\text{*306·621} \,.\, \text{*126·51}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \lt 2^{\mu +_{\mathrm{c}} 1} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·624 -->
+    <paragraphs xml:id="star-306-624">
+        <title>*306·624</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \lt \mu \,.\, \rho \leqslant \mu \,.\, \sigma \leqslant \mu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) \lt 2^{\mu +_{\mathrm{c}} 1} \quad [\text{*306·623}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·63 -->
+    <paragraphs xml:id="star-306-63">
+        <title>*306·63</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- As printed: line (5) reads "Hp . mu > nu" (checked on the zoom), where the case "similar" to (4) would be nu > mu. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu = \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·624} \,.\, \text{*305·24} \,.\, \text{*303·71} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \rho \leqslant \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{2}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \mu \leqslant \rho \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{4}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \gt \nu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{6}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \sigma \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <p>
+        The following propositions are immediate consequences of <xref ref="star-306-63" text="custom">*306·63</xref>.
+    </p>
+
+    <!-- Original: *306·64 -->
+    <paragraphs xml:id="star-306-64">
+        <title>*306·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, (\mu/\nu) \restriction t_{11}\desc\mu, (\rho/\sigma) \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·65 -->
+    <paragraphs xml:id="star-306-65">
+        <title>*306·65</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat\,def} \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in \mathrm{Rat\,def}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·66 -->
+    <paragraphs xml:id="star-306-66">
+        <title>*306·66</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in C\desc H \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *306·67 -->
+    <paragraphs xml:id="star-306-67">
+        <title>*306·67</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H'</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
