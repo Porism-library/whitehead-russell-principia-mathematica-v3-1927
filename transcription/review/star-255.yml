@@ -1,0 +1,10 @@
+entry: star-255
+decisions:
+  - pdf_page: 74
+    where: "Summary, the restatement of *255·75 (after 'We have')"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page shows a small point between P and Q ('P. Q ∈ Ω'). It is most likely a comma that lost its tail in printing: a point there means nothing in the notation, and *255·75 on PDF 86 prints 'P, Q ∈ Ω'. Since reading it as a comma changes neither the mathematics nor the sense, the faint-mark rule settles it. The transcription already reads a comma and has a comment saying what the page shows, so nothing changes. Shell commands were blocked in this session, so I could not use ./scan zoom; I checked the full 150 dpi page image."
+summary: "The one finding, a point between P and Q in the summary's restatement of *255·75, is rejected: it is a broken comma, and the transcription already reads it as a comma with a comment saying what the page shows. The entry is unchanged."
