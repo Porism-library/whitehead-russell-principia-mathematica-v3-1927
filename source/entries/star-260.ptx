@@ -2,7 +2,849 @@
 <!-- Original: *260. On finite intervals in a series -->
 <chapter xml:id="star-260" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On finite intervals in a series</title>
-    <p>
-        Not yet transcribed (printed pages 109-117).
-    </p>
+    <!-- page 109 (PDF 123) -->
+    <!-- The scan prints the heading "*260. ON FINITE INTERVALS IN A SERIES." in the upper part of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links, as in star-256 and star-258. -->
+    <!-- Signs: \ivlleft, \ivlright, \ivlboth are the interval signs of *121 (a stroke with a bar at the left, -->
+    <!-- at the right, at both ends: P(x ⊢ y), P(x ⊣ y), P(x ⊢⊣ y)); \mathrel{\dot{\subset}} relational inclusion; -->
+    <!-- \fieldlim the hook with barbs at top and foot (field limited), \upharpoonleft the hook before a relation -->
+    <!-- (domain limited, *35), \restriction the hook after a relation (converse domain limited); -->
+    <!-- +_{\mathrm{c}} cardinal addition. -->
+
+    <!-- Original: italic heading "Summary of *260." -->
+    <paragraphs xml:id="star-260-summary">
+        <title>Summary of *260</title>
+
+        <p>
+            In the present number we are concerned with the relation which holds
+            between <m>x</m> and <m>y</m> when the interval <m>P\,(x \ivlleft y)</m> is an inductive class other than
+            <m>\Lambda</m>, or when the interval <m>P\,(x \ivlboth y)</m> is an inductive class of at least two terms.
+            This relation holds if <m>x</m> and <m>y</m> have any relation of the class <m>\mathrm{fin}\desc P</m> (defined in
+            *121<!-- XREF: Volume II, *121, not in this book -->).<!-- A speck after the full stop; not part of the text. --> We will call this relation <m>P_{\mathrm{fn}}</m>. Thus we put
+            <md>
+                <mrow>P_{\mathrm{fn}} = \dot{s}\desc\mathrm{fin}\desc P \quad \mathrm{Df}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then <m>xP_{\mathrm{fn}}\,y</m> holds when <m>xP_\nu y</m>, where <m>\nu</m> is an inductive cardinal other
+            than 0 (<xref ref="star-260-1" text="custom">*260·1</xref>). This relation will take us from <m>x</m> to any later term which
+            can be reached without passing to the limit. But if in the interval <m>P\,(x \ivlright y)</m><!-- A short raised stroke over the left end of the sign, after the x, looks like an apostrophe; it is not a bar, and the sign is read as the one with the bar at the right only. -->
+            there is any term which has no immediate predecessor, <em>i.e.</em> any member of
+            <m>C\desc P - \convdom\desc P_1</m>, then we shall not have <m>xP_{\mathrm{fn}}\,y</m>. Thus <m>P_{\mathrm{fn}}</m> confines us to terms
+            which are at a finite distance from our starting-point. We shall find that if
+            <m>P \in \Omega</m>, a necessary condition for the finitude of <m>P</m> is <m>P = P_{\mathrm{fn}}</m>. This is not
+            a <em>sufficient</em> condition, since it does not exclude progressions, but these are the
+            only infinite series it admits, and these are excluded by the assumption
+            <m>\mathrm{E}!\,B\desc\breve{P}</m>.
+        </p>
+
+        <p>
+            Although <m>P_{\mathrm{fn}}</m> is not in general serial when <m>P</m> or <m>P_{\mathrm{po}}</m> is serial, it becomes
+            serial when confined to the posterity or the ancestry or the family of any
+            term with respect to itself (<xref ref="star-260-32" text="custom">*260·32</xref><xref ref="star-260-4" text="custom">·4</xref>). When a series <m>P</m> is well-ordered, the
+            whole series can be divided into constituent series, each of which is the
+            family of any one of its members with respect to <m>P_{\mathrm{fn}}</m> (except when <m>P</m> has
+            a last term which has no immediate predecessor, in which case this last term
+            must be omitted). (Cf. <xref ref="star-264" text="custom">*264</xref>.) Each of these series (except the last, possibly)
+            is a progression, and the last is either finite or a progression. Hence every
+            infinite well-ordered series consists of a series of progressions followed by
+            a finite tail (which may be null); hence the cardinal of the field of an infinite
+            well-ordered series is a multiple of <m>\aleph_0</m>. These results will be proved later;
+            for the present we are concerned with the proof that the family of any term
+            with respect to <m>P_{\mathrm{fn}}</m> is a series of which the generating relation is <m>P_{\mathrm{fn}}</m> with
+            its field confined to that family.
+        </p>
+
+        <!-- page 110 (PDF 124) -->
+        <p>
+            In the present number we are chiefly concerned with the relations of
+            <m>P_{\mathrm{fn}}</m> to <m>P_1</m>. We have
+            <md>
+                <mrow>\text{*260·27.} \quad \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, P_{\mathrm{fn}} = (P_1)_{\mathrm{po}}</mrow>
+            </md>
+            This proposition will be used very frequently throughout this section.
+        </p>
+
+        <p>
+            Without any hypothesis we have
+            <md>
+                <mrow>\text{*260·12.} \quad \vdash .\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} P_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have also
+            <md>
+                <mrow>\text{*260·15.} \quad \vdash .\, P_{\mathrm{fn}} = (P_{\mathrm{po}})_{\mathrm{fn}}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Hence whatever properties of <m>P_{\mathrm{fn}}</m> result from the hypothesis that <m>P</m> is
+            a series will result from the weaker hypothesis that <m>P_{\mathrm{po}}</m> is a series.
+        </p>
+
+        <p>
+            If <m>P_{\mathrm{po}}</m> is a series, <m>P_{\mathrm{fn}}</m> is contained in diversity and is transitive (<xref ref="star-260-202" text="custom">*260·202</xref>),
+            but not in general connected.
+        </p>
+
+        <p>
+            In comparing <m>P_{\mathrm{fn}}</m> and <m>(P_1)_{\mathrm{po}}</m>, we constantly need the proposition
+            <md>
+                <mrow>\text{*260·22.} \quad \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, (P_1)_1 = P_1 \,.\, P_1 \in 1 \to 1 \,.\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} J</mrow>
+            </md>
+        </p>
+
+        <p>
+            From <xref ref="star-260-3" text="custom">*260·3</xref> to the end of the number, we are concerned with the result
+            of limiting the field of <m>P_{\mathrm{fn}}</m> to the ancestry, posterity or family of some
+            member of its field. We have
+            <md>
+                <mrow>\amp \text{*260·33.} \quad \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, x \in \mathrm{D}\desc P_1 \,.\, P_1 = R \,.\supset .</mrow>
+                <mrow>\amp \qquad P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = (\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} = \{(\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_{\mathrm{po}} = \{R \restriction (\overleftarrow{R_{\mathrm{po}}}\desc x)\}_{\mathrm{po}}</mrow>
+            </md>
+            <md>
+                <mrow>\text{*260·34.} \quad \vdash :\, \mathrm{Hp}\ \text{*260·33} \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}_1 = (\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R = R \restriction \overleftarrow{R_{\mathrm{po}}}\desc x</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *260·01 -->
+    <paragraphs xml:id="star-260-01">
+        <title>*260·01</title>
+        <p>
+            <!-- A speck in the right margin of this line; not part of the text. -->
+            <md>
+                <mrow>P_{\mathrm{fn}} = \dot{s}\desc\mathrm{fin}\desc P \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·1 -->
+    <paragraphs xml:id="star-260-1">
+        <title>*260·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, xP_{\mathrm{fn}}\,y \,.\equiv .\, (\exists\nu) \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\, xP_\nu y</mrow>
+                <mrow>\amp [\text{*121·121} \,.\, (\text{*260·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·11 -->
+    <paragraphs xml:id="star-260-11">
+        <title>*260·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, xP_{\mathrm{fn}}\,y \,.\equiv .\, P\,(x \ivlboth y) \in \mathrm{Cls\,induct} - 0 - 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·1} \,.\, \text{*121·11} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, xP_{\mathrm{fn}}\,y \,.\equiv .\, (\exists\nu) \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\, P\,(x \ivlboth y) \in \nu +_{\mathrm{c}} 1 \,.</mrow>
+                <mrow>\amp [\text{*120·472}] \equiv .\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 0 - \iota\desc 1 \,.\, P\,(x \ivlboth y) \in \mu \,.</mrow>
+                <mrow>\amp [\text{*120·2}] \quad\ \equiv .\, P\,(x \ivlboth y) \in \mathrm{Cls\,induct} - 0 - 1 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·12 -->
+    <paragraphs xml:id="star-260-12">
+        <title>*260·12</title>
+        <p>
+            <!-- A speck to the right of the formula; not part of the text. -->
+            <md>
+                <mrow>\vdash .\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} P_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·321} \,.\, \text{*117·511} \,.\supset \vdash :\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\supset .\, P_\nu \mathrel{\dot{\subset}} P_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*260·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 111 (PDF 125) -->
+    <!-- Original: *260·13 -->
+    <paragraphs xml:id="star-260-13">
+        <title>*260·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, xP_{\mathrm{fn}}\,y \,.\supset .\, P\,(x \ivlleft y),\, P\,(x \ivlright y) \in \mathrm{Cls\,induct} - \iota\desc\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·12} \,.\, \text{*121·21·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \ivlleft y),\, P\,(x \ivlright y) \in -\iota\desc\Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*91·54} \,.\, (\text{*121·011·012·013}) \,.\supset</mrow>
+                <mrow>\amp \vdash .\, P\,(x \ivlleft y) \subset P\,(x \ivlboth y) \,.\, P\,(x \ivlright y) \subset P\,(x \ivlboth y) \,.</mrow>
+                <mrow>\amp [\text{*120·481} \,.\, \text{*260·11}] \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \ivlleft y),\, P\,(x \ivlright y) \in \mathrm{Cls\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck between the colon and Hp in the line of (2); not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·131 -->
+    <paragraphs xml:id="star-260-131">
+        <title>*260·131</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset :\, xP_{\mathrm{fn}}\,y \,.\equiv .\, P\,(x \ivlleft y) \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad\ \equiv .\, P\,(x \ivlright y) \in \mathrm{Cls\,induct} - \iota\desc\Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·22} \,.\supset \vdash :\, P\,(x \ivlleft y) \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\supset .\, xP_{\mathrm{po}}y \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*121·242} \,.\, \text{*91·54}] \qquad\qquad\qquad\qquad\quad \supset .\, P\,(x \ivlboth y) = P\,(x \ivlleft y) \cup \iota\desc y \,.</mrow>
+                <mrow>\amp [\text{*120·251}] \qquad\qquad\qquad\qquad\qquad\qquad\ \ \supset .\, P\,(x \ivlboth y) \in \mathrm{Cls\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*121·242} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}\,(1) \,.\supset .\, x, y \in P\,(x \ivlboth y) \,.\, x \neq y \,.</mrow>
+                <mrow>\amp [\text{*52·41}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, P\,(x \ivlboth y) \mathrel{\sim\in} 0 \cup 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*260·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{Hp}\,(1) \,.\supset .\, xP_{\mathrm{fn}}y \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mathrm{Hp} \,.\, P\,(x \ivlright y) \in \mathrm{Cls\,induct} \,.\supset .\, xP_{\mathrm{fn}}y \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, \text{*260·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks on this page, not part of the text: the first point of "⊢ . (1) ." is set high, with a -->
+            <!-- speck after "(1)"; a point before (3); a mark before "Similarly". -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·14 -->
+    <paragraphs xml:id="star-260-14">
+        <title>*260·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \,.\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset .\, P_{\mathrm{fn}} = P_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\mathrm{finid}\desc P = P_* \,.</mrow>
+                <mrow>\amp [(\text{*260·01})] \qquad\qquad\quad \supset .\, P_{\mathrm{fn}} = P_* \mathbin{\dot{-}} P_0</mrow>
+                <mrow>\amp [\text{*121·302}] \qquad\qquad\qquad\quad\ = P_* \mathbin{\dot{-}} I \restriction C\desc P</mrow>
+                <mrow>\amp [\text{*91·541}] \qquad\qquad\qquad\quad\ \ = P_{\mathrm{po}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·15 -->
+    <paragraphs xml:id="star-260-15">
+        <title>*260·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, P_{\mathrm{fn}} = (P_{\mathrm{po}})_{\mathrm{fn}} \qquad [\text{*260·1} \,.\, \text{*121·254}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·16 -->
+    <paragraphs xml:id="star-260-16">
+        <title>*260·16</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\breve{P})_{\mathrm{fn}} = \breve{P}_{\mathrm{fn}} \qquad [\text{*260·1} \,.\, \text{*121·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·17 -->
+    <paragraphs xml:id="star-260-17">
+        <title>*260·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, xP_{\mathrm{po}}y \,.\supset .\, P\,(x \ivlboth y) = C\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad x = B\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\} \,.\, y = B\desc\mathrm{Cnv}\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x, y \in P\,(x \ivlboth y) \,.\, x \neq y \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*52·41}] \qquad\qquad\qquad \supset .\, P\,(x \ivlboth y) \mathrel{\sim\in} 1 \,.</mrow>
+                <mrow>\amp [\text{*202·55}] \qquad\qquad\quad\ \ \supset .\, C\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\} = P\,(x \ivlboth y) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*91·542} \,.\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, z \in P\,(x \ivlboth y) \,.\, z \neq x \,.\supset .\, x\,\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\}\,z :</mrow>
+                <mrow>\amp [(1) \,.\, \text{*205·35}] \qquad\qquad \supset :\, x = \mathrm{min}\,\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\}\desc P\,(x \ivlboth y) :</mrow>
+                <mrow>\amp [(2) \,.\, \text{*205·12}] \qquad\qquad \supset :\, x = B\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\} \tag{3}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\, y = B\desc\mathrm{Cnv}\desc\{P_{\mathrm{po}} \fieldlim P\,(x \ivlboth y)\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 112 (PDF 126) -->
+        <p>
+            The following propositions are concerned in proving that if <m>P_{\mathrm{po}} \in \mathrm{Ser}</m>,
+            <m>P_{\mathrm{fn}} = (P_1)_{\mathrm{po}}</m> and <m>P_\nu = (P_1)_\nu</m>. Note that <q><m>x\,(P_1)_{\mathrm{po}}\,y</m></q> means that we can get
+            from <m>x</m> to <m>y</m> by a finite number of steps from one term to the next, so that
+            the series contains no limit-points between <m>x</m> and <m>y</m>. The relation <q><m>x\,(P_1)_\nu\,y</m></q>
+            means that <m>\nu -_{\mathrm{c}} 1</m> intermediate terms
+            <md>
+                <mrow>z_1,\ z_2,\ z_3,\ \ldots\ z_{\nu -_{\mathrm{c}} 1}</mrow>
+            </md>
+            can be found, each of which has the relation <m>P_1</m> to its neighbour, and such
+            that <m>xP_1z_1</m> and <m>z_{\nu -_{\mathrm{c}} 1}P_1y</m>. Thus we have to prove that, provided <m>P_{\mathrm{po}}</m> is a series,
+            this occurs when, and only when, the number of terms in the interval
+            <m>P\,(x \ivlboth y)</m> is <m>\nu +_{\mathrm{c}} 1</m>.
+        </p>
+
+    <!-- Original: *260·2 -->
+    <paragraphs xml:id="star-260-2">
+        <title>*260·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{connex} \,.\, xP_*y \,.\, yP_*z \,.\supset .\, P\,(x \ivlboth z) = P\,(x \ivlboth y) \cup P\,(y \ivlboth z)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*201·14·15} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \ivlboth y) \subset P\,(x \ivlboth z) \,.\, P\,(y \ivlboth z) \subset P\,(x \ivlboth z) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*202·13·103} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, xP_*w \,.\supset :\, wP_*y \,.\vee .\, yP_*w \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*121·103} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, w \in P\,(x \ivlboth z) \,.\supset :\, xP_*w \,.\, wP_*y \,.\vee .\, yP_*w \,.\, wP_*z :</mrow>
+                <mrow>\amp [\text{*121·103}] \qquad\qquad\quad \supset :\, w \in P\,(x \ivlboth y) \cup P\,(y \ivlboth z) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck under the p of "Hp" in the fourth line, and a point below the last line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·201 -->
+    <paragraphs xml:id="star-260-201">
+        <title>*260·201</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{connex} \,.\supset .\, P_{\mathrm{fn}} \in \mathrm{trans}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·12} \,.\supset \vdash :\, xP_{\mathrm{fn}}y \,.\, yP_{\mathrm{fn}}z \,.\supset .\, xP_*y \,.\, yP_*z \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*260·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, xP_{\mathrm{fn}}y \,.\, yP_{\mathrm{fn}}z \,.\supset .\, P\,(x \ivlboth z) = P\,(x \ivlboth y) \cup P\,(y \ivlboth z) \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*260·11} \,.\, \text{*120·71}] \qquad \supset .\, P\,(x \ivlboth z) \in \mathrm{Cls\,induct} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*60·32·371} \,.\supset \vdash :\, \alpha \in 0 \cup 1 \,.\, \beta \subset \alpha \,.\supset .\, \beta \in 0 \cup 1 :</mrow>
+                <mrow>\amp [\mathrm{Transp}] \qquad \supset \vdash :\, \beta \mathrel{\sim\in} 0 \cup 1 \,.\, \beta \subset \alpha \,.\supset .\, \alpha \mathrel{\sim\in} 0 \cup 1 \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*260·11} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, xP_{\mathrm{fn}}y \,.\, yP_{\mathrm{fn}}z \,.\supset .\, P\,(x \ivlboth y) \mathrel{\sim\in} 0 \cup 1 \,.\, P\,(x \ivlboth y) \subset P\,(x \ivlboth z) \,.</mrow>
+                <mrow>\amp [(4)] \qquad\qquad\qquad\quad\ \ \supset .\, P\,(x \ivlboth z) \mathrel{\sim\in} 0 \cup 1 \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\, \text{*260·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xP_{\mathrm{fn}}y \,.\, yP_{\mathrm{fn}}z \,.\supset .\, xP_{\mathrm{fn}}z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck in the margin above (4), and one under the second ⊢ of the last line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·202 -->
+    <paragraphs xml:id="star-260-202">
+        <title>*260·202</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, P_{\mathrm{fn}} \in \mathrm{Rl}\desc J \cap \mathrm{trans}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·12} \,.\supset \vdash :\, P_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.\supset .\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*260·201} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            We shall not have in general <m>P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, P_{\mathrm{fn}} \in \mathrm{Ser}</m>, because <m>P_{\mathrm{fn}}</m> is in
+            general not connected. <m>P_{\mathrm{fn}}</m> only relates two terms which are at a finite
+            distance from each other, and hence divides <m>P_{\mathrm{po}}</m> into a number of mutually
+            exclusive parts. We shall only have <m>P_{\mathrm{fn}} \in \mathrm{Ser}</m> when every interval in the
+            series is finite.
+        </p>
+    </paragraphs>
+
+    <!-- page 113 (PDF 127) -->
+    <!-- Original: *260·21 -->
+    <paragraphs xml:id="star-260-21">
+        <title>*260·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, xP_*y \,.\, yP_1z \,.\supset .\, P\,(x \ivlboth z) = P\,(x \ivlboth y) \cup \iota\desc z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·304} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(y \ivlboth z) = \iota\desc y \cup \iota\desc z \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, y \in P\,(x \ivlboth y) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·2} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \ivlboth z) = P\,(x \ivlboth y) \cup P\,(y \ivlboth z)</mrow>
+                <mrow>\amp [(1) \,.\, (2)] \qquad\qquad\qquad\qquad\qquad\qquad\quad = P\,(x \ivlboth y) \cup \iota\desc z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck above the interval sign in (2); not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·22 -->
+    <paragraphs xml:id="star-260-22">
+        <title>*260·22</title>
+        <p>
+            <!-- A speck after (P_1)_po; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, (P_1)_1 = P_1 \,.\, P_1 \in 1 \to 1 \,.\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} J</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·254} \,.\quad \supset \vdash .\, P_1 = (P_{\mathrm{po}})_1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*204·7} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_1 \in 1 \to 1 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·305} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_1 \mathrel{\dot{\subset}} P \,.</mrow>
+                <mrow>\amp [\text{*91·59}] \qquad\qquad\qquad\qquad\quad\ \supset .\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} P_{\mathrm{po}} \,.</mrow>
+                <mrow>\amp [\text{*204·1}] \qquad\qquad\qquad\qquad\quad\ \supset .\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*121·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·23 -->
+    <paragraphs xml:id="star-260-23">
+        <title>*260·23</title>
+        <p>
+            <!-- A speck above the star, and one between "1" and the arrow; not part of the text. -->
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, \nu \in \mathrm{NC\,induct} \,.\supset .\, (P_1)_\nu \in 1 \to 1</mrow>
+                <mrow>\amp [\text{*121·342} \,.\, \text{*260·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·24 -->
+    <paragraphs xml:id="star-260-24">
+        <title>*260·24</title>
+        <p>
+            <!-- A speck above the star; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, \nu \in \mathrm{NC\,induct} \,.\, x\,(P_1)_\nu\,y \,.\, x\,(P_1)_{\nu +_{\mathrm{c}} 1}\,z \,.\supset .\, yP_1z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·35} \,.\, \text{*260·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, x\,\{(P_1)_\nu \mathbin{|} P_1\}\,z \,.<!-- The 6 of "*260·22" is damaged on the page and looks like a b. --></mrow>
+                <mrow>\amp [\text{*34·1}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\exists w) \,.\, x\,(P_1)_\nu\,w \,.\, wP_1z \,.</mrow>
+                <mrow>\amp [\text{*260·23} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\quad\ \supset .\, yP_1z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·25 -->
+    <paragraphs xml:id="star-260-25">
+        <title>*260·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, R = P_1 \,.\, xR_*y \,.\supset .\, P\,(x \ivlboth y) = R\,(x \ivlboth y)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,induct} \,.\, xR_\nu y \,.\, xR_{\nu +_{\mathrm{c}} 1}z \,.\, P\,(x \ivlboth y) = R\,(x \ivlboth y) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad yRz \,.\, P\,(x \ivlboth y) = R\,(x \ivlboth y) \,.</mrow>
+                <mrow>\amp [\text{*260·21}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, P\,(x \ivlboth z) = R\,(x \ivlboth y) \cup \iota\desc z</mrow>
+                <mrow>\amp [\text{*260·22} \,.\, \text{*121·371·304}] \qquad\qquad\qquad\qquad\quad\ \ = R\,(x \ivlboth z) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,induct} :\, xR_\nu y \,.\supset_y .\, P\,(x \ivlboth y) = R\,(x \ivlboth y) :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad xR_{\nu +_{\mathrm{c}} 1}z \,.\supset_z .\, P\,(x \ivlboth z) = R\,(x \ivlboth z) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·301·22·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xR_0y \,.\supset .\, P\,(x \ivlboth y) = \iota\desc x = R\,(x \ivlboth y) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \mathrm{Induct} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, \nu \in \mathrm{NC\,induct} \,.\, xR_\nu y \,.\supset .\, P\,(x \ivlboth y) = R\,(x \ivlboth y) :</mrow>
+                <mrow>\amp [\text{*121·12}] \supset :\, S \in \mathrm{finid}\desc R \,.\, xSy \,.\supset .\, P\,(x \ivlboth y) = R\,(x \ivlboth y) :</mrow>
+                <mrow>\amp [\text{*121·52} \,.\, \text{*260·22}] \supset :\, xR_*y \,.\supset .\, P\,(x \ivlboth y) = R\,(x \ivlboth y) :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            In the above proposition, <q>Induct</q> refers to *120·13<!-- XREF: Volume II, *120·13, not in this book -->. The <q><m>\phi\xi</m></q> of
+            *120·13<!-- XREF: Volume II, *120·13, not in this book --> is replaced by
+            <md>
+                <mrow>xR_\xi y \,.\supset_y .\, P\,(x \ivlboth y) = R\,(x \ivlboth y).</mrow>
+            </md>
+            <!-- page 114 (PDF 128) -->
+            Thus (2), in the above proof, is (when <m>\nu</m> is replaced by <m>\xi</m>)
+            <md>
+                <mrow>\xi \in \mathrm{NC\,induct} \,.\, \phi\xi \,.\supset .\, \phi\,(\xi +_{\mathrm{c}} 1),<!-- A speck under the point after "induct". --></mrow>
+            </md>
+            and (3) is
+            <md>
+                <mrow>\phi 0.</mrow>
+            </md>
+            Hence, by *120·13<!-- XREF: Volume II, *120·13, not in this book -->, we have
+            <md>
+                <mrow>\alpha \in \mathrm{NC\,induct} \,.\supset .\, \phi\alpha,</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>\nu \in \mathrm{NC\,induct} \,.\supset :\, xR_\nu y \,.\supset_y .\, R\,(x \ivlboth y),<!-- As printed: "R (x ⊢⊣ y)" alone, where the formula above has "P (x ⊢⊣ y) = R (x ⊢⊣ y)". --></mrow>
+            </md>
+            which is the inference drawn in the above proof.
+        </p>
+        <p>
+            Wherever <q>Induct</q> is given as a reference, it indicates a process such as
+            the above, making use of *120·13<!-- XREF: Volume II, *120·13, not in this book --> or *120·11<!-- XREF: Volume II, *120·11, not in this book -->.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·251 -->
+    <paragraphs xml:id="star-260-251">
+        <title>*260·251</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} P_{\mathrm{fn}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,.\, xR_{\mathrm{po}}y \,.\supset .\, P\,(x \ivlboth y) = R\,(x \ivlboth y) \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*121·45} \,.\, \text{*260·22}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, P\,(x \ivlboth y) \in \mathrm{Cls\,induct} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·242} \,.\, (1) \,.\, \text{*260·22} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, x, y \in P\,(x \ivlboth y) \,.\, x \neq y \,.</mrow>
+                <mrow>\amp [\text{*52·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P\,(x \ivlboth y) \mathrel{\sim\in} 0 \cup 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, x\,(P_1)_{\mathrm{po}}\,y \,.\supset .\, P\,(x \ivlboth y) \in \mathrm{Cls\,induct} - 0 - 1 \,.</mrow>
+                <mrow>\amp [\text{*260·11}] \qquad\qquad\qquad\qquad\qquad\quad\ \supset .\, xP_{\mathrm{fn}}y :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck in the right margin of the last line; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·26 -->
+    <paragraphs xml:id="star-260-26">
+        <title>*260·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, R = P_1 \,.\, xR_*y \,.\supset :\, xP_\nu y \,.\equiv .\, xR_\nu y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·25} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P\,(x \ivlboth y) = R\,(x \ivlboth y) :</mrow>
+                <mrow>\amp [\text{*121·11}] \qquad\qquad\qquad\quad\ \supset :\, xP_\nu y \,.\equiv .\, xR_\nu y :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·261 -->
+    <paragraphs xml:id="star-260-261">
+        <title>*260·261</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\, xP_\nu y \,.\, xP_{\nu +_{\mathrm{c}} 1}z \,.\supset .\, yP_1z</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*121·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc P\,(x \ivlboth y) = \nu +_{\mathrm{c}} 1 \,.\, \mathrm{Nc}\desc P\,(x \ivlboth z) = \nu +_{\mathrm{c}} 2 \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*120·32}] \qquad\qquad\qquad \supset .\, y \neq z \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*120·428} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nc}\desc P\,(x \ivlboth z) \gt \mathrm{Nc}\desc P\,(x \ivlboth y) \,.</mrow>
+                <mrow>\amp [\text{*117·222} \,.\, \mathrm{Transp}] \qquad\quad\ \ \supset .\, \sim\{P\,(x \ivlboth z) \subset P\,(x \ivlboth y)\} \,.</mrow>
+                <mrow>\amp [\text{*121·103} \,.\, \text{*201·14·15}] \quad\ \supset .\, \sim(zP_*y) \,. \tag{3}</mrow>
+                <mrow>\amp [\text{*202·103}] \qquad\qquad\qquad\quad\ \ \supset .\, yP_{\mathrm{po}}z \,.</mrow>
+                <mrow>\amp [\text{*202·171}] \qquad\qquad\qquad\quad\ \ \supset .\, P\,(x \ivlboth z) = P\,(x \ivlboth y) \cup P\,(y \ivlright z) \,.</mrow>
+                <mrow>\amp [\text{*120·41} \,.\, (1) \,.\, (3)] \qquad\quad\ \ \supset .\, P\,(y \ivlright z) \in 1 \,.</mrow>
+                <mrow>\amp [\text{*121·242} \,.\, (2)] \qquad\qquad\quad\ \ \supset .\, P\,(y \ivlboth z) \in 2 \,.</mrow>
+                <mrow>\amp [\text{*121·11}] \qquad\qquad\qquad\qquad \supset .\, yP_1z :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck beside (2) in the right margin; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·27 -->
+    <paragraphs xml:id="star-260-27">
+        <title>*260·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, P_{\mathrm{fn}} = (P_1)_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·261} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\, xP_\nu y \,.\, xP_{\nu +_{\mathrm{c}} 1}z \,.\, x\,(P_1)_{\mathrm{po}}\,y \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad yP_1z \,.\, x\,(P_1)_{\mathrm{po}}\,y \,.</mrow>
+                <mrow>\amp [\text{*91·511}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\ \supset .\, x\,(P_1)_{\mathrm{po}}\,z \tag{1}</mrow>
+                <!-- page 115 (PDF 129) -->
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 :\, xP_\nu y \,.\supset_y .\, x\,(P_1)_{\mathrm{po}}\,y :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad xP_{\nu +_{\mathrm{c}} 1}z \,.\supset_z .\, x\,(P_1)_{\mathrm{po}}\,z \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*91·502} \,.\supset \vdash :\, xP_1y \,.\supset .\, x\,(P_1)_{\mathrm{po}}\,y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*120·47} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\supset_\nu .\, P_\nu \mathrel{\dot{\subset}} (P_1)_{\mathrm{po}} :</mrow>
+                <mrow>\amp [\text{*260·1}] \qquad\qquad\qquad\qquad\qquad \supset :\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} (P_1)_{\mathrm{po}} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*260·251} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks on PDF 129, not part of the text: over the point after (2), over the 0 of "ι‘0", and after (P_1)_po in the line of *120·47. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·28 -->
+    <paragraphs xml:id="star-260-28">
+        <title>*260·28</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, \nu \in \mathrm{NC\,induct} - \iota\desc 0 \,.\supset .\, P_\nu = (P_1)_\nu = (P_{\mathrm{fn}})_\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·26} \,.\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x\,(P_1)_{\mathrm{po}}\,y \,.\, xP_\nu y \,.\equiv .\, x\,(P_1)_{\mathrm{po}}\,y \,.\, x\,(P_1)_\nu\,y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·1} \,.\quad\ \ \supset \vdash :\, \mathrm{Hp} \,.\, xP_\nu y \,.\supset .\, xP_{\mathrm{fn}}y \,.</mrow>
+                <mrow>\amp [\text{*260·27}] \qquad\qquad\qquad\qquad\qquad\ \supset .\, x\,(P_1)_{\mathrm{po}}\,y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·321} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, x\,(P_1)_\nu\,y \,.\supset .\, x\,(P_1)_{\mathrm{po}}\,y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, xP_\nu y \,.\equiv .\, x\,(P_1)_\nu\,y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·254} \,.\quad \supset \vdash .\, (P_1)_\nu = \{(P_1)_{\mathrm{po}}\}_\nu \,.</mrow>
+                <mrow>\amp [\text{*260·27}] \qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (P_1)_\nu = (P_{\mathrm{fn}})_\nu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the (4) of the last line; not part of the text. -->
+        </p>
+        <p>
+            The above proposition does not hold in general when <m>\nu = 0</m>, for if <m>P</m> is a
+            compact series, <m>P_1 = \dot{\Lambda}</m>, so that <m>(P_1)_0 = \dot{\Lambda}</m>, but <m>P_0 = I \restriction C\desc P</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·29 -->
+    <paragraphs xml:id="star-260-29">
+        <title>*260·29</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, xP_{\mathrm{fn}}y \,.\supset .\, P\,(x \ivlboth y) = P_1\,(x \ivlboth y) = P_{\mathrm{fn}}\,(x \ivlboth y)<!-- The closing bracket is damaged on the page. --></mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·27·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \ivlboth y) = P_1\,(x \ivlboth y)</mrow>
+                <mrow>\amp [\text{*121·253} \,.\, \text{*260·27}] \qquad\qquad\qquad\quad\ = P_{\mathrm{fn}}\,(x \ivlboth y) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are mainly concerned with the result of
+            confining the field of <m>P_{\mathrm{fn}}</m> to the posterity of a single term.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·3 -->
+    <paragraphs xml:id="star-260-3">
+        <title>*260·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, \mathrm{D}\desc P_{\mathrm{fn}} = \mathrm{D}\desc P_1 \,.\, \convdom\desc P_{\mathrm{fn}} = \convdom\desc P_1 \,.\, C\desc P_{\mathrm{fn}} = C\desc P_1</mrow>
+                <mrow>\amp [\text{*260·27} \,.\, \text{*91·504}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·31 -->
+    <paragraphs xml:id="star-260-31">
+        <title>*260·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, x \in \mathrm{D}\desc P_1 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad C\desc\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\} = \overleftarrow{(P_1)_*}\desc x = \iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x = \iota\desc x \cup \overleftarrow{(P_1)_{\mathrm{po}}}\desc x</mrow>
+                <mrow>\amp [\text{*96·14}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = \overleftarrow{(P_1)_*}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·3} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \overleftarrow{P_{\mathrm{fn}}}\desc x \,.</mrow>
+                <mrow>\amp [\text{*36·13}] \qquad\qquad\qquad\ \ \supset .\, (\exists y) \,.\, x\,\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}\,y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*36·13} \,.\quad \supset \vdash :\, y \in \overleftarrow{P_{\mathrm{fn}}}\desc x \,.\supset .\, x\,\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}\,y \,.</mrow>
+                <mrow>\amp [\text{*10·24}] \qquad\qquad\qquad\ \ \supset .\, (\exists z) \,.\, z\,\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}\,y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x \subset C\desc\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\} \,.</mrow>
+                <mrow>\amp [\text{*37·41}] \qquad\qquad\qquad\ \ \supset .\, \iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x = C\desc\{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck over the point after the ⊢ of the line before (3); not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- page 116 (PDF 130) -->
+    <!-- Original: *260·32 -->
+    <paragraphs xml:id="star-260-32">
+        <title>*260·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .</mrow>
+                <mrow>\amp \qquad P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = P_{\mathrm{po}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \,.\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \in \mathrm{Ser}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·12} \,.\supset \vdash .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \mathrel{\dot{\subset}} P_{\mathrm{po}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·3} \,.\, \text{*200·35} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc P_1 \,.\supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = \dot{\Lambda} = P_{\mathrm{po}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*201·521} \,.\, \text{*260·27} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc P_1 \,.\supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = (P_1)_{\mathrm{po}} \fieldlim \overleftarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*202·14} \,.\, \text{*260·22}] \supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \in \mathrm{connex} \,.</mrow>
+                <mrow>\amp [\text{*260·202}] \qquad\quad\ \supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \in \mathrm{Ser} \,. \tag{3}</mrow>
+                <mrow>\amp [(1) \,.\, \text{*260·31} \,.\, \text{*204·41}] \supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = P_{\mathrm{po}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- A speck on the first bracket of the left side of (2), and one in the right margin of the first line of the proposition; not part of the text. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·33 -->
+    <paragraphs xml:id="star-260-33">
+        <title>*260·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, x \in \mathrm{D}\desc P_1 \,.\, P_1 = R \,.\supset .</mrow>
+                <mrow>\amp \qquad P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = (\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} = \{(\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_{\mathrm{po}} = \{R \restriction (\overleftarrow{R_{\mathrm{po}}}\desc x)\}_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·27·31} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x) = R_{\mathrm{po}} \fieldlim \overleftarrow{R_*}\desc x</mrow>
+                <mrow>\amp [\text{*96·16} \,.\, \text{*91·602}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = (\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\amp [\text{*96·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ = \{(\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_{\mathrm{po}} \tag{2}</mrow>
+                <mrow>\amp [\text{*96·2} \,.\, \text{*260·22}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ = \{R \restriction (\overleftarrow{R_{\mathrm{po}}}\desc x)\}_{\mathrm{po}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·34 -->
+    <paragraphs xml:id="star-260-34">
+        <title>*260·34</title>
+        <p>
+            <!-- A speck after the formula; not part of the text. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*260·33} \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}_1 = (\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R = R \restriction \overleftarrow{R_{\mathrm{po}}}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·33} \,.\, \text{*121·254} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim (\iota\desc x \cup \overleftarrow{P_{\mathrm{fn}}}\desc x)\}_1 = \{(\overleftarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_1 = \{R \restriction \overleftarrow{R_{\mathrm{po}}}\desc x\}_1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*121·31} \,.\, \text{*260·22} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            The following propositions are concerned with the result of confining the
+            field of <m>P_{\mathrm{fn}}</m> to a single family.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·4 -->
+    <paragraphs xml:id="star-260-4">
+        <title>*260·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x \in \mathrm{Ser} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad C\desc(P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x) = \overleftrightarrow{P_{\mathrm{fn}}}\desc x = \overleftrightarrow{(P_1)_*}\desc x \,.\, \overleftrightarrow{P_{\mathrm{fn}}}\desc x \mathrel{\sim\in} 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\, \text{*97·17} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x = (P_1)_{\mathrm{po}} \fieldlim \overleftrightarrow{(P_1)_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*202·15} \,.\, \text{*260·22}] \qquad\qquad\qquad\quad\ \supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x \in \mathrm{connex} \,.</mrow>
+                <mrow>\amp [\text{*260·202} \,.\, \text{*204·42}] \qquad\qquad\qquad\ \ \supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x \in \mathrm{Ser} \tag{1}</mrow>
+                <!-- page 117 (PDF 131) -->
+                <mrow>\amp \vdash .\, \text{*97·18} \,.\supset \vdash .\, C\desc(P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x) = \overleftrightarrow{P_{\mathrm{fn}}}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*260·202} \,.\, \text{*200·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftrightarrow{P_{\mathrm{fn}}}\desc x \mathrel{\sim\in} 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\, \text{*97·17} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftrightarrow{P_{\mathrm{fn}}}\desc x = \overleftrightarrow{(P_1)_*}\desc x \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·41 -->
+    <paragraphs xml:id="star-260-41">
+        <title>*260·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\, R = P_1 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x = R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x = (\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} = R_{\mathrm{po}} \restriction \overleftrightarrow{R_*}\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·27} \,.\, \text{*97·17} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x = R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*97·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \in \overleftrightarrow{R_*}\desc x \,.\, yR_{\mathrm{po}}z \,.\supset .\, z \in \breve{R}_{\mathrm{po}}\pdesc\overrightarrow{R_*}\desc x \cup \breve{R}_{\mathrm{po}}\pdesc\overleftarrow{R_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*92·311} \,.\, \text{*260·22}] \qquad\qquad\qquad\qquad\quad\ \ \supset .\, z \in \overrightarrow{R_*}\desc x \cup \overleftarrow{R_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*97·13} \,.\, \text{*36·13}] \qquad\qquad\qquad\qquad\qquad \supset .\, y\,(R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x)\,z \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*35·21·441} \,.\supset \vdash .\, R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x \mathrel{\dot{\subset}} (\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x = (\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad \vdash :\, \mathrm{Hp} \,.\supset .\, R_{\mathrm{po}} \fieldlim \overleftrightarrow{R_*}\desc x = R_{\mathrm{po}} \restriction \overleftrightarrow{R_*}\desc x \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+            <!-- Specks, not part of the text: a point under "yR_po z ." in the second line, a point by the first -->
+            <!-- point of the line of (4), a comma-like mark after R_po at the end of (4), a point under the hook in (5), -->
+            <!-- and a point in the left margin of the last line. -->
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·42 -->
+    <paragraphs xml:id="star-260-42">
+        <title>*260·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\ \text{*260·41} \,.\supset .\, P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x = (\overleftrightarrow{R_*}\desc x \mathbin{\upharpoonleft} R)_{\mathrm{po}} = (R \restriction \overleftrightarrow{R_*}\desc x)_{\mathrm{po}}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*92·32} \,.\, \text{*260·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R}\pdesc\overleftrightarrow{R_*}\desc x \subset \overleftrightarrow{R_*}\desc x \,.</mrow>
+                <mrow>\amp [\text{*96·111}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R_{\mathrm{po}} = \{(\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_{\mathrm{po}} \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad\qquad \vdash :\, \mathrm{Hp} \,.\supset .\, R_{\mathrm{po}} \restriction \overleftrightarrow{R_*}\desc x = \{R \restriction \overleftrightarrow{R_*}\desc x\}_{\mathrm{po}} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*260·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *260·43 (printed "260·43", the star missing; only two specks stand where it belongs) -->
+    <paragraphs xml:id="star-260-43">
+        <title>*260·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P_{\mathrm{po}} \in \mathrm{Ser} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \{P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x\}_1 = P_1 \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x = (\overleftrightarrow{P_{\mathrm{fn}}}\desc x) \mathbin{\upharpoonleft} P_1 = P_1 \restriction (\overleftrightarrow{P_{\mathrm{fn}}}\desc x)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·42} \,.\, \text{*121·254} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x\}_1 = \{(\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R\}_1</mrow>
+                <mrow>\amp [\text{*121·31} \,.\, \text{*260·22}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\overleftrightarrow{R_*}\desc x) \mathbin{\upharpoonleft} R</mrow>
+                <mrow>\amp [\text{*97·17} \,.\, \text{*260·27}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ = (\overleftrightarrow{P_{\mathrm{fn}}}\desc x) \mathbin{\upharpoonleft} P_1 \tag{1}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad\quad \vdash :\, \mathrm{Hp} \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x\}_1 = P_1 \restriction \overleftrightarrow{P_{\mathrm{fn}}}\desc x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*35·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x\}_1 = P_1 \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+        <p>
+            Observe that the two series <m>P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc x</m> and <m>P_{\mathrm{fn}} \fieldlim \overleftrightarrow{P_{\mathrm{fn}}}\desc y</m> are either identical
+            or have no common terms in their fields. This results immediately from
+            *97·16<!-- XREF: Volume I, *97·16, not in this book -->, since the fields of the two series are <m>\overleftrightarrow{(P_1)_*}\desc x</m> and <m>\overleftrightarrow{(P_1)_*}\desc y</m>.
+        </p>
+    </paragraphs>
+
 </chapter>
