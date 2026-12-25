@@ -2,7 +2,480 @@
 <!-- Original: *252. Segments of well-ordered series -->
 <chapter xml:id="star-252" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Segments of well-ordered series</title>
-    <p>
-        Not yet transcribed (printed pages 27-31).
-    </p>
+    <!-- page 27 (PDF 41) -->
+    <!-- The scan prints the heading "*252. SEGMENTS OF WELL-ORDERED SERIES." in the lower half of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them).  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text, without links. -->
+    <!-- The sign written \pmsemi (relative product, P;P) is printed as a turned semicolon; the limiting -->
+    <!-- sign printed like a bracket with a barb at top and foot is \fieldlim; P_\epsilon is the P with a -->
+    <!-- subscript membership sign of *211. -->
+
+    <!-- Original: italic heading "Summary of *252." -->
+    <paragraphs xml:id="star-252-summary">
+        <title>Summary of *252</title>
+
+        <p>
+            The properties of sections and segments are greatly simplified in the case
+            of series which are well-ordered, owing to the fact that every proper section
+            has a sequent, whence it follows that the class of proper sections is <m>\overrightarrow{P}\pdesc C\desc P</m>;
+            and this is also the class of proper segments. Hence also the series of proper
+            sections or of proper segments is the series <m>\overrightarrow{P}\pmsemi P</m> (<xref ref="star-252-37" text="custom">*252·37</xref>). The series of all
+            sections is <m>\overrightarrow{P}\pmsemi P \addterm C\desc P</m> (<xref ref="star-252-38" text="custom">*252·38</xref>); hence (<xref ref="star-252-381" text="custom">*252·381</xref>)
+            <md>
+                <mrow>\mathrm{Nr}\desc\varsigma\desc P_* = \mathrm{Nr}\desc P \dot{+} \dot{1}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The most useful propositions in this number are (apart from the above)
+            <!-- In *252·17 the page shows a speck below the P of sect'P and a dot under it: not part of the formula. -->
+            <md>
+                <mrow>\amp \text{*252·12.}\quad \vdash :\, P \in \Omega \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{D}\desc P_\epsilon - \iota\desc C\desc P = \overrightarrow{P}\pdesc C\desc P \,.\, \mathrm{sect}\desc P = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \text{*252·17.}\quad \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc\Lambda = \overrightarrow{P}\pdesc\convdom\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \text{*252·171.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{sect}\desc P - \iota\desc\Lambda - \iota\desc C\desc P = \overrightarrow{P}\pdesc\convdom\desc P</mrow>
+                <mrow>\amp \text{*252·372.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \varsigma\desc P \in \Omega :\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P \dot{+} \dot{1}</mrow>
+                <mrow>\amp \text{*252·4.}\quad \vdash :\, P \in \Omega \,.\, \lambda \subset \mathrm{sect}\desc P \,.\, \exists!\, \lambda \,.\supset .\, p\desc\lambda \in \lambda</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *252·1 -->
+    <paragraphs xml:id="star-252-1">
+        <title>*252·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \alpha \in \mathrm{sect}\desc P - \iota\desc C\desc P \,.\supset .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \qquad [\text{*250·124}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·11 -->
+    <paragraphs xml:id="star-252-11">
+        <title>*252·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{sect}\desc P \cap \convdom\desc\mathrm{seq}_P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·18·2} \,.\supset \vdash .\, C\desc P \mathrel{\sim\in} \convdom\desc\mathrm{seq}_P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*252·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 28 (PDF 42) -->
+    <!-- Original: *252·12 (the point of the number is faint on the page: "*252 12") -->
+    <paragraphs xml:id="star-252-12">
+        <title>*252·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{D}\desc P_\epsilon - \iota\desc C\desc P = \overrightarrow{P}\pdesc C\desc P \,.\, \mathrm{sect}\desc P = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*211·24} \,.\, \text{*252·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{sect}\desc P - \iota\desc C\desc P \,.\supset .\, \alpha \in \mathrm{D}\desc P_\epsilon \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*211·15} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in \mathrm{D}\desc P_\epsilon - \iota\desc C\desc P \,.\supset .\, \alpha \in \mathrm{sect}\desc P - \iota\desc C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{D}\desc P_\epsilon - \iota\desc C\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*211·302} \,.\, \text{*252·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \overrightarrow{P}\pdesc C\desc P \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*211·26} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Unnumbered prose between *252·12 and *252·13, not part of a proposition. -->
+        <p xml:id="star-252-last-term">
+            In dealing with sections and segments of well-ordered series, it is necessary
+            to distinguish series with a last term from such as have no last term. If
+            a series has no last term, <m>C\desc P = P\pdesc C\desc P</m>, so that <m>C\desc P \in \mathrm{D}\desc P_\epsilon</m>. But if a
+            series has a last term, <m>C\desc P \mathrel{\sim\in} \mathrm{D}\desc P_\epsilon</m>; in this case, <m>\mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc C\desc P</m>. Thus
+            <m>\mathrm{D}\desc P_\epsilon</m> is either <m>\overrightarrow{P}\pdesc C\desc P</m> or <m>\mathrm{sect}\desc P</m>, according as there is or is not a last
+            term. In either case,
+            <!-- The first letter of "either" is printed with an epsilon-like (wrong-font or damaged) e. -->
+            <md>
+                <mrow>\mathrm{sect}\desc P = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P,</mrow>
+            </md>
+            as has been already proved in <xref ref="star-252-12" text="custom">*252·12</xref>.
+        </p>
+
+    <!-- Original: *252·13 -->
+    <paragraphs xml:id="star-252-13">
+        <title>*252·13</title>
+        <p>
+            <!-- The page shows a small dot over the second sign of equality in the first line (a speck; read as =). -->
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc C\desc P \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{sect}\desc P = \mathrm{D}\desc P_\epsilon \cup \iota\desc C\desc P = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*250·21} \,.\, \text{*211·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{sect}\desc P - \mathrm{D}\desc P_\epsilon = \iota\desc C\desc P \,.</mrow>
+                <mrow>\amp [\text{*24·492.*211·15}] \qquad \supset .\, \mathrm{sect}\desc P - \iota\desc C\desc P = \mathrm{D}\desc P_\epsilon \tag{1}</mrow>
+                <mrow>\amp [\text{*252·12}] \qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{P}\pdesc C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*211·26} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·14 -->
+    <paragraphs xml:id="star-252-14">
+        <title>*252·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{sect}\desc P = \mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \qquad [\text{*250·21} \,.\, \text{*211·361} \,.\, \text{*252·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·15 -->
+    <paragraphs xml:id="star-252-15">
+        <title>*252·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*252·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\overrightarrow{P}\desc B\desc\breve{P}</mrow>
+                <mrow>\amp [\text{*202·524}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*252·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{D}\desc P_\epsilon = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·16 -->
+    <paragraphs xml:id="star-252-16">
+        <title>*252·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega - 2_r \,.\supset .\, \mathrm{D}\desc P_\epsilon = \mathrm{sect}\desc(P \fieldlim \mathrm{D}\desc P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The brackets of the references in this proof are broken in the print (printed like "|"). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*204·271} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P \mathrel{\sim\in} 1 \,.</mrow>
+                <mrow>\amp [\text{*202·55}] \qquad\qquad\qquad \supset .\, C\desc(P \fieldlim \mathrm{D}\desc P) = \mathrm{D}\desc P \,.</mrow>
+                <mrow>\amp [\text{*250·141.*252·12}] \qquad \supset .\, \mathrm{sect}\desc(P \fieldlim \mathrm{D}\desc P) = \overrightarrow{P \fieldlim \mathrm{D}\desc P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P</mrow>
+                <mrow>\amp [\text{*37·42·421}] \qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P</mrow>
+                <mrow>\amp [\text{*252·15}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \mathrm{D}\desc P_\epsilon :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 29 (PDF 43) -->
+    <!-- Original: *252·17 -->
+    <paragraphs xml:id="star-252-17">
+        <title>*252·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc\Lambda = \overrightarrow{P}\pdesc\convdom\desc P \cup \iota\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*252·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{sect}\desc P - \iota\desc\Lambda = (\overrightarrow{P}\pdesc C\desc P - \iota\desc\Lambda) \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp [\text{*33·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{P}\pdesc\convdom\desc P \cup \iota\desc C\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·171 -->
+    <paragraphs xml:id="star-252-171">
+        <title>*252·171</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{sect}\desc P - \iota\desc\Lambda - \iota\desc C\desc P = \overrightarrow{P}\pdesc\convdom\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*252·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mathrm{sect}\desc P - \iota\desc C\desc P) - \iota\desc\Lambda = \overrightarrow{P}\pdesc C\desc P - \iota\desc\Lambda</mrow>
+                <mrow>\amp [\text{*33·41}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{P}\pdesc\convdom\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·3 -->
+    <paragraphs xml:id="star-252-3">
+        <title>*252·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc\varsigma\desc P_* = \overrightarrow{P}\pdesc C\desc P \qquad [\text{*212·171} \,.\, \text{*252·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·31 -->
+    <paragraphs xml:id="star-252-31">
+        <title>*252·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \dot{\exists}!\, P \,.\supset .\, C\desc\varsigma\desc P_* = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \qquad [\text{*212·172} \,.\, \text{*252·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·311 -->
+    <paragraphs xml:id="star-252-311">
+        <title>*252·311</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\, \dot{\exists}!\, P \,.\supset .\, \convdom\desc\varsigma\desc P_* = \overrightarrow{P}\pdesc\convdom\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \qquad [\text{*212·171} \,.\, \text{*252·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·32 -->
+    <paragraphs xml:id="star-252-32">
+        <title>*252·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{D}\desc\varsigma\desc P = \overrightarrow{P}\pdesc\mathrm{D}\desc P \qquad [\text{*212·132} \,.\, \text{*252·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·33 -->
+    <paragraphs xml:id="star-252-33">
+        <title>*252·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .\, C\desc\varsigma\desc P = \overrightarrow{P}\pdesc\mathrm{D}\desc P \cup \iota\desc\mathrm{D}\desc P</mrow>
+                <mrow>\amp \qquad [\text{*212·133} \,.\, \text{*252·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·34 -->
+    <paragraphs xml:id="star-252-34">
+        <title>*252·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc\varsigma\desc P = \overrightarrow{P}\pdesc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*202·524} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\desc B\desc\breve{P} = \mathrm{D}\desc P \,.</mrow>
+                <mrow>\amp [\text{*252·33}] \qquad\qquad\qquad\qquad \supset .\, C\desc\varsigma\desc P = \overrightarrow{P}\pdesc C\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·35 -->
+    <paragraphs xml:id="star-252-35">
+        <title>*252·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc\varsigma\desc P = \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P</mrow>
+                <mrow>\amp \qquad [\text{*212·133} \,.\, \text{*252·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·36 -->
+    <paragraphs xml:id="star-252-36">
+        <title>*252·36</title>
+        <p>
+            <!-- The point after the sign of implication is broken on the page ("⊃'."); read as one point. -->
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \varsigma\desc P = \overrightarrow{P}\pmsemi P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*212·25} \,.\, \text{*252·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\pmsemi P = (\varsigma\desc P) \fieldlim (C\desc\varsigma\desc P)</mrow>
+                <mrow>\amp [\text{*36·33}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \varsigma\desc P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·37 -->
+    <paragraphs xml:id="star-252-37">
+        <title>*252·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, (\varsigma\desc P) \fieldlim (-\iota\desc C\desc P) = \overrightarrow{P}\pmsemi P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*36·3} \,. \qquad \supset \vdash .\, (\varsigma\desc P) \fieldlim (-\iota\desc C\desc P) = (\varsigma\desc P) \fieldlim (C\desc\varsigma\desc P - \iota\desc C\desc P)</mrow>
+                <mrow>\amp [\text{*212·133·134}] \qquad\qquad\qquad\qquad\qquad\quad = (\varsigma\desc P) \fieldlim (\mathrm{D}\desc P_\epsilon - \iota\desc C\desc P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*252·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\varsigma\desc P) \fieldlim (-\iota\desc C\desc P) = (\varsigma\desc P) \fieldlim (\overrightarrow{P}\pdesc C\desc P)</mrow>
+                <mrow>\amp [\text{*212·25}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{P}\pmsemi P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 30 (PDF 44) -->
+    <!-- Original: *252·371 -->
+    <paragraphs xml:id="star-252-371">
+        <title>*252·371</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \varsigma\desc P = \overrightarrow{P}\pmsemi P \addterm C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Line after (2): the page prints \overrightarrow{P}"C'P, where *252·32 has \overrightarrow{P}"D'P; kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*212·25} \,.\, \text{*252·32} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\pmsemi P = (\varsigma\desc P) \fieldlim (\mathrm{D}\desc\varsigma\desc P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*212·133} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, C\desc P = B\desc\mathrm{Cnv}\desc\varsigma\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*252·32} \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc\varsigma\desc P = \overrightarrow{P}\pdesc C\desc P \,.</mrow>
+                <mrow>\amp [\text{*200·12.*204·34}] \qquad\qquad\qquad \supset .\, \mathrm{D}\desc\varsigma\desc P \mathrel{\sim\in} 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*204·461} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \overrightarrow{P}\pmsemi P \addterm C\desc P = \varsigma\desc P \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*212·134} \,.\, \text{*161·2} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, P = \dot{\Lambda} \,.\supset .\, \varsigma\desc P = \dot{\Lambda} \,.\, \overrightarrow{P}\pmsemi P \addterm C\desc P = \dot{\Lambda} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·372 -->
+    <paragraphs xml:id="star-252-372">
+        <title>*252·372</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\supset :\, \varsigma\desc P \in \Omega :\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P \dot{+} \dot{1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*252·36} \,.\, \text{*204·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \varsigma\desc P \mathrel{\mathrm{smor}} P \,.</mrow>
+                <mrow>\amp [\text{*251·111.*152·321}] \qquad\qquad\qquad\qquad \supset .\, \varsigma\desc P \in \Omega \,.\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*252·371} \,.\, \text{*204·35} \,.\, \text{*200·52} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \sim\mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{Nr}\desc\varsigma\desc P = \mathrm{Nr}\desc P \dot{+} \dot{1} \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*251·132}] \qquad \supset .\, \varsigma\desc P \in \Omega \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·38 -->
+    <paragraphs xml:id="star-252-38">
+        <title>*252·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\supset .\, \varsigma\desc P_* = \overrightarrow{P}\pmsemi P \addterm C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*252·12} \,.\, \text{*212·24} \,.\supset</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, \alpha\,(\varsigma\desc P_*)\,\beta \,.\equiv :\, \alpha, \beta \in \overrightarrow{P}\pdesc C\desc P \cup \iota\desc C\desc P \,.\, \alpha \subset \beta \,.\, \alpha \neq \beta :</mrow>
+                <mrow>\amp [\text{*37·6.*200·52}]</mrow>
+                <mrow>\amp \qquad\qquad \equiv :\, (\exists x, y) \,.\, x, y \in C\desc P \,.\, \alpha = \overrightarrow{P}\desc x \,.\, \beta = \overrightarrow{P}\desc y \,.\, \overrightarrow{P}\desc x \subset \overrightarrow{P}\desc y \,.\, \overrightarrow{P}\desc x \neq \overrightarrow{P}\desc y \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists x) \,.\, x \in C\desc P \,.\, \alpha = \overrightarrow{P}\desc x \,.\, \beta = C\desc P :</mrow>
+                <mrow>\amp [\text{*204·33·34}] \equiv :\, (\exists x, y) \,.\, xPy \,.\, \alpha = \overrightarrow{P}\desc x \,.\, \beta = \overrightarrow{P}\desc y \,.\vee .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists x) \,.\, x \in C\desc P \,.\, \alpha = \overrightarrow{P}\desc x \,.\, \beta = C\desc P :</mrow>
+                <mrow>\amp [\text{*150·5·22}] \quad \equiv :\, \alpha\,(\overrightarrow{P}\pmsemi P)\,\beta \,.\vee .\, \alpha \in C\desc\overrightarrow{P}\pmsemi P \,.\, \beta = C\desc P :</mrow>
+                <mrow>\amp [\text{*161·11}] \quad \equiv :\, \alpha\,(\overrightarrow{P}\pmsemi P \addterm C\desc P)\,\beta ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·381 -->
+    <paragraphs xml:id="star-252-381">
+        <title>*252·381</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \Omega \,.\supset .\, \varsigma\desc P_* \in \Omega \,.\, \mathrm{Nr}\desc\varsigma\desc P_* = \mathrm{Nr}\desc P \dot{+} \dot{1}</mrow>
+                <mrow>\amp \qquad [\text{*252·38} \,.\, \text{*200·52} \,.\, \text{*204·35} \,.\, \text{*251·131}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 31 (PDF 45) -->
+    <!-- Original: *252·4 -->
+    <paragraphs xml:id="star-252-4">
+        <title>*252·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \lambda \subset \mathrm{sect}\desc P \,.\, \exists!\, \lambda \,.\supset .\, p\desc\lambda \in \lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- First line: the reference is printed "*211·44·1", and the page prints \iota'\dot{\Lambda} (Lambda with a dot); both kept as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*211·44·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P = \dot{\Lambda} \,.\supset .\, \lambda = \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*53·01}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, p\desc\lambda \in \lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*212·172} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \lambda \subset C\desc\varsigma\desc P_* \,.\, \exists!\, \lambda \,.</mrow>
+                <mrow>\amp [\text{*252·381.*250·121}] \qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{min}\,(\varsigma\desc P_*)\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*210·222.*211·67·66}] \qquad\quad \supset .\, p\desc\lambda \in \lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·41 -->
+    <paragraphs xml:id="star-252-41">
+        <title>*252·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \breve{P} \in \Omega \,.\, \lambda \subset \mathrm{sect}\desc P \,.\, \exists!\, \lambda \,.\supset .\, s\desc\lambda \in \lambda \qquad [\text{Proof as in *252·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·42 -->
+    <paragraphs xml:id="star-252-42">
+        <title>*252·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, P \in \Omega \,.\, (\mathrm{Cnv}\desc\varsigma\desc P_*)_1\pdesc\sigma \subset \sigma :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \lambda \subset \sigma \,.\, \exists!\, \lambda \cap C\desc\varsigma\desc P_* \,.\supset_\lambda .\, s\desc(\lambda \cap C\desc\varsigma\desc P_*) \in \sigma :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\mathrm{Cnv}\desc\varsigma\desc P_*)\pdesc\sigma \subset \sigma</mrow>
+                <mrow>\amp \qquad [\text{*250·361} \,.\, \text{*252·381} \,.\, \text{*212·322}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *252·43 -->
+    <paragraphs xml:id="star-252-43">
+        <title>*252·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \breve{P} \in \Omega \,.\, (\varsigma\desc P_*)_1\pdesc\sigma \subset \sigma :</mrow>
+                <mrow>\amp \qquad\qquad \lambda \subset \sigma \,.\, \exists!\, \lambda \cap C\desc\varsigma\desc P_* \,.\supset_\lambda .\, p\desc(\lambda \cap C\desc\varsigma\desc P_*) \in \sigma :\supset .\, (\varsigma\desc P_*)\pdesc\sigma \subset \sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*212·181} \,. \qquad \supset \vdash .\, (\mathrm{Cnv}\desc\varsigma\desc P_*) \mathrel{\mathrm{smor}} (\varsigma\desc\breve{P}_*) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*252·381} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Cnv}\desc\varsigma\desc P_* \in \Omega \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*212·34} \,.\, \text{*250·362} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
