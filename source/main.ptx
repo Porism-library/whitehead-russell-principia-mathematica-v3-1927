@@ -26,6 +26,7 @@
             \newcommand{\ivlleft}{\mathrel{\vdash}}
             \newcommand{\ivlright}{\mathrel{\dashv}}
             \newcommand{\ivlboth}{\mathrel{\vdash\mkern-9mu\dashv}}
+            \newcommand{\pmcc}{\mathbin{\vdash\mkern-10mu\dashv}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->

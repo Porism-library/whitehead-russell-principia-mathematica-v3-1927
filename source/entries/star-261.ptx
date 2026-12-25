@@ -2,7 +2,997 @@
 <!-- Original: *261. Finite and infinite series -->
 <chapter xml:id="star-261" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Finite and infinite series</title>
+    <!-- page 118 (PDF 132) -->
+    <!-- The scan prints the heading "*261. FINITE AND INFINITE SERIES." -->
+
+    <!-- Original: italic heading "Summary of *261." -->
+    <paragraphs xml:id="star-261-summary">
+        <title>Summary of *261</title>
+
+        <p>
+            In this number we define finite and infinite series, and we show that,
+            where well-ordered series are concerned, there is only one kind of finitude,
+            <em>i.e.</em> there is not the distinction, which exists in cardinals, between <q>inductive</q>
+            and <q>non-reflexive.</q> We also give various equivalent forms of
+            the distinction between finite and infinite series, and some of the simpler
+            properties of each. The propositions of this number are numerous and
+            important.
+        </p>
+
+        <p>
+            We define an infinite series as one whose field is a reflexive class, and a
+            finite series as one which is not infinite. Thus we put
+            <md>
+                <mrow>\mathrm{Ser\,infin} = \mathrm{Ser} \cap \breve{C}\pdesc\mathrm{Cls\,refl} \quad \mathrm{Df},</mrow>
+                <mrow>\Omega\,\mathrm{infin} = \Omega \cap \breve{C}\pdesc\mathrm{Cls\,refl} \quad \mathrm{Df},</mrow>
+                <mrow>\mathrm{Ser\,fin} = \mathrm{Ser} - \mathrm{Ser\,infin} \quad \mathrm{Df},</mrow>
+                <mrow>\Omega\,\mathrm{fin} = \Omega - \Omega\,\mathrm{infin} \quad \mathrm{Df}.</mrow>
+            </md>
+            We also put, to begin with,
+            <md>
+                <mrow>\Omega\,\mathrm{induct} = \Omega \cap \breve{C}\pdesc\mathrm{Cls\,induct} \quad \mathrm{Df},</mrow>
+            </md>
+            but in the course of this number we prove
+            <md>
+                <mrow>\text{*261·42.}\quad \vdash .\, \Omega\,\mathrm{fin} = \Omega\,\mathrm{induct}</mrow>
+            </md>
+            <!-- A speck to the right of this display on PDF 132 is not part of the text. -->
+            so that the symbol <q><m>\Omega\,\mathrm{induct}</m></q> is not required after the present
+            number.
+        </p>
+
+        <p>
+            After some preliminary propositions, we proceed (<xref ref="star-261-2" text="custom">*261·2</xref> ff.) to various
+            criteria of finitude and infinity. We have
+            <md>
+                <mrow>\text{*261·25.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :</mrow>
+                <mrow>\qquad\qquad C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The condition <m>P = P_{\mathrm{fn}}</m> insures that every interval is finite, but this still
+            leaves it possible for our series to be a progression, or its converse, or the
+            converse of a progression followed by a progression (<em>i.e.</em> the type of the negative
+            and positive finite integers in order of magnitude). The third of these
+            <!-- page 119 (PDF 133) -->
+            possibilities is excluded by either <m>\mathrm{E}!\, B\desc P</m> or <m>\mathrm{E}!\, B\desc\breve{P}</m>; the second is excluded
+            by <m>\mathrm{E}!\, B\desc P</m>, and the first by <m>\mathrm{E}!\, B\desc\breve{P}</m>. We have
+            <md>
+                <mrow>\text{*261·212.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \convdom\desc P_1 = \convdom\desc P \,.\equiv .\, P = (P_1)_{\mathrm{po}} \,.\equiv .\, P = P_{\mathrm{fn}}</mrow>
+            </md>
+            <q><m>\convdom\desc P_1 = \convdom\desc P</m></q> means that every term except the first has an immediate
+            predecessor. We have
+            <md>
+                <mrow>\text{*261·26.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\, \alpha \in \mathrm{Cls\,induct} \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\text{*261·27.}\quad \vdash :.\, P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\supset .</mrow>
+                <mrow>\qquad\qquad\qquad\qquad P = P_{\mathrm{fn}} \,.\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+            </md>
+            whence we obtain
+            <md>
+                <mrow>\text{*261·28.}\quad \vdash ::\, P \in \mathrm{Ser} \,.\supset :.</mrow>
+                <mrow>\qquad\qquad \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\equiv .\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+            </md>
+            <em>I.e.</em> a series whose field is inductive is one in which every existent sub-class
+            of the field has both a minimum and a maximum.
+        </p>
+
+        <p>
+            From the above, together with an inductive proof that every inductive
+            class which is not a unit class is the field of some series, we obtain
+            <!-- The C before the inverted commas in this display has no breve on PDF 133 (unlike the definitions); kept as printed. -->
+            <md>
+                <mrow>\text{*261·29.}\quad \vdash .\, \mathrm{Cls\,induct} =</mrow>
+                <mrow>\qquad\qquad 1 \cup C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\}</mrow>
+                <mrow>\qquad\qquad = 1 \cup C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega)</mrow>
+            </md>
+        </p>
+
+        <p>
+            The above proposition is interesting as giving an alternative method of
+            treating inductive classes. Instead of the definitions adopted in *120<!-- XREF: Volume II, *120, not in this book -->, we
+            might have taken the above proposition as the definition of inductive classes,
+            putting
+            <md>
+                <mrow>\mathrm{NC\,induct} = \mathrm{Nc}\pdesc\mathrm{Cls\,induct} \quad \mathrm{Df}.</mrow>
+            </md>
+            We should thus wholly avoid the use of mathematical induction in definitions;
+            hence if such avoidance were in any way desirable, it could be
+            secured by dealing with series before introducing the distinction of finite
+            and infinite, and then defining inductive classes as the fields of series which
+            are well-ordered backwards as well as forwards. The inductive properties of
+            such classes would then be deduced from <xref ref="star-261-27" text="custom">*261·27</xref>, together with *260·27<!-- XREF: star-260, *260·27 -->, in
+            virtue of which we have
+            <!-- A speck under the C of "Cnv" on PDF 133 is not part of the text. -->
+            <md>
+                <mrow>P \in \Omega \cap \mathrm{Cnv}\pdesc\Omega \,.\supset .\, P = (P_1)_{\mathrm{po}},</mrow>
+            </md>
+            whence, by *91·62<!-- XREF: Volume I, *91·62, not in this book -->,
+            <md>
+                <mrow>\vdash ::\, P \in \Omega \cap \mathrm{Cnv}\pdesc\Omega \,.\supset :.\, xPy \,.\equiv :\, \breve{P}_1\pdesc\mu \subset \mu \,.\, \breve{P}_1\desc x \in \mu \,.\supset_\mu .\, y \in \mu.</mrow>
+            </md>
+            In virtue of this proposition, if <m>\gamma</m> is the field of a well-ordered series <m>P</m>
+            whose converse is well-ordered, then any property which is inherited with
+            respect to <m>P_1</m> belongs to all the successors of <m>x</m> (where <m>x \in \gamma</m>) if it belongs to
+            the immediate successor of <m>x</m>. Hence mathematical induction follows.
+        </p>
+
+        <!-- page 120 (PDF 134) -->
+        <p>
+            From the above we obtain at once
+            <md>
+                <mrow>\text{*261·31.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} \,.\equiv .\, P, \breve{P} \in \Omega</mrow>
+            </md>
+            <em>I.e.</em> series whose fields are inductive are the same as inductive well-ordered
+            series, and are also the same as well-ordered series whose converses
+            are well-ordered. Hence also we obtain
+            <!-- The inclusion sign here is a C with a dot inside (inclusion of relations), written as in *250 with a dotted subset sign. -->
+            <md>
+                <mrow>\text{*261·33.}\quad \vdash :\, P, Q \in \Omega \,.\, Q \mathrel{\dot{\subset}} \breve{P} \,.\supset .\, Q \in \Omega\,\mathrm{induct}</mrow>
+            </md>
+            <em>I.e.</em> a <em>descending</em> well-ordered series of terms chosen out of a well-ordered
+            series must be finite. This proposition, which is due to Cantor, has been used
+            by him in many proofs.
+        </p>
+
+        <p>
+            We have
+            <md>
+                <mrow>\text{*261·35.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, \convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            </md>
+            In *253·51<!-- XREF: star-253, *253·51 --> and following propositions we have already had the hypothesis
+            <m>\convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</m>, which now turns out to be equivalent to the hypothesis
+            that our series is finite and not null. Thus we have
+            <md>
+                <mrow>\text{*261·36.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, \mathrm{Nr}\desc P \neq \dot{1} \mathbin{\dot{+}} \mathrm{Nr}\desc P</mrow>
+            </md>
+        </p>
+
+        <p>
+            <xref ref="star-261-4" text="custom">*261·4</xref> and following propositions are concerned in proving that a well-ordered
+            series which is not inductive always contains progressions, and in
+            deducing consequences from this. We have
+            <md>
+                <mrow>\text{*261·4.}\quad \vdash :\, P \in \Omega - \Omega\,\mathrm{induct} \,.\supset .\, \{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \in \mathrm{Prog}</mrow>
+            </md>
+            The above proposition is very important, for many reasons. One of its
+            most important consequences is that, if <m>P</m> is a well-ordered series which is
+            not inductive, its field contains an <m>\aleph_0</m>, and is therefore a reflexive class
+            (<xref ref="star-261-401" text="custom">*261·401</xref>). Hence a class which can be well-ordered is either inductive or
+            reflexive (<xref ref="star-261-43" text="custom">*261·43</xref>), and a well-ordered series is either inductive or infinite
+            according to the definitions given above (<xref ref="star-261-41" text="custom">*261·41</xref>). Hence where well-ordered
+            series are concerned, the two ways of defining finite and infinite
+            (namely those in *120<!-- XREF: Volume II, *120, not in this book --> and *124<!-- XREF: Volume II, *124, not in this book -->) give equivalent results. This cannot (so
+            far as is known) be proved for classes in general without assuming the multiplicative
+            axiom.
+        </p>
+
+        <p>
+            From the above-mentioned propositions it follows that an infinite well-ordered
+            series is one in which <m>P_1</m> limited to the posterity of <m>B\desc P</m> with respect
+            to <m>P_1</m> is a progression in the sense of *122<!-- XREF: Volume II, *122, not in this book --> (<xref ref="star-261-44" text="custom">*261·44</xref>), and that any class
+            contained in a well-ordered series is either inductive or reflexive (<xref ref="star-261-46" text="custom">*261·46</xref>).
+        </p>
+
+        <p>
+            The number ends with some propositions in ordinal arithmetic. We
+            prove that <m>P^Q</m> is well-ordered if <m>P</m> is well-ordered and <m>Q</m> is a finite well-ordered
+            series (<xref ref="star-261-62" text="custom">*261·62</xref>); that if <m>R</m> is a finite well-ordered series, and <m>P</m> is less than <m>Q</m>
+            (in the sense of <xref ref="star-254" text="custom">*254</xref>), then <m>P^R</m> is less than <m>Q^R</m>; and that a finite well-ordered
+            series is less than an infinite one (<xref ref="star-261-65" text="custom">*261·65</xref>).
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display; -->
+    <!-- each display line of a proof ("Dem.") is set as in the original, with the bracketed     -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the        -->
+    <!-- mathematics are not linked.                                                             -->
+
+    <!-- page 121 (PDF 135) -->
     <p>
-        Not yet transcribed (printed pages 118-130).
+        <md>
+            <mrow xml:id="star-261-01">\text{*261·01.}\quad \mathrm{Ser\,infin} = \mathrm{Ser} \cap \breve{C}\pdesc\mathrm{Cls\,refl} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-02">\text{*261·02.}\quad \Omega\,\mathrm{infin} = \Omega \cap \breve{C}\pdesc\mathrm{Cls\,refl} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-03">\text{*261·03.}\quad \mathrm{Ser\,fin} = \mathrm{Ser} - \mathrm{Ser\,infin} \quad \mathrm{Df}</mrow>
+        </md>
+        <!-- A speck under "Df" of *261·04 on PDF 135 is not part of the text. -->
+        <md>
+            <mrow xml:id="star-261-04">\text{*261·04.}\quad \Omega\,\mathrm{fin} = \Omega - \Omega\,\mathrm{infin} \quad \mathrm{Df}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-05">\text{*261·05.}\quad \Omega\,\mathrm{induct} = \Omega \cap \breve{C}\pdesc\mathrm{Cls\,induct} \quad \mathrm{Df}</mrow>
+        </md>
     </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-1">\text{*261·1.}\quad \vdash :\, P \in \mathrm{Ser\,infin} \,.\equiv .\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,refl} \qquad \text{[(*261·01)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-11">\text{*261·11.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mathrm{Cls\,refl} \qquad \text{[(*261·02)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-12">\text{*261·12.}\quad \vdash :\, P \in \mathrm{Ser\,fin} \,.\equiv .\, P \in \mathrm{Ser} - \mathrm{Ser\,infin} \,.\equiv .\, P \in \mathrm{Ser} \,.\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,refl}</mrow>
+            <mrow>\qquad\qquad \text{[(*261·03)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-13">\text{*261·13.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\equiv .\, P \in \Omega - \Omega\,\mathrm{infin} \,.\equiv .\, P \in \Omega \,.\, C\desc P \mathrel{\sim\in} \mathrm{Cls\,refl}</mrow>
+            <mrow>\qquad\qquad \text{[(*261·04)]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-14">\text{*261·14.}\quad \vdash :\, P \in \Omega\,\mathrm{induct} \,.\equiv .\, P \in \Omega \,.\, C\desc P \in \mathrm{Cls\,induct} \qquad \text{[(*261·05)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-15">\text{*261·15.}\quad \vdash :\, P \in \mathrm{Ser\,infin} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \mathrm{Ser\,infin}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*261·1} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,refl} \,.\, P \mathrel{\mathrm{smor}} Q \,.</mrow>
+            <mrow>\text{[*204·21 . *151·18]}\qquad \amp \supset .\, Q \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,refl} \,.\, C\desc P \mathrel{\mathrm{sm}} C\desc Q \,.</mrow>
+            <mrow>\text{[*124·18]}\qquad \amp \supset .\, Q \in \mathrm{Ser} \,.\, C\desc Q \in \mathrm{Cls\,refl} \,.</mrow>
+            <mrow>\text{[*261·1]}\qquad \amp \supset .\, Q \in \mathrm{Ser\,infin} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-151">\text{*261·151.}\quad \vdash :\, P \in \mathrm{Ser\,infin} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{Ser\,infin} \qquad \text{[*261·15]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-152">\text{*261·152.}\quad \vdash :\, P \in \mathrm{Ser\,infin} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \mathrm{Ser\,infin} \,.\equiv .\, \exists!\, \mathrm{N}_0\mathrm{r}\desc P \cap \mathrm{Ser\,infin}</mrow>
+            <mrow>\qquad\qquad \text{[*261·151 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-153">\text{*261·153.}\quad \vdash :\, P \in \mathrm{Ser\,infin} \,.\equiv .\, (\exists Q) \,.\, P \mathrel{\mathrm{smor}} Q \,.\, Q \in \mathrm{Ser\,infin}</mrow>
+            <mrow>\qquad\qquad \text{[*261·15 . *151·13]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-16">\text{*261·16.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \Omega\,\mathrm{infin}</mrow>
+            <mrow>\qquad\qquad \text{[Proof as in *261·15, using *261·11 . *251·111 . *151·18 . *124·18]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-161">\text{*261·161.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, \mathrm{Nr}\desc P \subset \Omega\,\mathrm{infin} \qquad \text{[*261·16]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-162">\text{*261·162.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \Omega\,\mathrm{infin} \,.\equiv .\, \exists!\, \mathrm{N}_0\mathrm{r}\desc P \cap \mathrm{Ser\,infin}</mrow>
+            <mrow>\qquad\qquad \text{[*261·161 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-163">\text{*261·163.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\equiv .\, (\exists Q) \,.\, P \mathrel{\mathrm{smor}} Q \,.\, Q \in \Omega\,\mathrm{infin} \qquad \text{[*261·16 . *151·13]}</mrow>
+        </md>
+        <!-- The "fin" at the end of *261·17 is faint on PDF 135 (its "f" barely printed: the OCR reads "nn"); read as "fin". -->
+        <md>
+            <mrow xml:id="star-261-17">\text{*261·17.}\quad \vdash :\, P \in \mathrm{Ser\,fin} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \mathrm{Ser\,fin} \qquad \text{[*261·15 . Transp]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-171">\text{*261·171.}\quad \vdash :\, P \in \mathrm{Ser\,fin} \,.\supset .\, \mathrm{Nr}\desc P \subset \mathrm{Ser\,fin} \qquad \text{[*261·17]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-172">\text{*261·172.}\quad \vdash :\, P \in \mathrm{Ser\,fin} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \mathrm{Ser\,fin} \,.\equiv .\, \exists!\, \mathrm{N}_0\mathrm{r}\desc P \cap \mathrm{Ser\,fin}</mrow>
+            <mrow>\qquad\qquad \text{[*261·171 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-173">\text{*261·173.}\quad \vdash :\, P \in \mathrm{Ser\,fin} \,.\equiv .\, (\exists Q) \,.\, P \mathrel{\mathrm{smor}} Q \,.\, Q \in \mathrm{Ser\,fin} \qquad \text{[*261·17 . *151·13]}</mrow>
+        </md>
+    </p>
+
+    <!-- page 122 (PDF 136) -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-18">\text{*261·18.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \Omega\,\mathrm{fin} \qquad \text{[*261·16 . Transp]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-181">\text{*261·181.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\supset .\, \mathrm{Nr}\desc P \subset \Omega\,\mathrm{fin} \qquad \text{[*261·18]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-182">\text{*261·182.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \Omega\,\mathrm{fin} \,.\equiv .\, \exists!\, \mathrm{N}_0\mathrm{r}\desc P \cap \Omega\,\mathrm{fin}</mrow>
+            <mrow>\qquad\qquad \text{[*261·181 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-183">\text{*261·183.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\equiv .\, (\exists Q) \,.\, P \mathrel{\mathrm{smor}} Q \,.\, Q \in \Omega\,\mathrm{fin} \qquad \text{[*261·18 . *151·13]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-19">\text{*261·19.}\quad \vdash :\, P \in \Omega\,\mathrm{induct} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \Omega\,\mathrm{induct}</mrow>
+            <mrow>\qquad\qquad \text{[Proof as in *261·16, using *120·214 instead of *124·18]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-191">\text{*261·191.}\quad \vdash :\, P \in \Omega\,\mathrm{induct} \,.\supset .\, \mathrm{Nr}\desc P \subset \Omega\,\mathrm{induct} \qquad \text{[*261·19]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-192">\text{*261·192.}\quad \vdash :\, P \in \Omega\,\mathrm{induct} \,.\equiv .\, \mathrm{N}_0\mathrm{r}\desc P \subset \Omega\,\mathrm{induct} \,.\equiv .\, \exists!\, \mathrm{N}_0\mathrm{r}\desc P \cap \Omega\,\mathrm{induct}</mrow>
+            <mrow>\qquad\qquad \text{[*261·191 . *155·12]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-193">\text{*261·193.}\quad \vdash :\, P \in \Omega\,\mathrm{induct} \,.\equiv .\, (\exists Q) \,.\, P \mathrel{\mathrm{smor}} Q \,.\, Q \in \Omega\,\mathrm{induct}</mrow>
+            <mrow>\qquad\qquad \text{[*261·19 . *151·13]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-2">\text{*261·2.}\quad \vdash :\, P_{\mathrm{po}} \in \mathrm{connex} \,.\, (B\desc P)\, P_{\mathrm{fn}}\, (B\desc\breve{P}) \,.\supset .\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*202·181} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, C\desc P = P\,(B\desc P \pmcc B\desc\breve{P}) \,.</mrow>
+            <mrow>\text{[*260·11.Hp]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-21">\text{*261·21.}\quad \vdash :\, P \in \mathrm{connex} \,.\, P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*202·103} \,.\, \text{*93·101} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, (B\desc P)\, P\, (B\desc\breve{P}) \,.</mrow>
+            <mrow>\text{[Hp]}\qquad \amp \supset .\, (B\desc P)\, P_{\mathrm{fn}}\, (B\desc\breve{P}) \,.</mrow>
+            <mrow>\text{[*261·2]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-211">\text{*261·211.}\quad \vdash :\, P \in \mathrm{Ser} \,.\supset .\, \overrightarrow{\mathrm{min}}_P\desc\{\overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x\} \subset \convdom\desc P - \convdom\desc P_1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*91·511} \,.\, \text{*121·305} \,.\supset</mrow>
+            <mrow>\vdash :.\, \mathrm{Hp} \,.\supset :\, y \in \overleftarrow{P}\desc x \cap \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.\, yP_1z \,.\supset .\, z \in \overleftarrow{P}\desc x \cap \overleftarrow{(P_1)_{\mathrm{po}}}\desc x :</mrow>
+            <mrow>\text{[Transp]} \supset :\, z \in \overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.\, yP_1z \,.\supset .\, y \in - \overleftarrow{P}\desc x \cup - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*91·502} \,.\supset \vdash :.\, z \in \overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,. \amp \supset :\, z \in \overleftarrow{P}\desc x - \overleftarrow{P}_1\desc x :</mrow>
+            <mrow>\text{[*201·63]}\qquad \amp \supset :\, \mathrm{Hp} \,.\supset .\, xP^2z \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*201·63} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xP^2z \,.\, yP_1z \,. \amp \supset .\, \sim(yPx) \,.\, y \neq x \,.</mrow>
+            <mrow>\text{[*202·103]}\qquad \amp \supset .\, xPy \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\supset \vdash :\, \mathrm{Hp} \,.\, z \in \overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.\, yP_1z \,. \amp \supset .\, y \in \overleftarrow{P}\desc x \,.</mrow>
+            <mrow>\text{[(1)]}\qquad \amp \supset .\, y \in \overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.</mrow>
+            <mrow>\text{[*201·63]}\qquad \amp \supset .\, y \in \overrightarrow{P}\desc z \cap \{\overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x\} \,.</mrow>
+            <mrow>\text{[*205·14]}\qquad \amp \supset .\, z \mathrel{\sim\in} \overrightarrow{\mathrm{min}}_P\desc\{\overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x\} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \mathrm{Transp} \,.\supset</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,.\, z \in \overrightarrow{\mathrm{min}}_P\desc\{\overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x\} \,.\supset .\, \sim(\exists y) \,.\, yP_1z :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 123 (PDF 137) -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-212">\text{*261·212.}\quad \vdash :.\, P \in \Omega \,.\supset :\, \convdom\desc P_1 = \convdom\desc P \,.\equiv .\, P = (P_1)_{\mathrm{po}} \,.\equiv .\, P = P_{\mathrm{fn}}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*121·305} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (P_1)_{\mathrm{po}} \mathrel{\dot{\subset}} P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, P \neq (P_1)_{\mathrm{po}} \,. \amp \supset .\, (\exists x, y) \,.\, xPy \,.\sim \{x\, (P_1)_{\mathrm{po}}\, y\} \,.</mrow>
+            <mrow>\text{[*32·18]}\qquad \amp \supset .\, (\exists x) \,.\, \exists!\, \overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp \supset .\, (\exists x) \,.\, \mathrm{E}!\, \mathrm{min}_P\desc\{\overleftarrow{P}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x\} \,.</mrow>
+            <mrow>\text{[*261·211]}\qquad \amp \supset .\, \exists!\, \convdom\desc P - \convdom\desc P_1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \convdom\desc P = \convdom\desc P_1 \,.\supset .\, P = (P_1)_{\mathrm{po}} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*91·504} \,. \qquad \supset \vdash :\, P = (P_1)_{\mathrm{po}} \,.\supset .\, \convdom\desc P = \convdom\desc P_1 \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \convdom\desc P_1 = \convdom\desc P \,. \amp \equiv .\, P = (P_1)_{\mathrm{po}} \,.</mrow>
+            <mrow>\text{[*260·27]}\qquad \amp \equiv .\, P = P_{\mathrm{fn}} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- As printed on PDF 137: the statement ends with a reversed D of P equal to a reversed D of P, with no subscript 1 on the second P (step (6) has it). -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-22">\text{*261·22.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,induct} \,.\supset .\, P = P_{\mathrm{fn}} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\, \convdom\desc P = \convdom\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*260·12} \,.\, \text{*201·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{fn}} \mathrel{\dot{\subset}} P \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*121·242} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, xPy \,. \amp \supset .\, x, y \in P\,(x \pmcc y) \,.\, x \neq y \,.</mrow>
+            <mrow>\text{[*52·41]}\qquad \amp \supset .\, P\,(x \pmcc y) \mathrel{\sim\in} 0 \cup 1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*120·481} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\,(x \pmcc y) \in \mathrm{Cls\,induct} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\, \text{*260·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xPy \,.\supset .\, xP_{\mathrm{fn}}y \tag{4}</mrow>
+        </md>
+        <!-- A speck over the hook sign in step (5) on PDF 137 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (4) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, P = P_{\mathrm{fn}} \,. \tag{5}</mrow>
+            <mrow>\text{[*260·3]}\qquad \amp \supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\, \convdom\desc P = \convdom\desc P_1 \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (5) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-23">\text{*261·23.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, \mathrm{D}\desc P_1 = \mathrm{D}\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P} \,.\, \dot{\exists}!\, P \,.\supset .\, C\desc P \in \mathrm{Cls\,refl}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*91·52} \,.\supset \vdash .\, \breve{P}_1\pdesc\overleftarrow{(P_1)_*}\desc x = \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \tag{1}</mrow>
+        </md>
+        <!-- In step (2) the "p" of the last "po" is damaged on PDF 137 (it looks like "oo"); read as "po". -->
+        <md>
+            <mrow>\vdash .\, \text{*91·54} \,.\, \text{*260·22} \,.\supset</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,.\, x \in C\desc P \,.\supset .\, \overleftarrow{(P_1)_*}\desc x = \iota\desc x \cup \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.\, x \mathrel{\sim\in} \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*93·11} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \mathrm{D}\desc P_1 = C\desc P \,. \tag{3}</mrow>
+            <mrow>\text{[*90·18]}\qquad \amp \supset .\, \overleftarrow{(P_1)_*}\desc x \subset \mathrm{D}\desc P_1 \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*260·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_1 \in 1 \to 1 \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, (5) \,.\, \text{*73·21} \,.\, \text{*91·74} \,.\supset</mrow>
+            <mrow>\vdash :.\, \mathrm{Hp} \,.\supset :\, x \in C\desc P \,. \amp \supset .\, \overleftarrow{(P_1)_*}\desc x \mathrel{\mathrm{sm}} \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.\, \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \subset \overleftarrow{(P_1)_*}\desc x \,.</mrow>
+            <mrow>\amp \qquad\qquad\qquad \exists!\, \overleftarrow{(P_1)_*}\desc x - \overleftarrow{(P_1)_{\mathrm{po}}}\desc x \,.</mrow>
+            <mrow>\text{[*124·16]}\qquad \amp \supset .\, \overleftarrow{(P_1)_*}\desc x \in \mathrm{Cls\,refl} \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (6) \,.\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \exists!\, \mathrm{Cls\,refl} \cap \mathrm{Cl}\desc C\desc P \,.</mrow>
+            <mrow>\text{[*124·141]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,refl} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 124 (PDF 138) -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-24">\text{*261·24.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\supset .\, \mathrm{E}!\, B\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*261·22} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.</mrow>
+            <mrow>\text{[*261·23.Transp]}\qquad \amp \supset .\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1)\genfrac{}{}{0pt}{}{\breve{P}}{P} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, B\desc P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-25">\text{*261·25.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            <mrow>\qquad\qquad \text{[*261·22·24·21]}</mrow>
+        </md>
+    </p>
+
+    <!-- As printed on PDF 138: in the condition for a regression both B's are of the converse (E! B'P-breve . ~E! B'P-breve). -->
+    <p>
+        When <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a progression;
+        when <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a regression
+        (<em>i.e.</em> the converse of a progression); and when
+        <md>
+            <mrow>P = P_{\mathrm{fn}} \,.\sim \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P},</mrow>
+        </md>
+        <m>P</m> is the sum of a regression and a progression. These propositions will be
+        proved in the next number.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-26">\text{*261·26.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\, \alpha \in \mathrm{Cls\,induct} \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*205·17} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \in 1 \,.\supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*202·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \mathrel{\sim\in} 1 \,. \amp \supset .\, \alpha = C\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[*261·24]}\qquad \amp \supset .\, \mathrm{E}!\, B\desc(P \fieldlim \alpha) \,.\, \mathrm{E}!\, B\desc\mathrm{Cnv}\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[*205·42]}\qquad \amp \supset .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-27">\text{*261·27.}\quad \vdash :.\, P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad P = P_{\mathrm{fn}} \,.\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·121} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, P \in \Omega \,.</mrow>
+            <mrow>\text{[*250·21]}\qquad \amp \supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.</mrow>
+            <mrow>\text{[*260·3]}\qquad \amp \supset .\, \mathrm{D}\desc P = \mathrm{D}\desc P_{\mathrm{fn}} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, xP_{\mathrm{fn}}y \,.\, y \in \mathrm{D}\desc P \,. \amp \supset .\, y \in \mathrm{D}\desc P_{\mathrm{fn}} \,.\, xP_{\mathrm{fn}}y \,.</mrow>
+            <mrow>\text{[*260·201]}\qquad \amp \supset .\, y \in P_{\mathrm{fn}}\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc x \,.</mrow>
+            <mrow>\text{[*260·12.*201·18]}\qquad \amp \supset .\, y \in P\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc x \,.</mrow>
+            <mrow>\text{[*205·111]}\qquad \amp \supset .\, y \neq \mathrm{max}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc P \,.\supset .\, \mathrm{max}_P\desc\overleftarrow{P}_{\mathrm{fn}}\desc x = B\desc\breve{P} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*250·121·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,. \amp \supset .\, \mathrm{E}!\, B\desc P \,.</mrow>
+            <mrow>\text{[(3)]}\qquad \amp \supset .\, (B\desc P)\, P_{\mathrm{fn}}\, (B\desc\breve{P}) \,.</mrow>
+            <!-- page 125 (PDF 139) -->
+            <mrow>\text{[*260·11]}\qquad \amp \supset .\, P\,(B\desc P \pmcc B\desc\breve{P}) \in \mathrm{Cls\,induct} \,.</mrow>
+            <mrow>\text{[*202·181]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,induct} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*120·212} \,.\supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, C\desc P \in \mathrm{Cls\,induct} \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, (5) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, C\desc P \in \mathrm{Cls\,induct} \,. \tag{6}</mrow>
+            <mrow>\text{[*261·22]}\qquad \amp \supset .\, P = P_{\mathrm{fn}} \tag{7}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-28">\text{*261·28.}\quad \vdash ::\, P \in \mathrm{Ser} \,.\supset :.</mrow>
+            <mrow>\qquad\qquad \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\equiv .\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+            <mrow>\qquad\qquad \text{[*261·26·27]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-281">\text{*261·281.}\quad \vdash :\, \gamma \in \mathrm{Cls\,induct} - 1 \,.\supset .\, \gamma \in C\pdesc\mathrm{Ser}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*204·24} \,. \amp \supset \vdash .\, \Lambda \in C\pdesc\mathrm{Ser} \tag{1}</mrow>
+            <mrow>\vdash .\, \text{*52·22} \,. \amp \supset \vdash .\, \Lambda \cup \iota\desc x \in 1 \tag{2}</mrow>
+            <mrow>\vdash .\, \text{*52·22} \,. \amp \supset \vdash :\, x = y \,.\supset .\, \iota\desc x \cup \iota\desc y \in 1 \tag{3}</mrow>
+            <mrow>\vdash .\, \text{*204·25} \,. \amp \supset \vdash :\, x \neq y \,.\supset .\, \iota\desc x \cup \iota\desc y \in C\pdesc\mathrm{Ser} \tag{4}</mrow>
+            <mrow>\vdash .\, (3) \,.\, (4) \,. \amp \supset \vdash .\, \iota\desc x \cup \iota\desc y \in 1 \cup C\pdesc\mathrm{Ser} \,.</mrow>
+            <mrow>\text{[*52·1]} \amp \supset \vdash :\, \gamma \in 1 \,.\supset .\, \gamma \cup \iota\desc y \in 1 \cup C\pdesc\mathrm{Ser} \tag{5}</mrow>
+            <mrow>\vdash .\, \text{*51·2} \,. \amp \supset \vdash :\, \gamma \in C\pdesc\mathrm{Ser} \,.\, y \in \gamma \,.\supset .\, \gamma \cup \iota\desc y \in C\pdesc\mathrm{Ser} \tag{6}</mrow>
+            <mrow>\vdash .\, \text{*204·51} \,.\, \text{*161·14} \,. \amp \supset \vdash :\, \gamma \in C\pdesc\mathrm{Ser} \,.\, \exists!\, \gamma \,.\, y \mathrel{\sim\in} \gamma \,.\supset .\, \gamma \cup \iota\desc y \in C\pdesc\mathrm{Ser} \tag{7}</mrow>
+            <mrow>\vdash .\, (6) \,.\, (7) \,. \amp \supset \vdash :\, \gamma \in C\pdesc\mathrm{Ser} \,.\, \exists!\, \gamma \,.\supset .\, \gamma \cup \iota\desc y \in C\pdesc\mathrm{Ser} \tag{8}</mrow>
+            <mrow>\vdash .\, (2) \,.\, (5) \,.\, (8) \,. \amp \supset \vdash :\, \gamma \in 1 \cup C\pdesc\mathrm{Ser} \,.\supset .\, \gamma \cup \iota\desc y \in 1 \cup C\pdesc\mathrm{Ser} \tag{9}</mrow>
+            <mrow>\vdash .\, (1) \,.\, (9) \,.\, \text{*120·26} \,. \amp \supset \vdash :\, \gamma \in \mathrm{Cls\,induct} \,.\supset .\, \gamma \in 1 \cup C\pdesc\mathrm{Ser} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-29">\text{*261·29.}\quad \vdash .\, \mathrm{Cls\,induct} =</mrow>
+            <mrow>\qquad\qquad 1 \cup C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\}</mrow>
+            <mrow>\qquad\qquad = 1 \cup C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega)</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*261·281} \,.\supset \vdash :.\, \gamma \in \mathrm{Cls\,induct} - 1 \,.\supset :\, (\exists P) :\, P \in \mathrm{Ser} \,.\, \gamma = C\desc P :</mrow>
+            <mrow>\text{[*261·28]}</mrow>
+            <mrow>\qquad \supset :\, (\exists P) :\, P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\, \gamma = C\desc P :</mrow>
+            <mrow>\text{[*37·6]}\quad \supset :\, \gamma \in C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*261·28} \,.\supset \vdash :.\, P \in \mathrm{Ser} :</mrow>
+            <mrow>\qquad \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :\, \gamma = C\desc P :\supset .\, \gamma \in \mathrm{Cls\,induct} :.</mrow>
+            <mrow>\text{[*37·6]} \supset \vdash :\, \gamma \in C\pdesc\hat{P}\,(P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha) \,.\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad \gamma \in \mathrm{Cls\,induct} \tag{2}</mrow>
+        </md>
+        <!-- The point of "*120·213" in step (3) is faint on PDF 139; read as printed elsewhere. -->
+        <md>
+            <mrow>\vdash .\, \text{*120·213} \,.\supset \vdash .\, 1 \subset \mathrm{Cls\,induct} \tag{3}</mrow>
+        </md>
+        <!-- As printed on PDF 139: the last two lines have no "1 ∪" before C'' (the enunciation has it). -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset</mrow>
+            <mrow>\vdash .\, \mathrm{Cls\,induct} \amp = C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\}</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 126 (PDF 140) -->
+    <p>
+        The following four propositions are immediate consequences of the
+        propositions already proved.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-3">\text{*261·3.}\quad \vdash ::\, P \in \mathrm{Ser} \,.\supset :.</mrow>
+            <mrow>\qquad\qquad\qquad C\desc P \in \mathrm{Cls\,induct} \,.\equiv :\, P \in \Omega :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha</mrow>
+            <mrow>\qquad\qquad \text{[*261·28 . *250·121]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-31">\text{*261·31.}\quad \vdash :.\, P \in \mathrm{Ser} \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} \,.\equiv .\, P, \breve{P} \in \Omega \qquad \text{[*261·3 . *250·121]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-32">\text{*261·32.}\quad \vdash .\, \mathrm{Ser} \cap \breve{C}\pdesc\mathrm{Cls\,induct} = \Omega\,\mathrm{induct} = \Omega \cap \mathrm{Cnv}\pdesc\Omega \qquad \text{[*261·31·14]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        On account of this proposition, we do not introduce the notation <q>Ser
+        induct</q> for <q><m>\mathrm{Ser} \cap \breve{C}\pdesc\mathrm{Cls\,induct}</m>,</q> because a series whose field is inductive
+        is a well-ordered series, and therefore the notation <q><m>\Omega\,\mathrm{induct}</m></q> gives all that
+        is wanted.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-33">\text{*261·33.}\quad \vdash :\, P, Q \in \Omega \,.\, Q \mathrel{\dot{\subset}} \breve{P} \,.\supset .\, Q \in \Omega\,\mathrm{induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*204·2} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \breve{Q} \in \mathrm{Ser} \,.\, \breve{Q} \mathrel{\dot{\subset}} P \,.</mrow>
+            <mrow>\text{[*250·14]}\qquad \amp \supset .\, \breve{Q} \in \mathrm{Ser} \cap \mathrm{Bord} \,.</mrow>
+            <mrow>\text{[*250·12]}\qquad \amp \supset .\, \breve{Q} \in \Omega \,.</mrow>
+            <mrow>\text{[*261·32]}\qquad \amp \supset .\, Q \in \Omega\,\mathrm{induct} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition (which is due to Cantor) is of great importance in the
+        theory of well-ordered series. It shows that, however great a well-ordered
+        series may be, any <em>descending</em> well-ordered series contained in it must be
+        finite. (A <em>descending</em> series in a given series is a series contained in the
+        converse of the given series.)
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-34">\text{*261·34.}\quad \vdash :\, P \in \Omega \,.\, \convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, C\desc P \in \mathrm{Cls\,induct}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·23} \,.\, \text{*214·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \alpha \subset C\desc P \,.\supset :\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha \,.\vee .\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*206·181} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\, \mathrm{E}!\, \mathrm{seq}_P\desc\alpha \,. \amp \supset .\, \mathrm{seq}_P\desc\alpha \in \convdom\desc P_1 \,.</mrow>
+            <mrow>\text{[*204·7]}\qquad \amp \supset .\, \mathrm{E}!\, P_1\desc\mathrm{seq}_P\desc\alpha \,.</mrow>
+            <mrow>\text{[*206·451]}\qquad \amp \supset .\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha :</mrow>
+            <mrow>\text{[*261·3]}\qquad\qquad \supset :\, C\desc P \in \mathrm{Cls\,induct} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-35">\text{*261·35.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, \convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
+            <mrow>\qquad\qquad \text{[*261·22·24·34]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        Observe that <q><m>\convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</m></q> occurs as hypothesis in *253·51<!-- XREF: star-253, *253·51 -->
+        and some succeeding propositions. Thus this hypothesis is equivalent to the
+        hypothesis that the field of <m>P</m> is an inductive existent class. It follows that
+        <!-- page 127 (PDF 141) -->
+        if <m>P</m> is an inductive well-ordered series, <m>\mathrm{Nr}\desc P_\varsigma = \mathrm{Nr}\desc P</m>, whereas if <m>P</m> is a
+        well-ordered series which is not inductive, <m>\mathrm{Nr}\desc P_\varsigma = \mathrm{Nr}\desc P \mathbin{\dot{+}} \dot{1}</m>; also that
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-36">\text{*261·36.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, \mathrm{Nr}\desc P \neq \dot{1} \mathbin{\dot{+}} \mathrm{Nr}\desc P</mrow>
+            <mrow>\qquad\qquad \text{[*253·573 . *261·35]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-37">\text{*261·37.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} \,.\equiv .\, \dot{1} \mathbin{\dot{+}} \mathrm{Nr}\desc P = \mathrm{Nr}\desc P \mathbin{\dot{+}} \dot{1}</mrow>
+            <mrow>\qquad\qquad \text{[*253·574 . *261·35 . *161·2·201]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-38">\text{*261·38.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\supset .\, \mathrm{Nr}\desc P_\varsigma = \mathrm{Nr}\desc P :</mrow>
+            <mrow>\qquad\qquad\qquad\qquad C\desc P \mathrel{\sim\in} \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\supset .\, \mathrm{Nr}\desc P_\varsigma = \mathrm{Nr}\desc P \mathbin{\dot{+}} \dot{1}</mrow>
+            <mrow>\qquad\qquad \text{[*253·56 . *261·35]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-4">\text{*261·4.}\quad \vdash :\, P \in \Omega - \Omega\,\mathrm{induct} \,.\supset .\, \{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \in \mathrm{Prog}</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A speck over the turnstile in step (1) on PDF 141 is not part of the text. -->
+        <md>
+            <mrow>\vdash .\, \text{*204·7} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,.\supset .\, R \in 1 \to 1 \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*120·212} \,.\supset \vdash :.\, \mathrm{Hp} \,. \amp \supset :\, \dot{\exists}!\, P :</mrow>
+            <mrow>\text{[*250·13]}\qquad \amp \supset :\, \mathrm{E}!\, B\desc P :</mrow>
+            <mrow>\text{[*250·21]}\qquad \amp \supset :\, R = P_1 \,.\supset .\, B\desc P \in \mathrm{D}\desc R \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*260·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,.\supset .\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*93·103} \,.\, \text{*202·52} \,.\supset</mrow>
+            <mrow>\vdash :\, P \in \Omega \,.\, R = P_1 \,.\, \exists!\, \overleftarrow{R}_*\desc B\desc P - \mathrm{D}\desc P \,. \amp \supset .\, B\desc\breve{P} \in \overleftarrow{R}_*\desc B\desc P \,.</mrow>
+            <mrow>\text{[*93·101.*91·54]}\qquad \amp \supset .\, (B\desc P)\, R_{\mathrm{po}}\, (B\desc\breve{P}) \,.</mrow>
+            <mrow>\text{[*260·27]}\qquad \amp \supset .\, (B\desc P)\, P_{\mathrm{fn}}\, (B\desc\breve{P}) \,.</mrow>
+            <mrow>\text{[*261·2]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,induct} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,. \amp \supset .\, \overleftarrow{R}_*\desc B\desc P \subset \mathrm{D}\desc P \,.</mrow>
+            <mrow>\text{[*250·21]}\qquad \amp \supset .\, \overleftarrow{R}_*\desc B\desc P \subset \mathrm{D}\desc R \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = P_1 \,.\supset .</mrow>
+            <mrow>\qquad\qquad R \in 1 \to 1 \,.\, B\desc P \in \mathrm{D}\desc R \,.\sim \{(B\desc P)\, R_{\mathrm{po}}\, (B\desc P)\} \,.\, \overleftarrow{R}_*\desc B\desc P \subset \mathrm{D}\desc R \,.</mrow>
+            <mrow>\text{[*122·52]} \supset .\, (\overleftarrow{R}_*\desc B\desc P) \upharpoonleft R \in \mathrm{Prog} :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-401">\text{*261·401.}\quad \vdash :\, P \in \Omega - \Omega\,\mathrm{induct} \,.\supset .\, \exists!\, \aleph_0 \cap \mathrm{Cl}\desc C\desc P \,.\, C\desc P \in \mathrm{Cls\,refl}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*261·4} \,.\, \text{*123·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc\{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \in \aleph_0 \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*121·305} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc\{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \subset C\desc P \tag{2}</mrow>
+        </md>
+        <!-- The dot between (1) and (2) in step (3) is printed low, like a comma, on PDF 141; read as the usual dot. -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \exists!\, \aleph_0 \cap \mathrm{Cl}\desc C\desc P \,. \tag{3}</mrow>
+            <mrow>\text{[*124·15]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,refl} \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+    <!-- page 128 (PDF 142) -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-41">\text{*261·41.}\quad \vdash .\, \Omega - \Omega\,\mathrm{induct} = \Omega\,\mathrm{infin} \qquad \text{[*261·401 . *261·11 . *124·271]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-42">\text{*261·42.}\quad \vdash .\, \Omega\,\mathrm{fin} = \Omega\,\mathrm{induct} \qquad \text{[*261·41 . Transp . *124·271]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        We shall henceforth use <q><m>\Omega\,\mathrm{fin}</m></q> in preference to <q><m>\Omega\,\mathrm{induct}</m>.</q>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-43">\text{*261·43.}\quad \vdash .\, C\pdesc\Omega \subset \mathrm{Cls\,induct} \cup \mathrm{Cls\,refl} \qquad \text{[*261·401·14]}</mrow>
+        </md>
+        <md>
+            <mrow xml:id="star-261-431">\text{*261·431.}\quad \vdash :\, P \in \Omega - \iota\desc\dot{\Lambda} \,.\supset .</mrow>
+            <mrow>\qquad\qquad \{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \amp = P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P = P_1 \fieldlim (\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P)</mrow>
+            <mrow>\amp = (\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \upharpoonleft P_1</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·13·21} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, B\desc P \in \mathrm{D}\desc P_1 \,. \tag{1}</mrow>
+            <mrow>\text{[*260·31]}\qquad \amp \supset .\, \iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P = \overleftarrow{(P_1)_*}\desc B\desc P \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \text{*260·27} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P = \overleftarrow{(P_1)_{\mathrm{po}}}\desc B\desc P \,.</mrow>
+            <mrow>\text{[*260·34]}\qquad \amp \supset .\, P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P = \{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 \tag{3}</mrow>
+            <mrow>\text{[(2)]}\qquad \amp \qquad\qquad\qquad\qquad = (\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \upharpoonleft P_1 \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\, \text{*35·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{\overleftarrow{(P_1)_*}\desc B\desc P\} \upharpoonleft P_1 = P_1 \fieldlim (\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-44">\text{*261·44.}\quad \vdash :.\, P \in \Omega \,.\supset :\, P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \in \mathrm{Prog} \,.\equiv .\, P \in \Omega\,\mathrm{infin}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*123·1} \,.\supset \vdash :\, P \in \Omega \,.\, P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \in \mathrm{Prog} \,. \amp \supset .\, \exists!\, \aleph_0 \cap \mathrm{Cl}\desc C\desc P \,.</mrow>
+            <mrow>\text{[*124·15]}\qquad \amp \supset .\, C\desc P \in \mathrm{Cls\,refl} \,.</mrow>
+            <mrow>\text{[*261·1]}\qquad \amp \supset .\, P \in \Omega\,\mathrm{infin} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*261·4·431·41} \,.\supset \vdash :\, P \in \Omega\,\mathrm{infin} \,.\supset .\, P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \in \mathrm{Prog} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- A speck in the right margin beside *261·45 on PDF 142 is not part of the text. -->
+        <md>
+            <mrow xml:id="star-261-45">\text{*261·45.}\quad \vdash .\, \Omega\,\mathrm{infin} = \Omega \cap \hat{P}\,\{P_1 \restriction \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \in \mathrm{Prog}\} \qquad \text{[*261·44]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-46">\text{*261·46.}\quad \vdash :\, P \in \Omega \,.\supset .\, \mathrm{Cl}\desc C\desc P \subset \mathrm{Cls\,induct} \cup \mathrm{Cls\,refl}</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*250·141} \,.\, \text{*202·55} \,.\supset</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,.\, \alpha \subset C\desc P \,.\, \alpha \mathrel{\sim\in} 1 \,. \amp \supset .\, P \fieldlim \alpha \in \Omega \,.\, \alpha = C\desc(P \fieldlim \alpha) \,.</mrow>
+            <mrow>\text{[*261·43]}\qquad \amp \supset .\, \alpha \in \mathrm{Cls\,induct} \cup \mathrm{Cls\,refl} \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*120·213} \,.\supset \vdash :\, \alpha \in 1 \,.\supset .\, \alpha \in \mathrm{Cls\,induct} \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-47">\text{*261·47.}\quad \vdash :.\, P \in \Omega \,.\, \alpha \subset C\desc P \,.\supset :\, \alpha \in \mathrm{Cls\,induct} \,.\equiv .\, \alpha \mathrel{\sim\in} \mathrm{Cls\,refl}</mrow>
+            <mrow>\qquad\qquad \text{[*261·46 . *124·271]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-6">\text{*261·6.}\quad \vdash :.\, P \in \Omega \,.\, C\desc P \subset \Omega \,.\, \mathrm{Nc}\desc C\desc P = \nu \,.\supset_P .\, \Pi\desc P \in \Omega :</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \nu \in \mathrm{Nc\,induct} - \iota\desc 0 - \iota\desc 1 :\supset :</mrow>
+            <mrow>\qquad\qquad\qquad\qquad Q \in \Omega \,.\, C\desc Q \subset \Omega \,.\, \mathrm{Nc}\desc C\desc Q = \nu +_{\mathrm{c}} 1 \,.\supset_Q .\, \Pi\desc Q \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*204·272} \,.\supset \vdash :\, \mathrm{Nc}\desc\mathrm{D}\desc Q = 1 \,.\, Q \in \mathrm{Ser} \,. \amp \supset .\, Q \in 2_r \,.</mrow>
+            <mrow>\text{[*56·112]}\qquad \amp \supset .\, C\desc Q \in 2 \tag{1}</mrow>
+        </md>
+        <!-- page 129 (PDF 143) -->
+        <md>
+            <mrow>\vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash :\, Q \in \Omega \,.\, C\desc Q \subset \Omega \,.\, \mathrm{Nc}\desc C\desc Q = \nu +_{\mathrm{c}} 1 \,.</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \nu \in \mathrm{NC\,induct} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, \mathrm{D}\desc Q \mathrel{\sim\in} 1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*261·24} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,. \amp \supset .\, \mathrm{E}!\, B\desc\breve{Q} \,.</mrow>
+            <mrow>\text{[(2).*204·461]}\qquad \amp \supset .\, Q = Q \fieldlim \mathrm{D}\desc Q \addterm B\desc\breve{Q} \,.</mrow>
+            <mrow>\text{[*172·32]}\qquad \amp \supset .\, \Pi\desc Q \mathrel{\mathrm{smor}} \Pi\desc(Q \fieldlim \mathrm{D}\desc Q) \times B\desc\breve{Q} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*110·63} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,. \amp \supset .\, \mathrm{Nc}\desc\mathrm{D}\desc Q +_{\mathrm{c}} 1 = \nu +_{\mathrm{c}} 1 \,.</mrow>
+            <mrow>\text{[*120·311]}\qquad \amp \supset .\, \mathrm{Nc}\desc\mathrm{D}\desc Q = \nu \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,. \qquad \supset \vdash :.\, \mathrm{Hp}\,(2) :\, P \in \Omega \,.\, C\desc P \subset \Omega \,.\, \mathrm{Nc}\desc C\desc P = \nu \,.\supset_P .\, \Pi\desc P \in \Omega :\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \Pi\desc(Q \fieldlim \mathrm{D}\desc Q) \in \Omega \,.</mrow>
+            <mrow>\text{[(3).*251·55]}\qquad \supset .\, \Pi\desc Q \in \Omega \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (5) \,.\, \mathrm{Exp} \,.\supset</mrow>
+            <mrow>\vdash :.\, \mathrm{Hp} \,.\supset :\, Q \in \Omega \,.\, C\desc Q \subset \Omega \,.\, \mathrm{Nc}\desc C\desc Q = \nu +_{\mathrm{c}} 1 \,.\supset .\, \Pi\desc Q \in \Omega :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- In the enunciation of *261·61 on PDF 143 the inverted comma after the Pi is broken (it looks like a long s); read as the descriptive comma, as in the proof. -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-61">\text{*261·61.}\quad \vdash :\, P \in \Omega\,\mathrm{fin} \,.\, C\desc P \subset \Omega \,.\supset .\, \Pi\desc P \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*261·6} \,.\supset \vdash ::\, \phi\nu \,.\equiv_\nu :\, P \in \Omega \,.\, C\desc P \subset \Omega \,.\, \mathrm{Nc}\desc C\desc P = \nu \,.\supset_P .\, \Pi\desc P \in \Omega :.\supset :.</mrow>
+            <mrow>\qquad\qquad\qquad\qquad \nu \in \mathrm{Nc\,induct} - \iota\desc 0 - \iota\desc 1 \,.\supset :\, \phi\nu \,.\supset .\, \phi\,(\nu +_{\mathrm{c}} 1) \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*200·12} \,.\supset \vdash .\sim (\exists P) \,.\, P \in \Omega \,.\, C\desc P \subset \Omega \,.\, \mathrm{Nc}\desc C\desc P = 1 \,.</mrow>
+            <mrow>\text{[*10·53]}\quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \phi 1 \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*172·13} \,.\, \text{*250·4} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \phi 0 \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*172·23} \,.\, \text{*251·55} \,.\supset \vdash :.\, Y \neq Z \,.\, Y, Z \in \Omega \,. \amp \supset :\, \Pi\desc(Y \downarrow Z), \Pi\desc(Z \downarrow Y) \in \Omega :</mrow>
+            <mrow>\text{[*55·54.*204·13]}\qquad \amp \supset :\, P \in \mathrm{Ser} \,.\, C\desc P = \iota\desc Y \cup \iota\desc Z \,.\supset .\, \Pi\desc P \in \Omega \tag{4}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (4) \,.\, \text{*54·101} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \phi 2 \tag{5}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, (3) \,.\, (5) \,.\supset \vdash :.\, \mathrm{Hp}\,(1) \,.\supset :\, \phi 0 :\, \nu \in \iota\desc 0 \cup \iota\desc 1 \,.\, \phi\nu \,.\supset .\, \phi\,(\nu +_{\mathrm{c}} 1) \tag{6}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (6) \,. \qquad \supset \vdash :.\, \mathrm{Hp}\,(1) \,. \amp \supset :\, \nu \in \mathrm{NC\,induct} \,.\, \phi\nu \,.\supset_\nu .\, \phi\,(\nu +_{\mathrm{c}} 1) :\, \phi 0 :</mrow>
+            <mrow>\text{[*120·13]}\qquad \amp \supset :\, \alpha \in \mathrm{NC\,induct} \,.\supset_\alpha .\, \phi\alpha \tag{7}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (7) \,.\, \text{*13·191} \,.\supset \vdash :\, P \in \Omega \,.\, C\desc P \subset \Omega \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.\supset_P .\, \Pi\desc P \in \Omega :</mrow>
+            <mrow>\text{[*261·14·42]}\quad \supset \vdash :\, P \in \Omega\,\mathrm{fin} \,.\, C\desc P \subset \Omega \,.\supset_P .\, \Pi\desc P \in \Omega :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-62">\text{*261·62.}\quad \vdash :\, P \in \Omega \,.\, Q \in \Omega\,\mathrm{fin} \,.\supset .\, P^Q \in \Omega</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*251·51} \,. \amp \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, P \pmdarrow{;}Q \in \Omega \tag{1}</mrow>
+            <mrow>\vdash .\, \text{*165·26} \,. \amp \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc P \pmdarrow{;}Q \subset \Omega \tag{2}</mrow>
+            <mrow>\vdash .\, (1) \,.\, \text{*165·25} \,.\, \text{*261·18} \,. \amp \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, P \pmdarrow{;}Q \in \Omega\,\mathrm{fin} \tag{3}</mrow>
+            <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*261·61} \,. \amp \supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset .\, \Pi\desc P \pmdarrow{;}Q \in \Omega \,.</mrow>
+            <mrow>\text{[*176·181·182]} \amp \qquad\qquad\qquad\qquad \supset .\, P^Q \in \Omega \tag{4}</mrow>
+            <mrow>\vdash .\, \text{*176·151} \,.\, \text{*250·4} \,. \amp \supset \vdash :\, P = \dot{\Lambda} \,.\supset .\, P^Q \in \Omega \tag{5}</mrow>
+            <mrow>\vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 130 (PDF 144) -->
+    <p>
+        <md>
+            <mrow xml:id="star-261-63">\text{*261·63.}\quad \vdash :\, \mathrm{E}!\, B\desc R \,.\, P \mathrel{\dot{\subset}} Q \,.\, x \in C\desc Q \cap p\desc\overleftarrow{Q}\pdesc C\desc P \,.\supset .</mrow>
+            <mrow>\qquad\qquad\qquad\qquad\qquad\qquad (\iota\desc x) \uparrow C\desc R \in C\desc Q^R \cap p\desc\overleftarrow{Q^R}\pdesc C\desc P^R</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*116·12} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, (\iota\desc x) \uparrow C\desc R \in (C\desc Q \uparrow C\desc R)_\Delta\desc C\desc R \,.</mrow>
+            <mrow>\text{[*176·14]}\qquad \amp \supset .\, (\iota\desc x) \uparrow C\desc R \in C\desc Q^R \tag{1}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, \text{*116·12} \,.\, \text{*93·11} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, S \in (C\desc P \uparrow C\desc R)_\Delta\desc C\desc R \,.\, T = (\iota\desc x) \uparrow C\desc R \,.\supset :</mrow>
+            <mrow>\qquad\qquad\qquad (S\desc B\desc R)\, Q\, (T\desc B\desc R) :\sim (\exists y) \,.\, yR\,(B\desc R) :</mrow>
+            <mrow>\text{[*10·53]}\qquad \supset :\, (S\desc B\desc R)\, Q\, (T\desc B\desc R) :\, yR\,(B\desc R) \,.\, y \neq B\desc R \,.\supset_y .\, S\desc y = T\desc y :</mrow>
+            <mrow>\text{[*176·19.(1)]} \supset :\, S\,(Q^R)\, T \tag{2}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (2) \,.\, \text{*176·16} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, S \in C\desc P^R \,.\supset .\, S\,(Q^R)\, \{(\iota\desc x) \uparrow C\desc R\} \tag{3}</mrow>
+        </md>
+        <md>
+            <mrow>\vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-64">\text{*261·64.}\quad \vdash :\, R \in \Omega\,\mathrm{fin} - \iota\desc\dot{\Lambda} \,.\, P \mathrel{\mathrm{less}} Q \,.\supset .\, P^R \mathrel{\mathrm{less}} Q^R</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\vdash .\, \text{*254·55} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P') \,.\, P' \mathrel{\mathrm{smor}} P \,.\, P' \mathrel{\dot{\subset}} Q \,.\, \exists!\, C\desc Q \cap p\desc\overleftarrow{Q}\pdesc C\desc P' \,.</mrow>
+            <mrow>\text{[*261·63.*250·13]}\quad \supset .\, (\exists P') \,.\, P' \mathrel{\mathrm{smor}} P \,.\, P' \mathrel{\dot{\subset}} Q \,.\, \exists!\, C\desc Q^R \cap p\desc\overleftarrow{Q^R}\pdesc C\desc(P')^R \,.</mrow>
+            <mrow>\text{[*176·35·22]}\quad \supset .\, (\exists M) \,.\, M \mathrel{\mathrm{smor}} P^R \,.\, M \mathrel{\dot{\subset}} Q^R \,.\, \exists!\, C\desc Q^R \cap p\desc\overleftarrow{Q^R}\pdesc C\desc M \,.</mrow>
+            <mrow>\text{[*254·55.*261·62]}\quad \supset .\, P^R \mathrel{\mathrm{less}} Q^R :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-261-65">\text{*261·65.}\quad \vdash :\, P \in \Omega\,\mathrm{infin} \,.\, Q \in \Omega\,\mathrm{fin} \,.\supset .\, Q \mathrel{\mathrm{less}} P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- The first line of this proof on PDF 144 has a comma after the turnstile where a dot is usual; read as the dot. -->
+        <md>
+            <mrow>\vdash .\, \text{*261·11·14·42} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, C\desc P \in \mathrm{Cls\,refl} \,.\, C\desc Q \in \mathrm{Cls\,induct} \,.</mrow>
+            <mrow>\text{[*124·26]}\qquad \amp \supset .\, \mathrm{Nc}\desc C\desc P \gt \mathrm{Nc}\desc C\desc Q \,.</mrow>
+            <mrow>\text{[*255·75]}\qquad \amp \supset .\, Q \mathrel{\mathrm{less}} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
 </chapter>
