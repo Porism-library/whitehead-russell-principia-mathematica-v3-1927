@@ -1,0 +1,17 @@
+entry: star-313
+decisions:
+  - pdf_page: 348
+    where: "*313·52, enunciation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed, the page prints 'Iufin ax' with a whole turned n (u), not broken type; restored as printed with a comment marking the misprint for 'Infin ax'."
+  - pdf_page: 349
+    where: "*313·54, enunciation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed, the page prints 'Infiu ax' with a whole turned n (u); restored as printed with a comment marking the misprint for 'Infin ax'."
+summary: "Both findings confirmed on the scan: the turned-n misprints 'Iufin ax' (*313·52) and 'Infiu ax' (*313·54) had been silently mended and are now kept as printed, with comments. Nothing else needed changing."
