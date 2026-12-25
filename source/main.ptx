@@ -23,6 +23,7 @@
             \newcommand{\ordleq}{\mathrel{\leqslant\mkern-8mu\cdot\mkern2mu}}
             \newcommand{\ordgeq}{\mathrel{\mkern2mu\cdot\mkern-8mu\geqslant}}
             \newcommand{\lesseqdot}{\mathrel{\underline{\lessdot}}}
+            \newcommand{\pmcc}{\mathbin{\vdash\mkern-10mu\dashv}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
