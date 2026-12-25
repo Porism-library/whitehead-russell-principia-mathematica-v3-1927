@@ -2,7 +2,264 @@
 <!-- Original: *275. Continuous series -->
 <chapter xml:id="star-275" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Continuous series</title>
+    <!-- page 218 (PDF 232) -->
+    <!-- The scan prints the heading "*275. CONTINUOUS SERIES." -->
+    <!-- Signs: \fieldlim is the sign with a barb at the top and at the foot (limitation of the field,  -->
+    <!-- *36: P ⥏ α); \mathrel{\dot{\subset}} is relational inclusion (a C with a point inside);         -->
+    <!-- \varsigma the series of segments (ς'P); \overrightarrow and \breve the marks printed over a     -->
+    <!-- letter or over "med".                                                                          -->
+
+    <!-- Original: italic heading "Summary of *275." -->
+    <paragraphs xml:id="star-275-summary">
+        <title>Summary of *275</title>
+
+        <p>
+            <!-- "sense, but not vice versa": a speck over the s of "sense" (PDF 232). -->
+            The definition of continuity to be given in this number is due to Cantor.
+            A different and not equivalent definition was given by Dedekind: series
+            which are continuous in Cantor<rsq/>s sense are also continuous in Dedekind<rsq/>s
+            sense, but not vice versa. Cantor<rsq/>s definition has the advantage (among
+            others) that two series which are continuous in his sense are ordinally
+            similar, which is not necessarily the case with series that are continuous in
+            Dedekind<rsq/>s sense. Dedekind<rsq/>s definition of <q>continuous series</q> is, in our
+            language, <q>series which are compact and Dedekindian.</q> Cantor<rsq/>s definition
+            (after a certain amount of simplification) is <q>series which are Dedekindian
+            and contain an <m>\aleph_0</m> as a median class.</q> In the case of the real numbers, the
+            rationals are a median class of this sort.
+        </p>
+
+        <p>
+            An equivalent definition to the above is that a continuous series is a
+            Dedekindian series whose converse domain is the derivative of a contained
+            rational series (<xref ref="star-275-13" text="custom">*275·13</xref>).
+        </p>
+
+        <p>
+            Following Cantor, we shall use <m>\theta</m> for the class of continuous series.
+        </p>
+
+        <p>
+            <!-- A speck under the l of "rational" at the end of the first line (PDF 232). -->
+            In what follows, we prove first that the series of segments of a rational
+            series is a continuous series, <em>i.e.</em>
+            <md>
+                <mrow>\amp \text{*275·21.}\quad \vdash :\, P \in \eta \,.\supset .\, \varsigma\desc P \in \theta</mrow>
+            </md>
+        </p>
+
+        <p>
+            The contained <m>\aleph_0</m> is <m>\overrightarrow{P}\pdesc C\desc P</m>. The proposition follows at once from
+            <xref ref="star-271-31" text="custom">*271·31</xref>. On its importance, see remarks on <xref ref="star-275-21" text="custom">*275·21</xref> below.
+        </p>
+
+        <p>
+            <!-- "(275·22)" is printed without the star (PDF 232); kept as printed. -->
+            From this proposition, it follows that if <m>\eta</m> exists in any type, <m>\theta</m> exists in
+            the next type (<xref ref="star-275-22" text="custom">275·22</xref>), whence the existence of <m>\theta</m> in sufficiently high types
+            follows from the axiom of infinity (<xref ref="star-275-25" text="custom">*275·25</xref>).
+        </p>
+
+        <p>
+            To prove that any two continuous series are similar, we use <xref ref="star-271-39" text="custom">*271·39</xref>. By
+            the definition, if <m>P</m> and <m>Q</m> are continuous, they contain respectively two
+            median classes <m>\alpha</m> and <m>\beta</m>, such that <m>P \fieldlim \alpha</m> and <m>Q \fieldlim \beta</m> are rational series. Hence
+            by <xref ref="star-273-4" text="custom">*273·4</xref>, <m>P \fieldlim \alpha \mathrel{\mathrm{smor}} Q \fieldlim \beta</m>, and therefore <m>P \mathrel{\mathrm{smor}} Q</m>, by <xref ref="star-271-39" text="custom">*271·39</xref>. Also
+            obviously <m>P \in \theta \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \theta</m>. Hence
+            <md>
+                <mrow>\amp \text{*275·32.}\quad \vdash :\, P \in \theta \,.\supset .\, \theta = \mathrm{Nr}\desc P</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\amp \text{*275·33.}\quad \vdash .\, \theta \in \mathrm{NR}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 219 (PDF 233) -->
+    <!-- Each proposition keeps its printed number, written by hand at the head of its display, and its  -->
+    <!-- xml:id on that line; each line of a proof ("Dem.") is set as in the original, with the bracketed -->
+    <!-- references and the step numbers (1), (2), ... as printed.  References inside the mathematics are -->
+    <!-- not linked (as in star-271 and star-273).                                                        -->
+
     <p>
-        Not yet transcribed (printed pages 218-220).
+        <md>
+            <mrow xml:id="star-275-01">\amp \text{*275·01.}\quad \theta = \mathrm{Ser} \cap \mathrm{Ded} \cap \breve{\mathrm{med}}\pdesc\aleph_0 \quad \mathrm{Df}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-1">\amp \text{*275·1.}\quad \vdash :\, P \in \theta \,.\equiv .\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc P</mrow>
+            <mrow>\amp \qquad\qquad \text{[(*275·01)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-11">\amp \text{*275·11.}\quad \vdash :.\, P \in \theta \,.\equiv :\, P \in \mathrm{Ser} \cap \mathrm{Ded} :\, (\exists \alpha) \,.\, \alpha \in \aleph_0 \,.\, \delta_P\desc\alpha = \convdom\desc P \,.\, \alpha \subset C\desc P</mrow>
+            <mrow>\amp \qquad\qquad \text{[*275·1 . *271·2]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-12">\amp \text{*275·12.}\quad \vdash ::\, P \in \theta \,.\equiv :.\, P \in \mathrm{Ser} \cap \mathrm{Ded} :.\, (\exists \alpha) :\, \alpha \in \aleph_0 :</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad xPy \,.\supset_{x,y} .\, \exists!\, \alpha \cap P(x - y) :\, \alpha \subset C\desc P \qquad \text{[*275·1 . *271·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "R ε η" in the statement: a speck between R and ε is not part of the text (PDF 233). -->
+        <md>
+            <mrow xml:id="star-275-13">\amp \text{*275·13.}\quad \vdash :.\, P \in \theta \,.\equiv :\, P \in \mathrm{Ser} \cap \mathrm{Ded} :\, (\exists R) \,.\, R \mathrel{\dot{\subset}} P \,.\, R \in \eta \,.\, \delta_P\desc C\desc R = \convdom\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- Specks under the bracket of "[*275·1]" in line (1) and over the "⊢" of line (2) are not part -->
+        <!-- of the text (PDF 233).                                                                         -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*273·1} \,.\, \text{*271·2} \,.\supset</mrow>
+            <mrow>\amp \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, R \mathrel{\dot{\subset}} P \,.\, R \in \eta \,.\, \delta_P\desc C\desc R = \convdom\desc P \,.\supset .\, C\desc R \in \aleph_0 \,.\, C\desc R \in \overrightarrow{\mathrm{med}}\desc P \,.</mrow>
+            <mrow>\amp \text{[*275·1]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \in \theta \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*271·16} \,.\supset \vdash :\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta = \alpha \cap \mathrm{D}\desc P \cap \convdom\desc P \,.\supset .\, \beta \mathrel{\mathrm{med}} P \,. \tag{2}</mrow>
+            <mrow>\amp \text{[*271·15]} \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \fieldlim \beta \in \mathrm{comp} \tag{3}</mrow>
+            <mrow>\amp \vdash .\, \text{*123·17} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, P \in \mathrm{Ser} \,.\, \alpha \in \aleph_0 \cap \mathrm{Cl}\desc C\desc P \,.\supset .\, \beta \in \aleph_0 \cap \mathrm{Cl}\desc C\desc P \tag{4}</mrow>
+            <mrow>\amp \vdash .\, \text{*271·1} \,.\quad \supset \vdash :\, \beta \mathrel{\mathrm{med}} P \,.\supset .\, P\pdesc\beta = \mathrm{D}\desc P \,.\, \breve{P}\pdesc\beta = \convdom\desc P \tag{5}</mrow>
+            <mrow>\amp \vdash .\, (5) \,.\, \text{*37·41} \,.\, (2) \,.\qquad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mathrm{D}\desc(P \fieldlim \beta) = \beta \,.\, \convdom\desc(P \fieldlim \beta) = \beta \tag{6}</mrow>
+            <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (6) \,.\, \text{*273·1} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\supset .\, P \fieldlim \beta \in \eta \tag{7}</mrow>
+            <mrow>\amp \vdash .\, (2) \,.\, \text{*271·2} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\supset .\, \delta_P\desc C\desc(P \fieldlim \beta) = \convdom\desc P \tag{8}</mrow>
+            <mrow>\amp \vdash .\, (7) \,.\, (8) \,.\, \text{*275·1} \,.\supset \vdash :\, P \in \theta \,.\supset .\, (\exists \beta) \,.\, P \fieldlim \beta \in \eta \,.\, \delta_P\desc C\desc(P \fieldlim \beta) = \convdom\desc P \tag{9}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (9) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-14">\amp \text{*275·14.}\quad \vdash .\, \theta = \mathrm{Cnv}\pdesc\theta</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*214·14} \,.\, \text{*271·11} \,.\supset \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \in \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc P \,.\equiv .</mrow>
+            <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \breve{P} \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \in \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc\breve{P} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, \text{*275·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- The second "C'P" of the statement is damaged in the print (the inverted comma is a blot;     -->
+        <!-- PDF 233, 600 dpi); read C'P, as in line (3) of the proof.                                     -->
+        <md>
+            <mrow xml:id="star-275-2">\amp \text{*275·2.}\quad \vdash :\, P \in \eta \,.\supset .\, \varsigma\desc P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \overrightarrow{P}\pdesc C\desc P \in \aleph_0 \,.\, \overrightarrow{P}\pdesc C\desc P \in \overrightarrow{\mathrm{med}}\desc\varsigma\desc P</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*214·33} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \varsigma\desc P \in \mathrm{Ser} \cap \mathrm{Ded} \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*204·35} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\pdesc C\desc P \mathrel{\mathrm{sm}} C\desc P \,.</mrow>
+            <mrow>\amp \text{[*273·1.*123·321]} \qquad\qquad \supset .\, \overrightarrow{P}\pdesc C\desc P \in \aleph_0 \tag{2}</mrow>
+            <mrow>\amp \vdash .\, \text{*271·31} \,.\, \text{*273·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{P}\pdesc C\desc P \in \overrightarrow{\mathrm{med}}\desc\varsigma\desc P \tag{3}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <!-- page 220 (PDF 234) -->
+    <p>
+        <!-- A speck after the P of "P ε η" is not part of the text (PDF 234). -->
+        <md>
+            <mrow xml:id="star-275-21">\amp \text{*275·21.}\quad \vdash :\, P \in \eta \,.\supset .\, \varsigma\desc P \in \theta \qquad \text{[*275·2·1]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        This proposition is of great importance, particularly in the theory of real
+        numbers. We shall define the real numbers as segments of the series of
+        rational numbers, in order to be sure of their existence. Thus if <m>P</m> is the
+        series of rational numbers, <m>\varsigma\desc P</m>, which may be taken to be the series of real
+        numbers, is continuous. If <m>P</m> is the series of rational proper fractions,
+        excluding 0, <m>\varsigma\desc P</m> is the series of real proper fractions together with 0 and 1:
+        this series is continuous in virtue of the above proposition.
+    </p>
+
+    <p>
+        The above proposition is also useful as enabling us to deduce the existence
+        of <m>\theta</m> from that of <m>\eta</m>, and thence from that of <m>\aleph_0</m>, and thence from the axiom
+        of infinity. A rise of type is, however, required for the existence-theorems,
+        which are given in the following propositions.
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-22">\amp \text{*275·22.}\quad \vdash :\, \exists!\, \eta \cap t_{00}\desc\alpha \,.\supset .\, \exists!\, \theta \cap t^{11}\desc\alpha</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- The last line has "t^11'x" where the statement has "t^11'α" (PDF 234, 600 dpi); kept as printed. -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*64·55} \,.\supset \vdash :\, \exists!\, \eta \cap t_{00}\desc\alpha \,.\supset .\, (\exists P) \,.\, P \in \eta \,.\, C\desc P \subset t_0\desc\alpha \,.</mrow>
+            <mrow>\amp \text{[*63·371]} \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists P) \,.\, P \in \eta \,.\, C\desc P \in t\desc\alpha \,.</mrow>
+            <mrow>\amp \text{[*275·21]} \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists Q) \,.\, Q \in \theta \,.\, C\desc Q \subset t\desc\alpha \,.</mrow>
+            <mrow>\amp \text{[*64·57]} \qquad\qquad\qquad\qquad\qquad\; \supset .\, \exists!\, \theta \cap t^{11}\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-23">\amp \text{*275·23.}\quad \vdash :\, \exists!\, \aleph_0 \cap t\desc\alpha \,.\supset .\, \exists!\, \theta \cap t^{11}\desc\alpha \qquad \text{[*274·44 . *275·22]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-24">\amp \text{*275·24.}\quad \vdash :\, \exists!\, \aleph_0(x) \,.\supset .\, \exists!\, \theta \cap t^{22}\desc x \qquad \text{[*275·23 . *64·31·312 . (*65·02)]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-25">\amp \text{*275·25.}\quad \vdash :\, \mathrm{Infin\,ax}\,(x) \,.\supset .\, \exists!\, \theta \cap t^{44}\desc x</mrow>
+        </md>
+        <em>Dem.</em>
+        <!-- A hairline stroke over the ℵ in line 1 is not part of the text (PDF 234). -->
+        <md>
+            <mrow>\amp \vdash .\, \text{*123·37} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \aleph_0(t^2\desc x) \,.</mrow>
+            <mrow>\amp \text{[*275·24]} \qquad\qquad\qquad \supset .\, \exists!\, \theta \cap t^{22}\desc t^2\desc x \,.</mrow>
+            <mrow>\amp \text{[*64·312]} \qquad\qquad\qquad \supset .\, \exists!\, \theta \cap t^{44}\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-3">\amp \text{*275·3.}\quad \vdash :\, P, Q \in \theta \,.\supset .\, P \mathrel{\mathrm{smor}} Q</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*275·13} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} :</mrow>
+            <mrow>\amp \qquad\qquad\qquad (\exists R, S) \,.\, R, S \in \eta \,.\, R \mathrel{\dot{\subset}} P \,.\, S \mathrel{\dot{\subset}} Q \,.\, C\desc R \in \overrightarrow{\mathrm{med}}\desc P \,.\, C\desc S \in \overrightarrow{\mathrm{med}}\desc Q :</mrow>
+            <mrow>\amp \text{[*204·41]} \supset :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} :\, (\exists \alpha, \beta) \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \mathrel{\mathrm{med}} Q \,.\, P \fieldlim \alpha, Q \fieldlim \beta \in \eta :</mrow>
+            <mrow>\amp \text{[*273·4]} \quad \supset :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} :\, (\exists \alpha, \beta) \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \mathrel{\mathrm{med}} Q \,.\, (P \fieldlim \alpha) \mathrel{\mathrm{smor}} (Q \fieldlim \beta) :</mrow>
+            <mrow>\amp \text{[*271·39]} \supset :\, P \mathrel{\mathrm{smor}} Q :.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "P ε θ" in the statement: a speck over the ε is not part of the text (PDF 234). -->
+        <md>
+            <mrow xml:id="star-275-31">\amp \text{*275·31.}\quad \vdash :\, P \in \theta \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \theta</mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>\amp \vdash .\, \text{*271·4} \,.\supset \vdash :\, P \mathrel{\mathrm{smor}} Q \,.\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc P \,.\supset .\, \exists!\, \aleph_0 \cap \overrightarrow{\mathrm{med}}\desc Q \tag{1}</mrow>
+            <mrow>\amp \vdash .\, \text{*204·21} \,.\, \text{*214·6} \,.\supset \vdash :\, P \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, P \mathrel{\mathrm{smor}} Q \,.\supset .\, Q \in \mathrm{Ser} \cap \mathrm{Ded} \tag{2}</mrow>
+            <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*275·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-32">\amp \text{*275·32.}\quad \vdash :\, P \in \theta \,.\supset .\, \theta = \mathrm{Nr}\desc P \qquad \text{[*275·3·31]}</mrow>
+        </md>
+    </p>
+
+    <p>
+        <md>
+            <mrow xml:id="star-275-33">\amp \text{*275·33.}\quad \vdash .\, \theta \in \mathrm{NR} \qquad\qquad\qquad\quad \text{[*275·32 . *256·54]}</mrow>
+        </md>
     </p>
 </chapter>
