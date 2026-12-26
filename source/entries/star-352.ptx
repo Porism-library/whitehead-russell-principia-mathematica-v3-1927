@@ -2,7 +2,856 @@
 <!-- Original: *352. Rational multiples of a given vector -->
 <chapter xml:id="star-352" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Rational multiples of a given vector</title>
-    <p>
-        Not yet transcribed (printed pages 423-430).
-    </p>
+    <!-- page 423 (PDF 437) -->
+    <!-- The scan prints the heading "*352. RATIONAL MULTIPLES OF A GIVEN VECTOR." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-333 and star-337.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM} (as star-333, star-337); ap, conx, sr, subm, rep, Pot, Cnv, Ser, NC ind, Hp, Prop, -->
+    <!-- Transp upright; \kappa_\iota, \kappa_\partial, \kappa_{\iota\partial}; T with the subscript kappa-iota is -->
+    <!-- T_{\kappa_\iota}; the hook with its barb at the top left ("\kappa \upharpoonleft A_T") is \upharpoonleft, at the -->
+    <!-- top right ("A_T \restriction C\desc H'") \restriction, as star-330, star-333, star-337; the stroke with a barb at -->
+    <!-- the top and at the foot ("U_\kappa \fieldlim C\desc T_\kappa", "\{\dots\} \fieldlim (\kappa \cap \dots)", field -->
+    <!-- limited, *36) is \fieldlim (conventions); the raised semicolon of *150 ("A_T \pmsemi H'", "Cnv \pmsemi") is -->
+    <!-- \pmsemi; the plus with an arrow (sum of relations, *160) is \relsum; the dotted s is \dot{s}; the dotted existence -->
+    <!-- sign \dot{\exists}!, the dotted cap \mathbin{\dot{\cap}}; "not equal" (= with a vertical stroke) is \neq; the -->
+    <!-- subscript c of \times_c is \mathrm{c}, as star-333. -->
+
+    <!-- Original: italic heading "Summary of *352." -->
+    <paragraphs xml:id="star-352-summary">
+        <title>Summary of *352</title>
+
+        <p>
+            By a <q>rational multiple</q> of a given vector in a family <m>\kappa</m> we mean, if we
+            are dealing with <m>\kappa</m>, any vector in the family which has to the given vector
+            a relation which is a member of <m>C\desc H'</m>, and if we are dealing with <m>\kappa_\iota</m>, we mean
+            any member of <m>\kappa_\iota</m> which has to the given member of <m>\kappa_\iota</m> a relation which is
+            a member of <m>C\desc H_g</m>. We will call the former <q>rational <m>\kappa</m>-multiples</q> and the
+            latter <q><em>generalized</em> rational multiples.</q> It will be observed that if <m>\kappa</m> contains
+            pairs of members which are each other's converses, only one member of such
+            a pair can be contained among the rational <m>\kappa</m>-multiples of a given member
+            of <m>\kappa</m>, provided <m>\kappa</m> is an open family. Hence the rational <m>\kappa</m>-multiples of a given
+            vector all have one <q>sense,</q> even if this was not the case with the original
+            family.
+        </p>
+
+        <!-- "vector T": the right end of the T's top stroke is broken off, so that it looks like T' (PDF 437); read T. -->
+        <p>
+            Rational multiples of a given vector <m>T</m> can be arranged in a series by
+            correlation with their measures with <m>T</m> as unit. These measures are ordered,
+            in the case of rational <m>\kappa</m>-multiples, by the relation <m>H'</m>, and in the case of
+            generalized rational multiples, by the relation <m>H_g</m>. Moreover if <m>X</m> is the
+            measure of a given member of <m>\kappa</m> with <m>T</m> as unit, the given member of <m>\kappa</m> is
+            <m>\kappa \upharpoonleft A_T\desc X</m>; while if <m>X</m> is the measure of a given member of <m>\kappa_\iota</m>, the given
+            member of <m>\kappa_\iota</m> is <m>\kappa_\iota \upharpoonleft A_T\desc X</m>. Hence the rational <m>\kappa</m>-multiples of <m>T</m> are ordered
+            by the relation <m>\kappa \upharpoonleft A_T \pmsemi H'</m>, and the generalized rational multiples are ordered
+            by the relation <m>\kappa_\iota \upharpoonleft A_T \pmsemi H_g</m>. These two relations, therefore, are the relations
+            we shall consider in this number. We put
+            <md>
+                <mrow>\amp \text{*352·01.}\quad T_\kappa = \kappa \upharpoonleft A_T \pmsemi H' \quad\ \mathrm{Df}</mrow>
+                <mrow>\amp \text{*352·02.}\quad T_{\kappa_\iota} = \kappa_\iota \upharpoonleft A_T \pmsemi H_g \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We assume throughout this number that <m>\kappa</m> is open and connected. In
+            dealing with <m>T_\kappa</m>, we assume <m>T \in \kappa_\partial</m>, and in dealing with <m>T_{\kappa_\iota}</m>, we assume
+            <m>T \in \kappa_{\iota\partial}</m>. We then prove the following propositions among others:
+            <!-- A stray point stands in the left margin of the second line (PDF 437); not transcribed. -->
+            <md>
+                <mrow>\kappa \upharpoonleft A_T \restriction C\desc H' \in 1 \rightarrow 1 \quad (\text{*352·12}),</mrow>
+                <mrow>\kappa_\iota \upharpoonleft A_T \restriction C\desc H_g \in 1 \rightarrow 1 \quad (\text{*352·15}),</mrow>
+            </md>
+            <em>i.e.</em> the relation of a rational multiple of <m>T</m> to its measure is one-one.
+            <!-- page 424 (PDF 438) -->
+            <md>
+                <mrow>T_\kappa, T_{\kappa_\iota} \in \mathrm{Ser} \quad (\text{*352·16·17}).</mrow>
+            </md>
+            Observe that this requires only that <m>\kappa</m> should be open and connected. The
+            serial property results from the correlation with <m>H'</m> or <m>H_g</m>.
+            <md>
+                <mrow>C\desc T_\kappa = \kappa \cap A_T\pdesc C\desc H' \,.\, C\desc T_{\kappa_\iota} = \kappa_\iota \cap A_T\pdesc C\desc H_g \quad (\text{*352·3·31}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>S</m> is any non-zero member of <m>C\desc T_\kappa</m>, <m>C\desc S_\kappa = C\desc T_\kappa</m> (<xref ref="star-352-41" text="custom">*352·41</xref>), <em>i.e.</em> the rational
+            <m>\kappa</m>-multiples of <m>T</m> are the same as those of any rational <m>\kappa</m>-multiple of <m>T</m>; with
+            a similar proposition for <m>C\desc T_{\kappa_\iota}</m> (<xref ref="star-352-42" text="custom">*352·42</xref>).
+            <!-- A speck stands over the space before "(*352·43)" (PDF 438); not transcribed. -->
+            <md>
+                <mrow>RT_\kappa S \,.\equiv :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu \lt \nu \,.\, R^\nu = S^\mu \quad (\text{*352·43}).</mrow>
+            </md>
+            This is a convenient formula for <m>T_\kappa</m>, and leads immediately to
+            <md>
+                <mrow>T_\kappa = \{\dot{s}\desc\overrightarrow{H'}\desc(1/1)\} \fieldlim (\kappa \cap A_T\pdesc C\desc H') \quad (\text{*352·44}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Observe that <m>\overrightarrow{H'}\desc(1/1)</m> is the class of rational proper fractions, including <m>0_q</m>.
+            By <xref ref="star-352-44" text="custom">*352·44</xref> and <xref ref="star-352-41" text="custom">*352·41</xref>·<xref ref="star-352-3" text="custom">3</xref>, we see that, if <m>S \neq I \restriction s\desc\convdom\pdesc\kappa</m>,
+            <md>
+                <mrow>S \in C\desc T_\kappa \,.\supset .\, S_\kappa = T_\kappa \quad (\text{*352·45}),</mrow>
+            </md>
+            <em>i.e.</em> the order of magnitude of a set of vectors which are rational <m>\kappa</m>-multiples
+            of a given unit is independent of the choice of the unit.
+        </p>
+
+        <p>
+            In order to establish the analogous property for <m>T_{\kappa_\iota}</m>, we first prove a
+            <!-- A blot stands under the star of "*352·44" (PDF 438); not transcribed. -->
+            formula analogous to <xref ref="star-352-44" text="custom">*352·44</xref>, namely
+            <md>
+                <mrow>\amp T_{\kappa_\iota} = \mathrm{Cnv} \pmsemi \{\dot{s}\desc\overleftarrow{H}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H) \relsum</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \{\dot{s}\desc\overrightarrow{H'}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H') \quad (\text{*352·54}).</mrow>
+            </md>
+            Here the first term gives the series of negative multiples of <m>T</m>, while the
+            second gives the series of positive multiples of <m>T</m> (including <m>I \restriction s\desc\convdom\pdesc\kappa</m>).
+        </p>
+
+        <p>
+            From the above formula it follows, as in the case of <m>T_\kappa</m>, that if <m>S</m> is a
+            positive multiple of <m>T</m> (not including <m>I \restriction s\desc\convdom\pdesc\kappa</m>), <m>S_{\kappa_\iota} = T_{\kappa_\iota}</m>, while if <m>S</m> is a
+            negative multiple of <m>T</m>, <m>S_{\kappa_\iota} = \breve{T}_{\kappa_\iota}</m> (<xref ref="star-352-56" text="custom">*352·56</xref>·<xref ref="star-352-57" text="custom">57</xref>).
+        </p>
+
+        <p>
+            Finally we deal with the relation of <m>U_\kappa</m> to <m>T_\kappa</m>. Here we have to assume
+            that <m>\kappa</m> is a <em>serial</em> family. We then find that <m>U_\kappa</m> with its field confined to
+            rational <m>\kappa</m>-multiples of <m>T</m> is the converse of <m>T_\kappa</m>, <em>i.e.</em> we have
+            <md>
+                <mrow>\text{*352·72.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, T \in \kappa_\partial \,.\supset .\, U_\kappa \fieldlim C\desc T_\kappa = \kappa \upharpoonleft A_T \pmsemi \breve{H}' = \breve{T}_\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *352·01 -->
+    <paragraphs xml:id="star-352-01">
+        <title>*352·01</title>
+        <p>
+            <md>
+                <mrow>T_\kappa = \kappa \upharpoonleft A_T \pmsemi H' \qquad\quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·02 -->
+    <paragraphs xml:id="star-352-02">
+        <title>*352·02</title>
+        <p>
+            <md>
+                <mrow>T_{\kappa_\iota} = \kappa_\iota \upharpoonleft A_T \pmsemi H_g \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·1 -->
+    <!-- The point after "RT_\kappa S" has a tail like a semicolon (PDF 438); read ".". -->
+    <paragraphs xml:id="star-352-1">
+        <title>*352·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, RT_\kappa S \,.\equiv :\, R, S \in \kappa :\, (\exists X, Y) \,.\, XH'Y \,.\, RXT \,.\, SYT \quad [(\text{*352·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·11 -->
+    <!-- The sign of equivalence after "RT_{\kappa_\iota} S ." is broken (its middle stroke short and faint, PDF 438); read \equiv. -->
+    <paragraphs xml:id="star-352-11">
+        <title>*352·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, RT_{\kappa_\iota} S \,.\equiv :\, R, S \in \kappa_\iota :\, (\exists X, Y) \,.\, XH_gY \,.\, RXT \,.\, SYT \quad [(\text{*352·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 425 (PDF 439) -->
+    <!-- Original: *352·12 -->
+    <paragraphs xml:id="star-352-12">
+        <title>*352·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, \kappa \upharpoonleft A_T \restriction C\desc H' \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <!-- Lines (4) and (5) have "SYT" where (3) has "RYT" (PDF 439); as printed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·1} \,. \qquad\ \supset \vdash :\, R(\kappa \upharpoonleft A_T \restriction C\desc H')X \,.\equiv .\, R \in \kappa \,.\, X \in C\desc H' \,.\, RXT \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·521} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, X \in C\desc H' \,.\, RXT \,.\, SXT \,.\supset .\, R = S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·44} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\partial \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, RYT \,.\supset .\, X = Y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·34·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R = I \restriction s\desc\convdom\pdesc\kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.\supset .\, X = 0_q \,.\, Y = 0_q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.\supset .\, X = Y \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·13 -->
+    <paragraphs xml:id="star-352-13">
+        <title>*352·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, \kappa_\iota \cap A_T\pdesc C\desc H \subset \kappa_{\iota\partial}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\iota \cap A_T\pdesc C\desc H \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \dot{\exists}!\, R^\nu \mathbin{\dot{\cap}} T^\mu \,.</mrow>
+                <mrow>\amp [\text{*333·101}] \quad \supset .\, R \in \kappa_{\iota\partial} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·131 -->
+    <paragraphs xml:id="star-352-131">
+        <title>*352·131</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*352·13} \,.\supset .\, \kappa_\iota \cap A_T\pdesc C\desc H_n = \mathrm{Cnv}\pdesc(\kappa_\iota \cap A_T\pdesc C\desc H) \quad [\text{*307·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·132 -->
+    <!-- A stray point stands in the margin above the number (PDF 439); not transcribed. -->
+    <paragraphs xml:id="star-352-132">
+        <title>*352·132</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*352·13} \,.\supset .\, \kappa_\iota \cap A_T\pdesc C\desc H_n \subset \kappa_{\iota\partial} \quad [\text{*352·13·131}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·14 -->
+    <paragraphs xml:id="star-352-14">
+        <title>*352·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, \kappa_\iota \cap A_T\pdesc C\desc H' \cap A_T\pdesc C\desc H_n = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*307·1} \,.\, \text{*350·4} \,.\, \text{*352·132} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa_\iota \,.\, R \in A_T\pdesc C\desc H_n \,.\, S \in A_T\pdesc C\desc H' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, R \in \kappa_{\iota\partial} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc\breve{R}^\nu = \mathrm{rep}_\kappa\desc T^\mu \,.\, \mathrm{rep}_\kappa\desc S^\sigma = \mathrm{rep}_\kappa\desc T^\rho \,.</mrow>
+                <mrow>\amp [\text{*333·44}] \quad \supset .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\, R \in \kappa_{\iota\partial} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc\breve{R}^{\nu \times_{\mathrm{c}} \rho} = \mathrm{rep}_\kappa\desc T^{\mu \times_{\mathrm{c}} \rho} = \mathrm{rep}_\kappa\desc S^{\sigma \times_{\mathrm{c}} \mu} \,.</mrow>
+                <mrow>\amp [\text{*333·47}] \quad \supset .\, (\exists \xi, \eta) \,.\, \xi, \eta \in \mathrm{NC\,ind} \,.\, \xi \neq 0 \,.\, \dot{\exists}!\, \breve{R}^\xi \mathbin{\dot{\cap}} S^\eta \,.\, R \in \kappa_{\iota\partial} \,.</mrow>
+                <mrow>\amp [\text{*71·192}] \quad \supset .\, (\exists \xi, \eta) \,.\, \xi, \eta \in \mathrm{NC\,ind} \,.\, \xi \neq 0 \,.\, \dot{\exists}!\, I \mathbin{\dot{\cap}} R^\xi \mathbin{|} S^\eta \,.\, R \in \kappa_{\iota\partial} \,.</mrow>
+                <mrow>\amp [\text{*333·101.Transp}] \supset .\, R \neq S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·15 -->
+    <paragraphs xml:id="star-352-15">
+        <title>*352·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, \kappa_\iota \upharpoonleft A_T \restriction C\desc H_g \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <!-- Specks over the "v" of line (2) and over the 2 of "*350·521" (PDF 439); not transcribed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R(\kappa_\iota \upharpoonleft A_T \restriction C\desc H_g)X \,.\, R(\kappa_\iota \upharpoonleft A_T \restriction C\desc H_g)Y \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad R \in \kappa_\iota \,.\, X, Y \in C\desc H_g \,.\, RXT \,.\, RYT \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·14} \,.\supset \vdash :.\, \mathrm{Hp}\,(1) \,.\supset :</mrow>
+                <mrow>\amp \quad R \in \kappa_\iota \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, RYT \,.\vee .\, R \in \kappa_\iota \,.\, X, Y \in C\desc H_n \,.\, RXT \,.\, RYT :</mrow>
+                <mrow>\amp [\text{*307·1.*350·44.*352·13·132}] \supset :\, X = Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R(\kappa_\iota \upharpoonleft A_T \restriction C\desc H_g)X \,.\, S(\kappa_\iota \upharpoonleft A_T \restriction C\desc H_g)X \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad R, S \in \kappa_\iota \,.\, X \in C\desc H_g \,.\, RXT \,.\, SXT \,.</mrow>
+                <mrow>\amp [\text{*350·521.*307·1}] \supset .\, R = S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 426 (PDF 440) -->
+    <!-- Original: *352·16 -->
+    <paragraphs xml:id="star-352-16">
+        <title>*352·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, T_\kappa \in \mathrm{Ser} \quad [\text{*352·12.*304·48}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·17 -->
+    <paragraphs xml:id="star-352-17">
+        <title>*352·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, T_{\kappa_\iota} \in \mathrm{Ser} \quad [\text{*352·15.*307·45.*304·23}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·18 -->
+    <!-- The = before Lambda in the hypothesis has a faint lower stroke, so that it looks like a minus (PDF 440); read =. -->
+    <paragraphs xml:id="star-352-18">
+        <title>*352·18</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, s\desc\mathrm{Pot}\pdesc\kappa_\partial \subset \kappa_\partial \,.\, \kappa_\partial \cap \mathrm{Cnv}\pdesc\kappa_\partial = \Lambda \,.\, T \in \kappa_\partial \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \cap A_T\pdesc C\desc H_n = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·43} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, X = (\mu/\nu) \mathbin{|} \mathrm{Cnv} \,.\, S \in \kappa \,.\supset :\, SXT \,.\equiv .\, S^\nu = \breve{T}^\mu \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad \supset .\, S^\nu \in \kappa_\partial \cap \mathrm{Cnv}\pdesc\kappa_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, {\sim}(\exists X, S) \,.\, X \in C\desc H_n \,.\, S \in \kappa \,.\, SXT :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·181 -->
+    <paragraphs xml:id="star-352-181">
+        <title>*352·181</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\, T \in \kappa_\partial \,.\supset .\, \kappa \cap A_T\pdesc C\desc H_n = \Lambda \quad [\text{*352·18.*335·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·2 -->
+    <paragraphs xml:id="star-352-2">
+        <title>*352·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, (I \restriction s\desc\convdom\pdesc\kappa)\, T_\kappa T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·34.*331·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (I \restriction s\desc\convdom\pdesc\kappa)\, 0_q T \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·31} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, T(1/1)T \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*304·45·48} \,. \qquad\quad\ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, 0_q H'(1/1) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*352·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·21 -->
+    <paragraphs xml:id="star-352-21">
+        <title>*352·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, (I \restriction s\desc\convdom\pdesc\kappa)\, T_{\kappa_\iota} T \quad [\text{Proof as in *352·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·22 -->
+    <paragraphs xml:id="star-352-22">
+        <title>*352·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, \dot{\exists}!\, T_\kappa \qquad\qquad [\text{*352·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·23 -->
+    <paragraphs xml:id="star-352-23">
+        <title>*352·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, \dot{\exists}!\, T_{\kappa_\iota} \qquad\quad\ [\text{*352·21}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·3 -->
+    <!-- Line (2): a dot stands over the final kappa, and the line of *150·201 has a speck before its final kappa (PDF 440); -->
+    <!-- both read as plain kappa.  A speck in the right margin before (4); not transcribed.  The cup is dotted throughout. -->
+    <paragraphs xml:id="star-352-3">
+        <title>*352·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, C\desc T_\kappa = \kappa \cap A_T\pdesc C\desc H'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·31.*304·48} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, X \in C\desc H' \,.\, X \neq 1/1 \,.\supset .\, X\, (H' \mathbin{\dot{\cup}} \breve{H}')(1/1) \,.\, T(1/1)T \,.</mrow>
+                <mrow>\amp [\text{*306·1}] \qquad\qquad\qquad\qquad\quad \supset .\, X \in (H' \mathbin{\dot{\cup}} \breve{H}')\pdesc\breve{A}_T\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·34.*331·22.*304·45·48} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, X = 1/1 \,.\supset .\, X\breve{H}'0_q \,.\, (I \restriction s\desc\convdom\pdesc\kappa)\, 0_q T \,.\, I \restriction s\desc\convdom\pdesc\kappa \in \kappa \,.</mrow>
+                <mrow>\amp [\text{*306·1}] \qquad\quad \supset .\, X \in \breve{H}'\pdesc\breve{A}_T\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc H' \subset (H' \mathbin{\dot{\cup}} \breve{H}')\pdesc\breve{A}_T\pdesc\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*150·201} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc T_\kappa = \kappa \upharpoonleft A_T\pdesc(H' \mathbin{\dot{\cup}} \breve{H}')\pdesc\breve{A}_T\pdesc\kappa \,.</mrow>
+                <mrow>\amp [(3)] \qquad\qquad\qquad\qquad\quad \supset .\, \kappa \upharpoonleft A_T\pdesc C\desc H' \subset C\desc T_\kappa \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*150·202} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 427 (PDF 441) -->
+    <!-- Original: *352·31 -->
+    <!-- A speck stands on the line of (2), left of the formula (PDF 441); not transcribed. -->
+    <paragraphs xml:id="star-352-31">
+        <title>*352·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, C\desc T_{\kappa_\iota} = \kappa_\iota \cap A_T\pdesc C\desc H_g</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \text{As in *352·3,} \qquad\qquad\ \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc H' \subset (H_g \mathbin{\dot{\cup}} \breve{H}_g)\pdesc\breve{A}_T\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·31} \,.\, (\text{*307·05}) \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \in C\desc H_n \,.\supset .\, XH_g(1/1) \,.\, T(1/1)T \,.</mrow>
+                <mrow>\amp [\text{*336·1}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, X \in H_g\pdesc\breve{A}_T\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc H_g \subset (H_g \mathbin{\dot{\cup}} \breve{H}_g)\pdesc\breve{A}_T\pdesc\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*150·201·202} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·32 -->
+    <paragraphs xml:id="star-352-32">
+        <title>*352·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,\text{*352·3} \,.\, X, Y \in C\desc H' \,.\, R = X \fieldlim \kappa\desc T \,.\, S = Y \fieldlim \kappa\desc T \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad RT_\kappa S \,.\equiv .\, XH'Y \quad [\text{*352·1.*350·521}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·33 -->
+    <paragraphs xml:id="star-352-33">
+        <title>*352·33</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,\text{*352·31} \,.\, X, Y \in C\desc H_g \,.\, R = X \fieldlim \kappa_\iota\desc T \,.\, S = Y \fieldlim \kappa_\iota\desc T \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad RT_{\kappa_\iota} S \,.\equiv .\, XH_gY \quad [\text{*352·11·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·34 -->
+    <paragraphs xml:id="star-352-34">
+        <title>*352·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,\text{*352·3} \,.\supset :\, RT_\kappa T \,.\equiv .\, (\exists X) \,.\, XH'(1/1) \,.\, R = X \fieldlim \kappa\desc T</mrow>
+                <mrow>\amp \qquad [\text{*352·1.*350·521·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·341 -->
+    <!-- The sign of equivalence is broken (its top stroke bent like a tilde, PDF 441); read \equiv.  A stray point in the -->
+    <!-- margin above the number; not transcribed. -->
+    <paragraphs xml:id="star-352-341">
+        <title>*352·341</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\,\text{*352·3} \,.\supset :\, TT_\kappa R \,.\equiv .\, (\exists X) \,.\, (1/1)\, H'X \,.\, R = X \fieldlim \kappa\desc T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·35 -->
+    <paragraphs xml:id="star-352-35">
+        <title>*352·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \mathrm{Hp}\,\text{*352·31} \,.\supset :\, RT_{\kappa_\iota} T \,.\equiv .\, (\exists X) \,.\, XH_g(1/1) \,.\, R = X \fieldlim \kappa_\iota\desc T</mrow>
+                <mrow>\amp \qquad [\text{*352·11·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·351 -->
+    <paragraphs xml:id="star-352-351">
+        <title>*352·351</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\,\text{*352·31} \,.\supset :\, TT_{\kappa_\iota} R \,.\equiv .\, (\exists X) \,.\, (1/1)\, H_gX \,.\, R = X \fieldlim \kappa_\iota\desc T</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·36 -->
+    <paragraphs xml:id="star-352-36">
+        <title>*352·36</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*352·3} \,.\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \,.\supset .\, \mathrm{Pot}\desc T - \iota\desc T \subset \overleftarrow{T_\kappa}\desc T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, T^\nu (\nu/1)\, T \,.</mrow>
+                <mrow>\amp [\text{*304·4.*352·341}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, TT_\kappa T^\nu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·37 -->
+    <paragraphs xml:id="star-352-37">
+        <title>*352·37</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*352·31} \,.\, T \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\supset .\, \mathrm{Pot}\desc T - \iota\desc T \subset \overleftarrow{T_{\kappa_\iota}}\desc T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·24·54} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Pot}\desc T \subset \kappa_\iota</mrow>
+                <mrow>\amp \text{Hence as in *352·36.}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·38 -->
+    <paragraphs xml:id="star-352-38">
+        <title>*352·38</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*352·31} \,.\supset .\, \mathrm{rep}_\kappa\pdesc(\mathrm{Pot}\desc T - \iota\desc T) \subset \overleftarrow{T_{\kappa_\iota}}\desc T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\pdesc(\mathrm{Pot}\desc T - \iota\desc T) \subset \kappa_\iota</mrow>
+                <mrow>\amp \text{Hence as in *352·36.}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·41 -->
+    <!-- The conclusion ends "A_S``C`H", with no prime on H (PDF 441, zoomed); as printed. -->
+    <!-- The point after "*352·3" in the first line of the proof is printed like a small comma (PDF 441); read ".". -->
+    <paragraphs xml:id="star-352-41">
+        <title>*352·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_\partial \,.\, S \in C\desc T_\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad C\desc S_\kappa = C\desc T_\kappa = \kappa \cap A_T\pdesc C\desc H' = \kappa \cap A_S\pdesc C\desc H</mrow>
+            </md>
+        </p>
+        <!-- On PDF 442 a speck stands at the right of the first line, and the = of -->
+        <!-- "R^{\sigma \times_c \mu} = T^{\nu \times_c \rho}" is blurred; read =. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*352·3.*350·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, S^\mu = T^\nu \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*352·3}] \qquad\qquad\qquad\qquad\qquad \supset .\, T \in C\desc S_\kappa \tag{2}</mrow>
+                <!-- page 428 (PDF 442) -->
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·3} \,.\, \text{*350·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in C\desc S_\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} \,.\, S^\mu = T^\nu \,.\, R^\sigma = S^\rho \,.</mrow>
+                <mrow>\amp [\text{*301·504}] \supset .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} \,.\, R^{\sigma \times_{\mathrm{c}} \mu} = T^{\nu \times_{\mathrm{c}} \rho} \,.</mrow>
+                <mrow>\amp [\text{*352·3.*350·43}] \supset .\, R \in C\desc T_\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \frac{T, S}{S, T} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in C\desc T_\kappa \,.\supset .\, R \in C\desc S_\kappa \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*352·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·42 -->
+    <!-- Line (1): the point of "Hp .\supset" stands high, beside the top of the sign (PDF 442); read ".".  A speck over the -->
+    <!-- space after "\rho \in \mathrm{NC\,ind}" of the third line, and one in the "-" of the line of [*333·48]; not transcribed. -->
+    <paragraphs xml:id="star-352-42">
+        <title>*352·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_{\iota\partial} \,.\, S \in C\desc T_{\kappa_\iota} \,.\supset .\, C\desc S_{\kappa_\iota} = C\desc T_{\kappa_\iota}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*352·3} \,.\, \text{*350·4} \,.\, \text{*307·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists \mu, \nu) :\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 :\, \dot{\exists}!\, S^\nu \mathbin{\dot{\cap}} T^\mu \,.\vee .\, \dot{\exists}!\, \breve{S}^\nu \mathbin{\dot{\cap}} T^\mu : \tag{1}</mrow>
+                <mrow>\amp [\text{*352·31}] \supset :\, T \in C\desc S_{\kappa_\iota} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·3} \,.\, \text{*350·4} \,.\, \text{*307·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, R \in C\desc S_{\kappa_\iota} \,.\supset :\, (\exists \mu, \nu, \rho, \sigma) :\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} :</mrow>
+                <mrow>\amp \qquad\qquad\qquad \dot{\exists}!\, S^\nu \mathbin{\dot{\cap}} T^\mu \,.\vee .\, \dot{\exists}!\, \breve{S}^\nu \mathbin{\dot{\cap}} T^\mu :\, \dot{\exists}!\, R^\sigma \mathbin{\dot{\cap}} S^\rho \,.\vee .\, \dot{\exists}!\, \breve{R}^\sigma \mathbin{\dot{\cap}} S^\rho :</mrow>
+                <mrow>\amp [\text{*333·48}] \qquad\qquad \supset :\, (\exists \mu, \nu, \rho, \sigma) :\, \mu, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \dot{\exists}!\, R^{\sigma \times_{\mathrm{c}} \mu} \mathbin{\dot{\cap}} T^{\nu \times_{\mathrm{c}} \rho} \,.\vee .\, \dot{\exists}!\, \breve{R}^{\sigma \times_{\mathrm{c}} \mu} \mathbin{\dot{\cap}} T^{\nu \times_{\mathrm{c}} \rho} :</mrow>
+                <mrow>\amp [\text{*352·31}] \qquad\qquad \supset :\, R \in C\desc T_{\kappa_\iota} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \frac{T, S}{S, T} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in C\desc T_{\kappa_\iota} \,.\supset .\, R \in C\desc S_{\kappa_\iota} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·43 -->
+    <!-- In the second line of the proof the sign of equivalence is broken (like a minus with a short stroke over it, PDF 442); -->
+    <!-- read \equiv.  Specks: under the T of "T^\xi", over the "x" of the second "\sigma \times_c \xi", before "[*336·1]", -->
+    <!-- and on the line of (3); not transcribed. -->
+    <paragraphs xml:id="star-352-43">
+        <title>*352·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset :.</mrow>
+                <mrow>\amp \qquad RT_\kappa S \,.\equiv :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu \lt \nu \,.\, R^\nu = S^\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*33·17} \,.\supset \vdash :\, RT_\kappa S \,.\equiv .\, R, S \in C\desc T_\kappa \,.\, RT_\kappa S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·3·1} \,.\, \text{*350·43} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.</mrow>
+                <mrow>\amp \quad RT_\kappa S \,.\equiv :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \rho, \sigma, \xi, \eta) \,.\, \sigma, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \rho \times_{\mathrm{c}} \eta \lt \sigma \times_{\mathrm{c}} \xi \,.\, R^\sigma = T^\rho \,.\, S^\eta = T^\xi :</mrow>
+                <mrow>\amp [\text{*333·5}] \equiv :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \rho, \sigma, \xi, \eta) \,.\, \sigma, \xi, \eta \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \in \mathrm{NC\,ind} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \rho \times_{\mathrm{c}} \eta \lt \sigma \times_{\mathrm{c}} \xi \,.\, R^{\sigma \times_{\mathrm{c}} \xi} = T^{\rho \times_{\mathrm{c}} \xi} = S^{\rho \times_{\mathrm{c}} \eta} :</mrow>
+                <mrow>\amp [\text{*126·14}] \supset :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu \lt \nu \,.\, R^\nu = S^\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·43} \,.\, \text{*304·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \mu \lt \nu \,.\, R^\nu = S^\mu :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists X) \,.\, XH'(1/1) \,.\, RXS :</mrow>
+                <mrow>\amp [\text{*336·1}] \supset :\, R, S \in \kappa :\, (\exists X, Y, Z) \,.\, XH'(1/1) \,.\, Y, Z \in C\desc H' \,.\, RXS \,.\, RYT \,.\, SZT :</mrow>
+                <mrow>\amp [\text{*350·6.*305·71·51}] \supset :\, R, S \in \kappa :\, (\exists X, Z) \,.\, (X \times_s Z)\, H'Z \,.\, R(X \times_s Z)T \,.\, SZT :</mrow>
+                <mrow>\amp [\text{*352·1}] \qquad\qquad \supset :\, RT_\kappa S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 429 (PDF 443) -->
+    <!-- Original: *352·44 -->
+    <paragraphs xml:id="star-352-44">
+        <title>*352·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, T_\kappa = \{\dot{s}\desc\overrightarrow{H'}\desc(1/1)\} \fieldlim (\kappa \cap A_T\pdesc C\desc H')</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*352·43} \,.\, \text{*304·4} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.</mrow>
+                <mrow>\amp \qquad RT_\kappa S \,.\equiv :\, R, S \in \kappa \cap A_T\pdesc C\desc H' :\, (\exists X) \,.\, XH'(1/1) \,.\, RXS ::\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·45 -->
+    <paragraphs xml:id="star-352-45">
+        <title>*352·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_\partial \,.\, S \in C\desc T_\kappa \,.\supset .\, S_\kappa = T_\kappa \quad [\text{*352·44·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·5 -->
+    <paragraphs xml:id="star-352-5">
+        <title>*352·5</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H' = \kappa_\iota \cap A_T\pdesc C\desc H'</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *352·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·51 -->
+    <!-- Specks: over the 3 of "[*307·1" before (3), and under the assertion sign of the line of *352·38 (PDF 443); not -->
+    <!-- transcribed. -->
+    <paragraphs xml:id="star-352-51">
+        <title>*352·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n = \kappa_\iota \cap A_T\pdesc C\desc H_n</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*150·202} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n \subset \kappa_\iota \cap A_T\pdesc C\desc H_n \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*352·131} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\iota \cap A_T\pdesc C\desc H_n \,.\supset .\, (\exists X) \,.\, X \in C\desc H \,.\, \breve{R} \in \kappa_\iota \,.\, \breve{R}XT \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*304·23} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, X \in C\desc H - \iota\desc(1/1) \,.\, \breve{R} \in \kappa_\iota \,.\, \breve{R}XT \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad X\, (H \mathbin{\dot{\cup}} \breve{H})(1/1) \,.\, \breve{R} \in \kappa_\iota \,.\, \breve{R}XT \,.\, T(1/1)T \,.</mrow>
+                <mrow>\amp [\text{*307·1.*336·1}] \qquad\qquad\quad \supset .\, R \in C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*352·38} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, X = 1/1 \,.\, \breve{R} \in \kappa_\iota \,.\, \breve{R}XT \,.\supset .\, \breve{R}(\kappa_\iota \upharpoonleft A_T \pmsemi H)(\mathrm{rep}_\kappa\desc T^2) \,.</mrow>
+                <mrow>\amp [\text{*307·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, R \in C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, X \in C\desc H \,.\, \breve{R} \in \kappa_\iota \,.\, \breve{R}XT \,.\supset .\, R \in C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa_\iota \cap A_T\pdesc C\desc H_n \subset C\desc\kappa_\iota \upharpoonleft A_T \pmsemi H_n \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·52 -->
+    <!-- Line (1): both cups are dotted; a stray point stands high over the second kappa (PDF 443); not transcribed. -->
+    <paragraphs xml:id="star-352-52">
+        <title>*352·52</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .\, T_{\kappa_\iota} = \kappa_\iota \upharpoonleft A_T \pmsemi \breve{H}_n \relsum \kappa_\iota \upharpoonleft A_T \pmsemi H'</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Cnv} \pmsemi \kappa_\iota \upharpoonleft A_T \pmsemi \breve{H} \relsum \kappa_\iota \upharpoonleft A_T \pmsemi H'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*160·43} \,.\, (\text{*307·05}) \,.\supset</mrow>
+                <mrow>\amp \vdash .\, T_{\kappa_\iota} = \kappa_\iota \upharpoonleft A_T \pmsemi \breve{H}_n \mathbin{\dot{\cup}} \kappa_\iota \upharpoonleft A_T \pmsemi H' \mathbin{\dot{\cup}} (\kappa_\iota \upharpoonleft A_T\pdesc C\desc H_n) \uparrow (\kappa_\iota \upharpoonleft A_T\pdesc C\desc H') \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·5·51} \,.\, \text{*307·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·53 -->
+    <paragraphs xml:id="star-352-53">
+        <title>*352·53</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_{\iota\partial} \,.\supset .</mrow>
+                <mrow>\amp \qquad \kappa_\iota \upharpoonleft A_T \pmsemi H' = \{\dot{s}\desc\overrightarrow{H'}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H') \quad [\text{Proof as in *352·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·531 -->
+    <!-- A speck stands between kappa-iota and the hook (PDF 443, zoomed); not the sign of *150, not transcribed. -->
+    <paragraphs xml:id="star-352-531">
+        <title>*352·531</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*352·53} \,.\supset .\, \kappa_\iota \upharpoonleft A_T \pmsemi \breve{H} = \{\dot{s}\desc\overleftarrow{H}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H)</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *352·44}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·54 -->
+    <!-- A small speck stands above and left of the point after \supset (PDF 443); read ".". -->
+    <paragraphs xml:id="star-352-54">
+        <title>*352·54</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*352·53} \,.\supset .\, T_{\kappa_\iota} = \mathrm{Cnv} \pmsemi \{\dot{s}\desc\overleftarrow{H}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H) \relsum</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \{\dot{s}\desc\overrightarrow{H'}\desc(1/1)\} \fieldlim (\kappa_\iota \cap A_T\pdesc C\desc H') \quad [\text{*352·52·53·531}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·55 -->
+    <!-- A stray point stands in the left margin of the second line (PDF 443); not transcribed. -->
+    <paragraphs xml:id="star-352-55">
+        <title>*352·55</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_{\iota\partial} \,.\, S \in \kappa_\iota \cap A_T\pdesc C\desc H \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \kappa_\iota \cap A_S\pdesc C\desc H' = \kappa_\iota \cap A_T\pdesc C\desc H' \,.\, \kappa_\iota \cap A_S\pdesc C\desc H = \kappa_\iota \cap A_T\pdesc C\desc H</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *352·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 430 (PDF 444) -->
+    <!-- Original: *352·56 -->
+    <paragraphs xml:id="star-352-56">
+        <title>*352·56</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_{\iota\partial} \,.\, S \in \kappa_\iota \cap A_T\pdesc C\desc H \,.\supset .\, S_{\kappa_\iota} = T_{\kappa_\iota}</mrow>
+                <mrow>\amp \qquad [\text{*352·54·55}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·57 -->
+    <paragraphs xml:id="star-352-57">
+        <title>*352·57</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_{\iota\partial} \,.\, S \in \kappa_\iota \cap A_T\pdesc C\desc H_n \,.\supset .\, S_{\kappa_\iota} = \breve{T}_{\kappa_\iota}</mrow>
+                <mrow>\amp \qquad [\text{*352·54·55.*307·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·7 -->
+    <!-- The line of (3)'s premiss has "X -_s Y \in C\desc H" with no prime, where (1) has C\desc H' (PDF 444, zoomed); as -->
+    <!-- printed.  A speck under the assertion sign of the line of (2); not transcribed. -->
+    <paragraphs xml:id="star-352-7">
+        <title>*352·7</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, X, Y \in C\desc H' \,.\, T \in \kappa_\partial \,.\, P, Q \in \kappa \,.\, PXT \,.\, QYT \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad PU_\kappa Q \,.\equiv .\, X\breve{H}'Y</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*352·18} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \breve{Q} \mathbin{|} P \in \kappa_\partial \,.\supset .\, \breve{Q} \mathbin{|} P \mathrel{\sim\in} A_T\pdesc C\desc H_n \,.</mrow>
+                <mrow>\amp [\text{*350·65}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, X -_s Y \in C\desc H' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·52} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, X \neq Y \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*336·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, PU_\kappa Q \,.\supset .\, X -_s Y \in C\desc H \,.</mrow>
+                <mrow>\amp [\text{*308·12·19.Transp}] \qquad\qquad\qquad\quad \supset .\, X\breve{H}'Y \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·64} \,. \qquad\qquad \supset \vdash :.\, \mathrm{Hp} \,.\, {\sim}(PU_\kappa Q) \,.\supset :\, P = Q \,.\vee .\, QU_\kappa P :</mrow>
+                <mrow>\amp [\text{*350·44.(3)}] \qquad\qquad\qquad\qquad\qquad\quad \supset :\, X = Y \,.\vee .\, Y\breve{H}'X :</mrow>
+                <mrow>\amp [\text{*304·48}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, {\sim}(X\breve{H}'Y) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·71 -->
+    <paragraphs xml:id="star-352-71">
+        <title>*352·71</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, T \in \kappa_\partial \,.\, P, Q \in C\desc T_\kappa \,.\supset :\, PU_\kappa Q \,.\equiv .\, P(A_T \pmsemi \breve{H}')Q</mrow>
+                <mrow>\amp \qquad [\text{*352·7·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·72 -->
+    <!-- A speck below the right end of the line (PDF 444); not transcribed. -->
+    <paragraphs xml:id="star-352-72">
+        <title>*352·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, T \in \kappa_\partial \,.\supset .\, U_\kappa \fieldlim C\desc T_\kappa = \kappa \upharpoonleft A_T \pmsemi \breve{H}' = \breve{T}_\kappa \quad [\text{*352·71}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *352·73 -->
+    <!-- The sign of equivalence has a speck under it (PDF 444); read \equiv. -->
+    <paragraphs xml:id="star-352-73">
+        <title>*352·73</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{subm} \,.\, X, Y \in C\desc H' \,.\, T \in \kappa_\partial \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (X \fieldlim \kappa\desc T)\, U_\kappa\, (Y \fieldlim \kappa\desc T) \,.\equiv .\, X\breve{H}'Y \quad [\text{*352·7.*351·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
