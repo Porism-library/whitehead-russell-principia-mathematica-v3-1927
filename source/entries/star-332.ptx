@@ -338,6 +338,8 @@
         </p>
         <p>
             <em>Dem.</em>
+            <!-- In line (2) the first kappa (in "rep_kappa'P = I|s'Ɑ''kappa") is printed in a curly, x-like form (a wrong-font -->
+            <!-- or variant kappa, ϰ), unlike the kappa printed everywhere else; read as kappa, which the sense requires. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*331·26} \,.\, \text{*330·43} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{s}\desc\kappa_\iota \neq I \restriction s\desc\convdom\pdesc\kappa :</mrow>
                 <mrow>\amp [\text{*332·13}] \qquad\qquad\qquad\qquad\qquad \supset :\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, \dot{\exists}!\, P \tag{1}</mrow>
