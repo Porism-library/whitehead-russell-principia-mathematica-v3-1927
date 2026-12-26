@@ -1,7 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-5-section-e" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section E: Finite and infinite series and ordinals</title>
-    <p>
-        Not yet transcribed (printed pages 108).
-    </p>
+    <!-- page 108 (PDF 122) -->
+    <!-- The scan prints the heading on two lines: "SECTION E." and "FINITE AND INFINITE SERIES AND ORDINALS." -->
+
+    <!-- Original: italic heading "Summary of Section E." -->
+    <paragraphs xml:id="part-5-section-e-summary">
+        <title>Summary of Section E</title>
+
+        <p>
+            In the present section we shall be concerned first with the distinction of
+            finite and infinite as applied to series and ordinals. We shall then establish
+            the distinguishing properties of finite ordinals, and shall deal with the
+            smallest of infinite ordinals, namely <m>\omega</m>, the ordinal number of a <em>progression</em>.
+            Finally we shall briefly consider certain special ordinals, and the series of
+            cardinals applicable to well-ordered infinite series, namely the series of
+            <q>Alephs,</q> as they are called after Cantor's usage.
+        </p>
+
+        <p>
+            In dealing with the finite and the infinite as applied to series, we have
+            constant need of the relation <m>(P_1)_{\mathrm{po}}</m>, where <m>P</m> is the generating relation of
+            the series. We have
+            <md>
+                <mrow>x\,(P_1)_{\mathrm{po}}\,y \,.\equiv .\, P\,(x \ivlleft y) \in \mathrm{Cls\,induct} - \iota\desc\Lambda,</mrow>
+            </md>
+            <em>i.e.</em> <q><m>x\,(P_1)_{\mathrm{po}}\,y</m></q> holds when, and only when, there is a finite number of
+            intermediaries between <m>x</m> and <m>y</m>. When <m>P</m> is finite, we have
+            <md>
+                <mrow>P = (P_1)_{\mathrm{po}},</mrow>
+            </md>
+            but we may have this when <m>P</m> is not finite. The infinite series for which
+            this holds are progressions and their converses (which we will call regressions),
+            and series consisting of a regression followed by a progression, of which
+            an instance is afforded by the negative and positive finite integers in order
+            of magnitude.
+        </p>
+    </paragraphs>
 </chapter>
