@@ -1,0 +1,17 @@
+entry: star-332
+decisions:
+  - pdf_page: 383
+    where: "*332·244, Dem., line (2), first I↾s‘Ɑ‘‘κ"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The zoom shows a curly, x-like letter (a variant or wrong-font kappa, ϰ) where κ is printed everywhere else, including at the end of the same line. The sense requires κ, so the reading stays κ. A comment now records what the page prints, as the file already does for the wrong-font rep_k on PDF 387."
+  - pdf_page: 386
+    where: "*332·45, Dem., line marked [*332·31·43], (L | M)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The stroke carries a small round blob at its right side, not the flat barb at the top of the ↾ printed in I↾s on the same page. The same line has other specks (one over the second rep). The sense needs |, and the file already has a comment explaining that it reads the mark as a damaged bar."
+summary: "Settled both of the reviewer's glyph doubts on the scan. On PDF 383 the x-like κ stays κ, with a new comment recording the variant form. On PDF 386 the mark is a damaged bar, not a printed ↾, and it was already read as | with a comment."

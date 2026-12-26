@@ -2,7 +2,987 @@
 <!-- Original: *332. On the representative of a relation in a family -->
 <chapter xml:id="star-332" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the representative of a relation in a family</title>
-    <p>
-        Not yet transcribed (printed pages 367-375).
-    </p>
+    <!-- page 367 (PDF 381) -->
+    <!-- The scan prints the heading "*332. ON THE REPRESENTATIVE OF A RELATION IN A FAMILY." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-330.  References inside the formulae (the brackets of a proof) are kept -->
+    <!-- as printed text. -->
+    <!-- Signs: rep with subscript kappa and an inverted comma is \mathrm{rep}_\kappa\desc; the C with a point inside -->
+    <!-- (inclusion of relations) is \mathrel{\dot{\subset}}, and with an arrow over it pointing left (the relations that -->
+    <!-- contain a given relation) \overleftarrow{\dot{\subset}}; the dotted s (sum of a class of relations) is \dot{s}; the -->
+    <!-- dotted cap is \mathbin{\dot{\cap}}; the dotted existence sign \dot{\exists}!; the null relation \dot{\Lambda}; the -->
+    <!-- hook before s (converse domain limited) \restriction; the reversed D \convdom; italic FM is \mathit{FM}. -->
+
+    <!-- Original: italic heading "Summary of *332." -->
+    <paragraphs xml:id="star-332-summary">
+        <title>Summary of *332</title>
+
+        <p>
+            We saw at the end of the last number (*331·56<!-- XREF: star-331, *331·56 -->) that any power of a
+            member of <m>\kappa_\iota</m> is contained in a member of <m>\kappa_\iota</m>. When a relation is contained
+            in a member of <m>\kappa_\iota</m>, we call this member the <q>representative</q> of the relation
+            in the family. For purposes connected with the application of ratio, the
+            <q>representative</q> is an important function of a relation, especially when the
+            relation concerned is a power of a member of <m>\kappa_\iota</m>. By the definition of ratio
+            (<xref ref="star-303-01" text="custom">*303·01</xref>), we shall have <m>L\,(\rho/\sigma)\,M</m> if <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> and <m>\rho \mathrel{\mathrm{Prm}} \sigma</m>. Now if <m>L^\sigma</m>
+            and <m>M^\rho</m> each have a representative, then they must have the <em>same</em> representative
+            if <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> (by *331·42<!-- XREF: star-331, *331·42 -->). Hence we are enabled to substitute an equality
+            for <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> in dealing with ratios of members of <m>\kappa_\iota</m>. The elementary
+            properties of representatives are dealt with in the present number.
+        </p>
+
+        <p>
+            We denote the representative of <m>P</m> in the family <m>\kappa</m> by <q><m>\mathrm{rep}_\kappa\desc P</m>.</q> In order
+            to insure <m>\mathrm{E}!\, \mathrm{rep}_\kappa\desc P</m> under all circumstances, we do not define <m>\mathrm{rep}_\kappa\desc P</m> as the
+            only member of <m>\kappa_\iota</m> which contains <m>P</m>, but as the logical sum of the class of
+            members of <m>\kappa_\iota</m> which contain <m>P</m>, <em>i.e.</em> we put
+            <md>
+                <mrow>\text{*332·01.}\quad \mathrm{rep}_\kappa\desc P = \dot{s}\desc(\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In a connected family, if <m>P</m> is not null, <m>\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P</m> cannot have more than
+            one member (<xref ref="star-332-21" text="custom">*332·21</xref>), and therefore the representative of <m>P</m>, if it is not null,
+            must be a member of <m>\kappa_\iota</m> (<xref ref="star-332-22" text="custom">*332·22</xref>). If <m>P</m> is a member of <m>\kappa_\iota</m>, it is its own
+            representative (<xref ref="star-332-241" text="custom">*332·241</xref>).
+        </p>
+
+        <p>
+            We prove in this number that, if <m>P</m>, <m>Q</m>, <m>R</m>, ... have existent representatives,
+            the representative of their relative product (unless this product is null) is
+            the representative of the relative product of their representatives (<xref ref="star-332-37" text="custom">*332·37</xref>).
+            Among other important propositions in this number are the following:
+            <md>
+                <mrow>\amp \text{*332·32.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(M \mathbin{|} L)</mrow>
+                <mrow>\amp \text{*332·51.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \breve{Q}) = \breve{Q} \mathbin{|} P</mrow>
+                <mrow>\amp \text{*332·53.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,induct} \,.\supset .\, \mathrm{rep}_\kappa\desc(\breve{P} \mathbin{|} Q)^\rho = \breve{P}^\rho \mathbin{|} Q^\rho</mrow>
+                <mrow>\amp \text{*332·61.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Potid}\desc L \subset \kappa_\iota</mrow>
+                <!-- page 368 (PDF 382) -->
+                <mrow>\amp \text{*332·8.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\, \xi \in \mathrm{NC\,ind} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\xi = \mathrm{rep}_\kappa\desc(L^\xi \mathbin{|} M^\xi)</mrow>
+                <mrow>\amp \text{*332·81.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc L^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc L^\nu)^\sigma</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *332·01 -->
+    <paragraphs xml:id="star-332-01">
+        <title>*332·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc P = \dot{s}\desc(\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·1 -->
+    <paragraphs xml:id="star-332-1">
+        <title>*332·1</title>
+        <p>
+            <!-- A speck stands at the right end of the bracket's line; it is not read. -->
+            <md>
+                <mrow>\amp \vdash .\, \mathrm{rep}_\kappa\desc P = \dot{s}\desc(\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) = \hat{x}\hat{y}\,\{(\exists L) \,.\, L \in \kappa_\iota \,.\, P \mathrel{\dot{\subset}} L \,.\, xLy\}</mrow>
+                <mrow>\amp [(\text{*332·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·11 -->
+    <paragraphs xml:id="star-332-11">
+        <title>*332·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, P \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc P \qquad [\text{*332·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·12 -->
+    <paragraphs xml:id="star-332-12">
+        <title>*332·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \qquad [\text{*332·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·13 -->
+    <paragraphs xml:id="star-332-13">
+        <title>*332·13</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{rep}_\kappa\desc\dot{\Lambda} = \dot{s}\desc\kappa_\iota \qquad [\text{*332·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·14 -->
+    <paragraphs xml:id="star-332-14">
+        <title>*332·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \mathrel{\dot{\subset}} Q \,.\supset .\, \mathrm{rep}_\kappa\desc Q \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc P \qquad [\text{*332·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·15 -->
+    <paragraphs xml:id="star-332-15">
+        <title>*332·15</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathrm{rep}_\kappa\desc\breve{P} = \mathrm{Cnv}\desc\mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·41} \,.\supset \vdash .\, \kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc\breve{P} = \mathrm{Cnv}\pdesc(\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·16 -->
+    <paragraphs xml:id="star-332-16">
+        <title>*332·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa = \iota\desc\dot{\Lambda} \,.\supset .\, \mathrm{rep}_\kappa\desc P = \dot{\Lambda} \qquad [\text{*332·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·2 -->
+    <paragraphs xml:id="star-332-2">
+        <title>*332·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM} - \iota\desc\iota\desc\dot{\Lambda} \,.\supset :\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \,.\equiv .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \,.\supset .\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) - \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*332·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·21 -->
+    <paragraphs xml:id="star-332-21">
+        <title>*332·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\supset .\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \in 0 \cup 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*331·42} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L, M \in \kappa_\iota \,.\, P \mathrel{\dot{\subset}} L \,.\, P \mathrel{\dot{\subset}} M \,.\supset .\, L = M :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·22 -->
+    <paragraphs xml:id="star-332-22">
+        <title>*332·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\supset :\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\vee .\, \mathrm{rep}_\kappa\desc P = \dot{\Lambda}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·21·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \in 1 \,.</mrow>
+                <mrow>\amp [\text{*332·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·23 -->
+    <paragraphs xml:id="star-332-23">
+        <title>*332·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\supset :\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\equiv .\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·22·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc P \mathrel{\sim\in} \kappa_\iota \,.\supset .\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.</mrow>
+                <mrow>\amp [\text{*332·2}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 369 (PDF 383) -->
+    <!-- Original: *332·231 -->
+    <paragraphs xml:id="star-332-231">
+        <title>*332·231</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} - 1 \,.\supset :\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\equiv .\, \dot{\exists}!\, P \,.\, \exists!\, (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·26} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\desc P \neq \dot{s}\desc\kappa_\iota \,.</mrow>
+                <mrow>\amp [\text{*332·13}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \neq \dot{\Lambda} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·23} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·232 -->
+    <paragraphs xml:id="star-332-232">
+        <title>*332·232</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} - 1 \,.\supset :\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \,.\equiv .\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P</mrow>
+                <mrow>\amp [\text{*332·231·2}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·24 -->
+    <paragraphs xml:id="star-332-24">
+        <title>*332·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\supset :\, L \in (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \,.\equiv .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \mathrm{rep}_\kappa\desc P = L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·21·1} \,.\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, L \in \kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc P = L \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·2} \,.\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, L \in \kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P \,.\supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota :</mrow>
+                <mrow>\amp [\text{*13·12}] \qquad\qquad\qquad\qquad \supset :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \mathrm{rep}_\kappa\desc P = L \,.\supset .\, L \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*332·11} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \mathrm{rep}_\kappa\desc P = L \,.\supset .\, L \in (\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·241 -->
+    <paragraphs xml:id="star-332-241">
+        <title>*332·241</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P \in \kappa_\iota \,.\supset .\, P = \mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·24} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \dot{\exists}!\, P \,.\supset :\, P \in \kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P \,.\equiv .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \mathrm{rep}_\kappa\desc P = P :</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad \supset :\, \mathrm{rep}_\kappa\desc P = P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, {\sim}\dot{\exists}!\, P \,.\supset .\, \kappa = \iota\desc\dot{\Lambda} \,.</mrow>
+                <mrow>\amp [\text{*332·13}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc P = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·242 -->
+    <paragraphs xml:id="star-332-242">
+        <title>*332·242</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc\mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point after "*332·22" in line (1) is set low and faint, as printed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·241} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·243 -->
+    <paragraphs xml:id="star-332-243">
+        <title>*332·243</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\, P \mathrel{\dot{\subset}} I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*332·24} \,.\, \text{*330·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·244 -->
+    <paragraphs xml:id="star-332-244">
+        <title>*332·244</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} - 1 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \dot{\exists}!\, P \,.\, P \mathrel{\dot{\subset}} I \restriction s\desc\convdom\pdesc\kappa \,.\equiv .\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In line (2) the first kappa (in "rep_kappa'P = I|s'Ɑ''kappa") is printed in a curly, x-like form (a wrong-font -->
+            <!-- or variant kappa, ϰ), unlike the kappa printed everywhere else; read as kappa, which the sense requires. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·26} \,.\, \text{*330·43} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \dot{s}\desc\kappa_\iota \neq I \restriction s\desc\convdom\pdesc\kappa :</mrow>
+                <mrow>\amp [\text{*332·13}] \qquad\qquad\qquad\qquad\qquad \supset :\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, \dot{\exists}!\, P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·11} \,.\qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, P \mathrel{\dot{\subset}} I \restriction s\desc\convdom\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*332·243} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 370 (PDF 384) -->
+    <!-- Original: *332·25 -->
+    <paragraphs xml:id="star-332-25">
+        <title>*332·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc Q \,.\, P \mathrel{\dot{\subset}} Q \,.\supset .\, \mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc Q \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*332·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·26 -->
+    <paragraphs xml:id="star-332-26">
+        <title>*332·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \mathbin{\dot{\cap}} Q \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc Q \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc Q = \mathrm{rep}_\kappa\desc(P \mathbin{\dot{\cap}} Q) \qquad [\text{*332·25}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·27 -->
+    <paragraphs xml:id="star-332-27">
+        <title>*332·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\exists}!\, P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc Q \,.\, \dot{\exists}!\, Q \mathbin{\dot{\cap}} \mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc Q \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \mathbin{\dot{\cap}} \mathrm{rep}_\kappa\desc Q \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P, \mathrm{rep}_\kappa\desc Q \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*331·42} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·31 -->
+    <paragraphs xml:id="star-332-31">
+        <title>*332·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \in \kappa_\iota</mrow>
+                <mrow>\amp [\text{*330·611} \,.\, \text{*331·47·12} \,.\, \text{*332·23}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·32 -->
+    <paragraphs xml:id="star-332-32">
+        <title>*332·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(M \mathbin{|} L)</mrow>
+                <mrow>\amp [\text{*330·611} \,.\, \text{*331·47·12} \,.\, \text{*332·24}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·33 -->
+    <paragraphs xml:id="star-332-33">
+        <title>*332·33</title>
+        <p>
+            <!-- A speck stands over the Q of "(rep_kappa'P) | Q" in the second line (zoomed at 600 dpi); it is smaller than -->
+            <!-- the dots of the dotted signs and is not read as one. -->
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \mathrm{rep}_\kappa\desc P, \mathrm{rep}_\kappa\desc Q \in \kappa_\iota \,.\, \dot{\exists}!\, P \mathbin{|} Q \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q)</mrow>
+                <mrow>\amp \qquad = \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc P) \mathbin{|} (\mathrm{rep}_\kappa\desc Q)\} = \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc P) \mathbin{|} Q\} = \mathrm{rep}_\kappa\desc\{P \mathbin{|} \mathrm{rep}_\kappa\desc Q\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\, \text{*331·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc Q \,.</mrow>
+                <mrow>\amp [\text{*332·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc P \,.\, Q \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc Q \,. \tag{1}</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, \dot{\exists}!\, P \mathbin{|} \mathrm{rep}_\kappa\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\, \text{*332·31} \,.\, (1) \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathbin{|} \mathrm{rep}_\kappa\desc Q \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q\} \,.</mrow>
+                <mrow>\amp [(2) \,.\, \text{*332·25}]</mrow>
+                <mrow>\amp \qquad\quad \supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \mathrm{rep}_\kappa\desc Q) = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q\} \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \mathrm{rep}_\kappa\desc Q) \tag{3}</mrow>
+                <mrow>\amp \text{Similarly } \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc P) \mathbin{|} Q\} = \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc P) \mathbin{|} (\mathrm{rep}_\kappa\desc Q)\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathbin{|} Q \mathrel{\dot{\subset}} P \mathbin{|} \mathrm{rep}_\kappa\desc Q \,.</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, (3) \,.\, \text{*332·25}] \supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q) = \mathrm{rep}_\kappa\desc(P \mathbin{|} \mathrm{rep}_\kappa\desc Q) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·34 -->
+    <paragraphs xml:id="star-332-34">
+        <title>*332·34</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·33} \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q) \in \kappa_\iota \qquad [\text{*332·31·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·35 -->
+    <paragraphs xml:id="star-332-35">
+        <title>*332·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} N) = \mathrm{rep}_\kappa\desc\{L \mathbin{|} \mathrm{rep}_\kappa\desc(M \mathbin{|} N)\} = \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\} \mathbin{|} N]</mrow>
+                <mrow>\amp \qquad [\text{*330·613} \,.\, \text{*332·31·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·36 -->
+    <paragraphs xml:id="star-332-36">
+        <title>*332·36</title>
+        <p>
+            <!-- A speck stands before the assertion sign. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·35} \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} N) \in \kappa_\iota \qquad [\text{*332·35·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 371 (PDF 385) -->
+    <!-- Original: *332·37 -->
+    <paragraphs xml:id="star-332-37">
+        <title>*332·37</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \mathrm{rep}_\kappa\desc P, \mathrm{rep}_\kappa\desc Q, \mathrm{rep}_\kappa\desc R \in \kappa_\iota \,.\, \dot{\exists}!\, P \mathbin{|} Q \mathbin{|} R \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{rep}_\kappa\desc(P \mathbin{|} Q \mathbin{|} R) = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R\}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc Q\}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc P\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q \mathbin{|} R) = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc(Q \mathbin{|} R)\}</mrow>
+                <mrow>\amp [\text{*332·33}] \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R)\} \tag{1}</mrow>
+                <mrow>\amp [\text{*332·35}] \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R\} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·32} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q \mathbin{|} R) = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc Q)\}</mrow>
+                <mrow>\amp [\text{*332·35}] \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc Q\} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·33·32} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q \mathbin{|} R) = \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R)\} \mathbin{|} \mathrm{rep}_\kappa\desc P]</mrow>
+                <mrow>\amp [\text{*332·35}] \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc Q \mathbin{|} \mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc P\} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·41 -->
+    <paragraphs xml:id="star-332-41">
+        <title>*332·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(L \mathbin{|} N) \,.\equiv .\, M = N</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands between the first breve-L and the bar after it in the third line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*34·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(L \mathbin{|} N) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\quad \breve{L} \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \breve{L} \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} N) \,.</mrow>
+                <mrow>\amp [\text{*332·35}] \qquad \supset .\, \mathrm{rep}_\kappa\desc(\breve{L} \mathbin{|} L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(\breve{L} \mathbin{|} L \mathbin{|} N) \,.</mrow>
+                <mrow>\amp [\text{*330·31}] \qquad \supset .\, \mathrm{rep}_\kappa\desc M = \mathrm{rep}_\kappa\desc N \,.</mrow>
+                <mrow>\amp [\text{*332·241}] \quad\; \supset .\, M = N :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·411 -->
+    <paragraphs xml:id="star-332-411">
+        <title>*332·411</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset :\, \mathrm{rep}_\kappa\desc(M \mathbin{|} L) = \mathrm{rep}_\kappa\desc(N \mathbin{|} L) \,.\equiv .\, M = N</mrow>
+                <mrow>\amp [\text{*332·32·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·42 -->
+    <paragraphs xml:id="star-332-42">
+        <title>*332·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, \mathrm{Cnv}\desc\mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc(\breve{L} \mathbin{|} \breve{M})</mrow>
+                <mrow>\amp [\text{*332·32·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·43 -->
+    <paragraphs xml:id="star-332-43">
+        <title>*332·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad N = \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \,.\equiv .\, L = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{M}) \,.\equiv .\, L = \mathrm{rep}_\kappa\desc(\breve{M} \mathbin{|} N) \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \equiv .\, M = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{L}) \,.\equiv .\, M = \mathrm{rep}_\kappa\desc(\breve{L} \mathbin{|} N)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·35} \,.\, \text{*330·41} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, N = \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} \breve{M}) = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{M}) \,.</mrow>
+                <mrow>\amp [\text{*330·31}] \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{rep}_\kappa\desc L = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{M}) \,.</mrow>
+                <mrow>\amp [\text{*332·241}] \qquad\qquad\qquad\qquad \supset .\, L = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{M}) \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*332·32} \,.\, \text{*330·41}] \qquad\quad \supset .\, L = \mathrm{rep}_\kappa\desc(\breve{M} \mathbin{|} N) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*330·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{M}) \,.\supset .\, N = \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 372 (PDF 386) -->
+    <!-- Original: *332·44 -->
+    <paragraphs xml:id="star-332-44">
+        <title>*332·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M, N \in \kappa_\iota \,.\supset :\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = N \,.\equiv .\, L \mathbin{|} M \mathrel{\dot{\subset}} N</mrow>
+                <mrow>\amp [\text{*330·6} \,.\, \text{*332·24·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·45 -->
+    <paragraphs xml:id="star-332-45">
+        <title>*332·45</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\, \text{*332·44} \,.\supset :\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = N \,.\equiv .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} \breve{N}) = I \restriction s\desc\convdom\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the line marked [*332·31·43] the bar of "(L | M)" carries a blob on its right side (zoomed at 600 dpi); -->
+            <!-- it is a damaged bar of the relative product, not the hook of limitation, and is read as |. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·35} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = N \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} \breve{N}) = \mathrm{rep}_\kappa\desc(N \mathbin{|} \breve{N})</mrow>
+                <mrow>\amp [\text{*332·24} \,.\, \text{*330·31}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = I \restriction s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·35} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M \mathbin{|} \breve{N}) = I \restriction s\desc\convdom\pdesc\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\} \mathbin{|} \breve{N}] = I \restriction s\desc\convdom\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*332·31·43}] \qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\desc N</mrow>
+                <mrow>\amp [\text{*332·241}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = N \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·46 -->
+    <paragraphs xml:id="star-332-46">
+        <title>*332·46</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset :\, L \mathbin{|} M \mathrel{\dot{\subset}} I \,.\equiv .\, L = \breve{M}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point after the sign of implication in the line marked [*332·43.*330·43] is set low, like a comma. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·43·611} \,.\, \text{*332·243} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L \mathbin{|} M \mathrel{\dot{\subset}} I \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) = I \restriction s\desc\convdom\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*332·43} \,.\, \text{*330·43}] \supset .\, L = \mathrm{rep}_\kappa\desc\breve{M}</mrow>
+                <mrow>\amp [\text{*332·241} \,.\, \text{*330·41}] \qquad = \breve{M} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*71·191} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L = \breve{M} \,.\supset .\, L \mathbin{|} M \mathrel{\dot{\subset}} I \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·51 -->
+    <paragraphs xml:id="star-332-51">
+        <title>*332·51</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \breve{Q}) = \breve{Q} \mathbin{|} P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·24} \,.\, \text{*332·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \breve{Q}) = \mathrm{rep}_\kappa\desc(\breve{Q} \mathbin{|} P)</mrow>
+                <mrow>\amp [\text{*332·241}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{Q} \mathbin{|} P :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·52 -->
+    <paragraphs xml:id="star-332-52">
+        <title>*332·52</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P, Q, R, S \in \kappa \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \breve{Q} \mathbin{|} R \mathbin{|} \breve{S}) = \breve{Q} \mathbin{|} \breve{S} \mathbin{|} P \mathbin{|} R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In line (2) the bars of "Q | S | P" after the sign of inclusion are broken in the print (zoomed at 600 dpi); -->
+            <!-- they are read as bars of the relative product, as in the rest of the line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·613} \,.\, \text{*331·12·124} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, (P \mathbin{|} \breve{Q}) \mathbin{|} (R \mathbin{|} \breve{S}) \,.</mrow>
+                <mrow>\amp [\text{*332·33·51}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} \breve{Q} \mathbin{|} R \mathbin{|} \breve{S}) = \mathrm{rep}_\kappa\desc(\breve{Q} \mathbin{|} P \mathbin{|} \breve{S} \mathbin{|} R) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·561·611} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{Q} \mathbin{|} P \mathbin{|} \breve{S} \mathbin{|} R \mathrel{\dot{\subset}} \breve{Q} \mathbin{|} \breve{S} \mathbin{|} P \mathbin{|} R \,.\, \dot{\exists}!\, \breve{Q} \mathbin{|} P \mathbin{|} \breve{S} \mathbin{|} R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·52} \,.\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{Q} \mathbin{|} \breve{S} \mathbin{|} P \mathbin{|} R \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*332·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 373 (PDF 387) -->
+    <!-- Original: *332·53 -->
+    <paragraphs xml:id="star-332-53">
+        <title>*332·53</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, P, Q \in \kappa \,.\, \rho \in \mathrm{NC\,induct} \,.\supset .\, \mathrm{rep}_\kappa\desc(\breve{P} \mathbin{|} Q)^\rho = \breve{P}^\rho \mathbin{|} Q^\rho</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·624} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, (\breve{P} \mathbin{|} Q)^\rho \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·73} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\breve{P} \mathbin{|} Q)^\rho \mathrel{\dot{\subset}} \breve{P}^\rho \mathbin{|} Q^\rho \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·53} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{P}^\rho \mathbin{|} Q^\rho \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*332·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·61 -->
+    <paragraphs xml:id="star-332-61">
+        <title>*332·61</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Potid}\desc L \subset \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·243} \,.\, \text{*330·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(I \restriction C\desc L) \in \kappa_\iota \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·31} \,.\supset \vdash :\, \mathrm{Hp} \,.\, M \in \mathrm{Pot}\desc L \,.\, \mathrm{rep}_\kappa\desc M \in \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\desc\{L \mathbin{|} \mathrm{rep}_\kappa\desc M\} \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·624} \,.\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, M \in \mathrm{Pot}\desc L \,.\supset .\, \dot{\exists}!\, L \mathbin{|} M \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*332·33} \,.\quad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \in \kappa_\iota \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·62 -->
+    <paragraphs xml:id="star-332-62">
+        <title>*332·62</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·242} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc\mathrm{rep}_\kappa\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*332·61} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc P \,.\, \mathrm{rep}_\kappa\desc Q \in \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc Q \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*91·36} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc P \,.\supset .\, \dot{\exists}!\, P \mathbin{|} Q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q) = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} \mathrm{rep}_\kappa\desc Q\} \,.</mrow>
+                <mrow>\amp [\mathrm{Hp} \,.\, \text{*91·36}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc(P \mathbin{|} Q) \in \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·63 -->
+    <paragraphs xml:id="star-332-63">
+        <title>*332·63</title>
+        <p>
+            <!-- The subscript of rep in the statement is printed as an italic k with an ascender (zoomed at 600 dpi), -->
+            <!-- not the kappa printed everywhere else; kept as printed.  A speck stands after the sign of inclusion. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·62} \,.\supset .\, \mathrm{rep}_k\pdesc\mathrm{Pot}\desc P \subset \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands below the second 2 of "*332·22" in line (1), and another before "Prop" in the last line. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·62·61} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·64 -->
+    <paragraphs xml:id="star-332-64">
+        <title>*332·64</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \kappa_\iota \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·26} \,.\, \text{*332·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \kappa \mathrel{\sim\in} 1 \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·6} \,.\, \text{*331·12} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*332·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \kappa \mathrel{\sim\in} 1 \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·43} \,.\, \text{*331·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \kappa \in 1 \,.\supset .\, \kappa_\iota = \iota\desc(I \restriction s\desc\convdom\pdesc\kappa) = \kappa \tag{4}</mrow>
+                <!-- page 374 (PDF 388) -->
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\, \text{*332·12} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\supset .\, P \mathrel{\dot{\subset}} I \restriction s\desc\convdom\pdesc\kappa \,. \tag{5}</mrow>
+                <mrow>\amp [\text{*332·243·13} \,.\, (4)] \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{rep}_\kappa\desc P = I \restriction s\desc\convdom\pdesc\kappa \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*301·3} \,.\qquad \supset \vdash :\, \mathrm{Hp}\,(4) \,.\supset .\, \mathrm{Pot}\desc P = \iota\desc P \,.</mrow>
+                <mrow>\amp [(6) \,.\, \text{*332·241}] \qquad\qquad\qquad\qquad\qquad\; \supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P = \iota\desc\mathrm{rep}_\kappa\desc\mathrm{rep}_\kappa\desc P \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·65 -->
+    <paragraphs xml:id="star-332-65">
+        <title>*332·65</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{Pot}\desc P \subset s\desc\mathrm{Rl}\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \mathrel{\dot{\subset}} \mathrm{rep}_\kappa\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \mathrm{Pot}\desc P \,.\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\, Q \mathrel{\dot{\subset}} R \,.\supset .\, Q \mathbin{|} P \mathrel{\dot{\subset}} R \mathbin{|} \mathrm{rep}_\kappa\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·66 -->
+    <paragraphs xml:id="star-332-66">
+        <title>*332·66</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\supset .\, (\exists Q) \,.\, Q \in \mathrm{Pot}\desc P \,.\, Q \mathrel{\dot{\subset}} R</mrow>
+                <mrow>\amp [\text{Proof as in } \text{*332·65}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·67 -->
+    <paragraphs xml:id="star-332-67">
+        <title>*332·67</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc P \,.\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·242} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc\mathrm{rep}_\kappa\desc P = \mathrm{rep}_\kappa\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·66} \,.\qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\supset .\, \dot{\exists}!\, R \mathbin{|} P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·22} \,.\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc P \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*332·61} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc R \in \kappa_\iota \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\, \text{*332·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\supset .\, \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc P) = \mathrm{rep}_\kappa\desc(R \mathbin{|} \mathrm{rep}_\kappa\desc P) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\, Q \in \mathrm{Pot}\desc P \,.\, \mathrm{rep}_\kappa\desc R = \mathrm{rep}_\kappa\desc Q \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(Q \mathbin{|} P) = \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc R \mathbin{|} \mathrm{rep}_\kappa\desc P)</mrow>
+                <mrow>\amp [(5)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; = \mathrm{rep}_\kappa\desc(R \mathbin{|} \mathrm{rep}_\kappa\desc P) \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \,.\, \mathrm{rep}_\kappa\desc R \in \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(R \mathbin{|} \mathrm{rep}_\kappa\desc P) \in \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (7) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc P \subset \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (8) \,.\, \text{*332·62} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·71 -->
+    <paragraphs xml:id="star-332-71">
+        <title>*332·71</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc(L \mathbin{|} M) = \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc(L \mathbin{|} M)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- The point after the assertion sign of the last line is printed like a raised comma. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·626} \,.\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc(L \mathbin{|} M) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*332·31} \,.\, \text{*330·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*332·67} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 375 (PDF 389) -->
+    <!-- Original: *332·72 -->
+    <paragraphs xml:id="star-332-72">
+        <title>*332·72</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·71} \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc(L \mathbin{|} M) \subset \kappa_\iota \qquad [\text{*332·31·61·71}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·73 -->
+    <paragraphs xml:id="star-332-73">
+        <title>*332·73</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\supset .\, \mathrm{Pot}\desc(L \mathbin{|} M) \subset s\desc\mathrm{Rl}\pdesc\mathrm{Pot}\desc\mathrm{rep}_\kappa\desc(L \mathbin{|} M)</mrow>
+                <mrow>\amp [\text{*332·65·31} \,.\, \text{*330·626}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·74 -->
+    <paragraphs xml:id="star-332-74">
+        <title>*332·74</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\, P \in \mathrm{Pot}\desc M \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} P) = \mathrm{rep}_\kappa\desc(P \mathbin{|} L) = \mathrm{rep}_\kappa\desc(L \mathbin{|} \mathrm{rep}_\kappa\desc P)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·627} \,.\, \text{*332·61·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} P) = \mathrm{rep}_\kappa\desc\{L \mathbin{|} \mathrm{rep}_\kappa\desc P\} \tag{1}</mrow>
+                <mrow>\amp [\text{*332·61·32}] \qquad\qquad\qquad\quad\; = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc P \mathbin{|} L\}</mrow>
+                <mrow>\amp [\text{*330·627} \,.\, \text{*332·61·33}] = \mathrm{rep}_\kappa\desc(P \mathbin{|} L) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·75 -->
+    <paragraphs xml:id="star-332-75">
+        <title>*332·75</title>
+        <p>
+            <!-- The colon after the assertion sign has its lower point set like a comma. -->
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·74} \,.\supset .\, \dot{\exists}!\, \mathrm{rep}_\kappa\desc(L \mathbin{|} P) \qquad [\text{*332·74·61·31} \,.\, \text{*330·6}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·8 -->
+    <paragraphs xml:id="star-332-8">
+        <title>*332·8</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, L, M \in \kappa_\iota \,.\, \xi \in \mathrm{NC\,ind} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\xi = \mathrm{rep}_\kappa\desc(L^\xi \mathbin{|} M^\xi)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·243} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \xi = 0 \,.\supset .\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\xi = I \restriction s\desc\convdom\pdesc\kappa = \mathrm{rep}_\kappa\desc(L^\xi \mathbin{|} M^\xi) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·21} \,.\, \text{*332·33} \,.\, \text{*330·626} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\xi = \mathrm{rep}_\kappa\desc(L^\xi \mathbin{|} M^\xi) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^{\xi +_{\mathrm{c}} 1} = \mathrm{rep}_\kappa\desc\{L^\xi \mathbin{|} M^\xi \mathbin{|} L \mathbin{|} M\}</mrow>
+                <mrow>\amp [\text{*332·37}] \qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{L^\xi \mathbin{|} \mathrm{rep}_\kappa\desc(M^\xi \mathbin{|} L) \mathbin{|} M\}</mrow>
+                <mrow>\amp [\text{*332·32·33}] \qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{L^\xi \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} M^\xi) \mathbin{|} M\}</mrow>
+                <mrow>\amp [\text{*332·37}] \qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{L^{\xi +_{\mathrm{c}} 1} \mathbin{|} M^{\xi +_{\mathrm{c}} 1}\} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·81 -->
+    <paragraphs xml:id="star-332-81">
+        <title>*332·81</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc L^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc L^\nu)^\sigma</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc L^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc L^\nu)^\sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc L^{\nu \times_{\mathrm{c}} (\sigma +_{\mathrm{c}} 1)} = \mathrm{rep}_\kappa\desc(L^{\nu \times_{\mathrm{c}} \sigma} \mathbin{|} L^\nu)</mrow>
+                <mrow>\amp [\text{*332·33}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc L^\nu)^\sigma \mathbin{|} \mathrm{rep}_\kappa\desc L^\nu\}</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc(\mathrm{rep}_\kappa\desc L^\nu)^{\sigma +_{\mathrm{c}} 1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *332·82 -->
+    <paragraphs xml:id="star-332-82">
+        <title>*332·82</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, L, M \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- In the first line the page prints the right side of the hypothesis without rep_kappa' before the brace, -->
+            <!-- unlike the statement; kept as printed.  The superscript after that brace is a broken nu (zoomed at 600 dpi). -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^{\nu +_{\mathrm{c}} 1} = \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} M)]</mrow>
+                <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^{\nu +_{\mathrm{c}} 1} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*113·621} \,.\, \text{*301·2} \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
