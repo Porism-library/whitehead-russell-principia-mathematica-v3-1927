@@ -244,6 +244,7 @@
 
     <!-- Original: *356·12 -->
     <!-- A speck stands over the subscript of "\dot{s}\desc\kappa_\partial" (PDF 459); not transcribed. -->
+    <!-- The reference bracket closes with a brace, "[*352·73 . *336·4}" (PDF 459); misprint kept as printed. -->
     <paragraphs xml:id="star-356-12">
         <title>*356·12</title>
         <p>
@@ -251,7 +252,7 @@
                 <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{subm} \,.</mrow>
                 <mrow>\amp X, Y \in C\desc H' \,.\, R \in \kappa_\partial \,.\, a \in s\desc\convdom\pdesc\kappa \,.\, \breve{Q} = \dot{s}\desc\kappa_\partial \,.\, \breve{P} = U_\kappa \,.\supset :</mrow>
                 <mrow>\amp XH'Y \,.\equiv .\, (X \fieldlim \kappa\desc R)\, P\, (Y \fieldlim \kappa\desc R) \,.\equiv .\, \{(X \fieldlim \kappa\desc R)\desc a\}\, Q\, \{(Y \fieldlim \kappa\desc R)\desc a\}</mrow>
-                <mrow>\amp [\text{*352·73} \,.\, \text{*336·4}]</mrow>
+                <mrow>\amp [\text{*352·73} \,.\, \text{*336·4}\}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -835,7 +836,7 @@
 
     <!-- Original: *356·52 -->
     <!-- A speck stands above the asterisk of the number, and another below the point after "(\exists X)" in the fourth -->
-    <!-- line of the Dem.; the last line begins with a brace, "{*41·11]" (PDF 464); read as "[*41·11]", as in the line above. -->
+    <!-- line of the Dem.; the last line begins with a brace, "{*41·11]" (PDF 464); misprint kept as printed. -->
     <paragraphs xml:id="star-356-52">
         <title>*356·52</title>
         <p>
@@ -850,7 +851,7 @@
                 <mrow>\amp [\text{*356·42}] = \mathrm{seq}_Q\desc A_a\pdesc s\desc\lambda \dblop{|}\pdesc\mu</mrow>
                 <mrow>\amp [\text{*336·11}] = \mathrm{seq}_Q\desc\hat{x}\,\{(\exists X, Y) \,.\, X \in \lambda \,.\, Y \in \mu \,.\, x = (X \mathbin{|} Y)\desc a\}</mrow>
                 <mrow>\amp [\text{*41·11}] \;\; = \mathrm{seq}_Q\desc\hat{x}\,\{(\exists X) \,.\, X \in \lambda \,.\, x \in X\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a\}</mrow>
-                <mrow>\amp [\text{*41·11}] \;\; = \mathrm{seq}_Q\desc(\dot{s}\desc\lambda)\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp \{\text{*41·11}] \;\; = \mathrm{seq}_Q\desc(\dot{s}\desc\lambda)\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>
