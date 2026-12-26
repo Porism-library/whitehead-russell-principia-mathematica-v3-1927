@@ -2,7 +2,185 @@
 <!-- Original: *374. Principal submultiples -->
 <chapter xml:id="star-374" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Principal submultiples</title>
-    <p>
-        Not yet transcribed (printed pages 485-486).
-    </p>
+    <!-- page 485 (PDF 499) -->
+    <!-- The scan prints the heading "*374. PRINCIPAL SUBMULTIPLES." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-370.  References inside the formulae (the hints of a proof) are kept as text. -->
+    <!-- Signs: \breve the converse; \overleftarrow{(W_\kappa)}_\ast the arrow printed over "(W_κ)" with the asterisk -->
+    <!-- subscript outside it; \tiota the inverted iota of a description; "not equal" (= with a vertical stroke) is \neq. -->
+
+    <!-- Original: italic heading "Summary of *374." -->
+    <paragraphs xml:id="star-374-summary">
+        <title>Summary of *374</title>
+
+        <p>
+            In this number we prove for any vector what was proved for <m>I_\kappa</m> in <xref ref="star-373" text="custom">*373</xref>,
+            namely that, if <m>\nu</m> is any inductive cardinal not zero, and <m>R</m> is any vector,
+            there is just one member of <m>\nu_\kappa</m> whose <m>\nu</m>th power is <m>R</m>. This one we call the
+            <q>principal</q> <m>\nu</m>th submultiple of <m>R</m>. The proof of its existence is as follows.
+        </p>
+
+        <p>
+            Assume <m>R</m> is a non-zero vector, and <m>Q</m> is a <m>\nu</m>th submultiple of <m>R</m>. (<m>Q</m> exists
+            provided we assume that <m>\kappa</m> is submultipliable.) Let <m>T</m> be the principal <m>\nu</m>th
+            submultiple of <m>I_\kappa</m>, whose existence has been proved at the end of <xref ref="star-373" text="custom">*373</xref>. We
+            wish to prove that there is a <m>\nu</m>th submultiple of <m>R</m> which is a member of <m>\nu_\kappa</m>.
+            By *372·33<!-- XREF: star-372, *372·33 -->, <m>Q</m> is a member of <m>\nu_\kappa</m> if <m>TW_\kappa Q</m>. But if <m>QW_\kappa T</m>, then <m>T</m> must have
+            a last power <m>T^\sigma</m> such that <m>QW_\kappa T^\sigma</m>, and for this value of <m>\sigma</m> we shall therefore
+            have <m>T^{\sigma+1}W_\kappa Q</m>. (We cannot have <m>T^{\sigma+1} = Q</m>, because if <m>Q</m> were a power
+            of <m>T</m>, we should have <m>Q^\nu = I_\kappa</m>, whereas by hypothesis <m>Q^\nu = R</m>.) Now if
+            <m>T^{\sigma+1}W_\kappa Q \,.\, QW_\kappa T^\sigma</m>, the vector <m>\breve{T}^\sigma \mathbin{|} Q</m> must be less than <m>T</m>, <em>i.e.</em> we shall have
+            <m>TW_\kappa (\breve{T}^\sigma \mathbin{|} Q)</m>, and therefore <m>\breve{T}^\sigma \mathbin{|} Q</m> will be a member of <m>\nu_\kappa</m>, by *372·33<!-- XREF: star-372, *372·33 -->.
+            Moreover since <m>T^\nu = I_\kappa</m>, we have <m>(\breve{T}^\sigma \mathbin{|} Q)^\nu = Q^\nu = R</m> by hypothesis. Hence <m>\breve{T}^\sigma \mathbin{|} Q</m> is
+            a <m>\nu</m>th submultiple of <m>R</m> and a member of <m>\nu_\kappa</m>. In virtue of *372·28<!-- XREF: star-372, *372·28 -->, it is the
+            only <m>\nu</m>th submultiple of <m>R</m> which is a member of <m>\nu_\kappa</m>. Thus the existence of
+            the principal <m>\nu</m>th submultiple of any vector is proved, assuming the family
+            concerned to be cyclic and submultipliable.
+        </p>
+
+        <p>
+            We prove also in this number that <m>\nu_\kappa</m> consists of all non-zero vectors
+            not greater than the principal <m>\nu</m>th submultiple of <m>I_\kappa</m>, which is therefore the
+            greatest member of <m>\nu_\kappa</m>; that is, we have
+            <!-- A speck stands below the κ of the last I_κ (PDF 499); not transcribed. -->
+            <md>
+                <mrow>\text{*374·21.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\supset .\, \nu_\kappa = \overleftarrow{(W_\kappa)}_\ast\desc(\tiota R)\,(R \in \nu_\kappa \,.\, R^\nu = I_\kappa)</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule closes the summary (PDF 499). -->
+
+    <!-- Original: *374·1 -->
+    <paragraphs xml:id="star-374-1">
+        <title>*374·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R, Q \in \kappa_\partial \,.\, Q^\nu = R \,.\, T \in \nu_\kappa \,.\, T^\nu = I_\kappa \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad TW_\kappa Q \,.\supset .\, Q \in \nu_\kappa \quad [\text{*372·33}]</mrow>
+            </md>
+        </p>
+        <!-- "adopted": the o is printed broken (PDF 499). -->
+        <p>
+            The above hypothesis is not all necessary for the conclusion, but is
+            adopted because it gives the construction with which we shall be
+            concerned.
+        </p>
+    </paragraphs>
+
+    <!-- page 486 (PDF 500) -->
+    <!-- Original: *374·11 -->
+    <paragraphs xml:id="star-374-11">
+        <title>*374·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*374·1} \,.\, QW_\kappa T \,.\supset .\, (\exists \sigma) \,.\, T^{\sigma+1}W_\kappa Q \,.\, QW_\kappa T^\sigma</mrow>
+            </md>
+        </p>
+        <!-- "min (W_κ)‘" is printed with (W_κ) on the line, not as a subscript of min (PDF 500); kept as printed. -->
+        <!-- "Pot‘T ∈ ν" is printed with ν bare, without a subscript (PDF 500). -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·504·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \in \mathrm{NC\,ind} \,.\supset .\, Q \neq T^\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*373·62·5} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Pot}\desc T \in \nu \,.</mrow>
+                <mrow>\amp [\text{*261·26}] \qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{E}!\, \mathrm{min}\,(W_\kappa)\desc(\mathrm{Pot}\desc T \cap \overleftarrow{W}_\kappa\desc Q) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*372·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *374·12 -->
+    <!-- Specks before "Dem." and after "[*371·25]" (PDF 500) are not part of the text. -->
+    <paragraphs xml:id="star-374-12">
+        <title>*374·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*374·11} \,.\, T^{\sigma+1}W_\kappa Q \,.\, QW_\kappa T^\sigma \,.\, P = \breve{T}^\sigma \mathbin{|} Q \,.\supset .\, P \in \nu_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·23·16} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P \in \kappa_\partial \,.\, T^\sigma \in \kappa_\partial :</mrow>
+                <mrow>\amp [\text{*371·25}] \qquad\qquad\qquad \supset :\, PW_\kappa T \,.\supset .\, P \mathbin{|} T^\sigma W_\kappa T^{\sigma+1} \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, QW_\kappa T^{\sigma+1} :</mrow>
+                <mrow>\amp [\mathrm{Transp} \,.\, \mathrm{Hp}] \qquad\qquad \supset :\, TW_\kappa P :</mrow>
+                <mrow>\amp [\text{*372·33}] \qquad\qquad\qquad \supset :\, P \in \nu_\kappa :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *374·13 -->
+    <paragraphs xml:id="star-374-13">
+        <title>*374·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, R \in \kappa_\partial \,.\supset .\, (\exists P) \,.\, P \in \nu_\kappa \,.\, P^\nu = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*374·1} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp}\,\text{*374·1} \,.\, TW_\kappa Q \,.\supset .\, Q \in \nu_\kappa \,.\, Q^\nu = R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*374·12} \,. \qquad\qquad\ \ \supset \vdash :\, \mathrm{Hp}\,\text{*374·12} \,.\supset .\, P \in \nu_\kappa \,.\, P^\nu = R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*374·11} \,.\supset \vdash :\, \mathrm{Hp}\,\text{*374·1} \,.\supset .\, (\exists P) \,.\, P \in \nu_\kappa \,.\, P^\nu = R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*373·6} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, T \in \nu_\kappa \,.\, T^\nu = I_\kappa \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *374·14 -->
+    <!-- The point of "*374·13" in the first line of the proof is printed broken, like an apostrophe; specks at the -->
+    <!-- start and end of the last line (PDF 500) are not part of the text. -->
+    <paragraphs xml:id="star-374-14">
+        <title>*374·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\supset .\, (\exists P) \,.\, P \in \nu_\kappa \,.\, P^\nu = R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*374·13} \,.\, \text{*373·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, S \in \kappa_\partial \,.\, R = \breve{S} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists T, Q) \,.\, T, Q \in \nu_\kappa \,.\, T^\nu = I_\kappa \,.\, Q^\nu = S \,.\, R = \breve{S} \,.</mrow>
+                <mrow>\amp [\text{*372·27}] \qquad\qquad\quad \supset .\, (\exists T, Q) \,.\, T, Q \in \nu_\kappa \,.\, TW_\kappa Q \,.\, (\breve{Q} \mathbin{|} T)^\nu = \breve{S} = R \,.</mrow>
+                <mrow>\amp [\text{*371·16} \,.\, \text{*372·33}] \supset .\, (\exists T, Q) \,.\, T, Q \in \nu_\kappa \,.\, \breve{Q} \mathbin{|} T \in \nu_\kappa \,.\, (\breve{Q} \mathbin{|} T)^\nu = R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*374·13} \,.\, \text{*373·6} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *374·2 -->
+    <paragraphs xml:id="star-374-2">
+        <title>*374·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\supset .\, \nu_\kappa \cap \hat{P}\,(P^\nu = R) \in 1</mrow>
+                <mrow>\amp [\text{*374·14} \,.\, \text{*372·28}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *374·21 -->
+    <!-- In the proof, a speck stands over the p of "Hp" in (1), and another inside the label (3) (PDF 500); not transcribed. -->
+    <paragraphs xml:id="star-374-21">
+        <title>*374·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\supset .\, \nu_\kappa = \overleftarrow{(W_\kappa)}_\ast\desc(\tiota R)\,(R \in \nu_\kappa \,.\, R^\nu = I_\kappa)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*374·2} \,.\quad\ \ \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, (\tiota R)\,(R \in \nu_\kappa \,.\, R^\nu = I_\kappa) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·33} \,.\quad \supset \vdash :\, \mathrm{Hp} \,.\, R \in \nu_\kappa \,.\, R^\nu = I_\kappa \,.\supset .\, \overleftarrow{(W_\kappa)}_\ast\desc R \subset \nu_\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·152} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \nu_\kappa \,.\, R^\nu = I_\kappa \,.\, P \in \nu_\kappa \,.\supset .\, R^\nu (W_\kappa)_\ast P^\nu \,.</mrow>
+                <mrow>\amp [\text{*372·27}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, R\,(W_\kappa)_\ast P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
