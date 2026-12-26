@@ -38,7 +38,7 @@
             <md>
                 <mrow>\omega_1 = \hat{P}\,\{\overrightarrow{\mathrm{less}}\desc P = (\aleph_0)_r \cup \Omega\,\mathrm{fin}\} \quad \mathrm{Df}.</mrow>
             </md>
-            By *254·401<!-- XREF: star-254, *254·401 --> it follows immediately that if <m>P \in \omega_1</m>, <m>P</m> is a well-ordered
+            By <xref ref="star-254-401" text="custom">*254·401</xref> it follows immediately that if <m>P \in \omega_1</m>, <m>P</m> is a well-ordered
             series and <m>\omega_1</m> is its ordinal number (<xref ref="star-265-11" text="custom">*265·11</xref>). Hence <m>\omega_1</m> is an ordinal number
             (<xref ref="star-265-12" text="custom">*265·12</xref>), though we need the axiom of infinity to show that <m>\omega_1</m> exists.
         </p>

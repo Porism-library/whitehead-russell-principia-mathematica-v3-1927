@@ -123,7 +123,7 @@
             From what was proved earlier we know that, assuming <m>P \in \Omega</m>, we have
             <m>\mathrm{D}\desc P_{\mathrm{pr}} \subset \omega</m> (<xref ref="star-264-401" text="custom">*264·401</xref>); if <m>P</m> has no last term, <m>C\desc P_{\mathrm{pr}} \subset \omega</m>; if <m>P</m> is infinite and
             has a last term, <m>B\desc\breve{P}_{\mathrm{pr}}</m> is finite, and if the last term of <m>P</m> belongs to <m>C\desc\nabla\desc P</m>,
-            <m>B\desc\breve{P}_{\mathrm{pr}} = \dot{\Lambda}</m>. Hence, using *251·63<!-- XREF: star-251, *251·63 -->, which assures us that, in virtue of
+            <m>B\desc\breve{P}_{\mathrm{pr}} = \dot{\Lambda}</m>. Hence, using <xref ref="star-251-63" text="custom">*251·63</xref>, which assures us that, in virtue of
             <xref ref="star-264-36" text="custom">*264·36</xref> above, if <m>C\desc P_{\mathrm{pr}} \subset \omega</m>, <m>\Sigma\desc P_{\mathrm{pr}}</m> is a multiple of <m>\omega</m>, we find (<xref ref="star-264-44" text="custom">*264·44</xref>) that
             every well-ordered series has an ordinal number of the form <m>(\alpha \mathbin{\dot{\times}} \omega) \dot{+} \beta</m>,
             where <m>\alpha</m> and <m>\beta</m> may be any ordinals, including <m>0_r</m> and <m>\dot{1}</m> (putting <m>\dot{1} \mathbin{\dot{\times}} \alpha = \alpha</m> to

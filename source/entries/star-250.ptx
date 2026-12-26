@@ -1195,7 +1195,7 @@
 
     <p>
         This proposition is used in proving that the series of ordinals in order of
-        magnitude is well-ordered (*256·3<!-- XREF: star-256, *256·3 -->). We prove first that if <m>P \in \Omega</m>, the
+        magnitude is well-ordered (<xref ref="star-256-3" text="custom">*256·3</xref>). We prove first that if <m>P \in \Omega</m>, the
         ordinals up to and including <m>\mathrm{Nr}\desc P</m> are well-ordered; thence, by the above
         proposition, it follows that the whole series of ordinals is well-ordered.
     </p>

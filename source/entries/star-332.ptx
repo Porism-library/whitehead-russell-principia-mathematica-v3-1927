@@ -18,7 +18,7 @@
         <title>Summary of *332</title>
 
         <p>
-            We saw at the end of the last number (*331·56<!-- XREF: star-331, *331·56 -->) that any power of a
+            We saw at the end of the last number (<xref ref="star-331-56" text="custom">*331·56</xref>) that any power of a
             member of <m>\kappa_\iota</m> is contained in a member of <m>\kappa_\iota</m>. When a relation is contained
             in a member of <m>\kappa_\iota</m>, we call this member the <q>representative</q> of the relation
             in the family. For purposes connected with the application of ratio, the
@@ -26,7 +26,7 @@
             relation concerned is a power of a member of <m>\kappa_\iota</m>. By the definition of ratio
             (<xref ref="star-303-01" text="custom">*303·01</xref>), we shall have <m>L\,(\rho/\sigma)\,M</m> if <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> and <m>\rho \mathrel{\mathrm{Prm}} \sigma</m>. Now if <m>L^\sigma</m>
             and <m>M^\rho</m> each have a representative, then they must have the <em>same</em> representative
-            if <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> (by *331·42<!-- XREF: star-331, *331·42 -->). Hence we are enabled to substitute an equality
+            if <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> (by <xref ref="star-331-42" text="custom">*331·42</xref>). Hence we are enabled to substitute an equality
             for <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho</m> in dealing with ratios of members of <m>\kappa_\iota</m>. The elementary
             properties of representatives are dealt with in the present number.
         </p>

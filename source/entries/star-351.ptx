@@ -92,7 +92,7 @@
             It will be observed that the hypothesis <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m> is satisfied if <m>\kappa</m> is a group,
             though it may also be satisfied when <m>\kappa</m> is not a group. Since a transitive
             connected family is a group, a transitive connected family always satisfies
-            <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m>, as has been proved already (*334·132<!-- XREF: star-334, *334·132 -->).
+            <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m>, as has been proved already (<xref ref="star-334-132" text="custom">*334·132</xref>).
         </p>
     </paragraphs>
     <!-- A short rule separates the summary from the definition and propositions. -->

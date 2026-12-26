@@ -33,7 +33,7 @@
         </p>
 
         <p>
-            In virtue of *253·46<!-- XREF: star-253, *253·46 -->, if <m>P, Q \in \Omega</m>, <m>P_{\mathrm{sm}} \in 1 \to \mathrm{Cls}</m> (<xref ref="star-254-22" text="custom">*254·22</xref>) and
+            In virtue of <xref ref="star-253-46" text="custom">*253·46</xref>, if <m>P, Q \in \Omega</m>, <m>P_{\mathrm{sm}} \in 1 \to \mathrm{Cls}</m> (<xref ref="star-254-22" text="custom">*254·22</xref>) and
             <!-- The D of D'Q_s is printed italic here (a wrong fount); written as the roman D of the domain. -->
             <m>P_{\mathrm{sm}} \restriction \mathrm{D}\desc Q_\varsigma \in 1 \to 1</m> (<xref ref="star-254-222" text="custom">*254·222</xref>). Thus if <m>S</m> is any proper section of <m>Q</m> which
             is similar to some proper section of <m>P_\varsigma</m>, the proper section of <m>P</m> to which
@@ -49,7 +49,7 @@
             <md>
                 <mrow>P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma \mathrel{\mathrm{smor}} Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma,</mrow>
             </md>
-            <em>i.e.</em> by *253·25<!-- XREF: star-253, *253·25 -->,
+            <em>i.e.</em> by <xref ref="star-253-25" text="custom">*253·25</xref>,
             <md>
                 <mrow>P \mathrel{\mathrm{smor}} Q \qquad (\text{*254·31}).</mrow>
             </md>
@@ -860,7 +860,7 @@
         <md>
             <mrow>(Q_\varsigma \fieldlim \mathrm{D}\desc Q_\varsigma) \mathrel{\mathrm{smor}} (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma),</mrow>
         </md>
-        whence, by *253·25<!-- XREF: star-253, *253·25 -->,
+        whence, by <xref ref="star-253-25" text="custom">*253·25</xref>,
         <md>
             <mrow>Q \mathrel{\mathrm{smor}} P.</mrow>
         </md>
