@@ -2,7 +2,454 @@
 <!-- Original: *351. Submultipliable families -->
 <chapter xml:id="star-351" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Submultipliable families</title>
-    <p>
-        Not yet transcribed (printed pages 418-422).
-    </p>
+    <!-- page 418 (PDF 432) -->
+    <!-- The scan prints the heading "*351. SUBMULTIPLIABLE FAMILIES." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, PreTeXt -->
+    <!-- numbers none of them), as in star-330 to star-337.  References inside the formulae (the hints of a proof) are -->
+    <!-- kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM}; subm, ap, conx, sr, comp, semi Ded, NC ind, rep, Pot, Cnv, Hp, Prop, Infin ax -->
+    <!-- upright.  The hook printed like a square bracket, with a barb at the top and a foot ("X [ \kappa_\iota\desc L"), -->
+    <!-- is \fieldlim, as star-303 and star-336 read that glyph; the hook with a single barb at the top in -->
+    <!-- "I \restriction s\desc\convdom\pdesc\kappa" (PDF 433, 434, 436) is \restriction.  "Not equal" (= with a vertical -->
+    <!-- stroke) is \neq.  The subscript s of the ratio operations is italic (\mathbin{+_s}, \mathbin{-_s}, -->
+    <!-- \mathbin{\times_s}); the subscript c of the cardinal operations is upright (\times_{\mathrm{c}}). -->
+
+    <!-- Original: italic heading "Summary of *351." -->
+    <paragraphs xml:id="star-351-summary">
+        <title>Summary of *351</title>
+
+        <p>
+            A <q>submultipliable</q> family is one in which any vector can be divided
+            into <m>\nu</m> equal parts (where <m>\nu</m> is any inductive cardinal other than 0), <em>i.e.</em> in
+            which, if <m>R \in \kappa</m>, there is a vector <m>S</m> which is a member of <m>\kappa</m> and is such that
+            <m>S^\nu = R</m>. The definition is
+            <md>
+                <mrow>\amp \text{*351·01.}\quad \mathit{FM}\,\mathrm{subm} =</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mathit{FM} \cap \hat{\kappa}\,\{R \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset_{R, \nu} .\, (\exists S) \,.\, S \in \kappa \,.\, R = S^\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            In open families, such as we are considering in this Section, <m>S</m> will be unique
+            when <m>R</m> and <m>\nu</m> are given. But in cyclic families, as we shall show in
+            <xref ref="part-6-section-d" text="custom">Section D</xref>, there will be <m>\nu</m> values of <m>S</m>. For example, let <m>\kappa</m> be a family of
+            angles. Then the vector-angle <m>2\mu\pi/\nu</m> has its <m>\nu</m>th power equal to <m>2\pi</m> for any
+            integral value of <m>\mu</m>, since <m>2\mu\pi</m> is the same vector as <m>2\pi</m>; and <m>2\mu\pi/\nu</m> has <m>\nu</m>
+            different values, since, considered as a vector, any angle <m>\theta</m> is identical with
+            <m>\theta + 2\pi</m>. In the present Section, however, these complications are excluded,
+            owing to the fact that we confine our attention to open families.
+        </p>
+
+        <p>
+            In virtue of <xref ref="star-337-27" text="custom">*337·27</xref>, a family is submultipliable if it is serial and
+            <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial</m> is compact and semi-Dedekindian (<xref ref="star-351-11" text="custom">*351·11</xref>).
+        </p>
+
+        <p>
+            When <m>\kappa</m> is a family which is open, connected, and submultipliable, if
+            <m>L \in \kappa_\iota</m> and <m>\mu \in \mathrm{NC\,ind} - \iota\desc 0</m>, we have
+            <md>
+                <mrow>(\exists M) \,.\, M \in \kappa_\iota \,.\, \mathrm{rep}_\kappa\desc M^\mu = L \qquad (\text{*351·2}).</mrow>
+            </md>
+            Hence if <m>X</m> is any ratio (excluding <m>\infty_q</m>, now and always henceforth), we
+            have
+            <md>
+                <mrow>\mathrm{E}!\, X \fieldlim \kappa_\iota\desc L \qquad (\text{*351·21}).</mrow>
+            </md>
+            In order to obtain the same result for <m>\kappa</m>, we have to assume that all powers
+            of members of <m>\kappa</m> are members of <m>\kappa</m> (<xref ref="star-351-22" text="custom">*351·22</xref>), but we can obtain the same
+            result for <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m> without this assumption (<xref ref="star-351-221" text="custom">*351·221</xref>), because of <xref ref="star-331-54" text="custom">*331·54</xref>,
+            which shows that in any connected family all powers of members of <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>
+            are members of <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>.
+        </p>
+
+        <p>
+            In virtue of the above propositions, the propositions on products and
+            sums of ratios, which in <xref ref="star-350" text="custom">*350</xref> only stated inclusions, now state identities.
+            Thus if <m>X, Y \in C\desc H'</m>, we have
+            <md>
+                <mrow>\amp (X \fieldlim \kappa_\iota) \mathbin{|} (Y \fieldlim \kappa_\iota) = (X \mathbin{\times_s} Y) \fieldlim \kappa_\iota \amp\amp (\text{*351·31}),</mrow>
+                <mrow>\amp \mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc L)\} = (X \mathbin{+_s} Y) \fieldlim \kappa_\iota\desc L \amp\amp (\text{*351·42}),</mrow>
+            </md>
+            <!-- page 419 (PDF 433) -->
+            where <m>L \in \kappa_\iota</m>; also
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc \breve{L})\} = (X \mathbin{-_s} Y) \fieldlim \kappa_\iota\desc L \qquad (\text{*351·45}).</mrow>
+            </md>
+        </p>
+
+        <!-- "s\desc Pot\pdesc\kappa" in the second line: a speck stands between "Pot" and the inverted commas (PDF 433); not transcribed. -->
+        <p>
+            The corresponding propositions for ratios confined to <m>\kappa</m> instead of to <m>\kappa_\iota</m>
+            require the additional hypothesis <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m>, because this hypothesis is
+            required in <xref ref="star-351-22" text="custom">*351·22</xref>; on the other hand, in the analogue of <xref ref="star-351-42" text="custom">*351·42</xref> <q><m>\mathrm{rep}_\kappa</m></q>
+            does not appear, and we have (with the above hypothesis)
+            <md>
+                <mrow>(X \fieldlim \kappa\desc R) \mathbin{|} (Y \fieldlim \kappa\desc R) = (X \mathbin{+_s} Y) \fieldlim \kappa\desc R \qquad (\text{*351·43}),</mrow>
+            </md>
+            where <m>R \in \kappa</m>. For ratios confined to <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m> instead of to <m>\kappa</m>, the
+            corresponding result can be proved without the hypothesis <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m> (<xref ref="star-351-431" text="custom">*351·431</xref>).
+            It will be observed that the hypothesis <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m> is satisfied if <m>\kappa</m> is a group,
+            though it may also be satisfied when <m>\kappa</m> is not a group. Since a transitive
+            connected family is a group, a transitive connected family always satisfies
+            <m>s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa</m>, as has been proved already (*334·132<!-- XREF: star-334, *334·132 -->).
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definition and propositions. -->
+
+    <!-- Original: *351·01 -->
+    <paragraphs xml:id="star-351-01">
+        <title>*351·01</title>
+        <p>
+            <md>
+                <mrow>\amp \mathit{FM}\,\mathrm{subm} =</mrow>
+                <mrow>\amp \qquad\qquad \mathit{FM} \cap \hat{\kappa}\,\{R \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset_{R, \nu} .\, (\exists S) \,.\, S \in \kappa \,.\, R = S^\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·1 -->
+    <paragraphs xml:id="star-351-1">
+        <title>*351·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{subm} \,.\equiv :\, \kappa \in \mathit{FM} :\, R \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset_{R, \nu} .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists S) \,.\, S \in \kappa \,.\, R = S^\nu \qquad [(\text{*351·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·101 -->
+    <paragraphs xml:id="star-351-101">
+        <title>*351·101</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \exists!\, \mathit{FM}\,\mathrm{subm} \,.\supset .\, \mathrm{Infin\,ax} \qquad [\text{*351·1} \,.\, \text{*301·16} \,.\, \text{*300·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·11 -->
+    <paragraphs xml:id="star-351-11">
+        <title>*351·11</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial \in \mathrm{comp} \cap \mathrm{semi\,Ded} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{subm}</mrow>
+                <mrow>\amp [\text{*337·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·2 -->
+    <paragraphs xml:id="star-351-2">
+        <title>*351·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\supset :\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists M) \,.\, M \in \kappa_\iota \,.\, \mathrm{rep}_\kappa\desc M^\mu = L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, Q, R \in \kappa \,.\, L = \breve{Q} \mathbin{|} R \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\exists S, T) \,.\, S, T \in \kappa \,.\, Q = S^\mu \,.\, R = T^\mu \,.</mrow>
+                <mrow>\amp [\text{*332·53}] \quad \supset .\, (\exists S, T) \,.\, S, T \in \kappa \,.\, L = \mathrm{rep}_\kappa\desc(\breve{S} \mathbin{|} T)^\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·21 -->
+    <!-- Line (2): a speck like a comma stands below and after "Hp" (PDF 433); read as "Hp . \mu = 0". -->
+    <paragraphs xml:id="star-351-21">
+        <title>*351·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*351·2} \,.\, X \in C\desc H' \,.\, L \in \kappa_\iota \,.\supset .\, \mathrm{E}!\, X \fieldlim \kappa_\iota\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·2} \,.\, \text{*332·61} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, X = \mu/\nu \,.\supset .\, (\exists M) \,.\, M \in \kappa_\iota \,.\, \mathrm{rep}_\kappa\desc M^\mu = \mathrm{rep}_\kappa\desc L^\nu \,.</mrow>
+                <mrow>\amp [\text{*350·41·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{E}!\, X \fieldlim \kappa_\iota\desc L \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·34} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu = 0 \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, X = \mu/\nu \,.\supset .\, X \fieldlim \kappa_\iota\desc L = I \restriction s\desc\convdom\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 420 (PDF 434) -->
+    <!-- Original: *351·22 -->
+    <!-- A stray dot stands in the middle of the page beside the second line of the Dem. (PDF 434); not transcribed. -->
+    <paragraphs xml:id="star-351-22">
+        <title>*351·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*351·2} \,.\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \,.\, X \in C\desc H' \,.\, R \in \kappa \,.\supset .\, \mathrm{E}!\, X \fieldlim \kappa\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\supset .\, R^\mu \in \kappa \,.</mrow>
+                <mrow>\amp [\text{*351·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \kappa \,.\, R^\mu = S^\nu \,.</mrow>
+                <mrow>\amp [\text{*350·4}.\text{*331·12}] \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists S) \,.\, S \in \kappa \,.\, S\,(\mu/\nu)\,R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*350·521} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·221 -->
+    <!-- A speck stands over the sign of equality in "\lambda = \kappa \cup ..." (PDF 434); read as "=", as *351·411 and *351·431 print it. -->
+    <paragraphs xml:id="star-351-221">
+        <title>*351·221</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·2} \,.\, X \in C\desc H' \,.\, \lambda = \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, R \in \lambda \,.\supset .\, \mathrm{E}!\, X \fieldlim \lambda\desc R</mrow>
+                <mrow>\amp \qquad\qquad [\text{Proof as in *351·22, using *331·54}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·3 -->
+    <!-- The bar of the relative product in the statement is broken, like a semicolon (PDF 434); read as "|". -->
+    <paragraphs xml:id="star-351-3">
+        <title>*351·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·2} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \{(\mu/1) \fieldlim \kappa_\iota\} \mathbin{|} \{(1/\nu) \fieldlim \kappa_\iota\} = (\mu/\nu) \fieldlim \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad L\, \{(\mu/\nu) \fieldlim \kappa_\iota\}\, N \,.\equiv .\, L, N \in \kappa_\iota \,.\, \mathrm{rep}_\kappa\desc L^\nu = \mathrm{rep}_\kappa\desc N^\mu \,.</mrow>
+                <mrow>\amp [\text{*351·2}] \quad \equiv .\, (\exists M) \,.\, L, M, N \in \kappa_\iota \,.\, L = \mathrm{rep}_\kappa\desc M^\mu \,.\, \mathrm{rep}_\kappa\desc L^\nu = \mathrm{rep}_\kappa\desc N^\mu \,.</mrow>
+                <mrow>\amp [\text{*333·24}] \equiv .\, (\exists M) \,.\, L, M, N \in \kappa_\iota \,.\, L = \mathrm{rep}_\kappa\desc M^\mu \,.\, \mathrm{rep}_\kappa\desc M^{\mu \times_{\mathrm{c}} \nu} = \mathrm{rep}_\kappa\desc N^\mu \,.</mrow>
+                <mrow>\amp [\text{*333·44}] \equiv .\, (\exists M) \,.\, L, M, N \in \kappa_\iota \,.\, L = \mathrm{rep}_\kappa\desc M^\mu \,.\, \mathrm{rep}_\kappa\desc M^\nu = \mathrm{rep}_\kappa\desc N \,.</mrow>
+                <mrow>\amp [\text{*350·41}] \equiv .\, (\exists M) \,.\, L\, \{(\mu/1) \fieldlim \kappa_\iota\}\, M \,.\, M\, \{(1/\nu) \fieldlim \kappa_\iota\}\, N \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·34} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mu = 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad L\, \{(\mu/\nu) \fieldlim \kappa_\iota\}\, N \,.\equiv .\, L = I \restriction s\desc\convdom\pdesc\kappa \,.\, N \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*350·34} \,.\, \text{*351·21} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, \mu = 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad L\, \{(\mu/1) \fieldlim \kappa_\iota\} \mathbin{|} \{(1/\nu) \fieldlim \kappa_\iota\}\, N \,.\equiv .\, L = I \restriction s\desc\convdom\pdesc\kappa \,.\, N \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·31 -->
+    <paragraphs xml:id="star-351-31">
+        <title>*351·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·2} \,.\, X, Y \in C\desc H' \,.\supset .\, (X \fieldlim \kappa_\iota) \mathbin{|} (Y \fieldlim \kappa_\iota) = (X \mathbin{\times_s} Y) \fieldlim \kappa_\iota</mrow>
+                <mrow>\amp \qquad\qquad [\text{Proof as in *350·6, using *351·3 instead of *350·53}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·4 -->
+    <!-- Line (3): a speck stands over the s of "+_s" (PDF 434); not transcribed. -->
+    <paragraphs xml:id="star-351-4">
+        <title>*351·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc[\{(\mu/\nu) \fieldlim \kappa_\iota\desc L\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa_\iota\desc L\}] = (\mu/\nu \mathbin{+_s} \rho/\sigma) \fieldlim \kappa_\iota\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, M = (\mu/\nu) \fieldlim \kappa_\iota\desc L \,.\supset .\, \mathrm{rep}_\kappa\desc M^\nu = \mathrm{rep}_\kappa\desc L^\mu \,.</mrow>
+                <mrow>\amp [\text{*333·44}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{rep}_\kappa\desc M^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc L^{\mu \times_{\mathrm{c}} \sigma} \tag{1}</mrow>
+                <mrow>\amp \text{Similarly}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, N = (\rho/\sigma) \fieldlim \kappa_\iota\desc L \,.\supset .\, \mathrm{rep}_\kappa\desc N^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc L^{\nu \times_{\mathrm{c}} \rho} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*333·34} \,.\, \text{*332·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, \mathrm{Hp}\,(2) \,.\supset .\, \mathrm{rep}_\kappa\desc(M \mathbin{|} N)^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc\{L^{(\mu \times_{\mathrm{c}} \sigma)} \mathbin{|} L^{(\nu \times_{\mathrm{c}} \rho)}\} \,.</mrow>
+                <mrow>\amp [\text{*301·23}.\text{*333·24}] \quad \supset .\, \{\mathrm{rep}_\kappa\desc(M \mathbin{|} N)\}^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc L^{(\mu \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho)} \,.</mrow>
+                <mrow>\amp [\text{*306·14}.\text{*350·41}] \quad \supset .\, \mathrm{rep}_\kappa\desc(M \mathbin{|} N) = (\mu/\nu \mathbin{+_s} \rho/\sigma) \fieldlim \kappa_\iota\desc L \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*351·21} \,.\, \text{*350·34} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 421 (PDF 435) -->
+    <!-- Original: *351·41 -->
+    <!-- Statement, last line: the final kappa is damaged, with a tail below it (PDF 435); read as \kappa. -->
+    <paragraphs xml:id="star-351-41">
+        <title>*351·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R \in \kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \{(\mu/\nu) \fieldlim \kappa\desc R\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa\desc R\} = (\mu/\nu \mathbin{+_s} \rho/\sigma) \fieldlim \kappa\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·21·22} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu/\nu) \fieldlim \kappa\desc R = (\mu/\nu) \fieldlim \kappa_\iota\desc R \,.\, (\rho/\sigma) \fieldlim \kappa\desc R = (\rho/\sigma) \fieldlim \kappa_\iota\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*332·241} \,.\, \text{*331·24·33} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \{(\mu/\nu) \fieldlim \kappa\desc R\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa\desc R\} = \mathrm{rep}_\kappa\desc[\{(\mu/\nu) \fieldlim \kappa_\iota\desc R\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa_\iota\desc R\}]</mrow>
+                <mrow>\amp [\text{*351·4}.(1)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\mu/\nu \mathbin{+_s} \rho/\sigma) \fieldlim \kappa\desc R :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·411 -->
+    <paragraphs xml:id="star-351-411">
+        <title>*351·411</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·4} \,.\, \lambda = \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, S \in \lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \{(\mu/\nu) \fieldlim \lambda\desc S\} \mathbin{|} \{(\rho/\sigma) \fieldlim \lambda\desc S\} = (\mu/\nu \mathbin{+_s} \rho/\sigma) \fieldlim \lambda\desc S</mrow>
+                <mrow>\amp \qquad\qquad [\text{Proof as in *351·41, using *331·54}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·42 -->
+    <paragraphs xml:id="star-351-42">
+        <title>*351·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, X, Y \in C\desc H' \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc L)\} = (X \mathbin{+_s} Y) \fieldlim \kappa_\iota\desc L \qquad [\text{*351·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·43 -->
+    <paragraphs xml:id="star-351-43">
+        <title>*351·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \,.\, X, Y \in C\desc H' \,.\, R \in \kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (X \fieldlim \kappa\desc R) \mathbin{|} (Y \fieldlim \kappa\desc R) = (X \mathbin{+_s} Y) \fieldlim \kappa\desc R \qquad [\text{*351·41}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·431 -->
+    <paragraphs xml:id="star-351-431">
+        <title>*351·431</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·42} \,.\, \lambda = \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, S \in \lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (X \fieldlim \lambda\desc S) \mathbin{|} (Y \fieldlim \lambda\desc S) = (X \mathbin{+_s} Y) \fieldlim \lambda\desc S \qquad [\text{*351·411}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·44 -->
+    <!-- Dem., second line of (2): the two bars of the relative product on the left are broken (like an apostrophe and -->
+    <!-- a semicolon), and one on the right likewise (PDF 435); all read as "|".  In "\mathrm{Hp}\,(1)" of the line -->
+    <!-- before (3) the p is damaged. -->
+    <paragraphs xml:id="star-351-44">
+        <title>*351·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, (\rho/\sigma)\, H'\, (\mu/\nu) \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc[\{(\mu/\nu) \fieldlim \kappa_\iota\desc L\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa_\iota\desc \breve{L}\}] = (\mu/\nu \mathbin{-_s} \rho/\sigma) \fieldlim \kappa_\iota\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \text{As in *351·4,}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, M = (\mu/\nu) \fieldlim \kappa_\iota\desc L \,.\, N = (\rho/\sigma) \fieldlim \kappa_\iota\desc \breve{L} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \{\mathrm{rep}_\kappa\desc(M \mathbin{|} N)\}^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc\{L^{\mu \times_{\mathrm{c}} \sigma} \mathbin{|} \breve{L}^{\nu \times_{\mathrm{c}} \rho}\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·23} \,.\, \text{*308·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \tau = (\mu \times_{\mathrm{c}} \sigma) -_{\mathrm{c}} (\nu \times_{\mathrm{c}} \rho) \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc\{L^{\mu \times_{\mathrm{c}} \sigma} \mathbin{|} \breve{L}^{\nu \times_{\mathrm{c}} \rho}\} = \mathrm{rep}_\kappa\desc\{L^\tau \mathbin{|} L^{\nu \times_{\mathrm{c}} \rho} \mathbin{|} \breve{L}^{\nu \times_{\mathrm{c}} \rho}\}</mrow>
+                <mrow>\amp [\text{*72·59}.\text{*332·25}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{rep}_\kappa\desc L^\tau \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*350·41} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, \mathrm{Hp}\,(2) \,.\supset .\, \mathrm{rep}_\kappa\desc(M \mathbin{|} N) = \{\tau/(\nu \times_{\mathrm{c}} \sigma)\} \fieldlim \kappa_\iota\desc L \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*308·24} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 422 (PDF 436) -->
+    <!-- Original: *351·441 -->
+    <!-- A speck stands over the D of "Dem." (PDF 436); not transcribed. -->
+    <paragraphs xml:id="star-351-441">
+        <title>*351·441</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, (\mu/\nu)\, H'\, (\rho/\sigma) \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc[\{(\mu/\nu) \fieldlim \kappa_\iota\desc L\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa_\iota\desc \breve{L}\}] = (\mu/\nu \mathbin{-_s} \rho/\sigma) \fieldlim \kappa_\iota\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*332·15} \,.\, \text{*303·19} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{rep}_\kappa\desc[\{(\mu/\nu) \fieldlim \kappa_\iota\desc L\} \mathbin{|} \{(\rho/\sigma) \fieldlim \kappa_\iota\desc \breve{L}\}] =</mrow>
+                <mrow>\amp \qquad\qquad\qquad \mathrm{Cnv}\desc\mathrm{rep}_\kappa\desc[\{(\rho/\sigma) \fieldlim \kappa_\iota\desc L\} \mathbin{|} \{(\mu/\nu) \fieldlim \kappa_\iota\desc \breve{L}\}]</mrow>
+                <mrow>\amp [\text{*351·44}] = \mathrm{Cnv}\desc(\rho/\sigma \mathbin{-_s} \mu/\nu) \fieldlim \kappa_\iota\desc L</mrow>
+                <mrow>\amp [\text{*303·19}] = (\rho/\sigma \mathbin{-_s} \mu/\nu) \fieldlim \kappa_\iota\desc \breve{L}</mrow>
+                <mrow>\amp [\text{*308·21}] = (\mu/\nu \mathbin{-_s} \rho/\sigma) \fieldlim \kappa_\iota\desc L :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·45 -->
+    <paragraphs xml:id="star-351-45">
+        <title>*351·45</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, X, Y \in C\desc H' \,.\, L \in \kappa_\iota \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc \breve{L})\} = (X \mathbin{-_s} Y) \fieldlim \kappa_\iota\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·21} \,.\, \text{*350·34} \,.\, \text{*308·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X = Y \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad \mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc \breve{L})\} = I \restriction s\desc\convdom\pdesc\kappa = (X \mathbin{-_s} Y) \fieldlim \kappa_\iota\desc L \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*351·44·441} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·46 -->
+    <!-- Last line of the Dem.: the P of "Prop" is broken, like "Frop" (PDF 436). -->
+    <paragraphs xml:id="star-351-46">
+        <title>*351·46</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{subm}\,\mathrm{conx} \,.\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \,.\, X, Y \in C\desc H' \,.\, R \in \kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\mathrm{Cnv}\desc Y \fieldlim \kappa\desc R) \mathbin{|} (X \fieldlim \kappa\desc R) \in \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, X \fieldlim \kappa\desc R \in \kappa \,.\, Y \fieldlim \kappa\desc R \in \kappa \,.</mrow>
+                <mrow>\amp [\text{*37·62}] \qquad\qquad\qquad\quad \supset .\, X \fieldlim \kappa\desc R \in \kappa \,.\, \mathrm{Cnv}\desc Y \fieldlim \kappa\desc R \in \mathrm{Cnv}\pdesc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *351·47 -->
+    <!-- "(X [ \kappa\desc R)": the inverted comma is broken and looks like an opening parenthesis (PDF 436); read as \desc, -->
+    <!-- as the bracketing requires and as *351·46 prints the same term. -->
+    <paragraphs xml:id="star-351-47">
+        <title>*351·47</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*351·46} \,.\supset .\, (\mathrm{Cnv}\desc Y \fieldlim \kappa\desc R) \mathbin{|} (X \fieldlim \kappa\desc R) = (X \mathbin{-_s} Y) \fieldlim \kappa_\iota\desc R</mrow>
+                <mrow>\amp \qquad\qquad [\text{*351·45·46}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
