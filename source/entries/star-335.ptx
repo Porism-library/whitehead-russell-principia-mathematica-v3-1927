@@ -2,7 +2,343 @@
 <!-- Original: *335. Initial families -->
 <chapter xml:id="star-335" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Initial families</title>
-    <p>
-        Not yet transcribed (printed pages 390-392).
-    </p>
+    <!-- page 390 (PDF 404) -->
+    <!-- The scan prints the heading "*335. INITIAL FAMILIES." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-330 to star-333.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM} (as star-333); init, conx, connex, asym, trs, trans, Rl, Cnv, Ser, Hp, Prop upright; -->
+    <!-- the converse of iota (an iota with a breve over it) \breve{\iota}; the dotted s \dot{s}, with the arrow over -->
+    <!-- "\dot{s}\desc\kappa" as in star-331; the C with a point inside \mathrel{\dot{\subset}} (as star-333); the relative -->
+    <!-- product with two commas below \dblop{|} (as star-330); the stroke with a barb at the top and at the foot in -->
+    <!-- "(+_s X) ... C'H'" (summary) \fieldlim; the hook with its barb at the top right in "D \restriction \kappa" -->
+    <!-- (*335·26) \restriction; "not equal" (= with a vertical stroke) \neq. -->
+
+    <!-- Original: italic heading "Summary of *335." -->
+    <paragraphs xml:id="star-335-summary">
+        <title>Summary of *335</title>
+
+        <p>
+            A family of vectors may or may not have a point in its field which is a
+            starting-point but not an end-point of non-zero vectors. For example, the
+            family of which a member is <m>(+_s X) \fieldlim C\desc H'</m>, where <m>X \in C\desc H'</m>, has such a point
+            in its field, namely <m>0_q</m>; but the family of which a member is <m>(+_s X) \fieldlim C\desc H</m>,
+            where <m>X \in C\desc H'</m>, has no such point in its field, and no more has the family of
+            which a member is <m>(+_g X) \fieldlim C\desc H_g</m>, where <m>X \in C\desc H'</m>. If such a point exists, it
+            is a member of <m>s\desc\convdom\pdesc\kappa</m> but not of <m>s\desc\mathrm{D}\pdesc\kappa_\partial</m>. Such a point, if it is also a connected
+            point, must be unique, <em>i.e.</em> we have
+            <md>
+                <mrow>\text{*335·12.}\quad \vdash :\, \kappa \in \mathit{FM} \,.\supset .\, \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial \in 0 \cup 1</mrow>
+            </md>
+        </p>
+
+        <p>
+            When <m>\mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial</m> exists, we call its only member <q>the initial point
+            of <m>\kappa</m>,</q> putting
+            <md>
+                <mrow>\text{*335·01.}\quad \mathrm{init}\desc\kappa = \breve{\iota}\desc(\mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            If the initial point of <m>\kappa</m> exists, we call <m>\kappa</m> an <q>initial</q> family; thus we put
+            <md>
+                <mrow>\text{*335·02.}\quad \mathit{FM}\,\mathrm{init} = \mathit{FM} \cap \convdom\desc\mathrm{init} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            An initial family is asymmetrical (<xref ref="star-335-16" text="custom">*335·16</xref>) and transitive (<xref ref="star-335-18" text="custom">*335·18</xref>), and
+            forms a group (<xref ref="star-335-17" text="custom">*335·17</xref>); and if its initial point is a member of <m>p\desc C\pdesc\kappa_\iota</m>, it is a
+            serial family (<xref ref="star-335-3" text="custom">*335·3</xref>).
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *335·01 -->
+    <paragraphs xml:id="star-335-01">
+        <title>*335·01</title>
+        <p>
+            <md>
+                <mrow>\mathrm{init}\desc\kappa = \breve{\iota}\desc(\mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·02 -->
+    <paragraphs xml:id="star-335-02">
+        <title>*335·02</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{init} = \mathit{FM} \cap \convdom\desc\mathrm{init} \qquad\quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·11 -->
+    <!-- Line (3): the second term prints the \partial full size on the line after \kappa, not as a subscript (PDF 404, -->
+    <!-- zoomed at 600 dpi); kept as printed.  Elsewhere the entry prints \kappa_\partial. -->
+    <paragraphs xml:id="star-335-11">
+        <title>*335·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, a \in \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial \,.\supset .\, s\desc\convdom\pdesc\kappa = \overrightarrow{\dot{s}\desc\kappa}\desc a \,.\, \iota\desc a = \overleftarrow{\dot{s}\desc\kappa}\desc a</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*41·43} \,.\, \text{*33·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{\dot{s}\desc\kappa_\partial}\desc a = \Lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·23·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{\dot{s}\desc\kappa}\desc a = \overleftarrow{\dot{s}\desc\kappa_\partial}\desc a \cup \iota\desc a \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·1·23·22} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, s\desc\convdom\pdesc\kappa = \overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa\partial}\desc a \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 391 (PDF 405) -->
+    <!-- Original: *335·12 -->
+    <paragraphs xml:id="star-335-12">
+        <title>*335·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\supset .\, \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial \in 0 \cup 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*335·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a, b \in \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial \,.\supset .\, b \in \overrightarrow{\dot{s}\desc\kappa}\desc a \,.</mrow>
+                <mrow>\amp [\text{*32·182}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, a \in \overleftarrow{\dot{s}\desc\kappa}\desc b \,.</mrow>
+                <mrow>\amp [\text{*335·11}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, a = b :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·13 -->
+    <paragraphs xml:id="star-335-13">
+        <title>*335·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM} \,.\supset :\, \mathrm{E}!\, \mathrm{init}\desc\kappa \,.\equiv .\, \exists!\, \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial</mrow>
+                <mrow>\amp [\text{*335·12} \,.\, (\text{*335·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·14 -->
+    <paragraphs xml:id="star-335-14">
+        <title>*335·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\equiv .\, \kappa \in \mathit{FM} \,.\, \exists!\, \mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial \quad [\text{*335·13} \,.\, (\text{*335·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·15 -->
+    <paragraphs xml:id="star-335-15">
+        <title>*335·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset .\, s\desc\convdom\pdesc\kappa = \overrightarrow{\dot{s}\desc\kappa}\desc\mathrm{init}\desc\kappa \qquad\qquad [\text{*335·11} \,.\, (\text{*335·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·16 -->
+    <paragraphs xml:id="star-335-16">
+        <title>*335·16</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathit{FM}\,\mathrm{init} \subset \mathit{FM}\,\mathrm{asym}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*335·14} \,.\supset \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad (\exists a) : a \in s\desc\convdom\pdesc\kappa : R \in \kappa \,.\, a \in \mathrm{D}\desc R \,.\supset_R .\, R \in \mathrm{Rl}\desc I \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·52} \,.\supset \vdash :\, \kappa \in \mathit{FM} \,.\, a \in s\desc\convdom\pdesc\kappa \,.\, R \in \kappa \cap \mathrm{Cnv}\pdesc\kappa \,.\supset .\, a \in \mathrm{D}\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset : R \in \kappa \cap \mathrm{Cnv}\pdesc\kappa \,.\supset_R .\, R \in \mathrm{Rl}\desc I :</mrow>
+                <mrow>\amp [(\text{*334·05})] \qquad\qquad\qquad\qquad \supset :\, \kappa \in \mathit{FM}\,\mathrm{asym} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·17 -->
+    <!-- Line (1) of the proof: the inverted comma after T is printed overlapping the T ("T'init'\kappa", PDF 405); read as -->
+    <!-- T\desc\mathrm{init}\desc\kappa, as in R\desc S\desc\mathrm{init}\desc\kappa beside it. -->
+    <paragraphs xml:id="star-335-17">
+        <title>*335·17</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset .\, s\desc\kappa \dblop{|}\pdesc\kappa = \kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*335·15} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset : R, S \in \kappa \,.\supset .\, (\exists T) \,.\, T \in \kappa \,.\, R\desc S\desc\mathrm{init}\desc\kappa = T\desc\mathrm{init}\desc\kappa \,.</mrow>
+                <mrow>\amp [\text{*331·24·33·32}] \qquad\qquad\qquad\quad \supset .\, (\exists T) \,.\, T \in \kappa \,.\, R \mathbin{|} S = T \,.</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, R \mathbin{|} S \in \kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \subset s\desc\kappa \dblop{|}\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·18 -->
+    <!-- Line (2) of the proof: the label prints "(2," with the closing bracket broken to a comma-like mark (PDF 405); -->
+    <!-- read as (2).  Line (3): a speck stands between ":" and "R" (PDF 405); not transcribed. -->
+    <paragraphs xml:id="star-335-18">
+        <title>*335·18</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathit{FM}\,\mathrm{init} \subset \mathit{FM}\,\mathrm{trs}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*335·17} \,. \qquad\qquad \supset \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset : R, S \in \kappa_\partial \,.\supset .\, R \mathbin{|} S \in \kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*334·5} \,.\, \text{*335·16} \,.\supset \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset : R, S \in \kappa_\partial \,.\supset .\, R \mathbin{|} S \mathrel{\dot{\subset}} J \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*330·551} \,.\supset \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset : R, S \in \kappa_\partial \,.\supset .\, R \mathbin{|} S \in \kappa_\partial \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*334·13} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·19 -->
+    <paragraphs xml:id="star-335-19">
+        <title>*335·19</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset :\, \kappa \in \mathit{FM}\,\mathrm{connex} \,.\equiv .\, \mathrm{init}\desc\kappa \in p\desc C\pdesc\kappa_\iota</mrow>
+                <mrow>\amp [\text{*334·23} \,.\, (\text{*334·03} \,.\, \text{*335·02·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·21 -->
+    <paragraphs xml:id="star-335-21">
+        <title>*335·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset .\, \dot{s}\desc\kappa_\partial \in \mathrm{trans} \,.\, (\dot{s}\desc\kappa_\partial)^2 \mathrel{\dot{\subset}} J \quad [\text{*335·18·16} \,.\, \text{*334·14·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·22 -->
+    <paragraphs xml:id="star-335-22">
+        <title>*335·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset :\, \dot{s}\desc\kappa_\partial \in \mathrm{connex} \,.\equiv .\, C\pdesc\kappa_\iota = \convdom\pdesc\kappa \,.\equiv .\, \mathrm{init}\desc\kappa \in p\desc C\pdesc\kappa_\iota</mrow>
+                <mrow>\amp [\text{*334·26} \,.\, \text{*335·19}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 392 (PDF 406) -->
+    <!-- Original: *335·23 -->
+    <paragraphs xml:id="star-335-23">
+        <title>*335·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \cap \mathit{FM}\,\mathrm{connex} \,.\, L \in \kappa_{\iota\partial} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{init}\desc\kappa \in \mathrm{D}\desc L \,.\equiv .\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \convdom\desc L</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*335·19} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{init}\desc\kappa \in \mathrm{D}\desc L \,.\vee .\, \mathrm{init}\desc\kappa \in \convdom\desc L \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*334·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, L \in \kappa_\partial \cup \mathrm{Cnv}\pdesc\kappa_\partial \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*335·11} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, L \in \kappa_\partial \,.\supset .\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc L :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\quad L \in \mathrm{Cnv}\pdesc\kappa_\partial \,.\supset .\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \convdom\desc L \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc L \,.\vee .\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \convdom\desc L \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*5·17} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·24 -->
+    <!-- The dots after the assertion sign are worn (PDF 406); read as ":.", which the ":" at the end of the line requires. -->
+    <paragraphs xml:id="star-335-24">
+        <title>*335·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{init} \cap \mathit{FM}\,\mathrm{connex} \,.\, R, S \in \kappa \,.\, R \neq S \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad R\desc\mathrm{init}\desc\kappa \in \mathrm{D}\desc S \,.\equiv .\, S\desc\mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*71·162} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R\desc\mathrm{init}\desc\kappa \in \mathrm{D}\desc S \,.\equiv .\, \mathrm{init}\desc\kappa \in \convdom\desc(\breve{S} \mathbin{|} R) \,.</mrow>
+                <mrow>\amp [\text{*333·1} \,.\, \text{*335·23}] \qquad\qquad\qquad\qquad\qquad \equiv .\, \mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc(\breve{S} \mathbin{|} R) \,.</mrow>
+                <mrow>\amp [\text{*71·162}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, S\desc\mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc R :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·25 -->
+    <paragraphs xml:id="star-335-25">
+        <title>*335·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::.\, \kappa \in \mathit{FM}\,\mathrm{init} \,.\supset ::\, \dot{s}\desc\kappa_\partial \in \mathrm{connex} \,.\equiv :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad R, S \in \kappa \,.\supset_{R, S} :\, \mathrm{D}\desc R \subset \mathrm{D}\desc S \,.\vee .\, \mathrm{D}\desc S \subset \mathrm{D}\desc R :.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad \equiv :.\, \alpha, \beta \in \mathrm{D}\pdesc\kappa \,.\supset_{\alpha, \beta} :\, \alpha \subset \beta \,.\vee .\, \beta \subset \alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*202·135} \,.\supset \vdash ::\, \mathrm{Hp} \,.\, \dot{s}\desc\kappa_\partial \in \mathrm{connex} \,.\supset :.\, \dot{s}\desc\kappa \in \mathrm{connex} :.</mrow>
+                <mrow>\amp [\text{*211·6} \,.\, \text{*330·542}] \qquad\qquad \supset :.\, R, S \in \kappa \,.\supset :\, \mathrm{D}\desc R \subset \mathrm{D}\desc S \,.\vee .\, \mathrm{D}\desc S \subset \mathrm{D}\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*71·162} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\desc\mathrm{init}\desc\kappa \in \mathrm{D}\desc S \,.\supset .\, \mathrm{init}\desc\kappa \in \convdom\desc(\breve{R} \mathbin{|} S) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*71·162} \,.\supset \vdash :\, \mathrm{Hp} \,.\, S\desc\mathrm{init}\desc\kappa \in \mathrm{D}\desc R \,.\supset .\, \mathrm{init}\desc\kappa \in \mathrm{D}\desc(\breve{R} \mathbin{|} S) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, R, S \in \kappa :\, \mathrm{D}\desc R \subset \mathrm{D}\desc S \,.\vee .\, \mathrm{D}\desc S \subset \mathrm{D}\desc R :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{init}\desc\kappa \in C\desc(\breve{R} \mathbin{|} S) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*330·4} \,.\supset \vdash ::\, \mathrm{Hp} :.\, R, S \in \kappa \,.\supset_{R, S} :\, \mathrm{D}\desc R \subset \mathrm{D}\desc S \,.\vee .\, \mathrm{D}\desc S \subset \mathrm{D}\desc R :.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{init}\desc\kappa \in p\desc C\pdesc\kappa_\iota \,.</mrow>
+                <mrow>\amp [\text{*335·22}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \dot{s}\desc\kappa_\partial \in \mathrm{connex} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*37·63} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·26 -->
+    <!-- Line (2) of the proof: a speck stands after "D'S" (PDF 406); not transcribed. -->
+    <paragraphs xml:id="star-335-26">
+        <title>*335·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{init} \cap \mathit{FM}\,\mathrm{connex} \,.\supset .\, \mathrm{D} \restriction \kappa \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*33·43} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, R\desc\mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc S \,.\supset .\, \mathrm{D}\desc R \neq \mathrm{D}\desc S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*335·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, R \neq S \,.\, R\desc\mathrm{init}\desc\kappa \in \mathrm{D}\desc S \,.\supset .\, S\desc\mathrm{init}\desc\kappa \mathrel{\sim\in} \mathrm{D}\desc R \,.</mrow>
+                <mrow>\amp [\text{*33·43}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{D}\desc R \neq \mathrm{D}\desc S \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, R \neq S \,.\supset .\, \mathrm{D}\desc R \neq \mathrm{D}\desc S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *335·3 -->
+    <!-- The n of the first "init" is damaged (PDF 406); read as "init". -->
+    <paragraphs xml:id="star-335-3">
+        <title>*335·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, \mathrm{init}\desc\kappa \in p\desc C\pdesc\kappa_\iota \,.\supset .\, \dot{s}\desc\kappa_\partial \in \mathrm{Ser} \quad [\text{*335·21·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
