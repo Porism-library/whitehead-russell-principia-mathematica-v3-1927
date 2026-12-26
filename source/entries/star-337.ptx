@@ -2,7 +2,341 @@
 <!-- Original: *337. Multiples and sub-multiples of vectors -->
 <chapter xml:id="star-337" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Multiples and sub-multiples of vectors</title>
-    <p>
-        Not yet transcribed (printed pages 403-406).
-    </p>
+    <!-- page 403 (PDF 417) -->
+    <!-- The scan prints the heading "*337. MULTIPLES AND SUB-MULTIPLES OF VECTORS." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, PreTeXt -->
+    <!-- numbers none of them), as in star-330 to star-333.  References inside the formulae (the hints of a proof) are kept -->
+    <!-- as text. -->
+    <!-- Signs: italic FM is \mathit{FM} (as star-333); sr, trs, conx, connex, asym, comp, semi Ded, NC ind, seq, max, tl, -->
+    <!-- Cnv, D, Hp, Prop, Transp, Induct upright; the dotted s is \dot{s}; the vector R with an asterisk subscript and an -->
+    <!-- arrow over it is \overrightarrow{R_*}; the hook with its barb at the top right (*337·2) is \restriction, the hook -->
+    <!-- with its barb at the top left (*337·25·26, "\kappa \upharpoonleft \breve{A}_a\desc x") is \upharpoonleft, as in -->
+    <!-- star-330 and star-333; "not equal" (= with a vertical stroke) is \neq; the subscript c of -_c, +_c is \mathrm{c}. -->
+
+    <!-- Original: italic heading "Summary of *337." -->
+    <paragraphs xml:id="star-337-summary">
+        <title>Summary of *337</title>
+
+        <p>
+            In this number, we are concerned with the axiom of Archimedes and the
+            axiom of divisibility. If <m>\kappa</m> is a family of vectors, <m>\kappa</m> obeys the axiom of
+            Archimedes if, given any two points <m>x</m>, <m>a</m> in the field of <m>\kappa</m>, and any vector
+            <m>R</m> which is a member of <m>\kappa</m>, there is some power <m>R^\nu</m> of <m>R</m> such that <m>R^\nu\desc a</m> is
+            later than <m>x</m>. That is, <m>\kappa</m> obeys the axiom of Archimedes if, starting from
+            any given point in the field, a sufficient finite number of repetitions of any
+            given vector will take us beyond any other assigned point. A sufficient
+            hypothesis for this is that <m>\kappa</m> should be serial and <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial</m> should be
+            semi-Dedekindian (cf. *214<!-- XREF: Volume II, *214, not in this book -->), <em>i.e.</em> we have
+            <md>
+                <mrow>\amp \text{*337·13.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{semi\,Ded} \,.\, R \in \kappa_\partial \,.\, a \in C\desc P \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad x \in C\desc P \,.\supset .\, (\exists \nu) \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, xP(R^\nu\desc a)</mrow>
+            </md>
+        </p>
+
+        <p>
+            The hypothesis <m>\breve{P} = \dot{s}\desc\kappa_\partial</m>, which appears in the above proposition, is often
+            notationally convenient. It will be observed that <m>\dot{s}\desc\kappa_\partial</m> gives us the series
+            in the opposite order to that in which it is usually wanted; hence the introduction
+            <!-- "of": the f is broken in the print (PDF 417). -->
+            of the above relation <m>P</m> tends to avoid confusions.
+        </p>
+
+        <!-- "inductive": the dot of the i is displaced, so that the letter looks like a j (PDF 417). -->
+        <p>
+            A family <m>\kappa</m> is said to obey the axiom of divisibility when, given any
+            member <m>R</m> of <m>\kappa</m>, and any inductive cardinal <m>\nu</m> other than 0, there is a
+            member <m>L</m> of <m>\kappa</m> such that <m>L^\nu = R</m>. When this axiom holds, every vector
+            can be divided into any assigned finite number of equal parts. We shall in
+            the next Section (<xref ref="star-351" text="custom">*351</xref>) define a family for which this holds as a <q>sub-multipliable
+            family,</q> denoted by <q><m>\mathit{FM}\,\mathrm{subm}</m>.</q> For the present we are concerned
+            to find a hypothesis as to <m>\dot{s}\desc\kappa_\partial</m> from which this property can be deduced.
+            The hypothesis in question is that <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial</m> is serial, compact, and
+            semi-Dedekindian; <em>i.e.</em> we have
+            <md>
+                <mrow>\amp \text{*337·27.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial \in \mathrm{comp} \cap \mathrm{semi\,Ded} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad S \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\exists L) \,.\, L \in \kappa \,.\, S = L^\nu</mrow>
+            </md>
+        </p>
+
+        <!-- The breve over R in the definition of lambda is as printed (PDF 417); *337·23 (PDF 419) prints a circumflex, \hat{R}. -->
+        <p>
+            The proof proceeds by taking two points <m>a</m>, <m>x</m> in the field of <m>\kappa</m>, of which <m>a</m> is
+            earlier than <m>x</m>, and considering the class
+            <md>
+                <mrow>\lambda = \kappa_\partial \cap \breve{R}\,\{(R^\nu\desc a)\, Px\},</mrow>
+            </md>
+            <!-- page 404 (PDF 418) -->
+            <em>i.e.</em> the class of vectors such that <m>\nu</m> repetitions of them, starting from <m>a</m>, do
+            not take us as far as <m>x</m>. It is easy to show that, when <m>P</m> is compact, this
+            class has no maximum (<xref ref="star-337-23" text="custom">*337·23</xref>), and therefore, when <m>P</m> is also semi-Dedekindian,
+            has a limit, whose <m>\nu</m>th power is the vector which takes us from <m>a</m> to
+            <m>x</m> (<xref ref="star-337-26" text="custom">*337·26</xref>). Hence our result follows.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *337·1 -->
+    <!-- A speck stands after the first epsilon of "R \in \kappa_\partial" (PDF 418); not transcribed. -->
+    <paragraphs xml:id="star-337-1">
+        <title>*337·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, R \in \kappa_\partial \,.\, a \in C\desc P \,.\supset .\, \overrightarrow{R_*}\desc a \subset P\pdesc\overrightarrow{R_*}\desc a</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*90·16} \,.\, \text{*41·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\, xR_*a \,.\, y = R\desc x \,.\supset .\, y \in \overrightarrow{R_*}\desc a \,.\, xPy \,.</mrow>
+                <mrow>\amp [\text{*37·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x \in P\pdesc\overrightarrow{R_*}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·11 -->
+    <paragraphs xml:id="star-337-11">
+        <title>*337·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{connex}\,\mathrm{asym} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, R \in \kappa_\partial \,.\, a \in C\desc P \,.\supset .\, \overrightarrow{\mathrm{seq}}_P\desc\overrightarrow{R_*}\desc a = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·15} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\mathrm{seq}}_P\desc\overrightarrow{R_*}\desc a = p\desc\overleftarrow{P}\pdesc\overrightarrow{R_*}\desc a - \breve{P}\pdesc p\desc\overleftarrow{P}\pdesc\overrightarrow{R_*}\desc a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·542} \,.\, \text{*40·61} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in p\desc\overleftarrow{P}\pdesc\overrightarrow{R_*}\desc a \,.\supset .\, x \in \mathrm{D}\desc R \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists c) \,.\, x = R\desc c \,.\, cPx \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*90·172} \,. \qquad\qquad\qquad \supset \vdash :\, c \in \overrightarrow{R_*}\desc a \,.\supset .\, R\desc c \in \overrightarrow{R_*}\desc a \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \mathrm{Transp} \,.\, \text{*200·5} \,.\, \text{*334·5} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, x = R\desc c \,.\supset .\, c \mathrel{\sim\in} \overrightarrow{R_*}\desc a \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·1} \,. \qquad\qquad\qquad\quad \supset \vdash :\, c \in P\pdesc\overrightarrow{R_*}\desc a \,.\supset .\, (\exists b) \,.\, b \in \overrightarrow{R_*}\desc a \,.\, cPb \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*208·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\, c \in P\pdesc\overrightarrow{R_*}\desc a \,.\, x = R\desc c \,.\supset .\, (\exists b) \,.\, b \in \overrightarrow{R_*}\desc a \,.\, xP(R\desc b) \,.</mrow>
+                <mrow>\amp [\text{*90·172}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x \in P\pdesc\overrightarrow{R_*}\desc a \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, \mathrm{Transp} \,.\, \text{*200·53} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\, x = R\desc c \,.\supset .\, c \mathrel{\sim\in} P\pdesc\overrightarrow{R_*}\desc a \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (7) \,.\, \text{*202·502} \,.\, \text{*334·24} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, x = R\desc c \,.\supset .\, c \in p\desc\overleftarrow{P}\pdesc\overrightarrow{R_*}\desc a \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (8) \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, x \in \breve{P}\pdesc p\desc\overleftarrow{P}\pdesc\overrightarrow{R_*}\desc a \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (9) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·12 -->
+    <paragraphs xml:id="star-337-12">
+        <title>*337·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{semi\,Ded} \,.\, R \in \kappa_\partial \,.\, a \in C\desc P \,.\supset .\, P\pdesc\overrightarrow{R_*}\desc a = C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*337·1} \,. \qquad\qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim\exists!\, \overrightarrow{\mathrm{max}}_P\desc\overrightarrow{R_*}\desc a \,.</mrow>
+                <mrow>\amp [\text{*205·7}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \sim\exists!\, \overrightarrow{\mathrm{max}}_P\desc P\pdesc\overrightarrow{R_*}\desc a \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*206·33} \,.\, \text{*337·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim\exists!\, \overrightarrow{\mathrm{seq}}_P\desc P\pdesc\overrightarrow{R_*}\desc a \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*214·7} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·13 -->
+    <!-- The colon after the sign of implication at the end of the first line is broken, like a semicolon (PDF 418); read as ":". -->
+    <paragraphs xml:id="star-337-13">
+        <title>*337·13</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{semi\,Ded} \,.\, R \in \kappa_\partial \,.\, a \in C\desc P \,.\supset :</mrow>
+                <mrow>\amp x \in C\desc P \,.\supset .\, (\exists \nu) \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, xP(R^\nu\desc a) \qquad [\text{*337·12} \,.\, \text{*301·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 405 (PDF 419) -->
+    <!-- Original: *337·14 -->
+    <!-- A small stroke, like a grave accent, stands over the second P ("P \in semi Ded", PDF 419); it is not a breve like the -->
+    <!-- one over the first P, and *337·12·13·26 have "P \in semi Ded"; read as P. -->
+    <paragraphs xml:id="star-337-14">
+        <title>*337·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{semi\,Ded} \,.\supset .\, \breve{U}_\kappa \in \mathrm{semi\,Ded}</mrow>
+                <mrow>\amp [\text{*336·462} \,.\, \text{*214·74·75}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·2 -->
+    <paragraphs xml:id="star-337-2">
+        <title>*337·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, LU_\kappa R \,.\, R \neq I \restriction s\desc\convdom\pdesc\kappa \,.\supset .\, LU_\kappa(\breve{R} \mathbin{|} L)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, L, R \in \kappa \,.\, T \in \kappa_\partial \,.\, L = T \mathbin{|} R \,.</mrow>
+                <mrow>\amp [\text{*330·31}] \qquad\qquad\quad \supset .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, \breve{R} \mathbin{|} L = T \,.\, L = T \mathbin{|} R \,.</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad\quad \supset .\, \breve{R} \mathbin{|} L \in \kappa_\partial \,.\, L = (\breve{R} \mathbin{|} L) \mathbin{|} R \,.</mrow>
+                <mrow>\amp [\text{*330·5} \,.\, \text{*336·41}] \quad \supset .\, LU_\kappa(\breve{R} \mathbin{|} L) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·21 -->
+    <paragraphs xml:id="star-337-21">
+        <title>*337·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \cap \mathit{FM}\,\mathrm{trs} \,.\, R \in \kappa_\partial \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 - \iota\desc 1 \,.\supset .\, R^\nu U_\kappa R</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*334·162} \,.\, \text{*301·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, R^\nu = R^{\nu -_{\mathrm{c}} 1} \mathbin{|} R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*334·131} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, R, R^\nu, R^{\nu -_{\mathrm{c}} 1} \in \kappa_\partial \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*336·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·22 -->
+    <!-- "(\exists R) . R \in \kappa ." : the conclusion prints kappa with a blank where a subscript would stand and no -->
+    <!-- \partial (PDF 419); kept as printed.  Proof line (1) has "R \in \kappa_\partial". -->
+    <paragraphs xml:id="star-337-22">
+        <title>*337·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{comp} \,.\, aPx \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists R) \,.\, R \in \kappa \,.\, (R^\nu\desc a)\, Px</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- Under the sign of implication before "\vdash . Prop" in the last line stands a speck (PDF 419); not transcribed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*270·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists y) \,.\, aPy \,.\, yPx \,.</mrow>
+                <mrow>\amp [\text{*41·11}] \qquad\qquad\qquad\quad \supset .\, (\exists R, y) \,.\, R \in \kappa_\partial \,.\, y = R\desc a \,.\, (R\desc a)\, Px \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \frac{R^\nu\desc a}{a} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\partial \,.\, (R^\nu\desc a)\, Px \,.\supset .\, (\exists S) \,.\, S \in \kappa_\partial \,.\, (S\desc R^\nu\desc a)\, Px \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·64} \,.\supset \vdash :.\, \mathrm{Hp}\,(2) \,.\, S \in \kappa_\partial \,.\, (S\desc R^\nu\desc a)\, Px \,.\supset :\, R = S \,.\vee .\, RU_\kappa S \,.\vee .\, SU_\kappa R :</mrow>
+                <mrow>\amp [\text{*336·511·4}] \supset :\, R = S \,.\vee .\, (R^{\nu +_{\mathrm{c}} 1}\desc a)\, P\, (S\desc R^\nu\desc a) \,.\vee .\, (S^{\nu +_{\mathrm{c}} 1}\desc a)\, P\, (S\desc R^\nu\desc a) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*334·3} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\supset .\, (\exists S) \,.\, S \in \kappa_\partial \,.\, (S^{\nu +_{\mathrm{c}} 1}\desc a)\, Px \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·23 -->
+    <paragraphs xml:id="star-337-23">
+        <title>*337·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*337·22} \,.\, \lambda = \kappa_\partial \cap \hat{R}\,\{(R^\nu\desc a)\, Px\} \,.\supset .\, \lambda = \breve{U}_\kappa\pdesc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <!-- A speck stands over "(2)" in the last line (PDF 419); not transcribed. -->
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·511} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \lambda \,.\, S\breve{U}_\kappa R \,.\supset .\, (S^\nu\desc a)\, P\, (R^\nu\desc a) \,.\, (R^\nu\desc a)\, Px \,.</mrow>
+                <mrow>\amp [\text{*334·3} \,.\, \mathrm{Hp}] \qquad\qquad\qquad\qquad\quad \supset .\, S \in \lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*337·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \lambda \,.\supset .\, (\exists S) \,.\, S \in \kappa_\partial \,.\, (S^\nu\desc R^\nu\desc a)\, Px \,.</mrow>
+                <mrow>\amp [\text{*330·57·5} \,.\, \text{*334·13}] \qquad\quad \supset .\, (\exists S) \,.\, R \mathbin{|} S \in \kappa_\partial \,.\, \{(R \mathbin{|} S)^\nu\desc a\}\, Px \,.</mrow>
+                <mrow>\amp [\text{*336·41}] \qquad\qquad\qquad\qquad\qquad \supset .\, (\exists S) \,.\, R \mathbin{|} S \in \kappa_\partial \,.\, \{(R \mathbin{|} S)^\nu\desc a\}\, Px \,.\, R\breve{U}_\kappa(R \mathbin{|} S) \,.</mrow>
+                <mrow>\amp [\text{*37·1}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, R \in \breve{U}_\kappa\pdesc\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 406 (PDF 420) -->
+    <!-- Original: *337·24 -->
+    <paragraphs xml:id="star-337-24">
+        <title>*337·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*337·23} \,.\, L = \mathrm{tl}\,(U_\kappa)\desc\lambda \,.\supset .\, \sim\{(L^\nu\desc a)\, Px\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*206·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, L \mathrel{\sim\in} \lambda \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\quad \supset .\, \sim\{(L^\nu\desc a)\, Px\} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·241 -->
+    <paragraphs xml:id="star-337-241">
+        <title>*337·241</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*337·24} \,.\supset .\, \sim\{xP\,(L^\nu\desc a)\}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*337·2·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \lambda \,.\supset .\, \breve{R} \mathbin{|} L \in \lambda \,.</mrow>
+                <mrow>\amp [\text{*332·53·241} \,.\, \text{*334·131}] \qquad \supset .\, \breve{R} \mathbin{|} L \in \lambda \,.\, (\breve{R} \mathbin{|} L)^\nu = \breve{R}^\nu \mathbin{|} L^\nu \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\breve{R}^\nu\desc L^\nu\desc a)\, Px \,.</mrow>
+                <mrow>\amp [\text{*71·362} \,.\, \text{*41·11}] \qquad\qquad\quad \supset .\, (L^\nu\desc a)\, P\, (R^\nu\desc x) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*337·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\partial - \lambda \,.\supset .\, \sim\{LU_\kappa R\} \,.</mrow>
+                <mrow>\amp [\text{*336·511}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \sim\{(R^\nu\desc a)\, P\, (L^\nu\desc a)\} \,.</mrow>
+                <mrow>\amp [\text{*330·5} \,.\, \mathrm{Hp} \,.\, \text{*334·14}] \qquad\quad \supset .\, \sim\{(R^\nu\desc x)\, P\, (L^\nu\desc a)\} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim(\exists R) \,.\, R \in \kappa_\partial \,.\, (R^\nu\desc x)\, P\, (L^\nu\desc a) \,.</mrow>
+                <mrow>\amp [\text{*337·22} \,.\, \mathrm{Transp}] \qquad \supset .\, \sim\{xP\,(L^\nu\desc a)\} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·25 -->
+    <paragraphs xml:id="star-337-25">
+        <title>*337·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*337·24} \,.\supset .\, L^\nu = \kappa \upharpoonleft \breve{A}_a\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*337·24·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, L^\nu\desc a = x :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·26 -->
+    <!-- Proof line (1): "(R\desc a) Px", with no exponent \nu on R, as printed (PDF 420). -->
+    <paragraphs xml:id="star-337-26">
+        <title>*337·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*337·23} \,.\, P \in \mathrm{semi\,Ded} \,.\supset .\, \{\mathrm{tl}\,(U_\kappa)\desc\lambda\}^\nu = \kappa \upharpoonleft \breve{A}_a\desc x</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*337·21} \,. \qquad\qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \lambda \,.\supset_R .\, (R\desc a)\, Px :</mrow>
+                <mrow>\amp [\text{*336·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset :\, \kappa \upharpoonleft \breve{A}_a\desc x \in p\desc\overrightarrow{U_\kappa}\pdesc\lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*337·23·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, \mathrm{tl}\,(U_\kappa)\desc\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*337·25} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *337·27 -->
+    <paragraphs xml:id="star-337-27">
+        <title>*337·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial \in \mathrm{comp} \cap \mathrm{semi\,Ded} \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad S \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\exists L) \,.\, L \in \kappa \,.\, S = L^\nu \qquad [\text{*337·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
