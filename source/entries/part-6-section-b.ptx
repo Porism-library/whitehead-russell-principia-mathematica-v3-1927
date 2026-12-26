@@ -1,7 +1,668 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-6-section-b" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section B: Vector-families</title>
-    <p>
-        Not yet transcribed (printed pages 339-349).
-    </p>
+    <!-- page 339 (PDF 353) -->
+    <!-- The scan prints the heading on two lines, "SECTION B." and "VECTOR-FAMILIES.", below a blank upper third of the page. -->
+    <!-- Signs as in star-330 to star-336: italic FM is \mathit{FM}; the dotted s \dot{s}; the reversed D \convdom; the -->
+    <!-- stroke with a barb at the top and at the foot (X ... kappa, field limited) \fieldlim; the hook with its barb at the -->
+    <!-- top right (I ... s'D''kappa) \restriction; the C with a point inside \mathrel{\dot{\subset}}; the dotted cap -->
+    <!-- \mathbin{\dot{\cap}}; the dotted existence sign \dot{\exists}!; the null relation \dot{\Lambda}; "|" with ",," below -->
+    <!-- \dblop{|}; "not equal" (= with a vertical stroke) \neq; the subscript of the cardinal signs, printed like a small o, -->
+    <!-- is c (\mathrm{c}), as in star-330; the subscript of the signs for ratios is s. -->
+    <!-- Formulae set on a line of their own with a word on their left ("Hence", "and", "whence", "We also have") are -->
+    <!-- displays, the word kept as the end of the text before them. -->
+
+    <!-- Original: italic heading "Summary of Section B." -->
+    <paragraphs xml:id="part-6-section-b-summary">
+        <title>Summary of Section B</title>
+
+        <p>
+            The present Section is concerned with the theory of magnitude, so far
+            as this can be developed without measurement. Measurement<mdash/><em>i.e.</em> the
+            application of ratios and real numbers to magnitudes<mdash/>will be dealt with in
+            <xref ref="part-6-section-c" text="custom">Section C</xref>; for the present, we shall confine ourselves to those properties of
+            magnitude which are presupposed in measurement. But throughout this
+            Section, measurement is the goal: the hypotheses introduced and the
+            propositions proved will be such as are relevant to the possibility of
+            measurement.<!-- A speck after the full stop, like a raised comma; not transcribed. -->
+        </p>
+
+        <p>
+            We conceive a magnitude as a vector, <em>i.e.</em> as an operation, <em>i.e.</em> as a
+            descriptive function in the sense of *30<!-- XREF: Volume I, *30, not in this book -->. Thus for example, we shall so
+            define our terms that 1 gramme would not be a magnitude, but the difference
+            between 2 grammes and 1 gramme would be a magnitude, <em>i.e.</em> the relation
+            <q><m>+1</m> gramme</q> would be a magnitude. On the other hand a centimetre
+            and a second will both be magnitudes according to our definition, because
+            distances in space and time are vectors. It will be remembered that we
+            defined ratios as relations between relations; hence if ratios are to hold
+            between magnitudes, magnitudes must be taken as relations.
+        </p>
+
+        <p>
+            We demand of a vector (1) that it shall be a one-one relation, (2) that it
+            shall be capable of indefinite repetition, <em>i.e.</em> that if the vector takes us from
+            <m>a</m> to <m>b</m>, there shall always be a point <m>c</m> such that the vector takes us from
+            <m>b</m> to <m>c</m>. If <m>R</m> is the vector, the point to which it takes us from <m>a</m> is <m>R\desc a</m>;
+            thus the above requisite is expressed by <q><m>\mathrm{E}!\, R\desc a \,.\supset_a .\, \mathrm{E}!\, R\desc R\desc a</m>,</q> <em>i.e.</em> by
+            <q><m>\mathrm{D}\desc R \subset \convdom\desc R</m>.</q> It will be observed that the points which are starting-points
+            of the vector form the class <m>\convdom\desc R</m>, <em>i.e.</em> the class of possible arguments to <m>R</m>
+            considered as a descriptive function, while the points which are the end-points
+            of the vector form the class <m>\mathrm{D}\desc R</m>, <em>i.e.</em> the class of values of <m>R</m> considered
+            as a descriptive function. Since <m>\mathrm{D}\desc R \subset \convdom\desc R</m>, we have <m>\convdom\desc R = C\desc R</m>; thus the
+            field of the vector consists of all points from which the vector can start. By
+            <!-- page 340 (PDF 354) -->
+            assuming <m>\mathrm{D}\desc R \subset \convdom\desc R</m>, we exclude magnitudes of kinds which have a definite
+            maximum, unless they are circular, like the angles at a point or the distances
+            on an elliptic straight line; but, except when they are circular, such
+            magnitudes are of little importance.
+        </p>
+
+        <p>
+            According to what has just been said, if <m>R</m> is a vector whose field is <m>\alpha</m>, we
+            have
+            <md>
+                <mrow>R \in 1 \rightarrow 1 \,.\, \convdom\desc R = \alpha \,.\, \mathrm{D}\desc R \subset \alpha.</mrow>
+            </md>
+            A relation which fulfils this hypothesis is called a <q>correspondence</q> of <m>\alpha</m>,
+            because it makes a part of <m>\alpha</m> correspond with <m>\alpha</m>. The class of correspondences
+            of <m>\alpha</m> we denote by <q><m>\mathrm{cr}\desc\alpha</m>,</q> which is the cardinal correlative of <q><m>\mathrm{cror}\desc P</m>,</q> defined
+            in *208<!-- XREF: Volume II, *208, not in this book -->. Thus we put
+            <md>
+                <mrow>\mathrm{cr}\desc\alpha = (1 \rightarrow 1) \cap \overleftarrow{\convdom}\desc\alpha \cap \breve{\mathrm{D}}\pdesc\mathrm{Cl}\desc\alpha \quad \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <!-- "a ' vector-family": the opening quotation mark is printed as a single low mark, a damaged double one. -->
+        <p>
+            We proceed next to define a <q>vector-family of <m>\alpha</m>.</q> This we define as an
+            existent sub-class of <m>\mathrm{cr}\desc\alpha</m> such that, if <m>R</m> and <m>S</m> are any two members of it,
+            <m>R \mathbin{|} S = S \mathbin{|} R</m>. We define a class of relations as <q>Abelian</q> when the relative
+            product of any two members of the class is commutative, <em>i.e.</em> we put
+            <md>
+                <mrow>\mathrm{Abel} = \hat{\kappa}\,(R, S \in \kappa \,.\supset_{R,S} .\, R \mathbin{|} S = S \mathbin{|} R) \quad \mathrm{Df.}</mrow>
+            </md>
+            Thus a vector-family of <m>\alpha</m> is an existent Abelian sub-class of <m>\mathrm{cr}\desc\alpha</m>, <em>i.e.</em> writing
+            <q><m>\mathrm{fm}\desc\alpha</m></q> for <q>vector-family of <m>\alpha</m>,</q> we put
+            <md>
+                <mrow>\mathrm{fm}\desc\alpha = \mathrm{Abel} \cap \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha \quad \mathrm{Df.}</mrow>
+            </md>
+            The class of vector-families is then defined as everything which is a vector-family
+            of some <m>\alpha</m>, <em>i.e.</em> we put
+            <md>
+                <mrow>\mathit{FM} = s\desc\mathrm{D}\desc\mathrm{fm} \quad \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Thus a vector-family is an existent Abelian class of one-one relations
+            which all have the same converse domain, and all have their domains
+            contained in this common converse domain. If <m>\kappa</m> is a vector-family, the
+            common converse domain is <m>\breve{\iota}\desc\convdom\pdesc\kappa</m>, which is identical with <m>s\desc\convdom\pdesc\kappa</m>, and will
+            be called the <q>field</q> of the family. Thus we have
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\equiv .\, \kappa \in \mathrm{Abel} \,.\, \kappa \subset 1 \rightarrow 1 \,.\, \convdom\pdesc\kappa \in 1 \,.\, s\desc\mathrm{D}\pdesc\kappa \subset s\desc\convdom\pdesc\kappa.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A vector-family may be regarded as a kind of magnitude. In order to
+            render measurement possible, we require various hypotheses as to the nature
+            of the family. Measurement within a given family <m>\kappa</m> is obtained by limiting
+            the fields of ratios to <m>\kappa</m>, <em>i.e.</em> by considering <m>X \fieldlim \kappa</m> where <m>X</m> is a ratio, or <m>Z \fieldlim \kappa</m>
+            where <m>Z</m> is a relational real number of the kind defined in <xref ref="star-314" text="custom">*314</xref>. In order
+            to make measurement possible, we wish <m>\kappa</m> to be such that, if <m>X</m> is a ratio,
+            <m>X \fieldlim \kappa</m> shall be one-one; again, if <m>R</m>, <m>S</m>, <m>T</m> are members of <m>\kappa</m>, and <m>R</m> has the
+            ratio <m>X</m> to <m>S</m>, while <m>S</m> has the ratio <m>Y</m> to <m>T</m>, we wish <m>R</m> to have the ratio
+            <m>X \times_s Y</m> to <m>T</m>, <em>i.e.</em> we wish to have
+            <!-- A speck below the second kappa; not transcribed. -->
+            <md>
+                <mrow>X \fieldlim \kappa \mathbin{|} Y \fieldlim \kappa \mathrel{\dot{\subset}} (X \times_s Y) \fieldlim \kappa;</mrow>
+            </md>
+            <!-- page 341 (PDF 355) -->
+            again, if <m>R</m> has the ratio <m>X</m> to <m>T</m>, and <m>S</m> has the ratio <m>Y</m> to <m>T</m>, we wish <m>R \mathbin{|} S</m>
+            (which represents the <q>sum</q> of <m>R</m> and <m>S</m>) to have the ratio <m>X +_s Y</m> to <m>T</m>,
+            <em>i.e.</em> we wish to have
+            <md>
+                <mrow>(X \fieldlim \kappa\desc T) \mathbin{|} (Y \fieldlim \kappa\desc T) \mathrel{\dot{\subset}} (X +_s Y) \fieldlim \kappa\desc T.</mrow>
+            </md>
+        </p>
+
+        <p>
+            The above and other similar properties will be proved, with suitable
+            hypotheses, in <xref ref="part-6-section-c" text="custom">Section C</xref>; for the present, we shall proceed with the theory
+            of vector-families without explicit regard to measurement.
+        </p>
+
+        <p>
+            The first and most important hypothesis as to a family which we consider
+            is the hypothesis that it is <q>connected,</q> <em>i.e.</em> that there is at least one member
+            of its field from which we can reach any member of the field by a vector
+            belonging to the family or by the converse of a vector belonging to the
+            family. Such a member of the field of <m>\kappa</m> we shall call a <q>connected point</q>
+            of <m>\kappa</m>; the class of such points will be denoted by <q><m>\mathrm{conx}\desc\kappa</m></q>; the definition is
+            <md>
+                <mrow>\mathrm{conx}\desc\kappa = s\desc\convdom\pdesc\kappa \cap \hat{a}\,(\overrightarrow{\dot{s}\desc\kappa}\desc a \cup \overleftarrow{\dot{s}\desc\kappa}\desc a = s\desc\convdom\pdesc\kappa) \quad \mathrm{Df.}</mrow>
+            </md>
+            It will be observed that <m>\overrightarrow{\dot{s}\desc\kappa}\desc a</m> are the points to which there is a vector from
+            <m>a</m>, while <m>\overleftarrow{\dot{s}\desc\kappa}\desc a</m> are the points from which there is a vector to <m>a</m>. The definition
+            states that these two classes together make up the whole field of the family.
+            We define a connected family as one which has at least one connected point,
+            <em>i.e.</em> we put
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{conx} = \mathit{FM} \cap \hat{\kappa}\,(\exists!\, \mathrm{conx}\desc\kappa) \quad \mathrm{Df.}</mrow>
+            </md>
+            The properties of connected families are many and important. Among these
+            may be mentioned the following: If <m>\kappa</m> is a connected family, the logical
+            product of any two different members of <m>\kappa</m> is null, <em>i.e.</em> if <m>P, Q \in \kappa \,.\, P \neq Q</m>, then
+            <m>P \mathbin{\dot{\cap}} Q = \dot{\Lambda}</m>, or, what comes to the same thing, if <m>P, Q \in \kappa</m>, and if we ever have
+            <m>P\desc x = Q\desc x</m>, then <m>P = Q</m>; if <m>P \in \kappa</m>, all the powers of <m>P</m> are either members of <m>\kappa</m>
+            or the converses of members; if <m>P, Q \in \kappa</m>, then <m>P \mathbin{|} Q</m> is either a member of
+            <m>\kappa</m> or the converse of a member. A connected family may not form a group,
+            <em>i.e.</em> we do not necessarily have
+            <md>
+                <mrow>P, Q \in \kappa \,.\supset_{P,Q} .\, P \mathbin{|} Q \in \kappa,</mrow>
+            </md>
+            but we shall show at a later stage (<xref ref="star-354" text="custom">*354</xref>) that a group can be derived from a
+            connected family <m>\kappa</m> by merely adding to it the converses of those members of
+            <m>\kappa</m> (if any) whose domains are equal to their converse domains. The result
+            of this addition is to give us a connected family which is a group.
+        </p>
+
+        <p>
+            Another important property of a connected family <m>\kappa</m> is that <m>I \restriction s\desc\convdom\pdesc\kappa</m> is
+            always a member of it. <m>I \restriction s\desc\convdom\pdesc\kappa</m> is the zero vector. In a connected family,
+            every vector except <m>I \restriction s\desc\convdom\pdesc\kappa</m> is contained in diversity. For many purposes,
+            the class of vectors excluding <m>I \restriction s\desc\convdom\pdesc\kappa</m> is important. We therefore put
+            <md>
+                <mrow>\kappa_\partial = \kappa - \mathrm{Rl}\desc I \quad \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <!-- page 342 (PDF 356) -->
+        <p>
+            In the study of a vector-family <m>\kappa</m>, an important derived class of relations
+            is the class of all relations of the form <m>\breve{R} \mathbin{|} S</m>, where <m>R, S \in \kappa</m>. The operation
+            <m>\breve{R} \mathbin{|} S</m> consists of an <m>S</m>-step forward, followed by an <m>R</m>-step backward; that is
+            to say, if <m>\breve{R}\desc S\desc a</m> exists, it is obtained by moving a distance <m>S</m> forward from <m>a</m>
+            to <m>S\desc a</m>, and then a distance <m>R</m> backward from <m>S\desc a</m> to <m>\breve{R}\desc S\desc a</m>. The class of
+            such relations as <m>\breve{R} \mathbin{|} S</m>, where <m>R, S \in \kappa</m>, we call <m>\kappa_\iota</m>; <em>i.e.</em> we put
+            <md>
+                <mrow>\kappa_\iota = s\desc(\mathrm{Cnv}\pdesc\kappa) \dblop{|}\pdesc\kappa \quad \mathrm{Df.}</mrow>
+            </md>
+            The class <m>\kappa_\iota</m> will have different properties according to the nature of <m>\kappa</m>. We
+            may distinguish three cases:
+        </p>
+
+        <p>
+            (1) The field of <m>\kappa</m> may have a first term, <em>i.e.</em> there may be a member of
+            <m>s\desc\convdom\pdesc\kappa</m> which is not a member of <m>s\desc\mathrm{D}\pdesc\kappa_\partial</m>. This case is illustrated, <em>e.g.</em> by a
+            family of distances from left to right on the portion of a given line not lying
+            to the left of a given point. This given point will then belong to <m>s\desc\convdom\pdesc\kappa</m>,
+            since there are vectors which start from it, but it will not belong to <m>s\desc\mathrm{D}\pdesc\kappa_\partial</m>,
+            since there are no vectors which end at it except the zero vector. A
+            connected point <m>a</m> which belongs to <m>s\desc\convdom\pdesc\kappa</m> but not to <m>s\desc\mathrm{D}\pdesc\kappa_\partial</m> is called the
+            <q>initial</q> point, and a family which has an initial point is called an <q>initial</q>
+            family. A family cannot have more than one initial point. Thus we put
+            <md>
+                <mrow>\amp \mathrm{init}\desc\kappa = \breve{\iota}\desc(\mathrm{conx}\desc\kappa - s\desc\mathrm{D}\pdesc\kappa_\partial) \amp\amp \mathrm{Df,}</mrow>
+                <mrow>\amp \mathit{FM}\,\mathrm{init} = \mathit{FM} \cap \convdom\desc\mathrm{init} \amp\amp \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            (2) It may happen that, even if <m>\kappa</m> is not an initial family, none of the
+            converses of members of <m>\kappa_\partial</m> are members of <m>\kappa</m>. (If <m>\kappa</m> is an initial family, this
+            must happen.) This case is illustrated by the case of all distances towards
+            the right on a straight line. It is also illustrated by the family of vectors of
+            the form <m>(+_s X) \fieldlim C\desc H</m>, where <m>X \in C\desc H'</m>. In this case, as in (1), it is possible,
+            by adding suitable hypotheses, to secure that <m>\dot{s}\desc\kappa_\partial</m> shall be a series. This case
+            divides into two, which are illustrated by the above two instances: it may
+            happen, as in our first instance, that the domain of a vector is always equal
+            to its converse domain, <em>i.e.</em> <m>\mathrm{D}\pdesc\kappa = \convdom\pdesc\kappa</m>; or it may happen, as in our second
+            instance, that the domain is only part of the converse domain. (The domain
+            of <m>(+_s X) \fieldlim C\desc H</m> consists of all ratios greater than <m>X</m>.)
+        </p>
+
+        <p>
+            (3) It may happen that <m>\kappa_\partial</m> contains pairs of vectors which are each
+            other's converses. In this case, it is obvious that <m>\dot{s}\desc\kappa_\partial</m> cannot be serial, since
+            <m>R, \breve{R} \in \kappa_\partial \,.\supset .\, \breve{R} \mathbin{|} R = I \restriction s\desc\convdom\pdesc\kappa \,.\, \breve{R} \mathbin{|} R \mathrel{\dot{\subset}} (\dot{s}\desc\kappa_\partial)^2</m>, so that <m>(\dot{s}\desc\kappa_\partial)^2</m> is not contained
+            in diversity (except in the trivial case <m>\kappa = \iota\desc\dot{\Lambda}</m>).
+        </p>
+
+        <p>
+            In considering <m>\kappa_\iota</m>, we do not at first explicitly introduce any of the above
+            possibilities, but it is necessary to bear them in mind in order to realize the
+            <!-- page 343 (PDF 357) -->
+            purpose of the propositions proved concerning <m>\kappa_\iota</m>. If <m>L</m> is a member of <m>\kappa_\iota</m>,
+            and <m>L = \breve{R} \mathbin{|} S</m>, where <m>R, S \in \kappa</m>, then if <m>a</m> is a connected point, and <m>L\desc a</m> exists,
+            it follows that there is a member <m>T</m> of <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m> such that <m>L\desc a = T\desc a</m>. It is
+            easy to deduce from this that <m>L = T</m>, hence <m>L \in \kappa \cup \mathrm{Cnv}\pdesc\kappa</m>. The same holds
+            if <m>\breve{L}\desc a</m> exists. Hence if <m>\mathrm{E}!\, L\desc a \,.\vee .\, \mathrm{E}!\, \breve{L}\desc a</m>, <em>i.e.</em> if <m>a \in C\desc L</m>, <m>L</m> is a member of
+            <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>. Thus if <m>a</m> belongs to the field of every member of <m>\kappa_\iota</m>, we shall
+            have <m>\kappa_\iota = \kappa \cup \mathrm{Cnv}\pdesc\kappa</m>. We say that a family <q>has connexity</q> (not to be
+            confounded with <q>being connected</q>) if <m>\exists!\, \mathrm{conx}\desc\kappa \cap p\desc C\pdesc\kappa_\iota</m>; thus we put
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{connex} = \mathit{FM} \cap \hat{\kappa}\,(\exists!\, \mathrm{conx}\desc\kappa \cap p\desc C\pdesc\kappa_\iota) \quad \mathrm{Df}</mrow>
+            </md>
+            and by what has just been said we have
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{connex} \,.\supset .\, \kappa_\iota = \kappa \cup \mathrm{Cnv}\pdesc\kappa.</mrow>
+            </md>
+            We also have
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{connex} \,.\supset .\, \dot{s}\desc\kappa_\partial \in \mathrm{connex}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\supset :\, \kappa \in \mathit{FM}\,\mathrm{connex} \,.\equiv .\, \dot{s}\desc\kappa_\partial \in \mathrm{connex}.</mrow>
+            </md>
+            It is these propositions that justify the notation <q><m>\mathit{FM}\,\mathrm{connex}</m>.</q>
+        </p>
+
+        <p>
+            It is obvious that we shall have <m>\exists!\, p\desc C\pdesc\kappa_\iota</m> if <m>\mathrm{D}\pdesc\kappa = \convdom\pdesc\kappa</m>, unless <m>\kappa = \iota\desc\dot{\Lambda}</m>.
+        </p>
+
+        <p>
+            Some illustrations will serve to make clearer the nature of the hypothesis
+            <m>\exists!\, p\desc C\pdesc\kappa_\iota</m>. This hypothesis states that there is at least one term <m>a</m> in the
+            field of <m>\kappa</m> such that, if <m>R</m>, <m>S</m> are any two members of <m>\kappa</m>, we can either take an
+            <m>R</m>-step forward from <m>a</m>, followed by an <m>S</m>-step backward, or we can take an
+            <m>S</m>-step forward followed by an <m>R</m>-step backward. Suppose, for example, that
+            our family consists of all vectors of the form <m>(+_{\mathrm{c}} \mu) \fieldlim \mathrm{NC\,induct}</m>, where
+            <m>\mu \in \mathrm{NC\,induct}</m>. Then if <m>R</m> is the operation of adding <m>\mu</m>, and <m>S</m> is the operation
+            of adding <m>\nu</m>, <m>\breve{R} \mathbin{|} S</m> is the operation of adding <m>\nu -_{\mathrm{c}} \mu</m> if <m>\nu \gt \mu</m>, and is the
+            operation of subtracting <m>\mu -_{\mathrm{c}} \nu</m> if <m>\mu \gt \nu</m>. In the former case <m>\breve{R} \mathbin{|} S \in \kappa</m>, while
+            in the latter case <m>\breve{S} \mathbin{|} R \in \kappa</m>. In the former case, if <m>\varpi</m> is any inductive cardinal,
+            <m>(\breve{R} \mathbin{|} S)\desc\varpi = \nu -_{\mathrm{c}} \mu +_{\mathrm{c}} \varpi</m>; in the latter case, <m>(\breve{S} \mathbin{|} R)\desc\varpi = \mu -_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi</m>. Thus in
+            either case <m>\varpi \in C\desc(\breve{R} \mathbin{|} S)</m>. Thus the family in question has connexity, and
+            <m>\kappa_\iota = \kappa \cup \mathrm{Cnv}\pdesc\kappa</m>.
+        </p>
+
+        <!-- "iota'Lambda" in "S = ... (NC induct - iota'Lambda)": so printed (zoomed), where R has "iota'0"; kept as printed. -->
+        <p>
+            But now consider the family consisting of all vectors of the form
+            <m>(\times_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m>, where <m>\mu \in \mathrm{NC\,induct} - \iota\desc 0</m>. This is an initial
+            family, its initial point being 1. But it does not have connexity. If
+            <m>R = (\times_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m> and <m>S = (\times_{\mathrm{c}} \nu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</m>, <m>\breve{R} \mathbin{|} S</m> is the
+            operation of multiplying by <m>\nu</m> and dividing by <m>\mu</m>, with its field confined to
+            inductive cardinals other than 0. If <m>\nu</m> is prime to <m>\mu</m>, this relation has only
+            multiples of <m>\mu</m> in its converse domain and only multiples of <m>\nu</m> in its domain.
+            Hence its field consists of multiples of <m>\mu</m> together with multiples of <m>\nu</m>. Thus
+            no member of <m>\kappa_\iota</m> except <m>I \restriction s\desc\convdom\pdesc\kappa</m>, <em>i.e.</em> <m>(\times_{\mathrm{c}} 1) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m>, has the
+            whole of <m>s\desc\convdom\pdesc\kappa</m> for its field, and there is no number which belongs to the
+            <!-- page 344 (PDF 358) -->
+            field of every member of <m>\kappa_\iota</m>. The above family may be usefully borne in
+            mind in considering <m>\kappa_\iota</m>, since it affords good illustrations of most of the
+            general theorems concerning <m>\kappa_\iota</m>.
+        </p>
+
+        <p>
+            If <m>\kappa</m> is any family except <m>\iota\desc\dot{\Lambda}</m>, any finite number of members of <m>\kappa_\iota</m> have an
+            existent relative product, and their converse domains have an existent
+            logical product. If <m>\kappa</m> is a connected family, any two members <m>L</m>, <m>M</m> of <m>\kappa_\iota</m>
+            whose logical product exists, <em>i.e.</em> for which <m>(\exists y) \,.\, L\desc y = M\desc y</m>, are identical, and
+            if <m>x</m>, <m>y</m> are any two members of <m>s\desc\convdom\pdesc\kappa</m>, there is just one member of <m>\kappa_\iota</m> such
+            that <m>x = L\desc y</m>. If <m>M \in \kappa_\iota</m> and <m>P</m> is a power of <m>M</m>, there is some member <m>L</m> of
+            <m>\kappa_\iota</m> such that <m>P \mathrel{\dot{\subset}} L</m>. But <m>P</m> is not in general itself a member of <m>\kappa_\iota</m>. For the
+            application of ratio, the member of <m>\kappa_\iota</m> which contains <m>P</m> is important. We
+            call it the <q>representative</q> of <m>P</m>. The general definition of a representative is
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc P = \dot{s}\desc(\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P) \quad \mathrm{Df.}</mrow>
+            </md>
+            In a connected family, <m>\kappa_\iota \cap \overleftarrow{\dot{\subset}}\desc P</m> cannot have more than one member; hence
+            if there is any member of <m>\kappa_\iota</m> which contains <m>P</m>, that member is <m>\mathrm{rep}_\kappa\desc P</m>, and if
+            there is no member of <m>\kappa_\iota</m> which contains <m>P</m>, <m>\mathrm{rep}_\kappa\desc P = \dot{\Lambda}</m>.
+        </p>
+
+        <p>
+            If <m>\breve{P} \mathbin{|} Q</m> is any member of <m>\kappa_\iota</m> (where <m>P, Q \in \kappa</m>), we shall have
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc(\breve{P} \mathbin{|} Q)^\rho = \breve{P}^\rho \mathbin{|} Q^\rho;</mrow>
+            </md>
+            and if <m>L, M \in \kappa_\iota</m>, we shall have
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\rho = \mathrm{rep}_\kappa\desc(L^\rho \mathbin{|} M^\rho) = \mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc L^\rho) \mathbin{|} (\mathrm{rep}_\kappa\desc M^\rho)\}.</mrow>
+            </md>
+            These two formulae are the most useful in determining representatives.
+        </p>
+
+        <p>
+            In order to apply the above theory to the measurement of vectors, it is
+            necessary to distinguish between open and cyclic families. An open family
+            is one in which, if <m>M \in \kappa_\iota - \mathrm{Rl}\desc I</m>, <m>M_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, <em>i.e.</em> one in which no number of
+            repetitions of a non-zero member of <m>\kappa_\iota</m> will bring us back to our starting-point.
+            If this condition fails, as in the case of angles, or distances on the
+            elliptic straight line, the problem of measurement is more complicated, since,
+            if <m>\theta</m> is a measure of an angle, so is <m>2\nu\pi + \theta</m> for any integral <m>\nu</m>. The case of
+            cyclic families will be considered in <xref ref="part-6-section-d" text="custom">Section D</xref>; for the present, we proceed
+            to consider open families, and we shall still be concerned almost exclusively
+            with open families in <xref ref="part-6-section-c" text="custom">Section C</xref>. It should be observed that in cyclic
+            families, as we shall define them, members of <m>\kappa_\partial</m> return into themselves,
+            whereas in open families, not merely no member of <m>\kappa_\partial</m>, but no member of
+            <m>\kappa_\iota - \mathrm{Rl}\desc I</m>, returns into itself. In most of the families that naturally occur,
+            it happens either that no member of <m>\kappa_\iota - \mathrm{Rl}\desc I</m> returns into itself, or that
+            there are members of <m>\kappa_\partial</m> which do so. But there is no logical necessity in
+            this, as the following instance shows: Consider the family consisting of
+            positive and negative integral multipliers other than <m>-1</m>, with their fields
+            confined to positive and negative integers other than <m>-1</m>. Then 1 is a
+            <!-- page 345 (PDF 359) -->
+            connected point of this family, in fact the initial point. Multiplication by
+            <m>-1</m> is a member of <m>\kappa_\iota</m>, since it can be obtained by multiplying by any integer
+            <m>\mu</m> and then dividing by <m>-\mu</m>. Also the square of multiplication by <m>-1</m> is
+            contained in identity, and is the zero vector of our family. Hence there is a
+            member of <m>\kappa_\iota - \mathrm{Rl}\desc I</m> whose square is contained in identity, although no power
+            of any member of <m>\kappa_\partial</m> is contained in identity.
+        </p>
+
+        <p>
+            In order to avoid brackets, we put
+            <md>
+                <mrow>\kappa_{\iota\partial} = (\kappa_\iota)_\partial \quad \mathrm{Df,}</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>\kappa_{\iota\partial} = \kappa_\iota - \mathrm{Rl}\desc I.</mrow>
+            </md>
+            Then the definition of open families is
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{ap} = \mathit{FM} \cap \hat{\kappa}\,(s\desc\mathrm{Pot}\pdesc\kappa_{\iota\partial} \subset \mathrm{Rl}\desc J) \quad \mathrm{Df.}</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{ap} \,.\equiv :\, \kappa \in \mathit{FM} :\, M \in \kappa_{\iota\partial} \,.\supset_M .\, M_{\mathrm{po}} \mathrel{\dot{\subset}} J.</mrow>
+            </md>
+        </p>
+
+        <!-- The right margin of PDF 359 is cut off in the scan: the last letters of eight lines are lost ("i[d]", "th[e]", -->
+        <!-- "an[d]", "famili[es]", "t[o]", "simplificatio[n]", "cardina[l]", "o[r]", "shal[l]", "i[f]", "abov[e]"); supplied. -->
+        <p>
+            It will be observed that if <m>\kappa</m> is an open family, <m>\kappa_\iota</m> is contained in <m>\mathrm{Rel\,num\,id}</m>
+            (cf. <xref ref="star-300" text="custom">*300</xref>), and <m>\kappa_{\iota\partial} \subset \mathrm{Rel\,num}</m>. Hence if <m>M \in \kappa_{\iota\partial}</m>, <m>M^\nu = M_\nu</m> (cf. *121<!-- XREF: Volume II, *121, not in this book -->), and the
+            propositions on intervals in *121<!-- XREF: Volume II, *121, not in this book --> become available. Also if <m>M \in \kappa_{\iota\partial}</m>, and
+            <m>a \in s\desc\convdom\pdesc\kappa</m>, we have
+            <md>
+                <mrow>\breve{M} \fieldlim \overrightarrow{M_*}\desc a \in \mathrm{Prog} \,.\, \breve{M}_{\mathrm{po}} \fieldlim \overrightarrow{M_*}\desc a \in \omega.</mrow>
+            </md>
+            The chief use of these facts is to show that the existence of open families
+            implies the axiom of infinity and the existence of <m>\aleph_0</m>. Hence as applied to
+            open families, the theory of ratio undergoes the very great simplification
+            which results from the axiom of infinity.
+        </p>
+
+        <p>
+            If <m>\kappa</m> is open and connected, and <m>L, M \in \kappa_\iota</m>, and <m>\sigma</m> is any inductive cardinal
+            other than 0, we shall have <m>L = M</m> if <m>L^\sigma = M^\sigma</m> or <m>\mathrm{rep}_\kappa\desc L^\sigma = \mathrm{rep}_\kappa\desc M^\sigma</m> or
+            <m>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\sigma</m>. If <m>\rho</m>, <m>\tau</m> are also inductive cardinals other than 0, we shall
+            have <m>\mathrm{rep}_\kappa\desc L^\rho = \mathrm{rep}_\kappa\desc M^\sigma</m> if <m>L^{\rho \times_{\mathrm{c}} \tau} = M^{\sigma \times_{\mathrm{c}} \tau}</m>, or if <m>\mathrm{rep}_\kappa\desc L^{\rho \times_{\mathrm{c}} \tau} = \mathrm{rep}_\kappa\desc M^{\sigma \times_{\mathrm{c}} \tau}</m>, or if
+            <m>\dot{\exists}!\, L^{\rho \times_{\mathrm{c}} \tau} \mathbin{\dot{\cap}} M^{\sigma \times_{\mathrm{c}} \tau}</m>. We have in fact
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc L^\rho = \mathrm{rep}_\kappa\desc M^\sigma \,.\amp\equiv .\, \dot{\exists}!\, L^\rho \mathbin{\dot{\cap}} M^\sigma</mrow>
+                <mrow>\amp\equiv .\, \dot{\exists}!\, L^{\rho \times_{\mathrm{c}} \tau} \mathbin{\dot{\cap}} M^{\sigma \times_{\mathrm{c}} \tau}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc M^\rho = \mathrm{rep}_\kappa\desc M^\sigma \,.\equiv .\, M^\rho = M^\sigma \,.\equiv .\, \rho = \sigma.</mrow>
+            </md>
+            On applying the definition of ratio (<xref ref="star-303-01" text="custom">*303·01</xref>), we see from the above
+            propositions that, with the above hypothesis,
+            <!-- The dot after the second equivalence sign is printed raised; read as the ordinary dot. -->
+            <md>
+                <mrow>M\,(\rho/\sigma)\,N \,.\equiv .\, \dot{\exists}!\, M^\sigma \mathbin{\dot{\cap}} N^\rho \,.\equiv .\, \mathrm{rep}_\kappa\desc M^\sigma = \mathrm{rep}_\kappa\desc N^\rho,</mrow>
+            </md>
+            <!-- "R, T" so printed (zoomed), though the formula has R and S; kept as printed. -->
+            while if <m>R</m>, <m>T</m> are members of <m>\kappa</m>,
+            <md>
+                <mrow>R\,(\rho/\sigma)\,S \,.\equiv .\, R^\sigma = S^\rho.</mrow>
+            </md>
+            Further, we have, in virtue of the above propositions,
+            <md>
+                <mrow>\dot{\exists}!\, L^\sigma \mathbin{\dot{\cap}} M^\rho \,.\, \dot{\exists}!\, L^\nu \mathbin{\dot{\cap}} M^\mu \,.\supset .\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>X, Y \in C\desc H' \,.\, \dot{\exists}!\, X \fieldlim \kappa_{\iota\partial} \mathbin{\dot{\cap}} Y \fieldlim \kappa_{\iota\partial} \,.\supset .\, X = Y.</mrow>
+            </md>
+            <!-- page 346 (PDF 360) -->
+            These propositions, together with
+            <md>
+                <mrow>X \in C\desc H \,.\supset .\, X \fieldlim \kappa_\iota \in 1 \rightarrow 1,</mrow>
+            </md>
+            belong to <xref ref="part-6-section-c" text="custom">Section C</xref>. They are mentioned here as showing why the
+            propositions of this Section are useful in connection with measurement.
+        </p>
+
+        <p>
+            We next proceed to consider serial families, which are those in which
+            <m>\dot{s}\desc\kappa_\partial</m> is an existent serial relation. For this purpose we require the definition
+            of <q><m>\mathit{FM}</m> connex</q> already given, and also the definition of <q>transitive</q>
+            families. We define <m>a</m> as a <q>transitive point</q> of <m>\kappa</m> if
+            <md>
+                <mrow>(\dot{s}\desc\kappa_\partial)\pdesc\overrightarrow{\dot{s}\desc\kappa_\partial}\desc a \subset \overrightarrow{\dot{s}\desc\kappa_\partial}\desc a,</mrow>
+            </md>
+            <!-- "reached": the a is damaged in the print. -->
+            <em>i.e.</em> if any point which can be reached from <m>a</m> in two non-null steps can also
+            be reached in one non-null step. We define a family as transitive when it
+            has at least one transitive point. If <m>\kappa \in \mathit{FM}\,\mathrm{conx}</m>, the hypothesis that <m>\kappa</m> is
+            transitive is equivalent to the hypothesis that <m>\kappa_\partial</m> forms a group, and implies
+            that <m>\kappa</m> forms a group. We define a serial family as one which is transitive
+            and has connexity, <em>i.e.</em> we put
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{sr} = \mathit{FM}\,\mathrm{trs} \cap \mathit{FM}\,\mathrm{connex} \quad \mathrm{Df.}</mrow>
+            </md>
+            Then if <m>\kappa \in \mathit{FM}\,\mathrm{sr}</m>, <m>\dot{s}\desc\kappa_\partial</m> is a serial relation, so that the points of the field of <m>\kappa</m>
+            are arranged in a series by means of relations of distance.
+        </p>
+
+        <!-- "to z": a speck stands before the z; not transcribed. -->
+        <p>
+            When a family is serial, the vectors also can be arranged in a series, by
+            means of a relation which may be regarded as that of greater and less. After
+            a short number on initial families (explained above), we proceed to the
+            consideration of greater and less (as it may be called) among vectors. We
+            may call a point <m>y</m> <q>earlier</q> than a point <m>z</m> when there is a non-null vector
+            which goes from <m>y</m> to <m>z</m>, <em>i.e.</em> when <m>z\,(\dot{s}\desc\kappa_\partial)\,y</m>. If <m>M, N \in \kappa_\iota</m>, we then say that <m>N</m>
+            is <q>less</q> than <m>M</m> if the <m>N</m>-step from some point <m>x</m> takes us to an earlier
+            point than the <m>M</m>-step. Writing <m>V_\kappa</m> for <q>greater than</q> among members of
+            <m>\kappa_\iota</m>, our definition is
+            <md>
+                <mrow>V_\kappa = \hat{M}\hat{N}\,\{M, N \in \kappa_\iota : (\exists x) \,.\, (M\desc x)\,(\dot{s}\desc\kappa_\partial)\,(N\desc x)\} \quad \mathrm{Df.}</mrow>
+            </md>
+            For the same relation confined to members of <m>\kappa</m>, we use the notation <m>U_\kappa</m>;
+            thus
+            <md>
+                <mrow>U_\kappa = V_\kappa \fieldlim \kappa \quad \mathrm{Df.}</mrow>
+            </md>
+            If <m>\kappa \in \mathit{FM}\,\mathrm{conx}</m>, we have
+            <md>
+                <mrow>U_\kappa = \hat{P}\hat{Q}\,\{P, Q \in \kappa : (\exists T) \,.\, T \in \kappa_\partial \,.\, P = T \mathbin{|} Q\};</mrow>
+            </md>
+            this is generally the most serviceable formula for <m>U_\kappa</m>.
+        </p>
+
+        <p>
+            If <m>\kappa</m> is a serial family, <m>U_\kappa</m> and <m>V_\kappa</m> are series; and if <m>\kappa</m> is an initial family,
+            <m>U_\kappa</m> is similar to <m>\dot{s}\desc\kappa_\partial</m>.
+        </p>
+
+        <p>
+            The last number in this Section is concerned with the axiom of
+            Archimedes and with the existence of sub-multiples of vectors. The axiom
+            of Archimedes will be expressed by saying that if <m>a</m> is any member of the
+            <!-- page 347 (PDF 361) -->
+            field of <m>\kappa</m>, and <m>R</m> is any vector, then <m>R^\nu\desc a</m>, for a sufficiently great finite <m>\nu</m>, will
+            be later than any assigned member of the field of <m>\kappa</m>. In other words, putting
+            <m>P = \mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial</m>, we wish to have
+            <md>
+                <mrow>x \in C\desc P \,.\supset_x .\, (\exists \nu) \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, xP\,(R^\nu\desc a),</mrow>
+            </md>
+            or, what comes to the same thing,
+            <md>
+                <mrow>P\pdesc\overrightarrow{R_*}\desc a = C\desc P.</mrow>
+            </md>
+            This will hold if <m>\kappa</m> is a serial family and <m>P</m> is semi-Dedekindian (cf. *214<!-- XREF: Volume II, *214, not in this book -->).
+            If, further, <m>P</m> is compact (<em>i.e.</em> <m>P^2 = P</m>), then all finite sub-multiples of a given
+            vector exist, <em>i.e.</em>
+            <md>
+                <mrow>S \in \kappa \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\exists L) \,.\, L \in \kappa \,.\, S = L^\nu.</mrow>
+            </md>
+            It will be observed that, according to our definition of ratio, if <m>S = L^\nu</m> and
+            <m>S \neq \dot{\Lambda}</m>, <m>L</m> has to <m>S</m> the ratio <m>1/\nu</m>, so that <m>L</m> is the <m>\nu</m>th sub-multiple of <m>S</m>.
+        </p>
+
+        <p>
+            Instead of treating vector-families by the method we have adopted, we
+            might have started from a double descriptive function, which we may denote
+            by <m>x + y</m>, and concerning which we should make various hypotheses. By the
+            general notation of *38<!-- XREF: Volume I, *38, not in this book -->, we obtain various relations of the form <m>{+}\,y</m> or <m>x\,{+}</m>.
+            These relations may replace the <m>\kappa</m> employed in our method. For convenience
+            of notation, we may put
+            <md>
+                <mrow>\amp \overrightarrow{+}\desc y = {+}\,y \amp\amp \mathrm{Df,}</mrow>
+                <mrow>\amp \overleftarrow{+}\desc x = x\,{+} \amp\amp \mathrm{Df.}</mrow>
+            </md>
+            Then if <m>+</m> has suitable properties, and <m>\gamma</m> is a suitable class, <m>\overrightarrow{+}\pdesc\gamma</m> will be a
+            vector family.
+        </p>
+
+        <p>
+            Let us assume that <m>x + y</m> exists when, and only when, <m>x</m> and <m>y</m> both
+            belong to the class <m>\gamma</m>, and that when <m>x</m> and <m>y</m> both belong to the class <m>\gamma</m>, <m>x + y</m>
+            also belongs to this class. Then if <m>x + y</m> exists, so does <m>x + y + y</m>; hence
+            <m>\mathrm{D}\desc{+}\,y \subset \convdom\desc{+}\,y</m>. Further, by our assumptions, if <m>x, y \in \gamma</m>, <m>x + y</m> exists, and
+            therefore <m>x \in \convdom\desc{+}\,y</m>. Hence <m>y \in \gamma \,.\supset .\, \convdom\desc{+}\,y = \gamma</m>. Hence if <m>\gamma</m> exists,
+            <md>
+                <mrow>\convdom\pdesc\overrightarrow{+}\pdesc\gamma \in 1 \,.\, s\desc\mathrm{D}\pdesc\overrightarrow{+}\pdesc\gamma \subset s\desc\convdom\pdesc\overrightarrow{+}\pdesc\gamma.</mrow>
+            </md>
+            If we now assume
+            <!-- The subscript of the implication sign is printed "x, y. z", with a full stop for the second comma. -->
+            <md>
+                <mrow>y + x = z + x \,.\supset_{x, y.\, z} .\, y = z,</mrow>
+            </md>
+            then <m>\overrightarrow{+}\pdesc\gamma \subset 1 \rightarrow 1</m>. Hence we now have
+            <md>
+                <mrow>\overrightarrow{+}\pdesc\gamma \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\gamma.</mrow>
+            </md>
+            In order to obtain the Abelian property, we require
+            <md>
+                <mrow>(x + y) + z = (x + z) + y,</mrow>
+            </md>
+            which holds if <m>+</m> obeys the permutative and associative laws. Thus in this
+            case,
+            <md>
+                <mrow>\overrightarrow{+}\pdesc\gamma \in \mathrm{fm}\desc\gamma.</mrow>
+            </md>
+        </p>
+
+        <!-- page 348 (PDF 362) -->
+        <p>
+            In order that <m>\overrightarrow{+}\pdesc\gamma</m> may be a <em>connected</em> family, we require
+            <!-- A speck above the second "exists" sign; not transcribed. -->
+            <md>
+                <mrow>(\exists a) :.\, z \in \gamma \,.\supset_z :\, (\exists y) :\, a = z + y \,.\vee .\, z = a + y.</mrow>
+            </md>
+            A sufficient, though not a necessary, condition for this is that there should be
+            a zero, <em>i.e.</em>
+            <md>
+                <mrow>(\exists a) :\, z \in \gamma \,.\supset_z .\, z = a + z.</mrow>
+            </md>
+            In this case, <m>+a</m> is the zero vector, and if <m>a</m> is not the sum of two terms other
+            than itself, <m>a</m> is the initial point of the family.
+        </p>
+
+        <p>
+            The condition that if <m>x</m>, <m>y</m> are members of <m>\gamma</m> so is <m>x + y</m> secures that <m>\overrightarrow{+}\pdesc\gamma</m>
+            is a group. Families which are groups we denote by <q><m>\mathit{FM}\,\mathrm{grp}</m>.</q>
+        </p>
+
+        <p>
+            Thus collecting what has been said, we find that
+            <md>
+                <mrow>\overrightarrow{+}\pdesc\gamma \in \mathit{FM}\,\mathrm{conx}\,\mathrm{grp}</mrow>
+            </md>
+            if <m>+</m> fulfils the following conditions:
+            <dl width="narrow">
+                <li xml:id="part-6-section-b-cond-1">
+                    <title>(1)</title>
+                    <p><m>x + y</m> exists when, and only when, <m>x, y \in \gamma</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-2">
+                    <title>(2)</title>
+                    <p><m>x, y \in \gamma \,.\supset_{x,y} .\, x + y \in \gamma</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-3">
+                    <title>(3)</title>
+                    <p><m>x + y = x + z \,.\supset_{x,y,z} .\, y = z</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-4">
+                    <title>(4)</title>
+                    <p><m>x + y = y + x</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-5">
+                    <title>(5)</title>
+                    <p><m>(x + y) + z = x + (y + z)</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-6">
+                    <title>(6)</title>
+                    <p><m>(\exists a) :\, z \in \gamma \,.\supset_z .\, z = a + z</m>.</p>
+                </li>
+            </dl>
+            From <xref ref="part-6-section-b-cond-3" text="title"/> and <xref ref="part-6-section-b-cond-4" text="title"/> it follows that the <m>a</m> of <xref ref="part-6-section-b-cond-6" text="title"/> is unique, <em>i.e.</em> there cannot be
+            more than one zero.
+        </p>
+
+        <p>
+            In order to insure that our family shall have connexity, we require
+            further
+            <dl width="narrow">
+                <li xml:id="part-6-section-b-cond-7">
+                    <title>(7)</title>
+                    <p><m>x, y \in \gamma \,.\supset_{x,y} :\, (\exists z) :\, z \in \gamma :\, x + z = y \,.\vee .\, y + z = x</m>;</p>
+                </li>
+                <li xml:id="part-6-section-b-cond-8">
+                    <title>(8)</title>
+                    <p>
+                        in order that our family may be an initial family we require that
+                        <m>x + y</m> shall only be zero when <m>x</m> and <m>y</m> are zero.
+                    </p>
+                </li>
+            </dl>
+            With this further condition, our family becomes serial.
+        </p>
+
+        <p>
+            The above is only a sketch of one of the simplest ways of generating
+            families by means of double descriptive functions. Other ways are possible,
+            and by greater complication greater generality can be obtained.
+        </p>
+
+        <p>
+            There are some advantages in the above manner of treatment. First, it
+            is possible to take our magnitudes as being the <m>x</m> and <m>y</m> which appear in
+            <q><m>x + y</m>,</q> instead of having to take them as the vectors <m>{+}\,y</m> or <m>x\,{+}</m>. Secondly,
+            our vector-family derives unity from the fact of being generated by the
+            single operation <m>+</m>. Thirdly, the method is more in agreement with current
+            conceptions of quantity than the method we have adopted. The choice
+            <!-- page 349 (PDF 363) -->
+            between the two methods is a matter of taste; but it would seem that the
+            method we have adopted is capable of somewhat greater generality than the
+            other, and that it requires less new technical apparatus than the other. We
+            have not elsewhere had occasion to treat of double descriptive functions
+            which only exist when their arguments belong to assigned classes, though
+            it is to be observed that our definitions of various kinds of addition and
+            multiplication might quite easily have been so framed as to give this result.
+            For instance, we might have put
+            <md>
+                <mrow>\mu +_{\mathrm{c}} \nu = (\tiota\varpi)\,\{(\exists \alpha, \beta) \,.\, \mu = \mathrm{N}_0\mathrm{c}\desc\alpha \,.\, \nu = \mathrm{N}_0\mathrm{c}\desc\beta \,.\, \varpi = \mathrm{Nc}\desc(\alpha + \beta)\} \quad \mathrm{Df.}</mrow>
+            </md>
+            In that case, <m>\mathrm{E}!\, (\mu +_{\mathrm{c}} \nu)</m> would have implied <m>\mu, \nu \in \mathrm{N}_0\mathrm{C}</m>, whereas with our
+            definition it is only <m>\exists!\, (\mu +_{\mathrm{c}} \nu)</m> that implies <m>\mu, \nu \in \mathrm{N}_0\mathrm{C}</m>. The general treatment
+            of double functions which only exist in certain cases would require a
+            considerable logical apparatus not required elsewhere in our work, and this
+            is, for us, a reason against adopting the method of treating vector-families
+            which derives them, as in the above sketch, from a single function <m>x + y</m>.
+        </p>
+    </paragraphs>
 </chapter>
