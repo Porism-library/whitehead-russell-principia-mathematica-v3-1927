@@ -2,7 +2,492 @@
 <!-- Original: *375. Principal ratios -->
 <chapter xml:id="star-375" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Principal ratios</title>
-    <p>
-        Not yet transcribed (printed pages 487-491).
-    </p>
+    <!-- page 487 (PDF 501) -->
+    <!-- The scan prints the heading "*375. PRINCIPAL RATIOS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-370 and star-374.  References inside the formulae (the hints of a proof) are kept as text. -->
+    <!-- Signs: the hook before κ_ι, (μ/ν) ↾ κ_ι, is \restriction; the C with a point inside is \mathrel{\dot{\subset}}, as in star-370; -->
+    <!-- the dotted ∃ and ∩ of *375·21 are \dot{\exists} and \mathbin{\dot{\cap}}; Λ with a dot over it is \dot{\Lambda}; -->
+    <!-- the arrow is printed over "(W_κ)" with the asterisk subscript outside it, \overleftarrow{(W_\kappa)}_\ast, as in star-374. -->
+
+    <!-- Original: italic heading "Summary of *375." -->
+    <paragraphs xml:id="star-375-summary">
+        <title>Summary of *375</title>
+
+        <p>
+            In this number we define a relation <m>(\mu/\nu)_\kappa</m>, which is contained in
+            <m>(\mu/\nu) \restriction \kappa_\iota</m><fn xml:id="star-375-fn-1">Except in the trivial case when <m>\mu = 0 \,.\, \nu = 0</m>. In this case, <m>(\mu/\nu) \restriction \kappa_\iota = \dot{\Lambda}</m> but <m>(\mu/\nu)_\kappa = I_\kappa \downarrow I_\kappa</m>.</fn>, but has the advantage of being one-one, and of excluding <m>(\rho/\sigma)_\kappa</m>
+            unless <m>\mu/\nu = \rho/\sigma</m>. The relation <m>(\mu/\nu)_\kappa</m> is defined as holding between <m>R</m> and <m>S</m>
+            when the principal <m>\mu</m>th submultiple of <m>R</m> is identical with the principal <m>\nu</m>th
+            submultiple of <m>S</m>, <em>i.e.</em> we put
+            <md>
+                <mrow>\text{*375·01.}\quad (\mu/\nu)_\kappa = \hat{R}\hat{S}\,\{(\exists T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <!-- A speck stands below the H of "Here" (PDF 501); not transcribed. -->
+        <p>
+            (Here <m>\mu_\kappa \cap \nu_\kappa = \mu_\kappa</m> if <m>\mu \geqslant \nu</m>, and <m>= \nu_\kappa</m> if <m>\nu \geqslant \mu</m>, by *372·15<!-- XREF: star-372, *372·15 -->.)
+        </p>
+
+        <p>
+            The properties of <m>(\mu/\nu)_\kappa</m> result from <xref ref="star-374-2" text="custom">*374·2</xref>. We find that, except when
+            <m>\mu = \nu = 0</m> or <m>\xi = \eta = 0</m>,
+            <md>
+                <mrow>\mu/\nu = \xi/\eta \,.\equiv .\, (\mu/\nu)_\kappa = (\xi/\eta)_\kappa \quad (\text{*375·27}).</mrow>
+            </md>
+            If <m>\mu \leqslant \nu</m>,
+            <md>
+                <mrow>\convdom\desc(\mu/\nu)_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa \quad (\text{*375·141}),</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{D}\desc(\mu/\nu)_\kappa = \overleftarrow{(W_\kappa)}_\ast\desc(\mu/\nu)_\kappa\desc I_\kappa \quad (\text{*375·22}).</mrow>
+            </md>
+        </p>
+
+        <!-- A speck stands over the μ of "(μ/ν)_κ‘S" (PDF 501); not transcribed. -->
+        <p>
+            The principal <m>\nu</m>th submultiple of <m>S</m> is <m>(1/\nu)_\kappa\desc S</m>, and its <m>\mu</m>th power is
+            <m>(\mu/\nu)_\kappa\desc S</m>. Also we have
+            <md>
+                <mrow>\amp (1/\rho)_\kappa\desc(1/\nu)_\kappa\desc S = (1/\rho\nu)_\kappa\desc S \amp\amp (\text{*375·15}),</mrow>
+                <mrow>\amp N \in \nu_\kappa \,.\supset .\, (1/\rho)_\kappa\desc N \in (\rho\nu)_\kappa \amp\amp (\text{*375·16}),</mrow>
+                <mrow>\amp (\mu/\nu)_\kappa = (\mu/1)_\kappa \mathbin{|} (1/\nu)_\kappa \amp\amp (\text{*375·2}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            The propositions
+            <md>
+                <mrow>(\mu/\nu)_\kappa \mathbin{|} (\rho/\sigma)_\kappa = (\mu/\nu \times_s \rho/\sigma)_\kappa</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\{(\mu/\nu)_\kappa\desc R\} \mathbin{|} \{(\rho/\sigma)_\kappa\desc R\} = (\mu/\nu \mathbin{+_s} \rho/\sigma)_\kappa\desc R</mrow>
+            </md>
+            do not hold without limitation. The former requires either
+            <md>
+                <mrow>\mu \geqslant \nu \,.\vee .\, \sigma \geqslant \rho,</mrow>
+            </md>
+            or that the converse domain should be limited to
+            <md>
+                <mrow>\overleftarrow{(W_\kappa)}_\ast\desc(\sigma/\rho)_\kappa\desc I_\kappa,</mrow>
+            </md>
+            <em>i.e.</em> to
+            <md>
+                <mrow>\mathrm{D}\desc(\sigma/\rho)_\kappa.</mrow>
+            </md>
+        </p>
+
+        <!-- A speck stands below "or" (PDF 501); not transcribed. -->
+        <p>
+            The latter requires either
+            <md>
+                <mrow>\mu/\nu \mathbin{+_s} \rho/\sigma \lt_r 1/1,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>R \in \convdom\desc(\mu/\nu \mathbin{+_s} \rho/\sigma)_\kappa.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 488 (PDF 502) -->
+    <!-- Original: *375·01 -->
+    <!-- A speck stands after the ∈ of "T ∈ μ_κ" (PDF 502); not transcribed. -->
+    <paragraphs xml:id="star-375-01">
+        <title>*375·01</title>
+        <p>
+            <md>
+                <mrow>(\mu/\nu)_\kappa = \hat{R}\hat{S}\,\{(\exists T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·1 -->
+    <paragraphs xml:id="star-375-1">
+        <title>*375·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, R\,(\mu/\nu)_\kappa\,S \,.\equiv .\, (\exists T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu \quad [(\text{*375·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·11 -->
+    <paragraphs xml:id="star-375-11">
+        <title>*375·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\mu/\nu)_\kappa \in 1 \rightarrow 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·28} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, T, W \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu = W^\mu \,.\supset .\, T = W \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\,(\mu/\nu)_\kappa\,S \,.\, R\,(\mu/\nu)_\kappa\,S' \,.\supset .\, S = S' \tag{2}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \mathrm{Hp} \,.\, R\,(\mu/\nu)_\kappa\,S \,.\, R'\,(\mu/\nu)_\kappa\,S \,.\supset .\, R = R' \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·12 -->
+    <paragraphs xml:id="star-375-12">
+        <title>*375·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, {\sim}(\mu = \nu = 0) \,.\supset .\, (\mu/\nu)_\kappa \mathrel{\dot{\subset}} (\mu/\nu) \restriction \kappa_\iota \quad [\text{*370·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·13 -->
+    <paragraphs xml:id="star-375-13">
+        <title>*375·13</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, (\nu/\mu)_\kappa = \mathrm{Cnv}\desc(\mu/\nu)_\kappa \qquad\qquad [\text{*375·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·14 -->
+    <paragraphs xml:id="star-375-14">
+        <title>*375·14</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mu \geqslant \nu \,.\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\supset .\, \mathrm{D}\desc(\mu/\nu)_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*374·2} \,.\, \text{*372·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·141 -->
+    <!-- A speck stands over the v of "Cnv" (PDF 502); not transcribed. -->
+    <paragraphs xml:id="star-375-141">
+        <title>*375·141</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \leqslant \nu \,.\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\supset .\, \convdom\desc(\mu/\nu)_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa \quad [\text{*375·13·14}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·15 -->
+    <paragraphs xml:id="star-375-15">
+        <title>*375·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, S \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, \rho, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (1/\rho)_\kappa\desc(1/\nu)_\kappa\desc S = (1/\rho\nu)_\kappa\desc S</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·14} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{E}!\, (1/\rho)_\kappa\desc(1/\nu)_\kappa\desc S \,.\, \mathrm{E}!\, (1/\rho\nu)_\kappa\desc S \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*375·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, M = (1/\rho)_\kappa\desc(1/\nu)_\kappa\desc S \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists N) \,.\, N \in \nu_\kappa \,.\, M \in \rho_\kappa \,.\, N^\nu = S \,.\, M^\rho = N \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*375·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, M = (1/\rho\nu)_\kappa\desc S \,.\equiv .\, M \in (\rho\nu)_\kappa \,.\, M^{\rho\nu} = S \,.</mrow>
+                <mrow>\amp [\text{*372·19}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, M \in \rho_\kappa \,.\, M^\rho \in \nu_\kappa \,.\, (M^\rho)^\nu = S \,.</mrow>
+                <mrow>\amp [(2)] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, M = (1/\rho)_\kappa\desc(1/\nu)_\kappa\desc S \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·151 -->
+    <paragraphs xml:id="star-375-151">
+        <title>*375·151</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, N \in \nu_\kappa \,.\supset .\, N = (1/\nu)_\kappa\desc N^\nu \quad [\text{*375·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·16 -->
+    <paragraphs xml:id="star-375-16">
+        <title>*375·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, N \in \nu_\kappa \,.\, \rho \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (1/\rho)_\kappa\desc N \in (\rho\nu)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·15·151} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (1/\rho)_\kappa\desc N = (1/\rho\nu)_\kappa\desc N^\nu \,.</mrow>
+                <mrow>\amp [\text{*375·1}] \qquad\qquad\qquad\qquad\quad \supset .\, (1/\rho)_\kappa\desc N \in (\rho\nu)_\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·2 -->
+    <paragraphs xml:id="star-375-2">
+        <title>*375·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .\, (\mu/\nu)_\kappa = (\mu/1)_\kappa \mathbin{|} (1/\nu)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R\,\{(\mu/1)_\kappa \mathbin{|} (1/\nu)_\kappa\}\,S \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 489 (PDF 503) -->
+    <!-- Original: *375·21 -->
+    <!-- A speck stands below the l of "Similarly" (PDF 503); not transcribed. -->
+    <paragraphs xml:id="star-375-21">
+        <title>*375·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \dot{\exists}!\, (\mu/\nu)_\kappa \mathbin{\dot{\cap}} (\rho/\sigma)_\kappa \,.\supset .\, \mu/\nu = \rho/\sigma</mrow>
+            </md>
+        </p>
+        <!-- "(νρ)_κ" in (2) and "T = R^ν" in the line above it are printed so (zoomed at 600 dpi, PDF 503). -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P\,(\mu/\nu)_\kappa\,Q \,.\, P\,(\rho/\sigma)_\kappa\,Q \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists S, T) \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.\, T \in \rho_\kappa \cap \sigma_\kappa \,.\, P = S^\mu = T^\rho \,.\, Q = S^\nu = T^\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*374·2} \,.\, \text{*375·16} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, (\exists R, S, T) \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad T \in \rho_\kappa \cap \sigma_\kappa \,.\, P = S^\mu = T^\rho \,.\, Q = S^\nu = T^\sigma \,.\, S = R^\sigma \,.\, R \in (\mu\sigma)_\kappa \cap (\nu\sigma)_\kappa \,.</mrow>
+                <mrow>\amp [\text{*301·504}] \supset .\, (\exists R, S, T) \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad T \in \rho_\kappa \cap \sigma_\kappa \,.\, R \in (\mu\sigma)_\kappa \cap (\nu\sigma)_\kappa \,.\, P = S^\mu = T^\rho = R^{\mu\sigma} \,.\, Q = S^\nu = T^\sigma = R^{\nu\sigma} \,.</mrow>
+                <mrow>\amp [\text{*372·28}] \supset .\, (\exists R, S, T) \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad T \in \rho_\kappa \cap \sigma_\kappa \,.\, R \in (\mu\sigma)_\kappa \cap (\nu\sigma)_\kappa \,.\, P = S^\mu = T^\rho = R^{\mu\sigma} \,.\, T = R^\nu \,.</mrow>
+                <mrow>\amp [\text{*301·504}] \supset .\, (\exists R) \,.\, R \in (\mu\sigma)_\kappa \cap (\nu\rho)_\kappa \,.\, R^{\nu\rho} = R^{\mu\sigma} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·2} \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \mu\sigma \geqslant \nu\rho \,.\supset .\, \mu\sigma = \nu\rho \tag{3}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \mathrm{Hp}\,(1) \,.\, \nu\rho \geqslant \mu\sigma \,.\supset .\, \mu\sigma = \nu\rho \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu\sigma = \nu\rho :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·22 -->
+    <paragraphs xml:id="star-375-22">
+        <title>*375·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu \leqslant \nu \,.\supset .\, \mathrm{D}\desc(\mu/\nu)_\kappa = \overleftarrow{(W_\kappa)}_\ast\desc(\mu/\nu)_\kappa\desc I_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \mathrm{D}\desc(\mu/\nu)_\kappa \,.\equiv .\, (\exists S, T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu \,.</mrow>
+                <mrow>\amp [\text{*372·15} \,.\, \text{*21·2}] \qquad\qquad \equiv .\, (\exists T) \,.\, T \in \nu_\kappa \,.\, R = T^\mu \,.</mrow>
+                <mrow>\amp [\text{*374·21}] \qquad\qquad\qquad\quad\ \equiv .\, (\exists S, T) \,.\, S \in \nu_\kappa \,.\, S^\nu = I_\kappa \,.\, S\,(W_\kappa)_\ast\,T \,.\, R = T^\mu \,.</mrow>
+                <mrow>\amp [\text{*372·27}] \qquad\qquad\qquad\quad\ \equiv .\, (\exists S, T) \,.\, S \in \nu_\kappa \,.\, S^\nu = I_\kappa \,.\, S^\mu\,(W_\kappa)_\ast\,T^\mu \,.\, R = T^\mu \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad \equiv .\, (\exists S) \,.\, S \in \nu_\kappa \,.\, S^\nu = I_\kappa \,.\, S^\mu\,(W_\kappa)_\ast\,R \,.</mrow>
+                <mrow>\amp [\text{*375·1·11}] \qquad\qquad\qquad\ \ \equiv .\, \{(\mu/\nu)_\kappa\desc I_\kappa\}\,(W_\kappa)_\ast\,R :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·221 -->
+    <paragraphs xml:id="star-375-221">
+        <title>*375·221</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu \geqslant \nu \,.\supset .\, \convdom\desc(\mu/\nu)_\kappa = \overleftarrow{(W_\kappa)}_\ast\desc(\nu/\mu)_\kappa\desc I_\kappa</mrow>
+                <mrow>\amp \left[\text{*375·22}\, \dfrac{\nu, \mu}{\mu, \nu} \,.\, \text{*375·13}\right]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·23 -->
+    <!-- The point after "subm" is printed low, like a comma (PDF 503); read as the point of the dot notation. -->
+    <paragraphs xml:id="star-375-23">
+        <title>*375·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, {\sim}(\mu = \nu = 0) \,.\supset .\, \dot{\exists}!\, (\mu/\nu)_\kappa</mrow>
+                <mrow>\amp [\text{*375·14·141}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·24 -->
+    <!-- A speck stands before "The cases" (PDF 503); it is not a footnote mark, and no footnote is printed. Not transcribed. -->
+    <paragraphs xml:id="star-375-24">
+        <title>*375·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, (\mu/\nu)_\kappa = (\rho/\sigma)_\kappa \,.\supset .\, \mu/\nu = \rho/\sigma \quad [\text{*375·21·23}]</mrow>
+            </md>
+        </p>
+        <p>
+            The cases when we do not have <m>\mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0</m> require separate
+            treatment in obtaining <xref ref="star-375-24" text="custom">*375·24</xref>, but they offer no difficulty.
+        </p>
+    </paragraphs>
+
+    <!-- page 490 (PDF 504) -->
+    <!-- Original: *375·25 -->
+    <paragraphs xml:id="star-375-25">
+        <title>*375·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \rho \mathrel{\mathrm{Prm}} \sigma \,.\, \mu/\nu = \rho/\sigma \,.\supset .\, (\mu/\nu)_\kappa = (\rho/\sigma)_\kappa</mrow>
+            </md>
+        </p>
+        <!-- A speck stands after "(μ/ν)_κ" in (5) (PDF 504); not transcribed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\, \text{*302·35} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \tau) \,.\, \mu = \rho\tau \,.\, \nu = \sigma\tau \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·19} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = \rho\tau \,.\, \nu = \sigma\tau \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu \,.\, P = T^\tau \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \in \rho_\kappa \cap \sigma_\kappa \,.\, R = P^\rho \,.\, S = P^\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\mu/\nu)_\kappa \mathrel{\dot{\subset}} (\rho/\sigma)_\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*375·15} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, \mu = \rho\tau \,.\, \nu = \sigma\tau \,.\, P \in \rho_\kappa \cap \sigma_\kappa \,.\, R = P^\rho \,.\, S = P^\sigma \,.\, T = (1/\tau)_\kappa\desc P \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\rho/\sigma)_\kappa \mathrel{\dot{\subset}} (\mu/\nu)_\kappa \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·26 -->
+    <paragraphs xml:id="star-375-26">
+        <title>*375·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, {\sim}(\mu = \nu = 0) \,.\, {\sim}(\xi = \eta = 0) \,.\, \mu/\nu = \xi/\eta \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\mu/\nu)_\kappa = (\xi/\eta)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*303·39} \,.\, \text{*302·34} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu, \nu, \xi, \eta \in \mathrm{NC\,ind} \,.\supset .\, (\exists \rho, \sigma) \,.\, (\rho, \sigma) \mathrel{\mathrm{Prm}} (\mu, \nu) \,.\, (\rho, \sigma) \mathrel{\mathrm{Prm}} (\xi, \eta) \,.</mrow>
+                <mrow>\amp [\text{*375·25} \,.\, \text{*303·211}] \qquad\quad \supset .\, (\exists \rho, \sigma) \,.\, (\rho/\sigma)_\kappa = (\mu/\nu)_\kappa \,.\, (\rho/\sigma)_\kappa = (\xi/\eta)_\kappa \,.</mrow>
+                <mrow>\amp [\text{*13·171}] \qquad\qquad\qquad\qquad\quad\ \supset .\, (\mu/\nu)_\kappa = (\rho/\sigma)_\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*375·1} \,.\, \text{*303·11·14·182} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, {\sim}(\mu, \nu, \xi, \eta) \in \mathrm{NC\,ind} \,.\supset .\, (\mu/\nu)_\kappa = \dot{\Lambda} \,.\, (\rho/\sigma)_\kappa = \dot{\Lambda} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·27 -->
+    <!-- A speck stands below the 7 of "*375·27" (PDF 504); not transcribed. -->
+    <paragraphs xml:id="star-375-27">
+        <title>*375·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, {\sim}(\mu = \nu = 0) \,.\, {\sim}(\xi = \eta = 0) \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mu/\nu = \xi/\eta \,.\equiv .\, (\mu/\nu)_\kappa = (\xi/\eta)_\kappa \quad [\text{*375·24·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·3 -->
+    <paragraphs xml:id="star-375-3">
+        <title>*375·3</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\mu/\nu)_\kappa \mathbin{|} (\rho/\sigma)_\kappa \mathrel{\dot{\subset}} (\mu\rho/\nu\sigma)_\kappa</mrow>
+            </md>
+        </p>
+        <!-- A dot stands before the label (5) (PDF 504); a speck, not transcribed. -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P\,(\mu/\nu)_\kappa\,Q \,.\, Q\,(\rho/\sigma)_\kappa\,R \,.\supset .</mrow>
+                <mrow>\amp \qquad\quad (\exists S, T) \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.\, P = S^\mu \,.\, Q = S^\nu \,.\, T \in \rho_\kappa \cap \sigma_\kappa \,.\, Q = T^\rho \,.\, R = T^\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*375·141·15} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, S \in \mu_\kappa \cap \nu_\kappa \,.\, P = S^\mu \,.\, Q = S^\nu \,.\, T \in \rho_\kappa \cap \sigma_\kappa \,.\, Q = T^\rho \,.\, R = T^\sigma \,.\supset .</mrow>
+                <mrow>\amp \qquad\quad (\exists M) \,.\, M = (1/\rho)_\kappa\desc S \,.\, P = M^{\mu\rho} \,.\, Q = M^{\nu\rho} = T^\rho \,.\, R = T^\sigma \,.\, M \in (\mu\rho)_\kappa \,.</mrow>
+                <mrow>\amp [\text{*372·28}] \supset .\, (\exists M) \,.\, M \in (\mu\rho)_\kappa \,.\, P = M^{\mu\rho} \,.\, T = M^\nu \,.\, R = T^\sigma \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*375·1} \,.\supset \vdash :\, \mathrm{Hp}\,(2) \,.\, \mu\rho \geqslant \nu\sigma \,.\supset .\, P\,(\mu\rho/\nu\sigma)_\kappa\,R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \mu\rho \geqslant \nu\sigma \,.\supset .\, P\,(\mu\rho/\nu\sigma)_\kappa\,R \tag{4}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \mathrm{Hp}\,(1) \,.\, \nu\sigma \geqslant \mu\rho \,.\supset .\, P\,(\mu\rho/\nu\sigma)_\kappa\,R \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 491 (PDF 505) -->
+    <!-- Original: *375·31 -->
+    <!-- A speck stands between ρ, and σ in the hypothesis (PDF 505); not transcribed. -->
+    <paragraphs xml:id="star-375-31">
+        <title>*375·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 : \mu \geqslant \nu \,.\vee .\, \sigma \geqslant \rho :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\mu\rho/\nu\sigma)_\kappa = (\mu/\nu)_\kappa \mathbin{|} (\rho/\sigma)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+        </p>
+        <p>
+            If <m>P\,(\mu\rho/\nu\sigma)_\kappa\,R</m>, we have
+            <md>
+                <mrow>(\exists M) \,.\, M \in (\mu\rho)_\kappa \cap (\nu\sigma)_\kappa \,.\, P = M^{\mu\rho} \,.\, R = M^{\nu\sigma}.</mrow>
+            </md>
+            The result follows by putting <m>Q = M^{\nu\rho}</m>.
+        </p>
+        <!-- A speck stands over the μ of "(μ/ν)_κ‘", and a point stands after "R," at the end of the display (PDF 505); -->
+        <!-- the display is read as ending with the comma.  "i.e. if" before the last display: the f is printed broken, -->
+        <!-- like "ir"; read as "if", as in "i.e. if" two lines above. -->
+        <p>
+            Without the hypothesis <m>\mu \geqslant \nu \,.\vee .\, \sigma \geqslant \rho</m>, we have
+            <md>
+                <mrow>(\mu\rho/\nu\sigma)_\kappa\desc R = (\mu/\nu)_\kappa\desc(\rho/\sigma)_\kappa\desc R,</mrow>
+            </md>
+            if <m>R</m> is sufficiently small to ensure <m>(1/\nu\sigma)_\kappa\desc R \in (\nu\rho)_\kappa</m>, <em>i.e.</em> if
+            <md>
+                <mrow>(\sigma/\rho)_\kappa\desc I_\kappa\,(W_\kappa)_\ast\,R,</mrow>
+            </md>
+            <em>i.e.</em> if
+            <md>
+                <mrow>R \in \convdom\desc(\rho/\sigma)_\kappa.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *375·32 -->
+    <!-- A speck stands at the left of the second line (PDF 505); not transcribed. -->
+    <paragraphs xml:id="star-375-32">
+        <title>*375·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \mu/\nu \mathbin{+_s} \rho/\sigma \lt_r 1/1 \,.\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \{(\mu/\nu)_\kappa\desc R\} \mathbin{|} \{(\rho/\sigma)_\kappa\desc R\} = \{(\mu/\nu \mathbin{+_s} \rho/\sigma)_\kappa\desc R\}</mrow>
+            </md>
+        </p>
+        <p>
+            The proof follows immediately from the definitions.
+        </p>
+        <!-- A speck stands after "follows" (PDF 505), like a comma; not transcribed. -->
+        <p>
+            The same result follows without the hypothesis <m>\mu/\nu \mathbin{+_s} \rho/\sigma \lt_r 1/1</m> provided
+            <m>R</m> is sufficiently small to ensure
+            <md>
+                <mrow>(1/\nu\sigma)_\kappa\desc R \in (\mu\rho + \nu\sigma)_\kappa,</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>R \in \convdom\desc(\mu/\nu \mathbin{+_s} \rho/\sigma)_\kappa.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- The page ends with the printer's imprint "CAMBRIDGE: PRINTED BY PHOTOGRAPHIC PROCESS FOR THE UNIVERSITY PRESS." (PDF 505), -->
+    <!-- below a rule; it is not part of the entry and is not transcribed. -->
 </chapter>
