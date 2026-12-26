@@ -2,7 +2,469 @@
 <!-- Original: *371. The series of vectors -->
 <chapter xml:id="star-371" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The series of vectors</title>
-    <p>
-        Not yet transcribed (printed pages 466-469).
-    </p>
+    <!-- page 466 (PDF 480) -->
+    <!-- The scan prints the heading "*371. THE SERIES OF VECTORS." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-336 and star-359.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: the hook with its barb at the top right (U_κ ↾ κ_∂, V_κ ↾ (...), (K|) ↾ κ) is \restriction; the hook with its -->
+    <!-- barb at the top left (κ_∂ ↿ U_κ) is \upharpoonleft, as in star-336; the plus with an arrow-head at the top (sum of -->
+    <!-- relations, *160) is \relsum; the sign of *150 after "K_κ |" in *371·01 is \pmsemi, written after the bar as in -->
+    <!-- star-307 ("|Cnv ; H"); "not equal" (= with a vertical stroke, *371·19) is \neq; italic FM is \mathit{FM}, cycl, conx, -->
+    <!-- trans, Ser, Hp, Prop, Transp, Cnv are upright; the arrows over W in *371·18 stand over the W only. -->
+
+    <!-- Original: italic heading "Summary of *371." -->
+    <paragraphs xml:id="star-371-summary">
+        <title>Summary of *371</title>
+
+        <p>
+            In this number, we begin by defining the relation <m>W_\kappa</m>, which takes the
+            place, for cyclic families, of the relation <m>V_\kappa</m> defined in <xref ref="star-336" text="custom">*336</xref>. The definition
+            is
+            <md>
+                <mrow>\text{*371·01.}\quad W_\kappa = K_\kappa \mathbin{|}\pmsemi U_\kappa \restriction \kappa_\partial \relsum U_\kappa \restriction \kappa_\partial \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            Then if <m>\kappa</m> is a cyclic family, <m>W_\kappa</m> is a series (<xref ref="star-371-12" text="custom">*371·12</xref>), and its field is <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>
+            (<xref ref="star-371-14" text="custom">*371·14</xref>), which <m>= \kappa_\iota</m> since <m>\kappa</m> has connexity. It will be observed that <m>V_\kappa</m> is
+            not a series if <m>\kappa</m> is a cyclic family; we have <em>e.g.</em> <m>I_\kappa V_\kappa K_\kappa \,.\, K_\kappa V_\kappa I_\kappa</m>. The above
+            relation <m>W_\kappa</m> is constructed so as to make a barrier at <m>I_\kappa</m>, thereby preventing
+            the relation <m>W_\kappa</m> from being cyclic.
+        </p>
+
+        <p>
+            If <m>P</m>, <m>Q</m> are both members of <m>\kappa_\partial</m> or both members of <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>,
+            <md>
+                <mrow>PW_\kappa Q \,.\equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T \qquad (\text{*371·15·151}).</mrow>
+            </md>
+            Most of the properties of <m>W_\kappa</m> depend upon the fact that <m>\kappa_\partial \upharpoonleft U_\kappa</m> is transitive,
+            in virtue of the definition of cyclic families. If <m>\kappa</m> is any connected family, we
+            have
+            <md>
+                <mrow>\kappa_\partial \upharpoonleft U_\kappa \in \mathrm{trans} \,.\equiv :\, P, Q, Q \mathbin{|} R, P \mathbin{|} Q \mathbin{|} R \in \kappa_\partial \,.\, R \in \kappa \,.\supset_{P,Q,R} .\, P \mathbin{|} Q \in \kappa_\partial \qquad (\text{*371·2}).</mrow>
+            </md>
+            This proposition is required for most of the subsequent proofs in this number.
+            It leads at once to
+            <md>
+                <mrow>\text{*371·21.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q, Q \mathbin{|} R, P \mathbin{|} Q \mathbin{|} R \in \kappa_\partial \,.\, R \in \kappa \,.\supset .\, P \mathbin{|} Q \in \kappa_\partial</mrow>
+            </md>
+        </p>
+
+        <p>
+            Most of the propositions of this number are concerned with the circumstances
+            under which we can infer <m>(P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</m> from <m>PW_\kappa Q</m>. We have
+            <md>
+                <mrow>\amp \text{*371·31.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in \kappa_\partial : P \in \kappa_\partial \,.\vee .\, P \mathbin{|} R \mathrel{\sim\in} \kappa_\partial :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</mrow>
+            </md>
+        </p>
+
+        <p>
+            Another useful proposition is
+            <md>
+                <mrow>\text{*371·27.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in \kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, \breve{Q} W_\kappa \breve{P}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definition and propositions. -->
+
+    <!-- Original: *371·01 -->
+    <paragraphs xml:id="star-371-01">
+        <title>*371·01</title>
+        <p>
+            <md>
+                <mrow>W_\kappa = K_\kappa \mathbin{|}\pmsemi U_\kappa \restriction \kappa_\partial \relsum U_\kappa \restriction \kappa_\partial \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·1 -->
+    <!-- A speck stands at the right end of the second line (PDF 480), and another beside the star of "*202·55"; not transcribed. -->
+    <paragraphs xml:id="star-371-1">
+        <title>*371·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset ::\, PW_\kappa Q \,.\equiv :.\, P, Q \in K_\kappa \mathbin{|}\pdesc\kappa_\partial :</mrow>
+                <mrow>\amp \qquad\qquad (\exists R, S) \,.\, R, S \in \kappa_\partial \,.\, RU_\kappa S \,.\, P = K_\kappa \mathbin{|} R \,.\, Q = K_\kappa \mathbin{|} S :\vee :</mrow>
+                <mrow>\amp \qquad\qquad P, Q \in \kappa_\partial \,.\, PU_\kappa Q :\vee : P \in K_\kappa \mathbin{|}\pdesc\kappa_\partial \,.\, Q \in \kappa_\partial</mrow>
+                <mrow>\amp [\text{*202·55} \,.\, \text{*370·34} \,.\, (\text{*371·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 467 (PDF 481) -->
+    <!-- Original: *371·11 -->
+    <paragraphs xml:id="star-371-11">
+        <title>*371·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, K \in \kappa \,.\supset .\, (K \mathbin{|}) \restriction \kappa \in 1 \to 1</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*330·31} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, K \mathbin{|} R = K \mathbin{|} S \,.\supset .\, R = S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·12 -->
+    <paragraphs xml:id="star-371-12">
+        <title>*371·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, W_\kappa \in \mathrm{Ser} \qquad [\text{*370·37·44} \,.\, \text{*371·11} \,.\, \text{*204·21·5}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·13 -->
+    <paragraphs xml:id="star-371-13">
+        <title>*371·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, W_\kappa = V_\kappa \restriction (\mathrm{Cnv}\pdesc\kappa - \iota\desc K_\kappa) \relsum U_\kappa \restriction \kappa_\partial \qquad [\text{*370·41·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·14 -->
+    <!-- The enunciation prints "cycl .. ⊃" with a doubled small dot, and a dot after the subscript of "C‘W_κ" before "=" -->
+    <!-- (PDF 481, zoomed at 600 dpi): broken type, read as "cycl . ⊃ . C‘W_κ =", as in the Dem. -->
+    <paragraphs xml:id="star-371-14">
+        <title>*371·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, C\desc W_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa = \kappa_\partial \cup K_\kappa \mathbin{|}\pdesc\kappa_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*202·55} \,.\, \text{*370·34} \,.\, \text{*160·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, C\desc W_\kappa = K_\kappa \mathbin{|}\pdesc\kappa_\partial \cup \kappa_\partial</mrow>
+                <mrow>\amp [\text{*370·43}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \kappa \cup \mathrm{Cnv}\pdesc\kappa :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·15 -->
+    <paragraphs xml:id="star-371-15">
+        <title>*371·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in \kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T</mrow>
+                <mrow>\amp [\text{*370·44} \,.\, \text{*336·41} \,.\, (\text{*371·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·151 -->
+    <paragraphs xml:id="star-371-151">
+        <title>*371·151</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in K_\kappa \mathbin{|}\pdesc\kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*370·44} \,.\, \text{*336·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :</mrow>
+                <mrow>\amp \qquad PW_\kappa Q \,.\equiv .\, (\exists R, S, T) \,.\, R, S, T \in \kappa_\partial \,.\, R = S \mathbin{|} T \,.\, P = K_\kappa \mathbin{|} R \,.\, Q = K_\kappa \mathbin{|} S \,.</mrow>
+                <mrow>\amp [\text{*370·26}] \qquad \equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·152 -->
+    <paragraphs xml:id="star-371-152">
+        <title>*371·152</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P \in K_\kappa \mathbin{|}\pdesc\kappa_\partial \,.\, Q \in \kappa_\partial \,.\supset .\, PW_\kappa Q \qquad [\text{*371·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·16 -->
+    <paragraphs xml:id="star-371-16">
+        <title>*371·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, Q \in \kappa_\partial \qquad\qquad [\text{*370·44} \,.\, \text{*371·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·161 (printed without the full stop after the number, PDF 481) -->
+    <paragraphs xml:id="star-371-161">
+        <title>*371·161</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, Q \in K_\kappa \mathbin{|}\pdesc\kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, P \in K_\kappa \mathbin{|}\pdesc\kappa_\partial</mrow>
+                <mrow>\amp [\text{*370·44} \,.\, \text{*371·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·17 -->
+    <!-- A speck follows the F of "FM" (PDF 481); read FM. -->
+    <paragraphs xml:id="star-371-17">
+        <title>*371·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, Q, T \in \kappa_\partial \,.\supset .\, (Q \mathbin{|} T)\, W_\kappa Q \,.\, (Q \mathbin{|} T)\, W_\kappa T</mrow>
+                <mrow>\amp [\text{*371·15·152}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·18 -->
+    <!-- A speck stands between the second W and its subscript (PDF 481); not transcribed. -->
+    <paragraphs xml:id="star-371-18">
+        <title>*371·18</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, \overrightarrow{W}_\kappa\desc K_\kappa = K_\kappa \mathbin{|}\pdesc\kappa_\partial \,.\, \overleftarrow{W}_\kappa\desc K_\kappa = \kappa_\partial - \iota\desc K_\kappa</mrow>
+                <mrow>\amp [\text{*371·15·152} \,.\, \text{*370·311·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·19 -->
+    <paragraphs xml:id="star-371-19">
+        <title>*371·19</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P \neq I_\kappa \,.\supset :\, PW_\kappa K_\kappa \,.\equiv .\, K_\kappa W_\kappa \breve{P}</mrow>
+                <mrow>\amp [\text{*371·18} \,.\, \text{*370·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·2 -->
+    <!-- Specks over the P of "P|Q|R" in line (4) and after the first assertion sign of the last line (PDF 481); not transcribed. -->
+    <paragraphs xml:id="star-371-2">
+        <title>*371·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash ::\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\supset :.\, \kappa_\partial \upharpoonleft U_\kappa \in \mathrm{trans} \,.\equiv :</mrow>
+                <mrow>\amp \qquad\qquad\qquad P, Q, Q \mathbin{|} R, P \mathbin{|} Q \mathbin{|} R \in \kappa_\partial \,.\, R \in \kappa \,.\supset_{P,Q,R} .\, P \mathbin{|} Q \in \kappa_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·41} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, T\,(\kappa_\partial \upharpoonleft U_\kappa)\, S \,.\, S\,(\kappa_\partial \upharpoonleft U_\kappa)\, R \,.\equiv .</mrow>
+                <mrow>\amp \qquad\qquad (\exists P, Q) \,.\, P, Q, S, T \in \kappa_\partial \,.\, R \in \kappa \,.\, T = P \mathbin{|} S \,.\, S = Q \mathbin{|} R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*13·21} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, \kappa_\partial \upharpoonleft U_\kappa \in \mathrm{trans} \,.\equiv :</mrow>
+                <mrow>\amp \qquad\qquad P, Q, Q \mathbin{|} R, P \mathbin{|} Q \mathbin{|} R \in \kappa_\partial \,.\, R \in \kappa \,.\supset_{P,Q,R} .\, (P \mathbin{|} Q \mathbin{|} R)\, U_\kappa R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·31·5} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, P, Q, R \in \kappa \,.\, M \in \kappa_\partial \,.\, P \mathbin{|} Q \mathbin{|} R = M \mathbin{|} R \,.\supset .\, P \mathbin{|} Q = M \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*336·41} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, P, Q, R, P \mathbin{|} Q \mathbin{|} R \in \kappa \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (P \mathbin{|} Q \mathbin{|} R)\, U_\kappa R \,.\equiv .\, P \mathbin{|} Q \in \kappa_\partial \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 468 (PDF 482) -->
+    <!-- Original: *371·21 -->
+    <paragraphs xml:id="star-371-21">
+        <title>*371·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q, Q \mathbin{|} R, P \mathbin{|} Q \mathbin{|} R \in \kappa_\partial \,.\, R \in \kappa \,.\supset .\, P \mathbin{|} Q \in \kappa_\partial</mrow>
+                <mrow>\amp [\text{*371·2} \,.\, \text{*370·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·22 -->
+    <paragraphs xml:id="star-371-22">
+        <title>*371·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, R, P \mathbin{|} R \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, Q \mathbin{|} R \in \kappa_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·15·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, Q, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, Q, R, T, Q \mathbin{|} T, Q \mathbin{|} T \mathbin{|} R \in \kappa_\partial \,.</mrow>
+                <mrow>\amp [\text{*371·21}] \qquad\qquad\qquad\qquad\qquad \supset .\, Q \mathbin{|} R \in \kappa_\partial :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·23 -->
+    <!-- A speck stands over the first character of the hint in line (3), and another under "(7)" (PDF 482); not transcribed. -->
+    <paragraphs xml:id="star-371-23">
+        <title>*371·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, TW_\kappa S \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·31} \,.\, \text{*370·38} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, T = S \mathbin{|} (\breve{S} \mathbin{|} T) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*371·15·16} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, T, \breve{S} \mathbin{|} T \in \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·15·16} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, T \in \kappa_\partial \,.\supset .\, \breve{S} \mathbin{|} T \in \kappa_\partial \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, T \in \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·152} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, T \mathrel{\sim\in} \kappa_\partial \,.\, \breve{S} \mathbin{|} T \in \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{5}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·151·161} \,. \quad\; \supset \vdash :\, \mathrm{Hp} \,.\, S \mathrel{\sim\in} \kappa_\partial \,.\supset .\, T \mathrel{\sim\in} \kappa_\partial \,.\, \breve{S} \mathbin{|} T \in \kappa_\partial \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (6) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, S \mathrel{\sim\in} \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*371·151} \,. \quad\; \supset \vdash :\, \mathrm{Hp} \,.\, T, \breve{S} \mathbin{|} T \mathrel{\sim\in} \kappa_\partial \,.\, S \in \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, (8) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, T \mathrel{\sim\in} \kappa_\partial \,.\, S \in \kappa_\partial \,.\supset .\, TW_\kappa\, (\breve{S} \mathbin{|} T) \tag{9}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, (7) \,.\, (9) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·24 -->
+    <!-- "Dem." is printed with broken type, so that it looks like "Deni." (PDF 482); read as "Dem.". -->
+    <paragraphs xml:id="star-371-24">
+        <title>*371·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, R, P \mathbin{|} R \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·15·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, P, Q, R, P \mathbin{|} R, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*371·21} \,.\, \text{*330·5}] \qquad\qquad \supset .\, (\exists T) \,.\, P \mathbin{|} R, Q \mathbin{|} R, T \in \kappa_\partial \,.\, P \mathbin{|} R = Q \mathbin{|} R \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*371·15}] \qquad\qquad\qquad\qquad\quad \supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·241 -->
+    <!-- A speck follows the closing bracket of the enunciation (PDF 482); not transcribed. -->
+    <paragraphs xml:id="star-371-241">
+        <title>*371·241</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, R \in \kappa_\partial \,.\, P \mathbin{|} R \mathrel{\sim\in} \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·152} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \mathbin{|} R \in \kappa_\partial \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·15} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, Q \mathbin{|} R \mathrel{\sim\in} \kappa_\partial \,.\supset .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P \mathbin{|} R, Q \mathbin{|} R \mathrel{\sim\in} \kappa_\partial \,.\, P \mathbin{|} R = Q \mathbin{|} R \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*371·151}] \qquad\qquad\quad \supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·25 -->
+    <paragraphs xml:id="star-371-25">
+        <title>*371·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, R \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</mrow>
+                <mrow>\amp [\text{*371·24·241}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 469 (PDF 483) -->
+    <!-- Original: *371·251 -->
+    <!-- The hypothesis prints "R, R̆|Q", the first R without a breve (PDF 483); kept as printed.  The substitution in the -->
+    <!-- last line ("R̆|Q, R̆|P" over "P, Q") is written as a fraction, as in star-272. -->
+    <paragraphs xml:id="star-371-251">
+        <title>*371·251</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R, \breve{R} \mathbin{|} Q \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (\breve{R} \mathbin{|} P)\, W_\kappa\, (\breve{R} \mathbin{|} Q)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·25} \,.\, \mathrm{Transp} \,.\, \text{*371·12} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, R \in \kappa_\partial \,.\, (Q \mathbin{|} R)\, W_\kappa\, (P \mathbin{|} R) \,.\supset .\, QW_\kappa P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1)\, \frac{\breve{R} \mathbin{|} Q,\, \breve{R} \mathbin{|} P}{P,\, Q} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·26 -->
+    <paragraphs xml:id="star-371-26">
+        <title>*371·26</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} : P, Q \in \kappa_\partial \,.\vee .\, P, Q \mathrel{\sim\in} \kappa_\partial :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad PW_\kappa Q \,.\equiv .\, (K_\kappa \mathbin{|} P)\, W_\kappa\, (K_\kappa \mathbin{|} Q)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·25} \,.\, \text{*370·26} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P \in \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (K_\kappa \mathbin{|} P)\, W_\kappa\, (K_\kappa \mathbin{|} Q) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·251} \,.\, \text{*370·26} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q \in \kappa_\partial \,.\, (K_\kappa \mathbin{|} P)\, W_\kappa\, (K_\kappa \mathbin{|} Q) \,.\supset .\, PW_\kappa Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \qquad\qquad\quad \supset \vdash :.\, \mathrm{Hp} \,.\, P, Q \in \kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, (K_\kappa \mathbin{|} P)\, W_\kappa\, (K_\kappa \mathbin{|} Q) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3)\, \frac{K_\kappa \mathbin{|} P,\, K_\kappa \mathbin{|} Q}{P,\, Q} \,.\, \text{*371·14} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, P, Q \mathrel{\sim\in} \kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, (K_\kappa \mathbin{|} P)\, W_\kappa\, (K_\kappa \mathbin{|} Q) \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·27 -->
+    <paragraphs xml:id="star-371-27">
+        <title>*371·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in \kappa_\partial \,.\supset :\, PW_\kappa Q \,.\equiv .\, \breve{Q} W_\kappa \breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·15} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, PW_\kappa Q \,.\equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, P = Q \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*370·33}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, \breve{Q} = \breve{P} \mathbin{|} T \,.</mrow>
+                <mrow>\amp [\text{*371·151·19} \,.\, \text{*370·43}] \qquad\qquad\qquad \equiv .\, \breve{Q} W_\kappa \breve{P} :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·3 -->
+    <paragraphs xml:id="star-371-3">
+        <title>*371·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in \kappa_\partial \,.\, P \mathbin{|} R \mathrel{\sim\in} \kappa_\partial \,.\, PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·27} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{Q} W_\kappa \breve{P} \,.</mrow>
+                <mrow>\amp [\text{*371·251}] \qquad\qquad\qquad \supset .\, (\breve{R} \mathbin{|} \breve{Q})\, W_\kappa\, (\breve{R} \mathbin{|} \breve{P}) \,.</mrow>
+                <mrow>\amp [\text{*371·27}] \qquad\qquad\qquad\; \supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R) :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *371·31 -->
+    <paragraphs xml:id="star-371-31">
+        <title>*371·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in \kappa_\partial : P \in \kappa_\partial \,.\vee .\, P \mathbin{|} R \mathrel{\sim\in} \kappa_\partial :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad PW_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R) \qquad [\text{*371·25·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
