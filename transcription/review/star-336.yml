@@ -1,0 +1,10 @@
+entry: star-336
+decisions:
+  - pdf_page: 408
+    where: "Summary, paragraph beginning \"Since κ ↿ Ă_a is one-one (by *336·2)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The scan sets \"Since ...\" flush left right after the display (*336·43), continuing the paragraph \"By the definition of A_a\"; the two p elements were joined."
+summary: "The one finding (a paragraph wrongly split after a display on PDF 408) was confirmed on the scan and fixed by joining the paragraphs. No other changes."

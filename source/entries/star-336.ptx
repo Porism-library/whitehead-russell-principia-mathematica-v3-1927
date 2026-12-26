@@ -110,9 +110,6 @@
             <md>
                 <mrow>U_\kappa = \kappa \upharpoonleft \breve{A}_a \pmsemi \dot{s}\desc\kappa_\partial \quad \text{(*336·43)}.</mrow>
             </md>
-        </p>
-
-        <p>
             Since <m>\kappa \upharpoonleft \breve{A}_a</m> is one-one (by <xref ref="star-336-2" text="custom">*336·2</xref>), the above gives an ordinal correlation of
             <m>U_\kappa</m> with <m>(\dot{s}\desc\kappa_\partial) \fieldlim A_a\pdesc\kappa</m> (<xref ref="star-336-461" text="custom">*336·461</xref>), <em>i.e.</em> <m>U_\kappa</m> is ordinally similar to <m>\dot{s}\desc\kappa_\partial</m> with its
             field confined to those points which can be reached from <m>a</m> by vectors which
