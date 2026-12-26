@@ -1,0 +1,17 @@
+entry: star-356
+decisions:
+  - pdf_page: 459
+    where: "*356·12, last line (reference bracket)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the closing mark after *336·4 is a brace, shaped like the '}' that ends the line above. The misprint '[*352·73 . *336·4}' is now kept as printed, with a comment."
+  - pdf_page: 464
+    where: "*356·52, Dem., last line (reference bracket)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints '{*41·11]', and the transcription had mended it to '[*41·11]'. It is now kept as printed ('\\{\\text{*41·11}]'), and the comment is updated to say so."
+summary: "Both findings were confirmed: two mismatched reference brackets (in *356·12 and *356·52) had been set right silently. They are now kept as printed, with comments."
