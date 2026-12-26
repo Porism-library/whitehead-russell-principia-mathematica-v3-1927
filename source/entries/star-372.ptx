@@ -2,7 +2,509 @@
 <!-- Original: *372. Integral sections of the series of vectors -->
 <chapter xml:id="star-372" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Integral sections of the series of vectors</title>
-    <p>
-        Not yet transcribed (printed pages 470-474).
-    </p>
+    <!-- page 470 (PDF 484) -->
+    <!-- The scan prints the heading "*372. INTEGRAL SECTIONS OF THE SERIES OF VECTORS." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, PreTeXt -->
+    <!-- numbers none of them), as in star-330 to star-359.  References inside the formulae (the hints of a proof) are -->
+    <!-- kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM}; cycl, NC ind, Cnv, Hp, Prop, Transp, Induct, Df upright; W with a breve is -->
+    <!-- \breve{W}_\kappa, P and Q with a breve \breve{P}, \breve{Q}; the slanted "less than or equal" is \leqslant; -->
+    <!-- "not equal" (= with a vertical stroke) is \neq; the relative product's bar is \mathbin{|}. -->
+
+    <!-- Original: italic heading "Summary of *372." -->
+    <paragraphs xml:id="star-372-summary">
+        <title>Summary of *372</title>
+
+        <p>
+            The subject of this number is that section of <m>\breve{W}_\kappa</m> which consists of
+            vectors not greater than the <m>\nu</m>th part of the whole circumference of the
+            cycle. This is defined by means of <m>W_\kappa</m>, as consisting of those vectors which
+            (taking <m>W_\kappa</m> as <q>greater than</q>) are such that <m>R^{\sigma+1}</m> is greater than <m>R^\sigma</m> so long
+            as <m>\sigma \lt \nu</m>. It will be seen that so long as <m>R^\nu</m> and all earlier powers of <m>R</m>
+            do not exceed <m>I_\kappa</m>, <m>R</m> satisfies this condition; but if <m>R^\sigma \in K_\kappa \mathbin{|} \pdesc\kappa_\partial</m>, while
+            <m>R^{\sigma+1} \in \kappa_\partial</m>, we shall have <m>R^\sigma W_\kappa R^{\sigma+1}</m>. Thus our definition selects those vectors
+            which, starting from any origin, do not, by <m>\nu</m> repetitions, take us farther than
+            once round the cycle. The definition is
+            <md>
+                <mrow>\text{*372·01.}\quad \nu_\kappa = (\kappa \cup \mathrm{Cnv}\pdesc\kappa) \cap \hat{R}\,(\sigma \lt \nu \,.\, \sigma \neq 0 \,.\supset_\sigma .\, R^{\sigma+1} W_\kappa R^\sigma) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We then have <m>1_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa</m> (<xref ref="star-372-11" text="custom">*372·11</xref>), <m>2_\kappa = \kappa_\partial</m> (<xref ref="star-372-13" text="custom">*372·13</xref>), <m>\mu \leqslant \nu \,.\supset .\, \nu_\kappa \subset \mu_\kappa</m>,
+            <em>i.e.</em> <m>\nu_\kappa</m> diminishes as <m>\nu</m> increases (<xref ref="star-372-15" text="custom">*372·15</xref>); <m>\nu \gt 1 \,.\supset .\, \nu_\kappa \subset \kappa_\partial</m> (<xref ref="star-372-16" text="custom">*372·16</xref>).
+        </p>
+
+        <p>
+            An alternative formula for <m>\nu_\kappa</m>, sometimes more convenient than the one
+            given in the definition, is (assuming <m>\nu \gt 1</m>)
+            <md>
+                <mrow>\nu_\kappa = \kappa_\partial \cap \hat{P}\,(\mu \lt \nu \,.\, \mu \neq 0 \,.\, P^{\mu+1} \in \kappa_\partial \,.\supset_\mu .\, P^\mu \in \kappa_\partial) \qquad (\text{*372·17});</mrow>
+            </md>
+            <em>i.e.</em> so long as <m>\mu \lt \nu</m>, either <m>P^\mu</m> comes in the upper semi-circle, or <m>P^{\mu+1}</m> comes
+            in the lower semi-circle; that is to say, the step from <m>P^\mu</m> to <m>P^{\mu+1}</m> does not
+            cross <m>I_\kappa</m>. For an even number (not zero), this leads to a simpler formula,
+            namely
+            <md>
+                <mrow>(2\nu)_\kappa = \kappa_\partial \cap \hat{P}\,(\mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial) \qquad (\text{*372·18}).</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have next a set of propositions leading up to
+            <md>
+                <mrow>\amp \text{*372·27.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in \nu_\kappa \,.\, P W_\kappa Q \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset .\, P^\mu W_\kappa Q^\mu</mrow>
+            </md>
+            whence, since <m>W_\kappa</m> is a series, we obtain
+            <md>
+                <mrow>\text{*372·28.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P, Q \in \nu_\kappa \,.\supset :\, P^\nu = Q^\nu \,.\equiv .\, P = Q</mrow>
+            </md>
+        </p>
+
+        <!-- "important." : the page prints two points after "important" (PDF 484, zoomed at 600 dpi), a doubled -->
+        <!-- stop with no bearing on the sense; kept at the sensible reading, one full stop. -->
+        <p>
+            It is largely owing to this proposition that <m>\nu_\kappa</m> is important. In virtue
+            of this proposition, there is in <m>\nu_\kappa</m> at most one vector which is the <m>\nu</m>th submultiple
+            of a given vector. We shall show later that, if <m>\kappa</m> is a submultipliable
+            <!-- page 471 (PDF 485) -->
+            cyclic family, there is at least one such vector; hence there is a unique vector
+            in <m>\nu_\kappa</m> which is the <m>\nu</m>th submultiple of a given vector. This does not hold in
+            general for larger classes than <m>\nu_\kappa</m>.
+        </p>
+
+        <p>
+            A specially useful case of the above proposition is obtained by putting
+            <m>\nu = 2</m>, which gives, in virtue of <xref ref="star-372-13" text="custom">*372·13</xref>,
+            <md>
+                <mrow>\text{*372·29.}\quad \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in \kappa_\partial \,.\supset :\, P^2 = Q^2 \,.\equiv .\, P = Q</mrow>
+            </md>
+        </p>
+
+        <!-- "of": a speck over the o of "of" (PDF 485) looks like an accent; read "of". -->
+        <p>
+            The remaining propositions of this number are concerned in proving that
+            <m>\nu_\kappa</m> is an upper section of <m>W_\kappa</m>, <em>i.e.</em>
+            <md>
+                <mrow>\text{*372·33.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} \,.\supset .\, \breve{W}_\kappa\pdesc\nu_\kappa \subset \nu_\kappa</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *372·01 -->
+    <paragraphs xml:id="star-372-01">
+        <title>*372·01</title>
+        <p>
+            <md>
+                <mrow>\nu_\kappa = (\kappa \cup \mathrm{Cnv}\pdesc\kappa) \cap \hat{R}\,(\sigma \lt \nu \,.\, \sigma \neq 0 \,.\supset_\sigma .\, R^{\sigma+1} W_\kappa R^\sigma) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·1 -->
+    <paragraphs xml:id="star-372-1">
+        <title>*372·1</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, R \in \nu_\kappa \,.\equiv :\, R \in \kappa \cup \mathrm{Cnv}\pdesc\kappa :\, \sigma \lt \nu \,.\, \sigma \neq 0 \,.\supset_\sigma .\, R^{\sigma+1} W_\kappa R^\sigma</mrow>
+                <mrow>\amp [(\text{*372·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·11 -->
+    <paragraphs xml:id="star-372-11">
+        <title>*372·11</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, 1_\kappa = \kappa \cup \mathrm{Cnv}\pdesc\kappa \qquad [\text{*372·1} \,.\, \text{*117·53}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·12 -->
+    <!-- "R \in K | '' kappa_partial": the K of the enunciation is printed without the subscript kappa (PDF 485, -->
+    <!-- zoomed at 600 dpi), though the summary has K_kappa; kept as printed. -->
+    <paragraphs xml:id="star-372-12">
+        <title>*372·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in K \mathbin{|} \pdesc\kappa_\partial \,.\supset .\, R W_\kappa R^2</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·152} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R^2 \in \kappa_\partial \,.\supset .\, R W_\kappa R^2 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*370·44} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R^2 \mathrel{\sim\in} \kappa_\partial \,.\supset .\, R, R^2 \mathrel{\sim\in} \kappa_\partial \,.\, \breve{R} \in \kappa_\partial \,.\, R = \breve{R} \mathbin{|} R^2 \,.</mrow>
+                <mrow>\amp [\text{*371·151}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, R W_\kappa R^2 \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·121 -->
+    <paragraphs xml:id="star-372-121">
+        <title>*372·121</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in \kappa_\partial \,.\supset .\, R^2 W_\kappa R \qquad [\text{*371·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·122 -->
+    <paragraphs xml:id="star-372-122">
+        <title>*372·122</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset :\, R \in \kappa_\partial \,.\equiv .\, R^2 W_\kappa R \qquad [\text{*372·12·121} \,.\, \text{*371·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·13 -->
+    <paragraphs xml:id="star-372-13">
+        <title>*372·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, 2_\kappa = \kappa_\partial \qquad [\text{*372·122}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·14 -->
+    <paragraphs xml:id="star-372-14">
+        <title>*372·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\supset .\, K_\kappa \mathrel{\sim\in} 3_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\vdash .\, \text{*371·152} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, K_\kappa^2 W_\kappa K_\kappa^3 :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·15 -->
+    <paragraphs xml:id="star-372-15">
+        <title>*372·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mu \leqslant \nu \,.\supset .\, \nu_\kappa \subset \mu_\kappa \qquad [\text{*372·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·16 -->
+    <paragraphs xml:id="star-372-16">
+        <title>*372·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \gt 1 \,.\supset .\, \nu_\kappa \subset \kappa_\partial \qquad [\text{*372·15·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·17 -->
+    <paragraphs xml:id="star-372-17">
+        <title>*372·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \gt 1 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad \nu_\kappa = \kappa_\partial \cap \hat{P}\,(\mu \lt \nu \,.\, \mu \neq 0 \,.\, P^{\mu+1} \in \kappa_\partial \,.\supset_\mu .\, P^\mu \in \kappa_\partial)</mrow>
+            </md>
+        </p>
+        <!-- A speck stands above the bracket of "(5)" in line (6) (PDF 485). -->
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·1·16} \,.\, \text{*371·16} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, \nu_\kappa \subset \kappa_\partial \cap \hat{P}\,(\mu \lt \nu \,.\, \mu \neq 0 \,.\, P^{\mu+1} \in \kappa_\partial \,.\supset_\mu .\, P^\mu \in \kappa_\partial) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·15} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, P, P^\mu, P^{\mu+1} \in \kappa_\partial \,.\supset .\, P^{\mu+1} W_\kappa P^\mu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·152} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P, P^\mu \in \kappa_\partial \,.\, P^{\mu+1} \mathrel{\sim\in} \kappa_\partial \,.\supset .\, P^{\mu+1} W_\kappa P^\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·151} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P \in \kappa_\partial \,.\, P^\mu, P^{\mu+1} \mathrel{\sim\in} \kappa_\partial \,.\supset .\, P^{\mu+1} W_\kappa P^\mu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash :.\, \mathrm{Hp} \,.\, P \in \kappa_\partial :\, P^\mu \in \kappa_\partial \,.\vee .\, P^{\mu+1} \mathrel{\sim\in} \kappa_\partial :\supset .\, P^{\mu+1} W_\kappa P^\mu \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (5) \,.\, \text{*372·1} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa_\partial \cap \hat{P}\,(\mu \lt \nu \,.\, \mu \neq 0 \,.\, P^{\mu+1} \in \kappa_\partial \,.\supset_\mu .\, P^\mu \in \kappa_\partial) \subset \nu_\kappa \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 472 (PDF 486) -->
+    <!-- Original: *372·18 -->
+    <!-- In line (3) the point after the first \supset is printed short, like a hyphen, and a speck follows the comma -->
+    <!-- after P^{\mu+1} in line (4) (PDF 486); read as the point and the comma. -->
+    <paragraphs xml:id="star-372-18">
+        <title>*372·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \gt 0 \,.\supset .\, (2\nu)_\kappa = \kappa_\partial \cap \hat{P}\,(\mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·1} \,.\, \text{*371·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P \in (2\nu)_\kappa \,.\supset .\, P^{2\nu} W_\kappa P^\nu \,.</mrow>
+                <mrow>\amp [\text{*372·122}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, P^\nu \in \kappa_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*372·17} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (2\nu)_\kappa \subset \kappa_\partial \cap \hat{P}\,(\mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·15·152} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P, P^\mu \in \kappa_\partial \,.\supset .\, P^{\mu+1} W_\kappa P^\mu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*371·25} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, P, P^{\mu+1}, P^\rho \in \kappa_\partial \,.\supset .\, P^{\mu+\rho+1} W_\kappa P^{\mu+\rho} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,. \qquad\qquad\qquad \supset \vdash :.\, P \in \kappa_\partial :\, \mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial :\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mu + 1 \leqslant \nu \,.\, \rho \leqslant \nu \,.\supset_{\mu, \rho} .\, P^{\mu+\rho+1} W_\kappa P^{\mu+\rho} :</mrow>
+                <mrow>\amp [\text{*117·561}] \qquad\qquad\qquad\quad \supset :\, \sigma \lt 2\nu \,.\supset_\sigma .\, P^{\sigma+1} W_\kappa P^\sigma</mrow>
+                <mrow>\amp [\text{*372·1}] \qquad\qquad\qquad\qquad \supset :\, P \in (2\nu)_\kappa \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·19 -->
+    <paragraphs xml:id="star-372-19">
+        <title>*372·19</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in (\mu\nu)_\kappa \,.\supset .\, P^\mu \in \nu_\kappa</mrow>
+                <mrow>\amp [\text{*372·1} \,.\, \text{*371·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·2 -->
+    <paragraphs xml:id="star-372-2">
+        <title>*372·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} \,.\, P \in \nu_\kappa \,.\, \mu \leqslant \nu \,.\, \sigma \lt \mu \,.\, \sigma \neq 0 \,.\supset .\, P^\mu W_\kappa P^\sigma</mrow>
+                <mrow>\amp [\text{*372·1} \,.\, \text{*371·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·21 -->
+    <paragraphs xml:id="star-372-21">
+        <title>*372·21</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} \,.\, P \in \nu_\kappa \,.\, 2\mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P^{2\mu} W_\kappa P^\mu \,.\, P^\mu \in \kappa_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P^{2\mu} W_\kappa P^\mu \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*372·122}] \qquad\qquad\quad \supset .\, P^\mu \in \kappa_\partial \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·22 -->
+    <paragraphs xml:id="star-372-22">
+        <title>*372·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P W_\kappa Q \,.\, P, P^\mu \in \kappa_\partial \,.\, P^\mu W_\kappa Q^\mu \,.\supset .\, P^{\mu+1} W_\kappa Q^{\mu+1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·25} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P^{\mu+1} W_\kappa P \mathbin{|} Q^\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·16} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, Q^\mu \in \kappa_\partial \,.</mrow>
+                <mrow>\amp [\text{*371·25}] \qquad\qquad\qquad\quad \supset .\, P \mathbin{|} Q^\mu W_\kappa Q^{\mu+1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*371·12} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·23 -->
+    <paragraphs xml:id="star-372-23">
+        <title>*372·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} \,.\, P \in \nu_\kappa \,.\, 2\mu \leqslant \nu \,.\, \mu \neq 0 \,.\, P W_\kappa Q \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P^{\mu+1} W_\kappa Q^{\mu+1} \qquad [\text{*372·21·22} \,.\, \mathrm{Induct}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·24 -->
+    <!-- "[*371·12]" at the head of the last line: a speck below the point looks like a comma (PDF 486). -->
+    <paragraphs xml:id="star-372-24">
+        <title>*372·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in (2\sigma)_\kappa \,.\, P W_\kappa Q \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \leqslant 2\sigma \,.\, \mu \neq 0 \,.\supset .\, P^\mu W_\kappa Q^\mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·21·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \xi \leqslant \sigma \,.\, \eta \leqslant \sigma \,.\supset .\, P^\eta, Q^\xi \in \kappa_\partial \,.\, P^\xi W_\kappa Q^\xi \,.\, P^\eta W_\kappa Q^\eta \,.</mrow>
+                <mrow>\amp [\text{*371·25}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^{\xi+\eta} W_\kappa P^\eta \mathbin{|} Q^\xi \,.\, P^\eta \mathbin{|} Q^\xi W_\kappa Q^{\xi+\eta} \,.</mrow>
+                <mrow>\amp [\text{*371·12}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^{\xi+\eta} W_\kappa Q^{\xi+\eta} :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 473 (PDF 487) -->
+    <!-- Original: *372·25 -->
+    <paragraphs xml:id="star-372-25">
+        <title>*372·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in (2\sigma + 1)_\kappa \,.\, P W_\kappa Q \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \leqslant 2\sigma \,.\, \mu \neq 0 \,.\supset .\, P^\mu W_\kappa Q^\mu \qquad [\text{*372·24·15}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·26 -->
+    <!-- The number is followed by two points (PDF 487), the second a speck; the title, as elsewhere, has none.  In line (8) the -->
+    <!-- assertion sign after \supset is broken, its stem missing (PDF 487); read as \vdash. -->
+    <paragraphs xml:id="star-372-26">
+        <title>*372·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} \,.\, P \in (2\sigma + 1)_\kappa \,.\, P W_\kappa Q \,.\supset .\, P^{2\sigma+1} W_\kappa Q^{2\sigma+1}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·25} \,. \qquad\qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P^{\sigma+1} W_\kappa Q^{\sigma+1} : \tag{1}</mrow>
+                <mrow>\amp [\text{*371·3}] \qquad\qquad\qquad\qquad\qquad \supset :\, P^{2\sigma+1} \mathrel{\sim\in} \kappa_\partial \,.\supset .\, P^{2\sigma+1} W_\kappa P^\sigma \mathbin{|} Q^{\sigma+1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·31} \,.\, (1) \,. \qquad \supset \vdash :.\, \mathrm{Hp} :\, P^\sigma \mathbin{|} Q^{\sigma+1} \mathrel{\sim\in} \kappa_\partial \,.\vee .\, Q^{\sigma+1} \in \kappa_\partial :\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P^\sigma \mathbin{|} Q^{\sigma+1} W_\kappa Q^{2\sigma+1} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·21} \,.\, \text{*371·15·151·152} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P^\sigma \mathbin{|} Q^{\sigma+1} W_\kappa P^\sigma :</mrow>
+                <mrow>\amp [\text{*371·16}] \qquad\qquad\qquad\qquad\qquad \supset :\, P^\sigma \mathbin{|} Q^{\sigma+1} \in \kappa_\partial \,.\supset .\, Q^{\sigma+1} \in \kappa_\partial \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P^\sigma \mathbin{|} Q^{\sigma+1} W_\kappa Q^{2\sigma+1} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (5) \,.\, \text{*371·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P^{2\sigma+1} \mathrel{\sim\in} \kappa_\partial \,.\supset .\, P^{2\sigma+1} W_\kappa Q^{2\sigma+1} \tag{6}</mrow>
+                <mrow>\amp \vdash .\, \text{*372·22} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, P^{2\sigma} \in \kappa_\partial \,.\supset .\, P^{2\sigma+1} W_\kappa Q^{2\sigma+1} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·16} \,.\, \text{*372·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P^{2\sigma+1} \in \kappa_\partial \,.\supset .\, P^{2\sigma} \in \kappa_\partial \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·27 -->
+    <paragraphs xml:id="star-372-27">
+        <title>*372·27</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in \nu_\kappa \,.\, P W_\kappa Q \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \leqslant \nu \,.\, \mu \neq 0 \,.\supset .\, P^\mu W_\kappa Q^\mu \qquad [\text{*372·24·25·26}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·28 -->
+    <paragraphs xml:id="star-372-28">
+        <title>*372·28</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P, Q \in \nu_\kappa \,.\supset :\, P^\nu = Q^\nu \,.\equiv .\, P = Q</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·12} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, P \neq Q \,.\supset :\, P W_\kappa Q \,.\vee .\, Q W_\kappa P :</mrow>
+                <mrow>\amp [\text{*372·27}] \qquad\qquad\qquad\qquad \supset :\, P^\nu W_\kappa Q^\nu \,.\vee .\, Q^\nu W_\kappa P^\nu :</mrow>
+                <mrow>\amp [\text{*371·12}] \qquad\qquad\qquad\qquad \supset :\, P^\nu \neq Q^\nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·29 -->
+    <paragraphs xml:id="star-372-29">
+        <title>*372·29</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, P, Q \in \kappa_\partial \,.\supset :\, P^2 = Q^2 \,.\equiv .\, P = Q \qquad [\text{*372·28·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·3 -->
+    <!-- The last line of the Dem. ends "Q \in \nu_\kappa" (PDF 487, zoomed at 600 dpi), where the enunciation has -->
+    <!-- (2\sigma)_\kappa; kept as printed. -->
+    <paragraphs xml:id="star-372-3">
+        <title>*372·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in (2\sigma)_\kappa \,.\, P W_\kappa Q \,.\supset .\, Q \in (2\sigma)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·18·27} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \leqslant \sigma \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial \,.\, P^\mu W_\kappa Q^\mu \,.</mrow>
+                <mrow>\amp [\text{*371·16}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset_\mu .\, Q^\mu \in \kappa_\partial :</mrow>
+                <mrow>\amp [\text{*372·18}] \qquad\qquad\qquad\quad \supset :\, Q \in \nu_\kappa :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·31 -->
+    <!-- Specks in the margin and below the enunciation (PDF 487) are not marks of the text. -->
+    <paragraphs xml:id="star-372-31">
+        <title>*372·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, P \in \kappa_\partial \,.\supset :\, P W_\kappa \breve{P}^{2\sigma} \,.\supset .\, P^{2\sigma+1} \in \kappa_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*371·16} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, P W_\kappa \breve{P}^{2\sigma} \,.\supset .\, \breve{P}^{2\sigma} \in \kappa_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·23} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P = \breve{P}^{2\sigma} \mathbin{|} P^{2\sigma+1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*371·15} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P W_\kappa \breve{P}^{2\sigma} \,.\supset .\, P^{2\sigma+1} \in \kappa_\partial :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 474 (PDF 488) -->
+    <!-- Original: *372·32 -->
+    <paragraphs xml:id="star-372-32">
+        <title>*372·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \sigma \in \mathrm{NC\,ind} \,.\, P \in (2\sigma + 1)_\kappa \,.\, P W_\kappa Q \,.\supset .\, Q \in (2\sigma + 1)_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*372·3·15·17} \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \leqslant 2\sigma \,.\, Q^\mu \in \kappa_\partial \,.\supset .\, Q^{\mu-1} \in \kappa_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*371·16} \,.\, \text{*372·27·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q^{2\sigma} \mathrel{\sim\in} \kappa_\partial \,.\supset .\, P^{2\sigma+1} \mathrel{\sim\in} \kappa_\partial \,.</mrow>
+                <mrow>\amp [\text{*372·31} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \breve{P}^{2\sigma} W_\kappa P \,.</mrow>
+                <mrow>\amp [\text{*371·27}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \breve{Q}^{2\sigma} W_\kappa P \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \breve{Q}^{2\sigma} W_\kappa Q \,.</mrow>
+                <mrow>\amp [\text{*372·31} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, Q^{2\sigma+1} \mathrel{\sim\in} \kappa_\partial \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Transp} \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \leqslant 2\sigma + 1 \,.\, Q^\mu \in \kappa_\partial \,.\supset_\mu .\, Q^{\mu-1} \in \kappa_\partial :</mrow>
+                <mrow>\amp [\text{*372·17}] \qquad\qquad\qquad\qquad\qquad \supset :\, Q \in (2\sigma + 1)_\kappa :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *372·33 -->
+    <paragraphs xml:id="star-372-33">
+        <title>*372·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, \nu \in \mathrm{NC\,ind} \,.\supset .\, \breve{W}_\kappa\pdesc\nu_\kappa \subset \nu_\kappa \qquad [\text{*372·3·32}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
