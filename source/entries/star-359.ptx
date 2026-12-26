@@ -2,7 +2,483 @@
 <!-- Original: *359. Existence-theorems for vector-families -->
 <chapter xml:id="star-359" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Existence-theorems for vector-families</title>
-    <p>
-        Not yet transcribed (printed pages 452-456).
-    </p>
+    <!-- page 452 (PDF 466) -->
+    <!-- The scan prints the heading "*359. EXISTENCE-THEOREMS FOR VECTOR-FAMILIES." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, PreTeXt -->
+    <!-- numbers none of them), as in star-330 to star-353.  References inside the formulae (the hints of a proof) are -->
+    <!-- kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM}; fm, Cl ex, cr, ap, sr, init, subm, conx, Abel, finid, Infin ax, NC ind, Nr, Hp, -->
+    <!-- Prop, Induct, Cls upright; the hook printed like a square bracket with a barb at the top and a foot -->
+    <!-- ("(+_s X) [ C'H'") is \fieldlim, as in star-351; the C with a point inside is \mathrel{\dot{\subset}}; the dotted -->
+    <!-- existence sign and the dotted cap are \dot{\exists}! and \mathbin{\dot{\cap}}; the sign of *150 (S ; P) is -->
+    <!-- \pmsemi; the dagger of *150 (S dagger P) is \dagger; sm and smor with a bar over them are \overline{\mathrm{sm}}, -->
+    <!-- \overline{\mathrm{smor}}; "not equal" (= with a vertical stroke) is \neq; the subscripts s, g, p, a of the -->
+    <!-- operations on ratios and real numbers are italic, the subscript c of the cardinal operations upright; the arrow -->
+    <!-- printed over "s-dot ' kappa" is \overrightarrow{\dot{s}\desc\kappa} (it stands over the whole of "s-dot ' kappa"). -->
+
+    <!-- Original: italic heading "Summary of *359." -->
+    <paragraphs xml:id="star-359-summary">
+        <title>Summary of *359</title>
+
+        <p>
+            In this number we prove that, assuming the axiom of infinity, there are
+            vector-families of the various kinds considered in previous numbers.
+        </p>
+
+        <p>
+            If <m>P</m> is any well-ordered series having no last term, the converses of the
+            interval-relations, <em>i.e.</em> the class <m>\mathrm{finid}\desc\breve{P}</m>, form an open family of <m>C\desc P</m> (<xref ref="star-359-11" text="custom">*359·11</xref>).
+            If <m>P</m> is a progression, this family is serial and initial (<xref ref="star-359-12" text="custom">*359·12</xref>).
+        </p>
+
+        <!-- "(*359·25)" at the end of this paragraph is as printed (PDF 466); the proposition on generalized additions -->
+        <!-- of ratios is *359·22.  Kept as printed, and linked to the number printed. -->
+        <p>
+            The family consisting of additions of positive ratios to positive ratios
+            (including <m>0_q</m>), <em>i.e.</em> consisting of all terms of the form <m>(+_s X) \fieldlim C\desc H'</m>, where
+            <m>X \in C\desc H'</m>, is initial, serial, open, and submultipliable (<xref ref="star-359-21" text="custom">*359·21</xref>), assuming the
+            axiom of infinity. The family consisting of generalized additions of positive
+            ratios to generalized ratios is serial, open, and submultipliable, but not initial
+            (<xref ref="star-359-25" text="custom">*359·25</xref>).
+        </p>
+
+        <!-- "(*359·22)" in this paragraph is as printed (PDF 466); the proposition on multiplications of ratios is -->
+        <!-- *359·23.  Kept as printed, and linked to the number printed.  A speck follows the semicolon after it. -->
+        <p>
+            The family consisting of multiplications of positive ratios not <m>0_q</m> by positive
+            ratios not <m>0_q</m> is open and connected, but not serial or submultipliable (<xref ref="star-359-22" text="custom">*359·22</xref>);
+            if we confine the multipliers to ratios not less than <m>1/1</m>, the family becomes
+            serial (<xref ref="star-359-25" text="custom">*359·25</xref>).
+        </p>
+
+        <p>
+            The family consisting of additions of positive real numbers to positive
+            real numbers (including <m>\iota\desc 0_q</m>) is serial, initial, and submultipliable (<xref ref="star-359-31" text="custom">*359·31</xref>);
+            the family consisting of generalized additions of positive real numbers (including
+            <m>\iota\desc 0_q</m>) to generalized real numbers is serial and submultipliable, but not initial
+            (<xref ref="star-359-32" text="custom">*359·32</xref>). Similar propositions hold for multiplication, provided <m>\iota\desc 0_q</m> is
+            omitted; but the resulting families will not be serial. In the case where
+            the field is confined to positive real numbers, however, the family becomes
+            serial if the multipliers are confined to such as are not less than <m>\overrightarrow{H}\desc(1/1)</m>,
+            which is the real number 1.
+        </p>
+
+        <!-- "it S is a correlator": the page prints "it", not "if" (PDF 466, zoomed at 600 dpi); kept as printed. -->
+        <p>
+            The last set of propositions in this number (<xref ref="star-359-4" text="custom">*359·4</xref><mdash/><xref ref="star-359-44" text="custom">·44</xref>) are concerned
+            in proving that, given a family <m>\kappa</m> whose field is <m>\beta</m>, it <m>S</m> is a correlator of
+            <m>\alpha</m> and <m>\beta</m>, <m>S\dagger\pdesc\kappa</m> is a family whose field is <m>\alpha</m>, and which has the same properties
+            of being connected, open, etc. as the original family <m>\kappa</m>. Hence if <m>\kappa</m> is a family
+            whose field is the real numbers, and we are given any class <m>\alpha</m> similar to the real
+            numbers (in other words the field of any continuous series), if <m>S</m> is the correlator
+            <!-- page 453 (PDF 467) -->
+            of this class with the real numbers, <m>S\dagger\pdesc\kappa</m> gives a family whose field is <m>\alpha</m>. Hence
+            from our previous existence-theorems we derive the existence, for <m>\alpha</m>, of an
+            initial serial family, giving us a system of measurement for <m>\alpha</m>. Similarly
+            if <m>\alpha</m> is similar to the rationals.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *359·1 -->
+    <!-- In lines (4) and (5) of the Dem. the page prints "finid'P" with no breve over P (PDF 467, zoomed at 600 dpi), -->
+    <!-- though the enunciation and line (1) have the breve; kept as printed. -->
+    <paragraphs xml:id="star-359-1">
+        <title>*359·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \sim \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{finid}\desc\breve{P} \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·23·28} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{finid}\desc\breve{P} \subset 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·302} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc P_0 = C\desc P \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*121·302·35} \,.\, \text{*260·28} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,ind} \,.\, \mathrm{D}\desc P_\nu = C\desc P \,.\supset .\, \mathrm{D}\desc P_{\nu +_{\mathrm{c}} 1} = C\desc P \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \mathrm{finid}\desc P \,.\supset .\, \mathrm{D}\desc R = C\desc P \tag{4}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·322} \,. \qquad\quad \supset \vdash :\, R \in \mathrm{finid}\desc P \,.\supset .\, \convdom\desc R \subset C\desc P \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\, \text{*330·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·11 -->
+    <paragraphs xml:id="star-359-11">
+        <title>*359·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \Omega \,.\, \sim \mathrm{E}!\, B\desc\breve{P} \,.\supset .\, \mathrm{finid}\desc\breve{P} \in \mathrm{fm}\,\mathrm{ap}\desc C\desc P</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*260·28} \,.\, \text{*121·352} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{finid}\desc\breve{P} \in \mathrm{Abel} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*71·19} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \dot{\exists}!\, P_\mu \mathbin{|} \breve{P}_\nu \mathbin{\dot{\cap}} J \,.\supset .\, \mu \neq \nu \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*121·35} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(2) \,.\, \mu > \nu \,.\supset .\, P_\mu \mathbin{|} \breve{P}_\nu \mathrel{\dot{\subset}} P_{\mu -_{\mathrm{c}} \nu} \,.</mrow>
+                <mrow>\amp [\text{*91·6} \,.\, \text{*121·36}] \qquad\qquad\qquad\qquad \supset .\, (P_\mu \mathbin{|} \breve{P}_\nu)_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{3}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\quad \vdash :\, \mathrm{Hp}\,(2) \,.\, \nu > \mu \,.\supset .\, (P_\mu \mathbin{|} \breve{P}_\nu)_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, L \in (\mathrm{finid}\desc\breve{P})_{\iota\partial} \,.\supset .\, L_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*359·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·12 -->
+    <!-- "Dem" is printed here without its full stop (PDF 467); kept as printed. -->
+    <paragraphs xml:id="star-359-12">
+        <title>*359·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, P \in \omega \,.\, \kappa = \mathrm{finid}\desc\breve{P} \,.\supset .\, \kappa \in \mathrm{fm}\,\mathrm{sr}\,\mathrm{init}\desc C\desc P \,.\, \dot{s}\desc\kappa_\partial = \breve{P}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*263·14·141} \,.\, \text{*122·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\dot{s}\desc\kappa}\desc B\desc P = C\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*263·14·141} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\kappa_\partial = \breve{P} \,. \tag{2}</mrow>
+                <mrow>\amp [\text{*334·31} \,.\, \text{*359·11}] \qquad\qquad\qquad\qquad\quad \supset .\, \kappa \in \mathit{FM}\,\mathrm{sr} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, \text{*335·14} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·2 -->
+    <paragraphs xml:id="star-359-2">
+        <title>*359·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists X) \,.\, X \in C\desc H' \,.\, R = (+_s X) \fieldlim C\desc H'\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM} \,.\, \dot{s}\desc\kappa_\partial = \breve{H}'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·54·25} \,.\, \text{*304·49} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \subset 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·25} \,.\, \text{*304·49} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\supset .\, \convdom\desc R = C\desc H' \,.\, \mathrm{D}\desc R \subset C\desc H' \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·11·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\supset .\, R \mathbin{|} S = S \mathbin{|} R \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·52} \,. \qquad\qquad\quad\; \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\kappa_\partial = \breve{H}' \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 454 (PDF 468) -->
+    <!-- Original: *359·21 -->
+    <!-- The enunciation ends "= H'" with no breve (PDF 468, zoomed), though *359·2 has the breve; kept as printed. -->
+    <paragraphs xml:id="star-359-21">
+        <title>*359·21</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*359·2} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{init}\,\mathrm{sr}\,\mathrm{subm} \,.\, \dot{s}\desc\kappa_\partial = H'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*306·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overrightarrow{\dot{s}\desc\kappa}\desc 0_q = C\desc H' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·41} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, X \in C\desc H' \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, S = \{+_s (X \times_s 1/\nu)\} \fieldlim C\desc H' \,.\supset :</mrow>
+                <mrow>\amp \qquad S^\mu = \{+_s (X \times_s \mu/\nu)\} \fieldlim C\desc H' \,.\supset .\, S^{\mu +_{\mathrm{c}} 1} = \{+_s (X \times_s \overline{\mu +_{\mathrm{c}} 1}/\nu)\} \fieldlim C\desc H' :</mrow>
+                <mrow>\amp [\mathrm{Induct}] \supset :\, S^\mu = \{+_s (X \times_s \mu/\nu)\} \fieldlim C\desc H' :</mrow>
+                <mrow>\amp [\text{*305·51}] \supset :\, S^\nu = (+_s X) \fieldlim C\desc H' \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*351·1} \,.\, \text{*359·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{subm} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*359·2} \,.\, \text{*334·31} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·22 -->
+    <paragraphs xml:id="star-359-22">
+        <title>*359·22</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists X) \,.\, X \in C\desc H' \,.\, R = (+_g X) \fieldlim C\desc H_g\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{subm} \,.\, \dot{s}\desc\kappa_\partial = \breve{H}_g</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-359-21" text="custom">*359·21</xref>, but in this case there is no origin.
+            Every member of <m>\kappa</m> is a connected point, <em>i.e.</em> a member of <m>\mathrm{conx}\desc\kappa</m>. This
+            results from *308·54<!-- XREF: star-308, *308·54 -->. If, in <xref ref="star-359-21" text="custom">*359·21</xref>, we substitute <m>H</m> for <m>H'</m>, the proposition
+            holds except that <m>\kappa</m> has no origin.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·23 -->
+    <paragraphs xml:id="star-359-23">
+        <title>*359·23</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists X) \,.\, X \in C\desc H \,.\, R = (\times_s X) \fieldlim C\desc H\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-359-21" text="custom">*359·21</xref>. We have to take <m>H</m> instead of <m>H'</m>,
+            because <m>(\times_s 0_q) \fieldlim C\desc H'</m> is not <m>1 \rightarrow 1</m>. We do not get <m>\kappa \in \mathit{FM}\,\mathrm{subm}</m>, because
+            not every rational has a rational <m>\nu</m>th root.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·24 -->
+    <paragraphs xml:id="star-359-24">
+        <title>*359·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.</mrow>
+                <mrow>\amp \qquad \kappa = \hat{R}\,\{(\exists X) \,.\, X \in C\desc H_g - \iota\desc 0_q \,.\, R = (\times_g X) \fieldlim (C\desc H_g - \iota\desc 0_q)\} \,.\supset .</mrow>
+                <mrow>\amp \qquad \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-359-23" text="custom">*359·23</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·25 -->
+    <!-- A small dot stands above and to the right of the times sign in "(\times_s X)" (PDF 468, zoomed at 500 dpi), where -->
+    <!-- *359·23 prints none; read as a speck, not as a dotted sign.  Listed in the notes. -->
+    <paragraphs xml:id="star-359-25">
+        <title>*359·25</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists X) \,.\, (1/1)\, H_{*}\, X \,.\, R = (\times_s X) \fieldlim C\desc H\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \dot{s}\desc\kappa_\partial = \breve{H}</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-359-21" text="custom">*359·21</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·31 -->
+    <!-- A speck stands before the tag (4) of the Dem. (PDF 468); not transcribed. -->
+    <paragraphs xml:id="star-359-31">
+        <title>*359·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists \mu) \,.\, \mu \in C\desc\Theta' \,.\, R = (+_p \mu) \fieldlim C\desc\Theta'\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{init}\,\mathrm{subm} \,.\, \dot{s}\desc\kappa_\partial = \breve{\Theta}'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*311·74} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \subset 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*311·27} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\supset .\, \convdom\desc R = C\desc\Theta' \,.\, \mathrm{D}\desc R \subset C\desc\Theta' \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*311·43} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \iota\desc 0_q \fieldlim C\desc\Theta' = \mathrm{init}\desc\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*311·12·121} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \in \mathrm{Abel} \tag{4}</mrow>
+                <!-- The Theta of line (5) is printed broken (PDF 468); read as Theta, as in line (6). -->
+                <mrow>\amp \vdash .\, \text{*311·65} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\kappa_\partial = \breve{\Theta}' \tag{5}</mrow>
+                <!-- page 455 (PDF 469) -->
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{init} \,.\, \dot{s}\desc\kappa_\partial = \breve{\Theta}' \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, \text{*310·151} \,.\, \text{*351·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{subm} \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·32 -->
+    <paragraphs xml:id="star-359-32">
+        <title>*359·32</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Infin\ ax} \,.\, \kappa = \hat{R}\,\{(\exists \mu) \,.\, \mu \in C\desc\Theta' \,.\, R = (+_a \mu) \fieldlim C\desc\Theta_g\} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{subm} \,.\, \dot{s}\desc\kappa_\partial = \breve{\Theta}_g</mrow>
+            </md>
+        </p>
+        <p>
+            The proof proceeds as in <xref ref="star-359-22" text="custom">*359·22</xref>. Similarly the analogues of <xref ref="star-359-23" text="custom">*359·23</xref><xref ref="star-359-24" text="custom">·24</xref><xref ref="star-359-25" text="custom">·25</xref>
+            can be proved for real numbers; the resulting families, in these cases, will be
+            submultipliable, but it will be necessary to omit <m>\iota\desc 0_q</m> from their fields.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·4 -->
+    <!-- In line (2) of the Dem. a speck stands below the dagger of "S\dagger\pdesc\kappa" (PDF 469); not transcribed. -->
+    <paragraphs xml:id="star-359-4">
+        <title>*359·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\beta \,.\, S \in \alpha \mathrel{\overline{\mathrm{sm}}} \beta \,.\supset .\, S\dagger\pdesc\kappa \in \mathrm{Cl\,ex}\desc\mathrm{cr}\desc\alpha</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·1} \,.\, \text{*71·252} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, S\dagger\pdesc\kappa \subset 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*150·21·211} \,.\, \text{*330·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in S\dagger\pdesc\kappa \,.\supset .\, \convdom\desc R = S\pdesc\beta \,.\, \mathrm{D}\desc R \subset \convdom\desc R \,.</mrow>
+                <mrow>\amp [\text{*73·03}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \convdom\desc R = \alpha \,.\, \mathrm{D}\desc R \subset \alpha \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*330·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·401 -->
+    <paragraphs xml:id="star-359-401">
+        <title>*359·401</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{Abel} \,.\, S \in \mathrm{Cls} \rightarrow 1 \,.\, s\desc\convdom\pdesc\kappa \subset \convdom\desc S \,.\supset .\, S\dagger\pdesc\kappa \in \mathrm{Abel}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*72·601} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, P, Q \in \kappa \,.\supset .\, P \mathbin{|} \breve{S} \mathbin{|} S = P \,.\, Q \mathbin{|} \breve{S} \mathbin{|} S = Q \,. \tag{1}</mrow>
+                <mrow>\amp [\text{*150·1}] \qquad\qquad\qquad\qquad\qquad \supset .\, (S\dagger P) \mathbin{|} (S\dagger Q) = S \mathbin{|} P \mathbin{|} Q \mathbin{|} \breve{S}</mrow>
+                <mrow>\amp [\text{*330·5}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S \mathbin{|} Q \mathbin{|} P \mathbin{|} \breve{S}</mrow>
+                <mrow>\amp [(1) \,.\, \text{*150·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad = (S\dagger Q) \mathbin{|} (S\dagger P) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*330·5} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·41 -->
+    <paragraphs xml:id="star-359-41">
+        <title>*359·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{fm}\desc\beta \,.\, S \in \alpha \mathrel{\overline{\mathrm{sm}}} \beta \,.\supset .\, S\dagger\pdesc\kappa \in \mathrm{fm}\desc\alpha \quad [\text{*359·4·401} \,.\, \text{*330·51}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·411 -->
+    <!-- The last inverted comma of the enunciation ("conx'S") is printed worn, like a raised point (PDF 469); read as -->
+    <!-- the inverted comma.  In the second line of the Dem. small dots stand over the first "S'a" and over the sign of -->
+    <!-- equality (PDF 469, zoomed at 500 dpi); read as specks, not as a dotted S or a dotted =. -->
+    <paragraphs xml:id="star-359-411">
+        <title>*359·411</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, S \in 1 \rightarrow 1 \,.\, s\desc\convdom\pdesc\kappa = \convdom\desc S \,.\supset .\, S\desc a \in \mathrm{conx}\desc S\dagger\pdesc\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*151·11} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P = S \pmsemi \dot{s}\desc\kappa \,.\supset .\, S \in P \mathrel{\overline{\mathrm{smor}}} (\dot{s}\desc\kappa) \,.</mrow>
+                <mrow>\amp [\text{*151·33}] \qquad\qquad \supset .\, \overrightarrow{P}\desc S\desc a \cup \overleftarrow{P}\desc S\desc a = S\pdesc\overrightarrow{\dot{s}\desc\kappa}\desc a \cup S\pdesc\overleftarrow{\dot{s}\desc\kappa}\desc a</mrow>
+                <mrow>\amp [\text{*331·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S\pdesc s\desc\convdom\pdesc\kappa</mrow>
+                <mrow>\amp [\text{*330·13} \,.\, \text{*150·211}] \qquad\qquad\qquad\qquad\quad = \convdom\desc S \pmsemi \dot{s}\desc\kappa</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \convdom\desc P \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*150·16} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, P = \dot{s}\desc S\dagger\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*331·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·412 -->
+    <!-- A dot stands in the left margin above the number *359·412 (PDF 469); not transcribed. -->
+    <paragraphs xml:id="star-359-412">
+        <title>*359·412</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathrm{fm}\,\mathrm{conx}\desc\beta \,.\, S \in \alpha \mathrel{\overline{\mathrm{sm}}} \beta \,.\supset .\, S\dagger\pdesc\kappa \in \mathrm{fm}\,\mathrm{conx}\desc\alpha \quad [\text{*359·41·411}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 456 (PDF 470) -->
+    <!-- Original: *359·413 -->
+    <!-- In the enunciation a speck stands between "1 \rightarrow 1" and the following dot (PDF 470, zoomed at 600 dpi); read -->
+    <!-- as the single dot.  The bars of the relative products "(S;P̆) | (S;Q)" in the second line of the Dem. and -->
+    <!-- "X̆ | Y" (twice) in line (3) are faint (PDF 470); supplied, as in line (1). -->
+    <paragraphs xml:id="star-359-413">
+        <title>*359·413</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap} \,.\, S \in 1 \rightarrow 1 \,.\, s\desc\convdom\pdesc\kappa = \convdom\desc S \,.\supset .\, S\dagger\pdesc\kappa \in \mathit{FM}\,\mathrm{ap}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*72·601} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, P, Q \in \kappa \,.\supset .\, (S \pmsemi \breve{P}) \mathbin{|} (S \pmsemi Q) = S \pmsemi (\breve{P} \mathbin{|} Q) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*150·4} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \dot{\exists}!\, (S \pmsemi \breve{P}) \mathbin{|} (S \pmsemi Q) \mathbin{\dot{\cap}} J \,.\supset .\, \dot{\exists}!\, \breve{P} \mathbin{|} Q \mathbin{\dot{\cap}} J \,.</mrow>
+                <mrow>\amp [\text{*333·101}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, (\breve{P} \mathbin{|} Q)_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.</mrow>
+                <mrow>\amp [\text{*200·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; \supset .\, S \pmsemi (\breve{P} \mathbin{|} Q)_{\mathrm{po}} \mathrel{\dot{\subset}} J \,.</mrow>
+                <mrow>\amp [\text{*150·83}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; \supset .\, \{S \pmsemi (\breve{P} \mathbin{|} Q)\}_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,. \quad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, X, Y \in S\dagger\pdesc\kappa \,.\, \dot{\exists}!\, \breve{X} \mathbin{|} Y \mathbin{\dot{\cap}} J \,.\supset .\, (\breve{X} \mathbin{|} Y)_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*359·4} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, S\dagger\pdesc\kappa \in \mathit{FM} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\, \text{*333·101} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·414 -->
+    <paragraphs xml:id="star-359-414">
+        <title>*359·414</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM} \,.\, S \in 1 \rightarrow 1 \,.\, s\desc\convdom\pdesc\kappa = \convdom\desc S \,.\, a = \mathrm{init}\desc\kappa \,.\supset .\, S\desc a = \mathrm{init}\desc S\dagger\pdesc\kappa</mrow>
+                <mrow>\amp \qquad [\text{Proof as in *359·411}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·415 -->
+    <!-- In line (2) of the Dem. a dot stands over the S after the second implication sign (PDF 470); read as a speck. -->
+    <paragraphs xml:id="star-359-415">
+        <title>*359·415</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{subm} \,.\, S \in 1 \rightarrow 1 \,.\, \convdom\desc S = s\desc\convdom\pdesc\kappa \,.\supset .\, S\dagger\pdesc\kappa \in \mathit{FM}\,\mathrm{subm}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*301·21} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, Y \in \kappa \,.\, \nu \in \mathrm{NC\,ind} \,.\supset .\, Y^{\nu +_{\mathrm{c}} 1} = Y^\nu \mathbin{|} Y \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*72·601} \,.\supset \vdash :\, \mathrm{Hp} \,.\, S \pmsemi Y^\nu = (S \pmsemi Y)^\nu \,.\supset .\, S \pmsemi Y^{\nu +_{\mathrm{c}} 1} = (S \pmsemi Y)^{\nu +_{\mathrm{c}} 1} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Induct} \,. \quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, S \pmsemi Y^\nu = (S \pmsemi Y)^\nu \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*351·1} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, X \in \kappa \,.\supset .\, (\exists Y) \,.\, X = Y^\nu \,.\, Y \in \kappa \,.</mrow>
+                <mrow>\amp [(3)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists Y) \,.\, Y \in \kappa \,.\, S \pmsemi X = (S \pmsemi Y)^\nu \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*351·1} \,.\, \text{*359·41} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·42 -->
+    <!-- The second "fm" is printed with a worn m, like "fin" (PDF 470); read as fm. -->
+    <paragraphs xml:id="star-359-42">
+        <title>*359·42</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \exists!\, \mathrm{fm}\,\mathrm{conx}\,\mathrm{ap}\,\mathrm{subm}\desc\beta \,.\, \alpha \mathrel{\mathrm{sm}} \beta \,.\supset .\, \exists!\, \mathrm{fm}\,\mathrm{conx}\,\mathrm{ap}\,\mathrm{subm}\desc\alpha</mrow>
+                <mrow>\amp \qquad [\text{*359·41·412·413·415}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·43 -->
+    <!-- A dot stands in the left margin before the hint (PDF 470); not transcribed. -->
+    <paragraphs xml:id="star-359-43">
+        <title>*359·43</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, P \in \dot{1} \mathbin{\dot{+}} \eta \,.\supset .\, \exists!\, \mathit{FM}\,\mathrm{init}\,\mathrm{sr}\,\mathrm{subm} \cap \hat{\kappa}\,(\dot{s}\desc\kappa_\partial = \breve{P})</mrow>
+                <mrow>\amp \qquad [\text{*359·42·21·414} \,.\, \text{*274·44} \,.\, \text{*123·18} \,.\, \text{*304·47} \,.\, \text{*273·4}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *359·44 -->
+    <!-- "init" is printed with a broken i, and the partial sign of kappa_\partial is printed faint (PDF 470); read as -->
+    <!-- init and \partial, as in *359·43. -->
+    <paragraphs xml:id="star-359-44">
+        <title>*359·44</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \mathbin{\dot{+}} \dot{1} = \theta \,.\supset .\, \exists!\, \mathit{FM}\,\mathrm{init}\,\mathrm{sr}\,\mathrm{subm} \cap \hat{\kappa}\,(\dot{s}\desc\kappa_\partial = \breve{P})</mrow>
+                <mrow>\amp \qquad [\text{*359·42·31·414} \,.\, \text{*275·3} \,.\, \text{*310·15} \,.\, \text{*204·47}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
