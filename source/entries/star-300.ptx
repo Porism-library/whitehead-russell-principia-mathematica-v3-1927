@@ -125,7 +125,7 @@
             prove (<xref ref="star-300-45" text="custom">*300·45</xref>) that if <m>\sigma</m> is an inductive cardinal, and <m>P</m> is a series of
             <m>\sigma +_{\mathrm{c}} 1</m> terms, then <m>(B\desc P)\, P_\sigma\, (B\desc\breve{P})</m>. Now we also prove (<xref ref="star-300-44" text="custom">*300·44</xref>) that if
             <m>P</m> is a series, and <m>R = P_1</m>, <m>P_\sigma = R_\sigma</m> and <m>R</m> is a numerical relation. Hence
-            it follows, by *262·211<!-- XREF: star-262, *262·211 -->, that if <m>\sigma \neq 0</m> and <m>\alpha</m> is a class of <m>\sigma +_{\mathrm{c}} 1</m> terms, there is
+            it follows, by <xref ref="star-262-211" text="custom">*262·211</xref>, that if <m>\sigma \neq 0</m> and <m>\alpha</m> is a class of <m>\sigma +_{\mathrm{c}} 1</m> terms, there is
             <!-- page 237 (PDF 251) -->
             a numerical relation <m>R</m> whose field is of the same type as <m>\alpha</m> and for which <m>R_\sigma</m>
             exists. Remembering <xref ref="star-300-14" text="custom">*300·14</xref> (quoted above), this proposition is:

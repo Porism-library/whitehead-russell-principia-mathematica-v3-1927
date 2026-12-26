@@ -204,7 +204,7 @@
         <p>
             The proof proceeds as in <xref ref="star-359-21" text="custom">*359·21</xref>, but in this case there is no origin.
             Every member of <m>\kappa</m> is a connected point, <em>i.e.</em> a member of <m>\mathrm{conx}\desc\kappa</m>. This
-            results from *308·54<!-- XREF: star-308, *308·54 -->. If, in <xref ref="star-359-21" text="custom">*359·21</xref>, we substitute <m>H</m> for <m>H'</m>, the proposition
+            results from <xref ref="star-308-54" text="custom">*308·54</xref>. If, in <xref ref="star-359-21" text="custom">*359·21</xref>, we substitute <m>H</m> for <m>H'</m>, the proposition
             holds except that <m>\kappa</m> has no origin.
         </p>
     </paragraphs>

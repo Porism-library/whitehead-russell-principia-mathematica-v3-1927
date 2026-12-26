@@ -104,7 +104,7 @@
             secured by dealing with series before introducing the distinction of finite
             and infinite, and then defining inductive classes as the fields of series which
             are well-ordered backwards as well as forwards. The inductive properties of
-            such classes would then be deduced from <xref ref="star-261-27" text="custom">*261·27</xref>, together with *260·27<!-- XREF: star-260, *260·27 -->, in
+            such classes would then be deduced from <xref ref="star-261-27" text="custom">*261·27</xref>, together with <xref ref="star-260-27" text="custom">*260·27</xref>, in
             virtue of which we have
             <!-- A speck under the C of "Cnv" on PDF 133 is not part of the text. -->
             <md>
@@ -143,7 +143,7 @@
             <md>
                 <mrow>\text{*261·35.}\quad \vdash :.\, P \in \Omega \,.\supset :\, C\desc P \in \mathrm{Cls\,induct} - \iota\desc\Lambda \,.\equiv .\, \convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</mrow>
             </md>
-            In *253·51<!-- XREF: star-253, *253·51 --> and following propositions we have already had the hypothesis
+            In <xref ref="star-253-51" text="custom">*253·51</xref> and following propositions we have already had the hypothesis
             <m>\convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</m>, which now turns out to be equivalent to the hypothesis
             that our series is finite and not null. Thus we have
             <md>
@@ -685,7 +685,7 @@
     </p>
 
     <p>
-        Observe that <q><m>\convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</m></q> occurs as hypothesis in *253·51<!-- XREF: star-253, *253·51 -->
+        Observe that <q><m>\convdom\desc P_1 = \convdom\desc P \,.\, \mathrm{E}!\, B\desc\breve{P}</m></q> occurs as hypothesis in <xref ref="star-253-51" text="custom">*253·51</xref>
         and some succeeding propositions. Thus this hypothesis is equivalent to the
         hypothesis that the field of <m>P</m> is an inductive existent class. It follows that
         <!-- page 127 (PDF 141) -->

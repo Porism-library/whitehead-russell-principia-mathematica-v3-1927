@@ -84,7 +84,7 @@
             <md>
                 <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \fieldlim \convdom\desc P \lessdot \mathrm{Nr}\desc M.</mrow>
             </md>
-            Hence <m>\mathrm{Nr}\desc P</m>, which is <m>\dot{1} \dot{+} \mathrm{Nr}\desc P \fieldlim \convdom\desc P</m>, is less than <m>\dot{1} \dot{+} \mathrm{Nr}\desc M</m> (by *255·63<!-- XREF: star-255, *255·63 -->),
+            Hence <m>\mathrm{Nr}\desc P</m>, which is <m>\dot{1} \dot{+} \mathrm{Nr}\desc P \fieldlim \convdom\desc P</m>, is less than <m>\dot{1} \dot{+} \mathrm{Nr}\desc M</m> (by <xref ref="star-255-63" text="custom">*255·63</xref>),
             <em>i.e.</em> is less than <m>N</m>. Hence
             <md>
                 <mrow>\vdash :\, P \in \Omega \,.\supset .\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc N.</mrow>
@@ -93,7 +93,7 @@
 
         <p>
             Nevertheless <m>N \in \Omega</m>, so that it might seem as if <m>\mathrm{Nr}\desc N</m> must be less than
-            itself, which is impossible by *255·42<!-- XREF: star-255, *255·42 -->. Hence we are led to Burali-Forti<rsq/>s
+            itself, which is impossible by <xref ref="star-255-42" text="custom">*255·42</xref>. Hence we are led to Burali-Forti<rsq/>s
             paradox concerning the ordinal number of all ordinals.
         </p>
 
@@ -118,7 +118,7 @@
             </md>
             which is impossible. The conclusion drawn by Burali-Forti is that the
             above proposition (A) is false. This, however, cannot be maintained in view
-            of Cantor<rsq/>s proof, reproduced above (*255·112<!-- XREF: star-255, *255·112 -->, depending on <xref ref="star-254-4" text="custom">*254·4</xref>). The
+            of Cantor<rsq/>s proof, reproduced above (<xref ref="star-255-112" text="custom">*255·112</xref>, depending on <xref ref="star-254-4" text="custom">*254·4</xref>). The
             solution of the paradox must therefore be sought elsewhere.
         </p>
 

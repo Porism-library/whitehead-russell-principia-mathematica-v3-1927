@@ -76,7 +76,7 @@
         <!-- page 361 (PDF 375) -->
         <p>
             When <em>all</em> points of the field are connected points, the family <q>has connexity</q>
-            (cf. *334·27<!-- XREF: star-334, *334·27 -->), provided <m>\kappa \neq \iota\desc\dot{\Lambda}</m>. For the present, we only assume
+            (cf. <xref ref="star-334-27" text="custom">*334·27</xref>), provided <m>\kappa \neq \iota\desc\dot{\Lambda}</m>. For the present, we only assume
             that at least one of the points of the field is a connected point. To
             take an illustration: the family whose members are of the form
             <m>(\times_0 \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m>, where <m>\mu \in \mathrm{NC\,induct} - \iota\desc 0</m>, has only one connected

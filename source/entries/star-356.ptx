@@ -46,7 +46,7 @@
             their measures. The order generated, among rational multiples of <m>T</m>, by the
             ratios which are measures of these multiples, is <m>T_\kappa</m> (cf. <xref ref="star-352" text="custom">*352</xref>). A vector
             which is not a member of <m>C\desc T_\kappa</m> cannot be the limit of any set of vectors
-            with respect to <m>T_\kappa</m>. But we saw (*352·72<!-- XREF: star-352, *352·72 -->) that if <m>\kappa</m> is a serial family,
+            with respect to <m>T_\kappa</m>. But we saw (<xref ref="star-352-72" text="custom">*352·72</xref>) that if <m>\kappa</m> is a serial family,
             <md>
                 <mrow>T_\kappa = \breve{U}_\kappa \fieldlim C\desc T_\kappa .</mrow>
             </md>

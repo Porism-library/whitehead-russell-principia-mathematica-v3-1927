@@ -45,7 +45,7 @@
         </p>
 
         <p>
-            In virtue of *254·46<!-- XREF: star-254, *254·46 --> and *117·1<!-- XREF: Volume II, *117·1, not in this book -->, there is a close analogy between cardinal
+            In virtue of <xref ref="star-254-46" text="custom">*254·46</xref> and *117·1<!-- XREF: Volume II, *117·1, not in this book -->, there is a close analogy between cardinal
             and ordinal inequality. That is to say, most of the properties of cardinal
             inequality have exact analogues for ordinal inequality, and these analogues
             have analogous proofs. (In the present number, when a proposition is
@@ -141,7 +141,7 @@
             <md>
                 <mrow>\text{*255·71.}\quad \vdash :\, P \mathrel{\mathrm{less}} Q \,.\supset .\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q</mrow>
             </md>
-            whence, by *254·4<!-- XREF: star-254, *254·4 -->,
+            whence, by <xref ref="star-254-4" text="custom">*254·4</xref>,
             <md>
                 <mrow>\amp \text{*255·73.}\quad \vdash :.\, P, Q \in \Omega \,.\supset :</mrow>
                 <mrow>\amp \qquad\qquad \mathrm{Nc}\desc C\desc P \lt \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P = \mathrm{Nc}\desc C\desc Q \,.\vee .\, \mathrm{Nc}\desc C\desc P \gt \mathrm{Nc}\desc C\desc Q</mrow>
@@ -168,7 +168,7 @@
             infinite ordinal, <m>\alpha \dot{+} \dot{1}</m> always exists and is greater than <m>\alpha</m>, but <m>C\pdesc\alpha = C\pdesc(\alpha \dot{+} \dot{1})</m>.
             (The existence of <m>\alpha \dot{+} \dot{1}</m> is deduced from that of <m>\alpha</m> by taking a member of <m>\alpha</m>,
             and removing its first term to the end. The result is a series whose number
-            is <m>\alpha \dot{+} \dot{1}</m>, in virtue of *253·503<!-- XREF: star-253, *253·503 -->·54<!-- XREF: star-253, *253·54 -->.)
+            is <m>\alpha \dot{+} \dot{1}</m>, in virtue of <xref ref="star-253-503" text="custom">*253·503</xref>·54<!-- XREF: star-253, *253·54 -->.)
         </p>
     </paragraphs>
 
@@ -690,7 +690,7 @@
         <p>
             <!-- The page prints a dot over the sign of existence in "∃̇! Cl'β ∩ Nc'α" (600 dpi); kept as printed. -->
             This proposition has no analogue in cardinals, because it depends upon
-            *254·4<!-- XREF: star-254, *254·4 -->. In cardinals, if <m>\mathrm{Cl}\desc\alpha \cap \mathrm{Nc}\desc\beta = \Lambda</m>, it does not follow that <m>\dot{\exists}!\, \mathrm{Cl}\desc\beta \cap \mathrm{Nc}\desc\alpha</m>,
+            <xref ref="star-254-4" text="custom">*254·4</xref>. In cardinals, if <m>\mathrm{Cl}\desc\alpha \cap \mathrm{Nc}\desc\beta = \Lambda</m>, it does not follow that <m>\dot{\exists}!\, \mathrm{Cl}\desc\beta \cap \mathrm{Nc}\desc\alpha</m>,
             so that <m>\mathrm{Nc}\desc\alpha</m> may be neither less than, nor equal to, nor greater than <m>\mathrm{Nc}\desc\beta</m>.
         </p>
     </paragraphs>

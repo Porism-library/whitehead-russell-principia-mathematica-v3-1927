@@ -44,7 +44,7 @@
             From the point of view of the application of ratio, the hypothesis that
             a family is open is very important. To begin with, it insures (<xref ref="star-333-18" text="custom">*333·18</xref>)
             that <m>\kappa_{\iota\partial}</m> consists of <q>numerical</q> relations (cf. <xref ref="star-300" text="custom">*300</xref>), so that if <m>L \in \kappa_{\iota\partial}</m>, we
-            have <m>\mathrm{Pot}\desc L = \mathrm{fin}\desc L</m> (<xref ref="star-333-15" text="custom">*333·15</xref>), and in virtue of *300·491<!-- XREF: star-300, *300·491 -->, the existence of
+            have <m>\mathrm{Pot}\desc L = \mathrm{fin}\desc L</m> (<xref ref="star-333-15" text="custom">*333·15</xref>), and in virtue of <xref ref="star-300-491" text="custom">*300·491</xref>, the existence of
             open families implies the axiom of infinity (<xref ref="star-333-19" text="custom">*333·19</xref>).
         </p>
 
@@ -103,7 +103,7 @@
         </p>
 
         <p>
-            On comparing this last proposition with the definition of ratio (*303·01<!-- XREF: star-303, *303·01 -->),
+            On comparing this last proposition with the definition of ratio (<xref ref="star-303-01" text="custom">*303·01</xref>),
             it will be seen that, whether <m>\rho</m> is prime to <m>\sigma</m> or not, <m>L</m> has to <m>M</m> the ratio <m>\sigma/\rho</m>
             when, and only when, <m>\dot{\exists}!\, L^\rho \mathbin{\dot{\cap}} M^\sigma</m>, <em>i.e.</em> (by <xref ref="star-333-47" text="custom">*333·47</xref>) when, and only when,
             <m>\mathrm{rep}_\kappa\desc L^\rho = \mathrm{rep}_\kappa\desc M^\sigma</m>.

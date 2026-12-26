@@ -10,7 +10,7 @@
         <p>
             In this number we introduce no new definitions, but merely bring together
             the propositions of <xref ref="star-303" text="custom">*303</xref> on the pure theory of ratio, and the propositions of
-            <xref ref="star-333" text="custom">*333</xref> on powers of vectors in open connected families, especially *333·47·48<!-- XREF: star-333, *333·47, *333·48 -->.
+            <xref ref="star-333" text="custom">*333</xref> on powers of vectors in open connected families, especially <xref ref="star-333-47" text="custom">*333·47</xref><xref ref="star-333-48" text="custom">·48</xref>.
             We thus find that, if <m>\kappa</m> is an open connected family, and <m>\mu</m>, <m>\nu</m> are inductive
             cardinals which are not both zero,
             <md>
@@ -21,7 +21,7 @@
             <md>
                 <mrow>R(\mu/\nu)T\,.\,\equiv\,.\,R^\nu=T^\mu \tag*{(*350·43).}</mrow>
             </md>
-            We prove also, by means of *333·53<!-- XREF: star-333, *333·53 -->, that if <m>L</m> and <m>M</m> are members of <m>\kappa_\iota</m> other
+            We prove also, by means of <xref ref="star-333-53" text="custom">*333·53</xref>, that if <m>L</m> and <m>M</m> are members of <m>\kappa_\iota</m> other
             than <m>I\restriction s\desc\convdom\pdesc\kappa</m>, they cannot have more than one ratio, <em>i.e.</em>
             <md>
                 <mrow>{*}350{\cdot}44.\quad\vdash:\kappa\in FM\,\mathrm{ap\,conx}\,.\,X, Y\in C\desc H'\,.\,\dot{\exists}!\,X\fieldlim\kappa_{\iota\partial}\mathbin{\dot{\cap}}Y\fieldlim\kappa_{\iota\partial}\,.\supset.\,X=Y</mrow>

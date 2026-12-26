@@ -118,7 +118,7 @@
         </p>
         <!-- page 477 (PDF 491) -->
         <p>
-            The uniqueness of <m>\nu_\kappa \cap \hat{S}\,(S^\nu = I_\kappa)</m> follows from *372·28<!-- XREF: star-372, *372·28 -->, and thus the
+            The uniqueness of <m>\nu_\kappa \cap \hat{S}\,(S^\nu = I_\kappa)</m> follows from <xref ref="star-372-28" text="custom">*372·28</xref>, and thus the
             principal <m>\nu</m>th submultiple of <m>I_\kappa</m> exists. Hence also it immediately follows
             that the other <m>\nu</m>th submultiples of <m>I_\kappa</m> are powers of the principal <m>\nu</m>th submultiple,
             and that the total number of <m>\nu</m>th submultiples is <m>\nu</m> (<xref ref="star-373-63" text="custom">*373·63</xref><xref ref="star-373-64" text="custom">·64</xref>).

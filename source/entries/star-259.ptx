@@ -60,7 +60,7 @@
                 <mrow>A = \hat{S}\hat{T}\,(S \mathrel{\dot{\subset}} T \,.\, S \neq T) \quad \mathrm{Dft}.</mrow>
             </md>
             We then have <m>A \in \mathrm{Rl}\desc J \cap \mathrm{trans} \,.\, A_W \in \mathrm{Rl}\desc A \cap \mathrm{Cls} \to 1</m>, which is part of the
-            hypothesis of *257·27<!-- XREF: star-257, *257·27 --> and following propositions. The rest of this hypothesis
+            hypothesis of <xref ref="star-257-27" text="custom">*257·27</xref> and following propositions. The rest of this hypothesis
             follows by analogy from <xref ref="star-258-14" text="custom">*258·14</xref>. We now put
             <!-- A speck to the left of the next display; not part of the text. -->
             <md>
@@ -163,7 +163,7 @@
 
     <p>
         In the following proposition, the notation <m>A\,(A_W, \dot{\Lambda})</m> is that defined in
-        *257·02<!-- XREF: star-257, *257·02 -->, adopted because <m>A_W</m> cannot conveniently be used as a suffix.
+        <xref ref="star-257-02" text="custom">*257·02</xref>, adopted because <m>A_W</m> cannot conveniently be used as a suffix.
     </p>
 
     <!-- Original: *259·11 -->

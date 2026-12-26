@@ -91,7 +91,7 @@
             </md>
             The series <m>A\,(T_P, \kappa)</m> proceeds to smaller and smaller sub-classes of <m>\kappa</m>, of which
             any one, say <m>\lambda</m>, consists of terms which come earlier (in the order <m>P_\theta</m>) than
-            any other sub-class of <m>\kappa</m> not belonging to <m>\lambda</m>. By *258·231<!-- XREF: star-258, *258·231 -->, the series <m>A\,(T_P, \kappa)</m>
+            any other sub-class of <m>\kappa</m> not belonging to <m>\lambda</m>. By <xref ref="star-258-231" text="custom">*258·231</xref>, the series <m>A\,(T_P, \kappa)</m>
             has an end, namely
             <md>
                 <mrow>p\desc(T_P \ast A)\desc\kappa.</mrow>

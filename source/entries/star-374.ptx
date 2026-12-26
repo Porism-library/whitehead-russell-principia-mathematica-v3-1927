@@ -25,14 +25,14 @@
             provided we assume that <m>\kappa</m> is submultipliable.) Let <m>T</m> be the principal <m>\nu</m>th
             submultiple of <m>I_\kappa</m>, whose existence has been proved at the end of <xref ref="star-373" text="custom">*373</xref>. We
             wish to prove that there is a <m>\nu</m>th submultiple of <m>R</m> which is a member of <m>\nu_\kappa</m>.
-            By *372·33<!-- XREF: star-372, *372·33 -->, <m>Q</m> is a member of <m>\nu_\kappa</m> if <m>TW_\kappa Q</m>. But if <m>QW_\kappa T</m>, then <m>T</m> must have
+            By <xref ref="star-372-33" text="custom">*372·33</xref>, <m>Q</m> is a member of <m>\nu_\kappa</m> if <m>TW_\kappa Q</m>. But if <m>QW_\kappa T</m>, then <m>T</m> must have
             a last power <m>T^\sigma</m> such that <m>QW_\kappa T^\sigma</m>, and for this value of <m>\sigma</m> we shall therefore
             have <m>T^{\sigma+1}W_\kappa Q</m>. (We cannot have <m>T^{\sigma+1} = Q</m>, because if <m>Q</m> were a power
             of <m>T</m>, we should have <m>Q^\nu = I_\kappa</m>, whereas by hypothesis <m>Q^\nu = R</m>.) Now if
             <m>T^{\sigma+1}W_\kappa Q \,.\, QW_\kappa T^\sigma</m>, the vector <m>\breve{T}^\sigma \mathbin{|} Q</m> must be less than <m>T</m>, <em>i.e.</em> we shall have
-            <m>TW_\kappa (\breve{T}^\sigma \mathbin{|} Q)</m>, and therefore <m>\breve{T}^\sigma \mathbin{|} Q</m> will be a member of <m>\nu_\kappa</m>, by *372·33<!-- XREF: star-372, *372·33 -->.
+            <m>TW_\kappa (\breve{T}^\sigma \mathbin{|} Q)</m>, and therefore <m>\breve{T}^\sigma \mathbin{|} Q</m> will be a member of <m>\nu_\kappa</m>, by <xref ref="star-372-33" text="custom">*372·33</xref>.
             Moreover since <m>T^\nu = I_\kappa</m>, we have <m>(\breve{T}^\sigma \mathbin{|} Q)^\nu = Q^\nu = R</m> by hypothesis. Hence <m>\breve{T}^\sigma \mathbin{|} Q</m> is
-            a <m>\nu</m>th submultiple of <m>R</m> and a member of <m>\nu_\kappa</m>. In virtue of *372·28<!-- XREF: star-372, *372·28 -->, it is the
+            a <m>\nu</m>th submultiple of <m>R</m> and a member of <m>\nu_\kappa</m>. In virtue of <xref ref="star-372-28" text="custom">*372·28</xref>, it is the
             only <m>\nu</m>th submultiple of <m>R</m> which is a member of <m>\nu_\kappa</m>. Thus the existence of
             the principal <m>\nu</m>th submultiple of any vector is proved, assuming the family
             concerned to be cyclic and submultipliable.

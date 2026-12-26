@@ -574,7 +574,7 @@
             </md>
         </p>
         <p>
-            The above proposition is the same as *300·48<!-- XREF: star-300, *300·48 -->, but is repeated here to
+            The above proposition is the same as <xref ref="star-300-48" text="custom">*300·48</xref>, but is repeated here to
             show the relations of <m>R_\sigma</m> and <m>R^\sigma</m>.
         </p>
     </paragraphs>

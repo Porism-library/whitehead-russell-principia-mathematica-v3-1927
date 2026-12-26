@@ -44,14 +44,14 @@
 
         <p>
             Hence <m>\mathrm{lt}_Q, \mathrm{tl}_Q \in 1 \to \mathrm{Cls}</m> (<xref ref="star-258-14" text="custom">*258·14</xref>), and <m>Q</m> and <m>\breve{Q}</m> therefore satisfy the most
-            exacting part of the hypothesis of *257·27<!-- XREF: star-257, *257·27 -->. Also <m>Q</m> and <m>\breve{Q}</m> are Dedekindian
+            exacting part of the hypothesis of <xref ref="star-257-27" text="custom">*257·27</xref>. Also <m>Q</m> and <m>\breve{Q}</m> are Dedekindian
             relations (<xref ref="star-258-14" text="custom">*258·14</xref>). (They are not series, because they are not connected.)<!-- A speck over the d of "connected"; not part of the text. -->
         </p>
 
         <p>
             An exactly similar argument applies to <m>\hat{M}\hat{N}\,(M \mathrel{\dot{\subset}} N \,.\, M \neq N)</m>. Hence if
             <m>Q</m> is any one of the above four relations, and if <m>R</m> is a many-one contained in
-            <m>Q</m>, it follows from *257·34<!-- XREF: star-257, *257·34 --> that <m>Q</m> with its field limited to the transfinite
+            <m>Q</m>, it follows from <xref ref="star-257-34" text="custom">*257·34</xref> that <m>Q</m> with its field limited to the transfinite
             posterity of any term is a well-ordered series. If we take <m>Q = \hat{\alpha}\hat{\beta}\,(\alpha \subset \beta \,.\, \alpha \neq \beta)</m>,
             and take any initial term <m>\alpha</m>, our series proceeds to continually larger classes,
             proceeding to the limit by taking the logical sum, <em>i.e.</em> if <m>\kappa</m> is any existent
