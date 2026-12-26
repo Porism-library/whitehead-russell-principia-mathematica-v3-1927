@@ -1,0 +1,10 @@
+entry: star-373
+decisions:
+  - pdf_page: 491
+    where: "*373·14, Dem., line (1), the second cited reference"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At full zoom the page prints *351:1, a doubled colon-like point where the raised point belongs. It is a fault of the type, and the reference is plainly *351·1. The reading *351·1 is kept, with an XML comment recording what the page shows, so the correction is no longer silent."
+summary: "One reviewer, one finding: the reference *351·1 in the proof of *373·14 is printed with a doubled colon-like point. The reading *351·1 is kept and an XML comment now records what the page shows. Nothing else was reported, and no new errors were seen."

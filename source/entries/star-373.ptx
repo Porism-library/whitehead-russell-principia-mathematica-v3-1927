@@ -208,6 +208,7 @@
         </p>
         <p>
             <em>Dem.</em>
+            <!-- The scan prints "*351:1": the raised point of the reference is a doubled, colon-like point, a fault of the type (PDF 491); kept as *351·1. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*372·29} \,.\, \text{*351·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, Q \in \kappa_\partial \,.\supset .\, \mathrm{E}!\, M_{2\kappa}\desc P \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
