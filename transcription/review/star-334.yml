@@ -1,0 +1,10 @@
+entry: star-334
+decisions:
+  - pdf_page: 399
+    where: "formal *334·01, first arrowed ṡ‘κ∂‘a inside the braces"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page does set this ∂ at full size on the line after κ, while the second arrowed term and the summary copy of *334·01 (PDF 397) set it as a subscript. This is a slipped piece of type, not a different sign: 'κ∂' on the line means nothing in the book's notation, so writing \\kappa\\partial would make a meaningless term. The subscript reading is the only one that makes sense, and the XML comment before *334·01 already records what the page shows. No change."
+summary: "One reviewer finding, a low-confidence note about a ∂ that slipped onto the line in the formal *334·01 (PDF 399). I checked it on the page: the slip is there, but the file already keeps the only sensible reading (κ_∂) and has a comment recording the slip, so I rejected it and left the transcription as it was."
