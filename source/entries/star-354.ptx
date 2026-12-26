@@ -2,7 +2,593 @@
 <!-- Original: *354. Rational nets -->
 <chapter xml:id="star-354" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Rational nets</title>
-    <p>
-        Not yet transcribed (printed pages 436-441).
-    </p>
+    <!-- page 436 (PDF 450) -->
+    <!-- The scan prints the heading "*354. RATIONAL NETS." below a blank upper third of the page. -->
+    <!-- Each proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, PreTeXt -->
+    <!-- numbers none of them), as in star-330 to star-351.  References inside the formulae (the hints of a proof) are -->
+    <!-- kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM}; ap, conx, rt, cx, grp, trs, asym, cx_a, Cnv, Pot, Hp, Prop, Induct, NC ind, Abel -->
+    <!-- upright.  The D with a leftward arrow over it (*354·01) is \overleftarrow{\mathrm{D}}.  The three limitation signs -->
+    <!-- of *354·312 are read as in star-260 and star-336: the stroke with a barb at top and foot \fieldlim, the stroke with -->
+    <!-- its barb at the top left (before S) \mathbin{\upharpoonleft}, the hook with its barb at the top right \restriction. -->
+    <!-- The same \fieldlim set before a class, with no relation before it (summary, *354·02), is written {\fieldlim}. -->
+    <!-- The relative product with ",," beneath it is \dblop{|}.  "Not equal" (= with a vertical stroke) is \neq. -->
+
+    <!-- Original: italic heading "Summary of *354." -->
+    <paragraphs xml:id="star-354-summary">
+        <title>Summary of *354</title>
+
+        <!-- "member of C'T_kappa" in the last sentence: a speck crosses the f of "of" (PDF 450); not transcribed. -->
+        <p>
+            The subject of <q>rational nets,</q> which is to be considered in this number,
+            is of importance for the introduction of coordinates in geometry. We have
+            three stages in the construction of a rational net. First, taking any vector
+            <m>T</m> in a family <m>\kappa</m>, we construct <m>C\desc T_\kappa</m>, <em>i.e.</em> the positive rational multiples of <m>T</m>,
+            as in <xref ref="star-352" text="custom">*352</xref>. The result is, as a rule, a family which is not connected, even
+            when the family <m>\kappa</m> is connected. For if there are in <m>\kappa</m> any vectors other
+            than <m>C\desc T_\kappa</m>, any point of the field which is reached from a given point <m>a</m> by
+            one of these <q>irrational</q> vectors cannot be reached from <m>a</m> by a member of
+            <m>C\desc T_\kappa</m>, though it will be in the field of <m>C\desc T_\kappa</m>. Thus in order to obtain from
+            <m>C\desc T_\kappa</m> a connected family, we shall have to limit the fields of its members to
+            the points which can be reached from a given point <m>a</m> by one or more
+            rational steps backwards or forwards, <em>i.e.</em> to the points <m>A_a\pdesc(C\desc T_\kappa)_\iota</m>. It will
+            be observed that whereas, in the construction of <m>C\desc T_\kappa</m>, only positive vectors
+            are used, negative vectors, <em>i.e.</em> the converses of positive vectors, are also
+            admitted in constructing what we may call the <q>rational points</q> with
+            respect to <m>a</m> and <m>T</m>. Having constructed these points, <em>i.e.</em> the class
+            <m>A_a\pdesc(C\desc T_\kappa)_\iota</m>, we then proceed to the third and last stage in constructing a
+            rational net, by limiting the field of every member of <m>C\desc T_\kappa</m> to <m>A_a\pdesc(C\desc T_\kappa)_\iota</m>.
+        </p>
+
+        <p>
+            Many of the propositions concerning rational nets require the hypothesis
+            that the family concerned is a group. If this is not the case with the
+            family <m>\kappa</m> from which we start, we replace <m>\kappa</m> by <m>\kappa_g</m>, where <m>\kappa_g</m> is formed by
+            adding to <m>\kappa</m> the converses of those members of <m>\kappa</m> (if any) whose domains
+            are identical with the common converse domain of members of <m>\kappa</m>. The
+            definition is
+            <md>
+                <mrow>\text{*354·01.}\quad \kappa_g = \kappa \cup \mathrm{Cnv}\pdesc(\kappa \cap \overleftarrow{\mathrm{D}}\desc s\desc\convdom\pdesc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We put also
+            <md>
+                <mrow>\text{*354·03.}\quad \mathit{FM}\,\mathrm{grp} = \mathit{FM} \cap \hat{\kappa}\,(s\desc\kappa \dblop{|}\pdesc\kappa \subset \kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We then easily prove that if <m>\kappa</m> is connected, <m>\kappa_g</m> is a group (<xref ref="star-354-14" text="custom">*354·14</xref>), and
+            if <m>\kappa</m> is open and connected, <m>\kappa_g</m> is open and connected and a group (<xref ref="star-354-17" text="custom">*354·17</xref>).
+            If <m>\kappa</m> is connected, <m>(\kappa_g)_\iota = \kappa_\iota</m> (<xref ref="star-354-15" text="custom">*354·15</xref>), so that properties only dependent on
+            <m>\kappa_\iota</m>, like that of openness, always hold for <m>\kappa_g</m> when they hold for <m>\kappa</m>.
+        </p>
+
+        <!-- page 437 (PDF 451) -->
+        <p>
+            Next, we prove that if <m>\kappa</m> is open, connected, and a group, <m>C\desc T_\kappa</m> is open,
+            rational, sub-connected and a group (<xref ref="star-354-22" text="custom">*354·22</xref>). Hence if <m>\kappa</m> is open and
+            connected, and <m>\lambda = \kappa_g</m>, <m>C\desc T_\lambda</m> is open, rational, sub-connected and a group
+            (<xref ref="star-354-24" text="custom">*354·24</xref>).
+        </p>
+
+        <p>
+            The <q>rational points</q> with respect to <m>a</m> and <m>T</m> are <m>A_a\pdesc(C\desc T_\kappa)_\iota</m>. In order
+            to study them, we consider <m>A_a\pdesc\lambda_\iota</m>, where <m>\lambda</m> is a family concerning which we
+            make hypotheses which will be fulfilled in the case of <m>C\desc T_\kappa</m>. We prove that
+            if <m>\lambda</m> is a family which is a group, and <m>S \in \lambda \,.\, a \in s\desc\convdom\pdesc\lambda</m>, then
+            <md>
+                <mrow>A_a\pdesc\lambda_\iota \subset \breve{S}\pdesc A_a\pdesc\lambda_\iota \qquad (\text{*354·31}),</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>S \fieldlim (A_a\pdesc\lambda_\iota) = (A_a\pdesc\lambda_\iota) \mathbin{\upharpoonleft} S = S \restriction (A_a\pdesc\lambda_\iota) \qquad (\text{*354·312}).</mrow>
+            </md>
+            Next we prove that, with the same hypothesis, if <m>b</m> is any other member of
+            <m>A_a\pdesc\lambda_\iota</m>, then
+            <md>
+                <mrow>A_a\pdesc\lambda_\iota = A_b\pdesc\lambda_\iota \qquad (\text{*354·33}).</mrow>
+            </md>
+            Thus the rational points with respect to <m>a</m> and <m>T</m> are the same as the
+            rational points with respect to <m>b</m> and <m>T</m>, if <m>b</m> is one of these rational points.
+        </p>
+
+        <p>
+            The <q>rational net</q> is the family <m>{\fieldlim}\{A_a\pdesc(C\desc T_\kappa)_\iota\}\pdesc C\desc T_\kappa</m>. Writing <m>\lambda</m> for
+            <m>C\desc T_\kappa</m>, this becomes <m>{\fieldlim}(A_a\pdesc\lambda_\iota)\pdesc\lambda</m>. In order to obtain the properties of the
+            rational net, we therefore continue to consider a family <m>\lambda</m>, concerning which
+            we make hypotheses which are verified in the case of <m>C\desc T_\kappa</m>, and we put
+            <md>
+                <mrow>\text{*354·02.}\quad \mathrm{cx}_a\desc\lambda = {\fieldlim}(A_a\pdesc\lambda_\iota)\pdesc\lambda \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <!-- The number *354·32 below is printed without its point (PDF 451). -->
+        <p>
+            Thus <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> is the rational net defined by <m>\kappa</m>, <m>T</m>, and <m>a</m>. We prove
+            (<xref ref="star-354-4" text="custom">*354·4</xref>) that if <m>\lambda</m> is a group, <m>\mathrm{cx}_a\desc\lambda</m> is a family whose field is <m>A_a\pdesc\lambda_\iota</m>. We
+            prove that if <m>\lambda</m> is a family, and <m>a</m> a member of its field such that any
+            member <m>L</m> of <m>\lambda_\iota</m> for which <m>L\desc a</m> exists is a member of <m>\lambda \cup \mathrm{Cnv}\pdesc\lambda</m>, then <m>a</m> is a
+            connected point of <m>\mathrm{cx}_a\desc\lambda</m>, <em>i.e.</em>
+            <md>
+                <mrow>\text{*354·32}\quad \vdash :\, \lambda \in \mathit{FM} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\, \lambda_\iota \cap \convdom\desc A_a \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\supset .\, a \in \mathrm{conx}\desc\mathrm{cx}_a\desc\lambda</mrow>
+            </md>
+        </p>
+
+        <p>
+            The hypothesis <m>\lambda_\iota \cap \convdom\desc A_a \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda</m> would be verified if <m>\lambda</m> were a
+            connected family and <m>a</m> were a connected point of <m>\lambda</m>. But we want to be
+            able to replace <m>\lambda</m> by <m>C\desc T_\kappa</m>, which is in general not connected. The above
+            hypothesis, unlike <m>\lambda \in \mathit{FM}\,\mathrm{conx}</m>, is satisfied by <m>C\desc T_\kappa</m>, provided <m>\kappa</m> is open and
+            a group and <m>a</m> is a connected point of <m>\kappa</m> (<xref ref="star-354-34" text="custom">*354·34</xref>). Hence it follows that if <m>\kappa</m>
+            is a family which is open, connected, and a group, and <m>a</m> is a connected point
+            of <m>\kappa</m>, <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> is open and connected, and <m>a</m> is a connected point of <m>\mathrm{cx}_a\desc C\desc T_\kappa</m>
+            (<xref ref="star-354-401" text="custom">*354·401</xref>). Again, in virtue of <xref ref="star-354-312" text="custom">*354·312</xref>, if <m>\lambda</m> is a family which is a group,
+            and <m>a</m> is any member of its field, <m>\mathrm{cx}_a\desc\lambda</m> is a group (<xref ref="star-354-313" text="custom">*354·313</xref>); hence when
+            <m>\kappa</m> is a family which is open, connected, and a group, <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> is a group
+            (<xref ref="star-354-402" text="custom">*354·402</xref>); and it is easy to prove that it is also a rational family
+            (<xref ref="star-354-403" text="custom">*354·403</xref>). Hence, by *353·27<!-- XREF: star-353, *353·27 -->, <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> is a family which is open,
+            connected, rational, a group, transitive, and asymmetrical (<xref ref="star-354-404" text="custom">*354·404</xref>). If our
+            original family is open and connected but not a group, we only have to
+            <!-- page 438 (PDF 452) -->
+            substitute <m>\kappa_g</m> for <m>\kappa</m>, <em>i.e.</em> putting <m>\lambda = \kappa_g</m>, we only have to take <m>\mathrm{cx}_a\desc C\desc T_\lambda</m>, in
+            order to obtain a rational net with all the above properties. This is stated
+            in the proposition
+            <md>
+                <mrow>\amp \text{*354·41.}\quad \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\, a \in \mathrm{conx}\desc\kappa \,.\, \lambda = \kappa_g \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{cx}_a\desc C\desc T_\lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{trs}\,\mathrm{asym}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *354·01 -->
+    <paragraphs xml:id="star-354-01">
+        <title>*354·01</title>
+        <p>
+            <md>
+                <mrow>\kappa_g = \kappa \cup \mathrm{Cnv}\pdesc(\kappa \cap \overleftarrow{\mathrm{D}}\desc s\desc\convdom\pdesc\kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·02 -->
+    <paragraphs xml:id="star-354-02">
+        <title>*354·02</title>
+        <p>
+            <md>
+                <mrow>\mathrm{cx}_a\desc\lambda = {\fieldlim}(A_a\pdesc\lambda_\iota)\pdesc\lambda \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·03 -->
+    <paragraphs xml:id="star-354-03">
+        <title>*354·03</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{grp} = \mathit{FM} \cap \hat{\kappa}\,(s\desc\kappa \dblop{|}\pdesc\kappa \subset \kappa) \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·1 -->
+    <paragraphs xml:id="star-354-1">
+        <title>*354·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, R \in \kappa_g \,.\equiv :\, R \in \kappa \,.\vee .\, \breve{R} \in \kappa \,.\, \convdom\desc R = s\desc\convdom\pdesc\kappa \qquad [(\text{*354·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·11 -->
+    <paragraphs xml:id="star-354-11">
+        <title>*354·11</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, R, S \in \kappa \,.\supset .\, R \mathbin{|} S \in \kappa_g \qquad [\text{*331·33} \,.\, \text{*354·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·12 -->
+    <paragraphs xml:id="star-354-12">
+        <title>*354·12</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*354·11} \,.\, \mathrm{D}\desc R = s\desc\convdom\pdesc\kappa \,.\supset .\, \breve{R} \mathbin{|} S = S \mathbin{|} \breve{R} \,.\, \breve{R} \mathbin{|} S \in \kappa_g</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·52} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\supset .\, \mathrm{E}!\, \breve{R}\desc S\desc a \,.\, \convdom\desc(\breve{R} \mathbin{|} S) = s\desc\convdom\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*331·11·42}] \qquad\qquad\qquad\qquad\quad \supset .\, \breve{R} \mathbin{|} S \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.\, \convdom\desc(\breve{R} \mathbin{|} S) = s\desc\convdom\pdesc\kappa \,.</mrow>
+                <mrow>\amp [\text{*354·1}.\text{*330·561}] \qquad\qquad\qquad \supset .\, \breve{R} \mathbin{|} S \in \kappa_g \,.\, S \mathbin{|} \breve{R} = \breve{R} \mathbin{|} S :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·13 -->
+    <paragraphs xml:id="star-354-13">
+        <title>*354·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*354·11} \,.\, \mathrm{D}\desc R = \mathrm{D}\desc S = s\desc\convdom\pdesc\kappa \,.\supset .\, \breve{R} \mathbin{|} \breve{S} \in \kappa_g</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*331·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \breve{R} \mathbin{|} \breve{S} \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*37·323} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc(\breve{R} \mathbin{|} \breve{S}) = s\desc\convdom\pdesc\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*354·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·14 -->
+    <paragraphs xml:id="star-354-14">
+        <title>*354·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\supset .\, s\desc\kappa_g \dblop{|}\pdesc\kappa_g \subset \kappa_g \qquad [\text{*354·11·12·13·1}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·15 -->
+    <!-- First line of the Dem.: the implication sign after "*354·1 ." is damaged, its upper half missing (PDF 452, 600 dpi); -->
+    <!-- read as \supset.  Line (1): a speck stands between S and the membership sign in "\breve{R}, S \in \kappa"; not transcribed. -->
+    <paragraphs xml:id="star-354-15">
+        <title>*354·15</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\supset .\, (\kappa_g)_\iota = \kappa_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*354·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\, R, S \in \kappa_g \,.\supset :</mrow>
+                <mrow>\amp \qquad R, S \in \kappa \,.\vee .\, \breve{R}, S \in \kappa \,.\vee .\, R, \breve{S} \in \kappa \,.\vee .\, \breve{R}, \breve{S} \in \kappa \,.\, \convdom\desc R = \convdom\desc S = s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·4} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\supset .\, \breve{R} \mathbin{|} S \in \kappa_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·33·24} \,.\supset \vdash :.\, \mathrm{Hp} :\, \breve{R}, S \in \kappa \,.\vee .\, R, \breve{S} \in \kappa :\supset .\, \breve{R} \mathbin{|} S \in \kappa_\iota \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*354·12} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, \breve{R}, \breve{S} \in \kappa \,.\, \convdom\desc R = \convdom\desc S = s\desc\convdom\pdesc\kappa \,.\supset .\, \breve{R} \mathbin{|} S \in \kappa_\iota \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·16 -->
+    <paragraphs xml:id="star-354-16">
+        <title>*354·16</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\supset .\, \kappa_g \in \mathit{FM}\,\mathrm{conx} \qquad [\text{*354·1·12}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·17 -->
+    <paragraphs xml:id="star-354-17">
+        <title>*354·17</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\supset .\, \kappa_g \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{grp}</mrow>
+                <mrow>\amp [\text{*354·16·15·14} \,.\, \text{*333·101}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 439 (PDF 453) -->
+    <!-- Original: *354·18 -->
+    <paragraphs xml:id="star-354-18">
+        <title>*354·18</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{grp} \,.\equiv :\, \kappa \in \mathit{FM} :\, R, S \in \kappa \,.\supset_{R, S} .\, R \mathbin{|} S \in \kappa \qquad [(\text{*354·03})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·19 -->
+    <paragraphs xml:id="star-354-19">
+        <title>*354·19</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{grp} \,.\supset .\, s\desc\mathrm{Pot}\pdesc\kappa \subset \kappa \qquad [\text{*354·18} \,.\, \mathrm{Induct}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·2 -->
+    <paragraphs xml:id="star-354-2">
+        <title>*354·2</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, C\desc T_\kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx}</mrow>
+                <mrow>\amp [\text{*353·15} \,.\, \text{*352·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·22 -->
+    <paragraphs xml:id="star-354-22">
+        <title>*354·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{grp} \,.\, T \in \kappa_\partial \,.\supset .\, C\desc T_\kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx}\,\mathrm{grp}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*350·62} \,.\, \text{*354·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S, T \in \kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (R \mathbin{|} S)\,(X \mathbin{+_s} Y)\,T \,.\, R \mathbin{|} S \in \kappa \,.</mrow>
+                <mrow>\amp [\text{*306·67}.\text{*352·3}] \qquad\qquad \supset .\, R \mathbin{|} S \in C\desc T_\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*352·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in C\desc T_\kappa \,.\supset .\, R \mathbin{|} S \in C\desc T_\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*354·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·23 (printed without the point after the number, PDF 453) -->
+    <paragraphs xml:id="star-354-23">
+        <title>*354·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{rt}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, C\desc T_\kappa = \kappa \qquad [\text{*353·13} \,.\, \text{*352·3}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·24 -->
+    <paragraphs xml:id="star-354-24">
+        <title>*354·24</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\, \lambda = \kappa_g \,.\supset .\, C\desc T_\lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx}\,\mathrm{grp}</mrow>
+                <mrow>\amp [\text{*354·22·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·31 -->
+    <!-- Dem.: "P, Q \in \kappa", "P, R \in \kappa" are printed with kappa, not lambda (PDF 453, 500 dpi); kept as printed. -->
+    <paragraphs xml:id="star-354-31">
+        <title>*354·31</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{grp} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\, S \in \lambda \,.\supset .\, A_a\pdesc\lambda_\iota \subset \breve{S}\pdesc A_a\pdesc\lambda_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in A_a\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q) \,.\, P, Q \in \kappa \,.\, x = \breve{P}\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, Q) \,.\, P, Q \in \kappa \,.\, S\desc x = \breve{P}\desc S\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*354·18}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, R) \,.\, P, R \in \kappa \,.\, S\desc x = \breve{P}\desc R\desc a \,.</mrow>
+                <mrow>\amp [\text{*336·1}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, S\desc x \in A_a\pdesc\lambda_\iota \,.</mrow>
+                <mrow>\amp [\text{*37·106}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x \in \breve{S}\pdesc A_a\pdesc\lambda_\iota :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·311 -->
+    <paragraphs xml:id="star-354-311">
+        <title>*354·311</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*354·31} \,.\supset .\, S\pdesc A_a\pdesc\lambda_\iota \subset A_a\pdesc\lambda_\iota \qquad [\text{*354·31}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·312 -->
+    <paragraphs xml:id="star-354-312">
+        <title>*354·312</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\, \text{*354·31} \,.\supset .\, S \fieldlim (A_a\pdesc\lambda_\iota) = (A_a\pdesc\lambda_\iota) \mathbin{\upharpoonleft} S = S \restriction (A_a\pdesc\lambda_\iota)</mrow>
+                <mrow>\amp [\text{*354·31·311}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·313 -->
+    <!-- Dem.: the bars of the relative product between the braces are broken in both lines (PDF 453); read as |. -->
+    <paragraphs xml:id="star-354-313">
+        <title>*354·313</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{grp} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\, \mu = \mathrm{cx}_a\desc\lambda \,.\supset .\, s\desc\mu \dblop{|}\pdesc\mu \subset \mu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*354·312} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\supset .\, \{R \fieldlim (A_a\pdesc\lambda_\iota)\} \mathbin{|} \{S \fieldlim (A_a\pdesc\lambda_\iota)\} = (R \mathbin{|} S) \fieldlim (A_a\pdesc\lambda_\iota) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*354·18} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\supset .\, \{R \fieldlim (A_a\pdesc\lambda_\iota)\} \mathbin{|} \{S \fieldlim (A_a\pdesc\lambda_\iota)\} \in \mathrm{cx}_a\desc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·32 -->
+    <paragraphs xml:id="star-354-32">
+        <title>*354·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\, \lambda_\iota \cap \convdom\desc A_a \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\supset .\, a \in \mathrm{conx}\desc\mathrm{cx}_a\desc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in A_a\pdesc\lambda_\iota \,.\supset .\, (\exists L) \,.\, L \in \lambda_\iota \,.\, x = L\desc a \,.\, L \in \convdom\desc A_a \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists L) \,.\, L \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\, x = L\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·43}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\;\, \supset .\, (\exists M) \,.\, M \in \mathrm{cx}_a\desc\lambda \cup \mathrm{Cnv}\pdesc\mathrm{cx}_a\desc\lambda \,.\, x = M\desc a :</mrow>
+                <mrow>\amp [\text{*331·11}] \qquad\qquad \supset :\, a \in \mathrm{conx}\desc\mathrm{cx}_a\desc\lambda :.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 440 (PDF 454) -->
+    <!-- Original: *354·33 -->
+    <!-- Dem.: "P, Q, R, S \in \kappa" and "M, N \in \kappa" are printed with kappa, not lambda (PDF 454); kept as printed. -->
+    <!-- Second line: breves over R and P only, "\breve{R}\desc S\desc\breve{P}\desc Q\desc a" (600 dpi). -->
+    <paragraphs xml:id="star-354-33">
+        <title>*354·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{grp} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\, b \in A_a\pdesc\lambda_\iota \,.\supset .\, A_a\pdesc\lambda_\iota = A_b\pdesc\lambda_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, c \in A_b\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc S\desc\breve{P}\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad \supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc\breve{P}\desc S\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*354·18}] \qquad\qquad \supset .\, (\exists M, N) \,.\, M, N \in \kappa \,.\, c = \breve{M}\desc N\desc a \,.</mrow>
+                <mrow>\amp [\text{*336·1}] \qquad\qquad\; \supset .\, c \in A_a\pdesc\lambda_\iota \tag{1}</mrow>
+                <mrow>\amp \text{Similarly } \vdash :\, \mathrm{Hp} \,.\, c \in A_a\pdesc\lambda_\iota \,.\supset .\, c \in A_b\pdesc\lambda_\iota \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·34 -->
+    <paragraphs xml:id="star-354-34">
+        <title>*354·34</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{grp} \,.\, T \in \kappa_\partial \,.\, \lambda = C\desc T_\kappa \,.\, a \in \mathrm{conx}\desc\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \lambda_\iota \cap \convdom\desc A_a \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*354·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx} \,.</mrow>
+                <mrow>\amp [\text{*353·14}] \qquad\qquad\qquad\qquad\quad \supset .\, \lambda_\iota \cap (\kappa \cup \mathrm{Cnv}\pdesc\kappa) \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*331·11·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L \in \lambda_\iota \cap \convdom\desc A_a \,.\supset .\, L \in \kappa \cup \mathrm{Cnv}\pdesc\kappa \,.</mrow>
+                <mrow>\amp [(1)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, L \in \lambda \cup \mathrm{Cnv}\pdesc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·35 -->
+    <paragraphs xml:id="star-354-35">
+        <title>*354·35</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\, \mu = \kappa_g \,.\, \lambda = C\desc T_\mu \,.\, a \in \mathrm{conx}\desc\kappa \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \lambda_\iota \cap \convdom\desc A_a \subset \lambda \cup \mathrm{Cnv}\pdesc\lambda \qquad [\text{*354·34·17}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·4 -->
+    <paragraphs xml:id="star-354-4">
+        <title>*354·4</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{grp} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\supset .\, \mathrm{cx}_a\desc\lambda \in \mathit{FM} \,.\, s\desc\convdom\pdesc\mathrm{cx}_a\desc\lambda = A_a\pdesc\lambda_\iota</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*330·52} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{cx}_a\desc\lambda \subset 1 \rightarrow 1 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*354·311} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R \in \lambda \,.\supset .\, \convdom\desc R = A_a\pdesc\lambda_\iota \,.\, \mathrm{D}\desc R \subset \convdom\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*354·312} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\supset .\, \{R \fieldlim (A_a\pdesc\lambda_\iota)\} \mathbin{|} \{S \fieldlim (A_a\pdesc\lambda_\iota)\} = (R \mathbin{|} S) \fieldlim (A_a\pdesc\lambda_\iota)</mrow>
+                <mrow>\amp [\text{*330·5·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = (S \mathbin{|} R) \fieldlim (A_a\pdesc\lambda_\iota)</mrow>
+                <mrow>\amp [\text{*354·312}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad\; = \{S \fieldlim (A_a\pdesc\lambda_\iota)\} \mathbin{|} \{R \fieldlim (A_a\pdesc\lambda_\iota)\} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*330·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{cx}_a\desc\lambda \in \mathrm{Abel} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (4) \,.\, \text{*330·52} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·401 -->
+    <paragraphs xml:id="star-354-401">
+        <title>*354·401</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{grp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, T \in \kappa_\partial \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{cx}_a\desc C\desc T_\kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, a \in \mathrm{conx}\desc\mathrm{cx}_a\desc C\desc T_\kappa</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*354·4·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{cx}_a\desc C\desc T_\kappa \in \mathit{FM} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*354·34·32·2} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, a \in \mathrm{conx}\desc\mathrm{cx}_a\desc C\desc T_\kappa \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*333·101} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·402 -->
+    <paragraphs xml:id="star-354-402">
+        <title>*354·402</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*354·401} \,.\supset .\, \mathrm{cx}_a\desc C\desc T_\kappa \in \mathit{FM}\,\mathrm{grp} \qquad [\text{*354·313·22·401}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 441 (PDF 455) -->
+    <!-- Original: *354·403 -->
+    <!-- Dem., line (1): the comma in "\mu, \nu \in NC ind" is worn to a point (PDF 455, 600 dpi); read as a comma, as in -->
+    <!-- the lines above. -->
+    <paragraphs xml:id="star-354-403">
+        <title>*354·403</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*354·401} \,.\supset .\, \mathrm{cx}_a\desc C\desc T_\kappa \in \mathit{FM}\,\mathrm{rt}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12} \,.\, \text{*354·2} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, S \in C\desc T_\kappa \,.\, \lambda = C\desc T_\kappa \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, S^\nu = T^\mu \,.</mrow>
+                <mrow>\amp [\text{*354·312.Induct}] \qquad\qquad\quad \supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad \{S \fieldlim (A_a\pdesc\lambda_\iota)\}^\nu = S^\nu \fieldlim (A_a\pdesc\lambda_\iota) = T^\mu \fieldlim (A_a\pdesc\lambda_\iota) = \{T \fieldlim (A_a\pdesc\lambda_\iota)\}^\mu \,.</mrow>
+                <mrow>\amp [\text{*350·43}.\text{*354·401}]</mrow>
+                <mrow>\amp \qquad\quad \supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \{S \fieldlim (A_a\pdesc\lambda_\iota)\}\,(\mu/\nu)\,\{T \fieldlim (A_a\pdesc\lambda_\iota)\} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*353·1} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·404 -->
+    <paragraphs xml:id="star-354-404">
+        <title>*354·404</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{grp} \,.\, a \in \mathrm{conx}\desc\kappa \,.\, T \in \kappa_\partial \,.\supset .</mrow>
+                <mrow>\amp \qquad\quad \mathrm{cx}_a\desc C\desc T_\kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{grp}\,\mathrm{trs}\,\mathrm{asym} \qquad [\text{*354·401·402·403} \,.\, \text{*353·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *354·41 -->
+    <paragraphs xml:id="star-354-41">
+        <title>*354·41</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\, a \in \mathrm{conx}\desc\kappa \,.\, \lambda = \kappa_g \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\quad \mathrm{cx}_a\desc C\desc T_\lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{trs}\,\mathrm{asym} \qquad [\text{*354·17·404}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
