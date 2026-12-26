@@ -1,7 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-5-section-f" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section F: Compact series, rational series, and continuous series</title>
-    <p>
-        Not yet transcribed (printed pages 179).
-    </p>
+    <!-- page 179 (PDF 193) -->
+    <!-- The scan prints the heading on two lines: "SECTION F." and "COMPACT SERIES, RATIONAL SERIES, AND CONTINUOUS SERIES." -->
+
+    <!-- Original: italic heading "Summary of Section F." -->
+    <paragraphs xml:id="part-5-section-f-summary">
+        <title>Summary of Section F</title>
+
+        <p>
+            A <em>compact</em> series is one in which there is a term between any two,
+            <em>i.e.</em> in which <m>P \mathrel{\dot{\subset}} P^2</m>, where <m>P</m> is the generating relation. We may call
+            any relation <m>P</m> compact when <m>P \mathrel{\dot{\subset}} P^2</m>;
+            <!-- a speck before this P on the page (after "when") is not transcribed -->
+            then a <em>transitive</em> compact relation
+            will be one for which <m>P = P^2</m>. Hence a serial relation <m>P</m> is compact
+            whenever <m>P = P^2</m>. Compact series in general have certain properties, some of
+            which have been already proved; but the majority of the interesting
+            propositions in this subject come from adding some other condition besides
+            compactness. Thus series having <em>Dedekindian continuity</em>, which have many
+            important properties, are such as are compact and Dedekindian. <em>Rational</em>
+            series (<em>i.e.</em> such as are ordinally similar to the series of all rational numbers,
+            positive and negative, or, what is equivalent, to the series of rational proper
+            fractions) are defined as such as are compact, without beginning or end, and
+            consisting of <m>\aleph_0</m> terms. Such series, also, have many important properties.
+            A <em>continuous</em> series (in Cantor's sense) is a Dedekindian series containing
+            a rational series in such a way that there are terms of the rational series
+            between any two terms of the given series. This species of compact series
+            also has many important properties. It consists of all series ordinally similar
+            to the series of real numbers including <m>0</m> and <m>\infty</m>.
+        </p>
+    </paragraphs>
 </chapter>
