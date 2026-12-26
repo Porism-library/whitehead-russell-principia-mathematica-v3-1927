@@ -1,7 +1,319 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-6-section-c" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section C: Measurement</title>
-    <p>
-        Not yet transcribed (printed pages 407-411).
-    </p>
+    <!-- page 407 (PDF 421) -->
+    <!-- The scan prints the heading on two lines, "SECTION C." and "MEASUREMENT.", below a blank upper third of the page. -->
+    <!-- Signs, as in star-350 to star-359: the hook with a barb at the top and at the foot ("X [ kappa", field limited, *36) -->
+    <!-- is \fieldlim; the hook with its barb at the top left ("kappa \upharpoonleft A_T") is \upharpoonleft; the hook with -->
+    <!-- its barb at the top right ("A_T \restriction C'H'", "X-arrow \restriction kappa") is \restriction; the raised -->
+    <!-- semicolon of *150 is \pmsemi; the C with a point inside is \mathrel{\dot{\subset}}; the reversed D is \convdom. -->
+    <!-- Italic FM is \mathit{FM}; subm, rep, prec, Cnv, cx, semi Ded, Df upright; the subscripts s, r, p of the -->
+    <!-- operations on ratios, real numbers and the like are italic.  References printed inside a display (in the right -->
+    <!-- margin) are kept there as text and are not linked. -->
+
+    <!-- Original: italic heading "Summary of Section C." -->
+    <paragraphs xml:id="part-6-section-c-summary">
+        <title>Summary of Section C</title>
+
+        <p>
+            In this Section, the <q>pure</q> theory of ratios and real numbers developed
+            in <xref ref="part-6-section-a" text="custom">Section A</xref> is applied to vector-families. A vector-family, if it has suitable
+            properties, may be regarded as a kind of magnitude. In order to derive from
+            the <q>pure</q> theory of ratio a theory of measurement having the properties
+            which we should expect, it is necessary to confine ourselves to some one
+            vector-family; that is, instead of considering the general relation <m>X</m>, where
+            <m>X</m> is a ratio, we consider the relation <m>X \fieldlim \kappa</m>, where <m>\kappa</m> is the vector-family in
+            question; or sometimes we consider <m>X \fieldlim \kappa_\iota</m>, or sometimes <m>X \fieldlim (\kappa \cup \mathrm{Cnv}\pdesc\kappa)</m>.
+        </p>
+
+        <p>
+            Concerning ratios with their fields thus limited, which are what we may
+            call <q>applied</q> ratios, we have to prove various propositions.
+        </p>
+
+        <p>
+            (1) No two members of a family must have two different ratios. This
+            is proved, for an open and connected family, in <xref ref="star-350-44" text="custom">*350·44</xref>.
+        </p>
+
+        <p>
+            (2) All ratios except <m>0_q</m> and <m>\infty_q</m> must be one-one relations when limited
+            to a single family. This is proved, for an open and connected family, in
+            <xref ref="star-350-5" text="custom">*350·5</xref>; with the same hypothesis, <m>0_q</m> is one-many (<xref ref="star-350-51" text="custom">*350·51</xref>).
+        </p>
+
+        <p>
+            (3) The relative product of two applied ratios ought to be equal to the
+            arithmetical product of the corresponding pure ratios with its field limited,
+            <em>i.e.</em> if <m>X</m>, <m>Y</m> are ratios, we ought to have
+            <md>
+                <!-- PDF 421: the last hook of the second line carries an extra speck at its top; read as \fieldlim, like the others. -->
+                <mrow>\amp X \fieldlim \kappa \mathbin{|} Y \fieldlim \kappa = (X \times_s Y) \fieldlim \kappa</mrow>
+                <mrow>\text{or}\qquad\qquad\qquad\qquad \amp X \fieldlim \kappa_\iota \mathbin{|} Y \fieldlim \kappa_\iota = (X \times_s Y) \fieldlim \kappa_\iota .</mrow>
+            </md>
+            <!-- PDF 421: a speck before "cheese" in "half a pound of cheese"; not transcribed. -->
+            That is to say, two-thirds of half a pound of cheese ought to be <m>(2/3 \times_s 1/2)</m>
+            of a pound of cheese; and similarly in any other case. For any open connected
+            family, we have (<xref ref="star-350-6" text="custom">*350·6</xref>)
+            <md>
+                <mrow>X \fieldlim \kappa_\iota \mathbin{|} Y \fieldlim \kappa_\iota \mathrel{\dot{\subset}} (X \times_s Y) \fieldlim \kappa_\iota ,</mrow>
+            </md>
+            but in order to obtain an equation instead of an inclusion, it is necessary
+            (<xref ref="star-351-31" text="custom">*351·31</xref>) that <m>\kappa</m> should be <q>submultipliable,</q> <em>i.e.</em> that if <m>R</m> is any member
+            of <m>\kappa</m>, and <m>\nu</m> any inductive cardinal other than zero, there should be a member
+            of <m>\kappa</m> whose <m>\nu</m>th power is <m>R</m>. The class of such families is denoted by
+            <q><m>\mathit{FM}\,\mathrm{subm}</m>,</q> and considered in <xref ref="star-351" text="custom">*351</xref>.
+        </p>
+
+        <!-- page 408 (PDF 422) -->
+        <!-- PDF 422: "ratios, and T": the comma after "ratios" carries a speck above it, and a speck stands before T; read as a comma. -->
+        <p>
+            (4) If <m>X</m>, <m>Y</m> are ratios, and <m>T</m> is a member of the family <m>\kappa</m>, we ought
+            to have
+            <md>
+                <mrow>(X \fieldlim \kappa\desc T) \mathbin{|} (Y \fieldlim \kappa\desc T) = (X +_s Y) \fieldlim \kappa\desc T ,</mrow>
+            </md>
+            that is, two-thirds of a pound of cheese together with half a pound of cheese
+            ought to be <m>(2/3 +_s 1/2)</m> of a pound of cheese, and similarly in any other
+            instance. This property is shown, in <xref ref="star-351-43" text="custom">*351·43</xref>, to hold for any open connected
+            submultipliable family in which all powers of members are members. In any
+            open connected family, if <m>R, S, T \in \kappa</m>, we have
+            <md>
+                <!-- The display cites *350·62 (star-350-62) in its right margin; not linked, as it is inside mathematics. -->
+                <mrow>RXT \,.\, SYT \,.\supset .\, (R \mathbin{|} S)(X +_s Y)\, T \qquad (\text{*350·62}).</mrow>
+            </md>
+            The remainder of the hypothesis of <xref ref="star-351-43" text="custom">*351·43</xref> is required in order to prove
+            <!-- PDF 422: in "(X [ kappa'T)" of (b) the inverted comma is printed with a speck beside it; read as the inverted comma. -->
+            (<em>a</em>) that <m>X \fieldlim \kappa\desc T</m>, <m>Y \fieldlim \kappa\desc T</m> and <m>(X +_s Y) \fieldlim \kappa\desc T</m> exist, (<em>b</em>) that <m>(X \fieldlim \kappa\desc T) \mathbin{|} (Y \fieldlim \kappa\desc T)</m>,
+            which is the <m>R \mathbin{|} S</m> of <xref ref="star-350-62" text="custom">*350·62</xref>, is a member of <m>\kappa</m>. As applied to <m>\kappa_\iota</m>, we have
+            to take the representative (cf. <xref ref="star-332" text="custom">*332</xref>) of the relative product; if <m>L \in \kappa_\iota</m>, we have
+            (<xref ref="star-351-42" text="custom">*351·42</xref>)
+            <md>
+                <mrow>\mathrm{rep}_\kappa\desc\{(X \fieldlim \kappa_\iota\desc L) \mathbin{|} (Y \fieldlim \kappa_\iota\desc L)\} = (X +_s Y) \fieldlim \kappa_\iota\desc L ,</mrow>
+            </md>
+            provided <m>\kappa</m> is open and connected and submultipliable.
+        </p>
+
+        <p>
+            The fact that the above propositions can be proved for suitable vector-families
+            constitutes the reason for studying such families, as we did in
+            <xref ref="part-6-section-b" text="custom">Section B</xref>. The proof of the above propositions, together with other
+            elementary properties of applied ratios, occupies the first two numbers of
+            this Section.
+        </p>
+
+        <!-- PDF 422: a speck over the a of "family" in the first lines; not transcribed. -->
+        <p>
+            We proceed next (<xref ref="star-352" text="custom">*352</xref>) to consider all the rational multiples of a given
+            vector in a given family, <em>i.e.</em> all the members of a given family <m>\kappa</m> which have,
+            to a given vector <m>T</m>, a ratio which is a member of <m>C\desc H'</m>, or, alternatively, all
+            the members of <m>\kappa_\iota</m> which have to <m>T</m> a ratio which is a member of <m>C\desc H_g</m>. It
+            will be observed that, in virtue of <xref ref="star-307" text="custom">*307</xref>, if <m>R</m> and <m>S</m> have a ratio <m>X</m> which is
+            a member of <m>C\desc H'</m>, <m>R</m> and <m>\breve{S}</m> have the corresponding negative ratio <m>X \mathbin{|} \mathrm{Cnv}</m>.
+            The members of <m>\kappa</m> which have to <m>T</m> a ratio which is a member of <m>C\desc H'</m> are
+            those vectors <m>R</m> for which we have
+            <md>
+                <!-- PDF 422: a raised dot before the bracket; a speck, not transcribed. -->
+                <mrow>(\exists X) \,.\, X \in C\desc H' \,.\, RXT ,</mrow>
+            </md>
+            <em>i.e.</em> using the notation of <xref ref="star-336" text="custom">*336</xref>, those for which we have
+            <md>
+                <mrow>(\exists X) \,.\, X \in C\desc H' \,.\, R A_T X .</mrow>
+            </md>
+            Thus they constitute the class
+            <md>
+                <mrow>\kappa \cap A_T\pdesc C\desc H' .</mrow>
+            </md>
+            Assuming that <m>T \in \kappa</m>, the vector which has the ratio <m>X</m> to <m>T</m> is <m>\kappa \upharpoonleft A_T\desc X</m>.
+            This is the vector whose measure is <m>X</m> when <m>T</m> is the unit. Thus <m>\kappa \upharpoonleft A_T \restriction C\desc H'</m>
+            is the correlator of a vector with its measure. It is easy to prove (<xref ref="star-352-12" text="custom">*352·12</xref>)
+            <!-- PDF 422: a speck like an inverted comma before A_T in the last line; not transcribed (the same relation as on the line above). -->
+            that <m>\kappa \upharpoonleft A_T \restriction C\desc H'</m> is one-one.
+        </p>
+
+        <!-- page 409 (PDF 423) -->
+        <p>
+            We can arrange the vectors which are rational multiples of <m>T</m> in a series
+            by correlation with their measures, putting vectors with smaller measures
+            before those with larger measures. The ordering relation is <m>T_\kappa</m>, where
+            <md>
+                <mrow>T_\kappa = \kappa \upharpoonleft A_T \pmsemi H' \quad \mathrm{Df}.</mrow>
+            </md>
+            Similarly the members of <m>\kappa_\iota</m> which are positive or negative rational multiples
+            of <m>T</m> may be ordered by the relation <m>T_{\kappa_\iota}</m>, where
+            <md>
+                <mrow>T_{\kappa_\iota} = \kappa_\iota \upharpoonleft A_T \pmsemi H_g \quad \mathrm{Df}.</mrow>
+            </md>
+            We prove that change of units makes no difference to <m>T_\kappa</m>, <em>i.e.</em> if <m>S</m> is any
+            member of <m>\kappa</m> which is a rational multiple of <m>T</m>, then <m>S_\kappa = T_\kappa</m> (<xref ref="star-352-45" text="custom">*352·45</xref>). The
+            corresponding proposition holds for <m>T_{\kappa_\iota}</m> if <m>S</m> has a positive ratio to <m>T</m>, but if <m>S</m>
+            has a negative ratio, <m>S_{\kappa_\iota} = \breve{T}_{\kappa_\iota}</m> (<xref ref="star-352-56" text="custom">*352·56</xref><xref ref="star-352-57" text="custom">·57</xref>).
+        </p>
+
+        <p>
+            If <m>\kappa</m> is a serial family, <m>T_\kappa</m> is the converse of <m>U_\kappa</m> (cf. <xref ref="star-336" text="custom">*336</xref>) with its field
+            limited to rational multiples of <m>T</m> (<xref ref="star-352-72" text="custom">*352·72</xref>). This proposition connects the
+            generalized form of greater and less represented by <m>U_\kappa</m> with the form of
+            greater and less derived from greater and less among the measures of vectors,
+            since it shows that, in a serial family, the vectors which have greater measures
+            come later in the series <m>\breve{U}_\kappa</m>, and those with smaller measures come earlier.
+        </p>
+
+        <p>
+            We next proceed (<xref ref="star-353" text="custom">*353</xref>) to consider <q>rational</q> families. These are
+            families in which every member is a rational multiple of some one unit <m>T</m>,
+            <em>i.e.</em> in which
+            <md>
+                <mrow>(\exists T) \,.\, T \in \kappa_\partial \,.\, \kappa \subset A_T\pdesc C\desc H' .</mrow>
+            </md>
+            It is obvious that, given any family, the rational multiples of one of its
+            members constitute a rational sub-family. In a rational family, rationals
+            are sufficient for measurement, and irrationals are not required. If the
+            family has connexity, it will be serial; in fact, if <m>T</m> is one of its vectors and
+            <m>a</m> is a member of its field, we have (cf. <xref ref="star-353-32" text="custom">*353·32</xref><xref ref="star-353-33" text="custom">·33</xref>)
+            <md>
+                <mrow>U_\kappa = \kappa \upharpoonleft A_T \pmsemi \breve{H}' \,.\, \dot{s}\desc\kappa_\partial = A_a \pmsemi \kappa \upharpoonleft A_T \pmsemi \breve{H}' .</mrow>
+            </md>
+            Thus both <m>U_\kappa</m> and <m>\dot{s}\desc\kappa_\partial</m> are ordinally similar to <m>\breve{H}' \fieldlim \breve{A}_T\pdesc\kappa</m>. If <m>\kappa</m> is submultipliable,
+            <m>U_\kappa</m> is ordinally similar to <m>\breve{H}'</m> (<xref ref="star-353-44" text="custom">*353·44</xref>).
+        </p>
+
+        <!-- PDF 423: specks under "as" and over "which" in "define as the" and "points which"; not transcribed. -->
+        <p>
+            We proceed next (<xref ref="star-354" text="custom">*354</xref>) to consider <q>rational nets,</q> which are important
+            in connection with the introduction of coordinates in geometry. A rational
+            net is obtained from a given family, roughly speaking, by selecting those
+            vectors which are rational multiples of a given vector, and then limiting their
+            fields to the points which can be reached by means of them from a given
+            point. In order to make this more precise, we proceed as follows: Let us
+            define as the <q>connection</q> of <m>a</m> with respect to <m>\kappa</m> the class <m>A_a\pdesc\kappa_\iota</m>, <em>i.e.</em> all the
+            points which can be reached from <m>a</m> by a member of <m>\kappa_\iota</m>. We will now define
+            as the <q><m>a</m>-connected derivative of <m>\kappa</m></q> the class of relations obtained by limiting
+            <!-- page 410 (PDF 424) -->
+            the field of every member of <m>\kappa</m> to the connection of <m>a</m> with respect to <m>\kappa</m>. This
+            class of relations we denote by <m>\mathrm{cx}_a\desc\kappa</m>, putting
+            <md>
+                <mrow>\mathrm{cx}_a\desc\kappa = {\fieldlim}(A_a\pdesc\kappa_\iota)\pdesc\kappa \quad \mathrm{Df}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Instead of <m>\kappa</m>, we take, in order to obtain a rational net, all the rational
+            multiples (in <m>\kappa</m>) of a given member <m>T</m> of <m>\kappa</m>, <em>i.e.</em> <m>C\desc T_\kappa</m>. Then <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> is a
+            rational net, namely the rational net associated with the origin <m>a</m> and the
+            unit vector <m>T</m>.
+        </p>
+
+        <p>
+            In proving propositions concerning the rational net <m>\mathrm{cx}_a\desc C\desc T_\kappa</m>, we often
+            require the hypothesis that <m>\kappa</m> is a group. In order to avoid having to make
+            this hypothesis concerning our original family, we construct a closely allied
+            family, which is always a group when <m>\kappa</m> is connected. This family, which we
+            call <m>\kappa_g</m>, is obtained from <m>\kappa</m> by including the converses of those members of <m>\kappa</m>,
+            if any, whose domains are equal to their converse domains, <em>i.e.</em> we put
+            <md>
+                <mrow>\kappa_g = \kappa \cup \mathrm{Cnv}\pdesc(\kappa \cap \overleftarrow{\mathrm{D}}\desc s\desc\convdom\pdesc\kappa) \quad \mathrm{Df}.</mrow>
+            </md>
+            Then if <m>\kappa</m> is a connected family, <m>\kappa_g</m> is a connected family which is a group
+            (<xref ref="star-354-14" text="custom">*354·14</xref><xref ref="star-354-16" text="custom">·16</xref>), and <m>(\kappa_g)_\iota = \kappa_\iota</m> (<xref ref="star-354-15" text="custom">*354·15</xref>). Then putting <m>\lambda = \kappa_g</m>, we take <m>\mathrm{cx}_a\desc C\desc T_\lambda</m>
+            rather than <m>\mathrm{cx}_a\desc C\desc T_\kappa</m> as the rational net to be considered. If <m>\kappa</m> is an open
+            and connected family, this rational net is a family which is open, connected,
+            rational, transitive and asymmetrical (<xref ref="star-354-41" text="custom">*354·41</xref>).
+        </p>
+
+        <p>
+            We proceed next (<xref ref="star-356" text="custom">*356</xref>) to the application of real numbers to vector-families.
+            For the application of real numbers, it is essential that our family
+            should be serial. Given a serial family in which a given vector <m>S</m> is the limit
+            (in the series <m>U_\kappa</m>) of a set of vectors which are rational multiples of another
+            vector <m>R</m>, it is natural to take as the measure of <m>S</m>, with the unit <m>R</m>, the limit
+            of the measures of the vectors whose limit is <m>S</m>. It is convenient to take our
+            real numbers in the relational form given in <xref ref="star-314" text="custom">*314</xref>, <em>i.e.</em> if <m>\xi</m> is a segment of <m>H</m>,
+            we take <m>\dot{s}\desc\xi</m> as the corresponding real number. Thus positive real numbers
+            are the class <m>\dot{s}\pdesc C\desc\Theta</m>, while positive and negative real numbers together with
+            zero are the class <m>\dot{s}\pdesc C\desc\Theta_g</m>. If <m>\xi \in C\desc\Theta</m>, a vector which has to <m>R</m> a ratio which
+            is a member of <m>\xi</m> has a measure which is less than <m>\dot{s}\desc\xi</m>. The class of all such
+            vectors is <m>\overrightarrow{\dot{s}\desc\xi}\desc R</m>, <em>i.e.</em> if <m>X = \dot{s}\desc\xi</m>, it is <m>\overrightarrow{X}\desc R</m>. The limit of such vectors in the
+            series <m>U_\kappa</m>, if it exists, will naturally be taken as the vector whose measure is
+            <m>X</m>. Remembering that <m>U_\kappa</m> proceeds from greater to smaller vectors, we see
+            that the first vector which is greater than every member of <m>\overrightarrow{X}\desc R</m> will be the
+            <em>lower</em> limit of <m>\overrightarrow{X}\desc R</m> with respect to <m>U_\kappa</m>. Hence, if we write <m>X_\kappa\desc R</m> for the
+            vector whose measure with the unit <m>R</m> is <m>X</m>, we have
+            <md>
+                <!-- PDF 424: a speck to the left of this display; not transcribed. -->
+                <mrow>X_\kappa\desc R = \mathrm{prec}\,(U_\kappa)\desc\overrightarrow{X}\desc R .</mrow>
+            </md>
+            Hence we may take as our definition of <m>X_\kappa</m>
+            <md>
+                <mrow>X_\kappa = \mathrm{prec}\,(U_\kappa) \mathbin{|} \overrightarrow{X} \restriction \kappa \quad \mathrm{Df}.</mrow>
+            </md>
+            <!-- PDF 424: a speck like an accent over the X of "X_kappa" and one to the left of the line above; not transcribed. -->
+            Then <m>X_\kappa</m> is an <q>applied</q> real number.
+        </p>
+
+        <!-- page 411 (PDF 425) -->
+        <p>
+            The properties to be proved concerning applied real numbers almost all
+            require that the family to which they are applied should be serial and submultipliable,
+            and most of them also require that <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial</m> should be semi-Dedekindian.
+            Assuming this, we can prove that, if <m>X, Y \in \dot{s}\pdesc C\desc\Theta</m>, <m>X_\kappa \restriction \kappa</m> is
+            one-one, and, with various hypotheses,
+            <md>
+                <!-- The references in the right margin (*356·31, *356·33, *356·54: star-356-31, star-356-33, star-356-54) are not linked, as they are inside mathematics. -->
+                <mrow>(X \fieldlim \kappa) \mathbin{|} (Y \fieldlim \kappa) \amp = (X \times_r Y) \fieldlim \kappa \amp\amp (\text{*356·31}),</mrow>
+                <mrow>X_\kappa \mathbin{|} Y_\kappa \amp = (X \times_r Y)_\kappa \amp\amp (\text{*356·33}),</mrow>
+                <mrow>(X_\kappa\desc R) \mathbin{|} (Y_\kappa\desc R) \amp = (X +_r Y)_\kappa\desc R \amp\amp (\text{*356·54}).</mrow>
+            </md>
+            These are the essential properties required of measurement, as in the
+            analogous case of ratios.
+        </p>
+
+        <!-- PDF 425: a speck before "and" in "vector, and"; not transcribed. -->
+        <p>
+            We might proceed to consider <q>real</q> multiples of a given vector, and
+            <q>real</q> nets. But these subjects have less importance than in the analogous
+            case of rationals, and are therefore not discussed.
+        </p>
+
+        <p>
+            The Section ends (<xref ref="star-359" text="custom">*359</xref>) with a number on existence-theorems for vector-families.
+            The most important of these are derived from rationals and real
+            numbers. The family whose members are of the form <m>(+_s X) \fieldlim C\desc H'</m>, where
+            <m>X \in C\desc H'</m>, is initial, serial, and submultipliable (<xref ref="star-359-21" text="custom">*359·21</xref>). The family whose
+            members are of the form <m>(+_p \mu) \fieldlim C\desc\Theta'</m>, where <m>\mu \in C\desc\Theta'</m>, is initial, serial, and
+            submultipliable, and has <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial = \Theta'</m>, so that <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial \in \mathrm{semi\,Ded}</m> (<xref ref="star-359-31" text="custom">*359·31</xref>).
+            Finally we prove that the properties of families are unaffected by the
+            application of correlators, whence it follows that, given any series <m>P</m> whose
+            relation-number is <m>\dot{1} \mathbin{\dot{+}} \eta</m>, or is <m>\theta'</m> where <m>\theta' \mathbin{\dot{+}} \dot{1} = \theta</m>, there is an initial serial
+            submultipliable family <m>\kappa</m> such that <m>\mathrm{Cnv}\desc\dot{s}\desc\kappa_\partial = P</m>. Such a family may be
+            used for the measurement of distances in <m>P</m>.
+        </p>
+
+        <p>
+            It is of some interest to observe that, given a suitable family <m>\kappa</m>, ratios
+            with their field limited to <m>\kappa_\partial</m> form a family whose field is <m>\kappa_\partial</m>. In this family,
+            <!-- PDF 425: the kappa of "(1/1) [ kappa_∂" is broken (only a small stroke is printed); read as kappa. A speck over the a of "a rational". -->
+            the zero vector is <m>(1/1) \fieldlim \kappa_\partial</m>, and the family is connected if <m>\kappa</m> is a rational
+            family. If we wish to obtain a serial family, we must limit ourselves to
+            ratios not less than <m>1/1</m>, <em>i.e.</em> to
+            <md>
+                <mrow>{\fieldlim}\kappa_\partial\pdesc\overleftarrow{H}_{*}\desc(1/1) .</mrow>
+            </md>
+            This family is serial, and if we call it <m>\lambda</m>, we have (with a suitable hypothesis)
+            <md>
+                <mrow>\dot{s}\desc\lambda_\partial = U_\kappa \fieldlim \kappa_\partial .</mrow>
+            </md>
+            It is necessary, however, if we are to obtain a family, that our original family
+            should be submultipliable, since otherwise we do not necessarily have
+            <m>\convdom\desc X \fieldlim \kappa_\partial = \kappa_\partial</m>. For this reason, we cannot use the family of ratios without
+            a frequent loss of generality in the resulting theorems.
+        </p>
+
+        <!-- PDF 425: a speck under the e of "theory"; not transcribed. -->
+        <p>
+            The theory of measurement developed in this Section is only applicable
+            to open families. The application of ratio to cyclic families is more complicated
+            and is considered separately in <xref ref="part-6-section-d" text="custom">Section D</xref>.
+        </p>
+    </paragraphs>
 </chapter>
