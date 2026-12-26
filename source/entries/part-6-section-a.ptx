@@ -1,7 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-6-section-a" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section A: Generalization of number</title>
-    <p>
-        Not yet transcribed (printed pages 234).
-    </p>
+    <!-- page 234 (PDF 248) -->
+    <!-- The scan prints the heading on two lines, "SECTION A." and "GENERALIZATION OF NUMBER.", below a blank upper third of the page. -->
+    <!-- Signs: the stroke with a barb at the top and one at the foot after (+_c mu) is \fieldlim (as in star-300's *300·01); -->
+    <!-- the C with a dot inside (R_po, R contained in J, I) is the dotted subset sign, as in star-250 and star-300; -->
+    <!-- the Lambda with a dot over it is the null relation; the struck-through sign of identity is \neq. -->
+
+    <!-- Original: italic heading "Summary of Section A." -->
+    <paragraphs xml:id="part-6-section-a-summary">
+        <title>Summary of Section A</title>
+
+        <p>
+            <!-- After "In this section" the page shows a comma with a small speck above it (semicolon-like); read as a comma. -->
+            In this section, we first define the series of positive and negative
+            integers. If <m>\mu</m> is a cardinal, the corresponding positive and negative
+            integers are the relations <m>+_{\mathrm{c}} \mu</m> and <m>-_{\mathrm{c}} \mu</m>, or rather <m>(+_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</m>
+            and <m>(-_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</m>. (It will be observed that a positive integer
+            must not be confounded with the corresponding signless integer, for while
+            the former is a relation, the latter is a class of classes.) We next proceed to
+            numerically-defined powers of relations, <em>i.e.</em> to <m>R^\nu</m>, where <m>\nu</m> is an inductive
+            cardinal. We have already defined <m>R^2</m> and <m>R^3</m>, but for the definition of ratio
+            it is important to define <m>R^\nu</m> generally. If <m>R \in 1 \rightarrow 1 \,.\, R_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, we shall have
+            <m>R^\nu = R_\nu</m>, and if <m>R \in \mathrm{Ser}</m>, we shall have <m>(R_1)^\nu = R_\nu</m>. But these equations do
+            <!-- After the comma following "R_nu" the page shows a dot (", ."); taken as a stray mark, not part of the text. -->
+            not hold in general, and in particular if <m>R \mathrel{\dot{\subset}} I</m> and <m>\nu \neq 0</m>, <m>R^\nu = R</m> but <m>R_\nu = \dot{\Lambda}</m>.
+            After a number devoted to relative primes, we proceed to the definition
+            of signless ratios, thence to the multiplication and addition of signless ratios,
+            thence to negative ratios, and thence to the generalized addition and
+            multiplication which includes negative ratios. (In the case of ratios, signless
+            ratios are identical with positive ratios. This is possible because signless
+            ratios, unlike signless integers, are already relations.) We then proceed
+            to the definition of real numbers, positive and negative, and to the addition
+            and multiplication of real numbers. At each stage, we prove the
+            commutative, associative, and distributive laws, and whatever else may seem
+            necessary, for the particular kind of addition and multiplication in question.
+        </p>
+
+        <p>
+            Great difficulties are caused, in this section, by the existence-theorems
+            and the question of types. These difficulties disappear if the axiom of
+            infinity is assumed, but it seems improper to make the theory of (say) <m>2/3</m>
+            depend upon the assumption that the number of objects in the universe
+            is not finite. We have, accordingly, taken pains not to make this
+            assumption, except where, as in the theory of real numbers, it is really
+            essential, and not merely convenient. When the axiom of infinity is
+            required, it is always explicitly stated in the hypothesis, so that our
+            propositions, as enunciated, are true even if the axiom of infinity is false.
+        </p>
+    </paragraphs>
 </chapter>
