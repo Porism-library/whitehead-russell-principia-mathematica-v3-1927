@@ -1,7 +1,307 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-6-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section D: Cyclic families</title>
-    <p>
-        Not yet transcribed (printed pages 457-461).
-    </p>
+    <!-- page 457 (PDF 471) -->
+    <!-- The scan prints the heading on two lines, "SECTION D." and "CYCLIC FAMILIES.", below a blank upper third of the page. -->
+    <!-- Signs, as in star-370 and star-371: the hook like a small top-left corner before a class (U_kappa |` kappa_d, I |` s'D"kappa) -->
+    <!-- is \restriction; the hook after a class (kappa_d -| U_kappa) is \upharpoonleft; the reversed D is \convdom; -->
+    <!-- the "|;" of W_kappa is \mathbin{|}\pmsemi and the + with an arrow over it is \relsum; the identity sign struck through is \neq. -->
+
+    <!-- Original: italic heading "Summary of Section D." -->
+    <paragraphs xml:id="part-6-section-d-summary">
+        <title>Summary of Section D</title>
+
+        <p>
+            The theory of measurement hitherto developed has been only applicable
+            to <em>open</em> families. But in order to be able to deal with such cases as the angles
+            at a point, or the elliptic straight line, we require a theory of measurement
+            applicable to families which are not open. This theory is given briefly in the
+            present Section.
+        </p>
+
+        <p>
+            When a family is not open, two vectors which have one ratio will usually
+            also have many others, <em>i.e.</em> we shall not have <m>\dot{\exists}!\, X \restriction \kappa \mathbin{\dot{\cap}} Y \restriction \kappa \,.\supset .\, X = Y</m>,
+            where <m>X</m>, <m>Y</m> are ratios. Also a ratio confined to the family will not usually
+            be one-one. Under these circumstances, it is necessary, if measurement is to
+            be possible, that there should be some way of distinguishing one among the
+            ratios of two vectors as their <q>principal</q> ratio, and of then showing that, by
+            confining ourselves to principal ratios, the requisite properties of ratios reappear.
+        </p>
+
+        <p>
+            The case of angles will serve to illustrate our procedure. Considered
+            geometrically, not kinematically, a vector which is a multiple of <m>2\pi</m> is identical
+            with the null-vector, and if <m>\theta</m> is any angle, <m>\theta = 2\nu\pi + \theta</m>, where <m>\nu</m> is any integer
+            positive or negative. We are here considering an angle as a vector whose field
+            is all the rays in a given plane through a given point. Thus there will be two
+            angles which are half of the null-vector, namely <m>\pi</m> and <m>2\pi</m>, and four angles
+            which are a quarter of the null-vector, namely <m>\pi/2</m>, <m>\pi</m>, <m>3\pi/2</m> and <m>2\pi</m>; and
+            so on. The ratio of <m>\pi/2</m> to <m>\pi</m> is any number of the form <m>(2\mu + 1)/(4\nu + 2)</m>;
+            thus two terms may have many different ratios.
+        </p>
+
+        <p>
+            In order to evade this difficulty, we first arrange angles in a series ending
+            with <m>2\pi</m>, and having no first term, but proceeding from smaller to greater
+            angles. Then the angles which have a given ratio <m>\mu/\nu</m> to a given angle will
+            be finite in number, and therefore one of them will be the smallest. We take
+            this as the <q>principal</q> angle having the ratio <m>\mu/\nu</m> to the given angle, and
+            define <q><m>(\mu/\nu)_\kappa</m></q> to mean the relation between two angles consisting in the
+            fact that the first is the <q>principal</q> angle having the ratio <m>\mu/\nu</m> to the second.
+            <!-- After "principal" the page shows a dot before "angle" ("principal".angle); taken as a stray mark. -->
+            Then of all the ratios between the two angles, the ratio <m>\mu/\nu</m> may be regarded
+            <!-- page 458 (PDF 472) -->
+            as the <q>principal</q> ratio. It will be found that, with suitable hypotheses,
+            <m>(\mu/\nu)_\kappa</m> has the properties required in order to make measurement possible.
+        </p>
+
+        <p>
+            In order to make the above method feasible, certain properties must be
+            assumed to hold concerning the family <m>\kappa</m>. (These properties are all verified
+            in the cases that arise in practice.) We shall therefore only speak of a family
+            as cyclic when it fulfils the following conditions:
+            <ol marker="(1)">
+                <li>
+                    <p>
+                        It must be connected.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        It must contain a non-zero member which is identical with its
+                        converse. This is the property which makes the family cyclic. In the
+                        case of angles, the member in question is <m>\pi</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        It must be such that <m>\kappa_\partial \upharpoonleft U_\kappa</m> is transitive. This is the property
+                        which enables us to arrange the field in a series. It will be observed that
+                        <m>U_\kappa</m> cannot be transitive, since, if <m>K_\kappa</m> is the member which is its own converse,
+                        we have
+                        <md>
+                            <mrow>(I \restriction s\desc\convdom\pdesc\kappa)\, U_\kappa K_\kappa \,.\, K_\kappa U_\kappa\, (I \restriction s\desc\convdom\pdesc\kappa),</mrow>
+                        </md>
+                        but we do not have <m>(I \restriction s\desc\convdom\pdesc\kappa)\, U_\kappa\, (I \restriction s\desc\convdom\pdesc\kappa)</m>, because <m>U_\kappa</m> is contained in
+                        diversity (by <xref ref="star-336-6" text="custom">*336·6</xref>).
+                        <!-- The page shows a speck over the final e of "possible" (like a grave accent); read as "possible". -->
+                        It is, however, possible that <m>U_\kappa</m> should be transitive
+                        so long as we do not start from <m>I \restriction s\desc\convdom\pdesc\kappa</m>, and this we assume as part of the
+                        definition of cyclic families.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        In order to avoid trivial exceptions, we assume that <m>\kappa</m> does not have
+                        only two members, since otherwise it might consist only of <m>I \restriction s\desc\convdom\pdesc\kappa</m> and <m>K_\kappa</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            We are thus led to the following definition:
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{cycl} = (\mathit{FM}\,\mathrm{conx} - 2) \cap \hat{\kappa}\,\{\kappa_\partial \upharpoonleft U_\kappa \in \mathrm{trans} : (\exists K) \,.\, K \in \kappa_\partial \,.\, K = \breve{K}\} \quad \mathrm{Df.}</mrow>
+            </md>
+            We prove that there is only one such relation as <m>K</m>, and therefore put
+            <md>
+                <mrow>K_\kappa = (\tiota K)\,(K \in \kappa_\partial \,.\, K = \breve{K}) \quad \mathrm{Df.}</mrow>
+            </md>
+            Also for the sake of brevity we put
+            <md>
+                <mrow>I_\kappa = I \restriction s\desc\convdom\pdesc\kappa \qquad\qquad \mathrm{Df.}</mrow>
+            </md>
+            We then prove that <m>\kappa</m> is a family having connexity, and satisfying the
+            condition
+            <md>
+                <mrow>\mathrm{D}\pdesc\kappa = \convdom\pdesc\kappa,</mrow>
+            </md>
+            <em>i.e.</em> having the domain of a member always identical with the common
+            converse domain. Thus by <xref ref="star-334-21" text="custom">*334·21</xref>, <m>\kappa_\iota = \kappa \cup \mathrm{Cnv}\pdesc\kappa</m>.
+        </p>
+
+        <p>
+            In a cyclic family, <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m> consists of two mutually exclusive parts,
+            namely <m>\kappa_\partial</m> and <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>. (In the case of angles, <m>K_\kappa \mathbin{|} R</m> would be <m>\pi + R</m>.
+            Thus <m>\kappa_\partial</m> would be the angles from 0 (exclusive) to <m>\pi</m> (inclusive), and <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>
+            would be the angles from <m>\pi</m> (exclusive) to <m>2\pi</m> (inclusive).) Also <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>
+            consists of the converses of <m>\kappa - \iota\desc K_\kappa</m>.
+        </p>
+
+        <p>
+            We take up next (<xref ref="star-371" text="custom">*371</xref>) the question of arranging <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m> in a series.
+            For this purpose, in order to avoid circularity, we have to erect a barrier at
+            some point; we choose <m>I_\kappa</m> as this point. By the definition of cyclic families,
+            <!-- page 459 (PDF 473) -->
+            <m>\kappa_\partial \upharpoonleft U_\kappa</m> is transitive; hence, since the family has connexity, <m>U_\kappa \restriction \kappa_\partial</m> is serial.
+            This relation therefore arranges all the members of <m>\kappa_\partial</m> in a series, beginning
+            with <m>K_\kappa</m> and proceeding towards <m>I_\kappa</m>. In order to extend our series to
+            <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>, we only have to make <m>K_\kappa \mathbin{|} R</m> precede <m>K_\kappa \mathbin{|} S</m> if <m>R</m> precedes <m>S</m>, where
+            <m>R</m> and <m>S</m> are members of <m>\kappa_\partial</m>. That is, we arrange <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m> in the order
+            <m>K_\kappa \mathbin{|}\pmsemi U_\kappa \restriction \kappa_\partial</m>. This gives a series which begins
+            with <m>I_\kappa</m> and proceeds towards <m>K_\kappa</m> without
+            reaching it. Thus taking the sum of the
+            above two series (in the sense of *160<!-- XREF: Volume II, *160, not in this book -->), we
+            get a series whose field is <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>, which
+            begins with <m>I_\kappa</m>, travels through <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m> to <m>K_\kappa</m>,
+            and on through <m>\kappa_\partial</m> towards <m>I_\kappa</m>, without quite
+            reaching <m>I_\kappa</m> again. This relation we call <m>W_\kappa</m>;
+            the definition is
+            <md>
+                <mrow>W_\kappa = K_\kappa \mathbin{|}\pmsemi U_\kappa \restriction \kappa_\partial \relsum U_\kappa \restriction \kappa_\partial \quad \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <!-- The page sets the figure, without number or caption, at the right of the lines above, beside the definition of W_kappa. -->
+        <figure xml:id="part-6-section-d-figure-1">
+            <caption/>
+            <image source="part-6-section-d-figure-1" width="35%">
+                <description>
+                    <p>
+                    A circle drawn as a double ring, cut by a horizontal diameter. The left end of the diameter is labelled K sub kappa and
+                    the right end I sub kappa. The upper semi-circle is labelled kappa sub partial above it, and the lower semi-circle
+                    K sub kappa relative product plural-descriptive kappa sub partial below it. Inside the ring an arrowed path,
+                    labelled W sub kappa near its upper right, runs from I sub kappa down through the lower semi-circle to K sub kappa,
+                    and then up and over through the upper semi-circle back towards I sub kappa, ending just short of it.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Taking an arbitrary origin, a vector may be indicated by the point to which
+            it carries the origin. Thus in the figure, <m>I_\kappa</m> is at the origin, <m>K_\kappa</m> is opposite
+            the origin; the upper semi-circle, including both ends, is <m>\kappa</m>; not including
+            the right-hand end, it is <m>\kappa_\partial</m>; the lower semi-circle, including both ends, is
+            <m>\mathrm{Cnv}\pdesc\kappa</m>; including <m>K_\kappa</m> but not <m>I_\kappa</m>, it is <m>\mathrm{Cnv}\pdesc\kappa_\partial</m>; including <m>I_\kappa</m> but not <m>K_\kappa</m>,
+            it is <m>K_\kappa \mathbin{|}\pdesc\kappa_\partial</m>. Then <m>W_\kappa</m> starts from <m>I_\kappa</m>, and proceeds through the lower
+            semi-circle first, and afterwards through the upper semi-circle, stopping just
+            short of <m>I_\kappa</m>.
+        </p>
+
+        <p>
+            If <m>\kappa</m> is cyclic, <m>W_\kappa</m> is a series. Under most circumstances, if <m>R \in \kappa</m>, we
+            shall have
+            <md>
+                <mrow>P W_\kappa Q \,.\supset .\, (P \mathbin{|} R)\, W_\kappa\, (Q \mathbin{|} R).</mrow>
+            </md>
+            The investigation of the various cases in which this holds occupies a large
+            part of <xref ref="star-371" text="custom">*371</xref>.
+        </p>
+
+        <p>
+            In the remainder of this Section, our work becomes more full of ordinary
+            arithmetic than it has been hitherto. We shall therefore, where cardinals
+            are concerned, abandon the explicit notation we have hitherto employed, and
+            substitute the ordinary notation. Thus we shall write <m>\mu + \nu</m> in place of <m>\mu +_{\mathrm{c}} \nu</m>,
+            <!-- The subscripts of the times and minus signs here print as small closed rounds (like "o"); read as c, as in +_c on the line above. -->
+            and <m>\mu\nu</m> in place of <m>\mu \times_{\mathrm{c}} \nu</m>. We shall, however, retain <m>\mu -_{\mathrm{c}} \nu</m> for subtraction,
+            in order to avoid confusion with the sign of negation of a class.
+        </p>
+
+        <p>
+            We proceed next (<xref ref="star-372" text="custom">*372</xref>) to consider what is in effect the class of vectors
+            not greater than the <m>\nu</m>th part of a complete revolution (<em>e.g.</em> in the case of
+            angles, not greater than <m>2\pi/\nu</m>). We define this by means of the relation <m>W_\kappa</m>.
+            It will be seen from the figure that if <m>R</m> is a non-zero vector, we shall have
+            <m>R^{\sigma+1} W_\kappa R^\sigma</m>, unless <m>R^\sigma</m> belongs to the lower semi-circle and <m>R^{\sigma+1}</m> to the upper,
+            in which case <m>R^\sigma W_\kappa R^{\sigma+1}</m>. The first time this happens is the first time that
+            <m>R^{\sigma+1}</m> becomes greater than one complete revolution. Hence if, for every
+            number <m>\sigma</m> less than <m>\nu</m> and not zero, <m>R^{\sigma+1} W_\kappa R^\sigma</m>, it follows that <m>R^\nu</m> is not greater
+            <!-- page 460 (PDF 474) -->
+            than one complete revolution, and therefore <m>R</m> is not greater than the <m>\nu</m>th
+            part of a complete revolution. The class of such relations we call <m>\nu_\kappa</m>; thus
+            we put
+            <md>
+                <mrow>\nu_\kappa = (\kappa \cup \mathrm{Cnv}\pdesc\kappa) \cap \hat{R}\,(\sigma \lt \nu \,.\, \sigma \neq 0 \,.\supset_\sigma .\, R^{\sigma+1} W_\kappa R^\sigma) \quad \mathrm{Df.}</mrow>
+            </md>
+        </p>
+
+        <p>
+            The main propositions to be proved in this subject are
+            <md>
+                <mrow>P \in \nu_\kappa \,.\, P W_\kappa Q \,.\supset .\, P^\nu W_\kappa Q^\nu</mrow>
+            </md>
+            and (what is an immediate consequence)
+            <md>
+                <mrow>P, Q \in \nu_\kappa \,.\supset :\, P^\nu = Q^\nu \,.\equiv .\, P = Q.</mrow>
+            </md>
+            This latter proposition is the foundation of the theory of principal ratios.
+        </p>
+
+        <p>
+            Another important property of <m>\nu_\kappa</m> is
+            <md>
+                <mrow>\breve{W}_\kappa\pdesc\nu_\kappa \subset \nu_\kappa,</mrow>
+            </md>
+            so that <m>\nu_\kappa</m> is an upper section of <m>W_\kappa</m>.
+        </p>
+
+        <p>
+            We proceed next (<xref ref="star-373" text="custom">*373</xref>) to consider submultiples of identity, <em>i.e.</em> vectors
+            <m>R</m> such that <m>R^\nu = I_\kappa</m>, where <m>\nu</m> is a cardinal. We assume here, and almost
+            always henceforth, that <m>\kappa</m> is a submultipliable family. We first consider
+            vectors which can be reached from <m>I_\kappa</m> by successive bisections. We know
+            that <m>{K_\kappa}^2 = I_\kappa</m>; if <m>R^2 = K_\kappa</m>, then <m>R \neq K_\kappa</m>, because <m>{K_\kappa}^2 \neq K_\kappa</m>. Hence by continuing
+            the same process we arrive at the existence of a vector <m>Q</m> such that
+            <md>
+                <mrow>Q^{2^\nu} = I_\kappa : \rho \lt 2^\nu \,.\, \rho \neq 0 \,.\supset_\rho .\, Q^\rho \neq I_\kappa.</mrow>
+            </md>
+            Hence we easily arrive at the result that, if <m>\nu</m> is any inductive cardinal,
+            there is a non-zero vector whose <m>\nu</m>th power is <m>I_\kappa</m>. (This does not follow
+            from <m>\kappa \in \mathit{FM}\,\mathrm{subm}</m> alone, because <m>{I_\kappa}^\nu = I_\kappa</m>, so that from the definition of
+            <m>\mathit{FM}\,\mathrm{subm}</m> we cannot know that there is any vector except <m>I_\kappa</m> whose <m>\nu</m>th power
+            is <m>I_\kappa</m>.) Thence we prove that there are non-zero vectors whose <m>\nu</m>th power is
+            <m>I_\kappa</m>, and which are such that no earlier power is <m>I_\kappa</m>, <em>i.e.</em> we prove
+            <md>
+                <mrow>(\exists R) : R \in \kappa_\partial \,.\, R^\nu = I_\kappa : \sigma \lt \nu \,.\, \sigma \neq 0 \,.\supset_\sigma .\, R^\sigma \neq I_\kappa.</mrow>
+            </md>
+            The class of such vectors we call <m>(I_\kappa, \nu)</m>. If <m>R</m> is such a vector, the number
+            of different vectors which are powers of <m>R</m> is <m>\nu</m>. Hence the powers of <m>R</m> have
+            a maximum in the order <m>W_\kappa</m>; since <m>W_\kappa</m> proceeds from greater to smaller
+            vectors, this will be the smallest vector, other than <m>I_\kappa</m>, which is a power of <m>R</m>.
+            Concerning this vector, we show that it is a member of <m>\nu_\kappa</m>, <em>i.e.</em> it is such that,
+            if <m>\sigma \lt \nu \,.\, \sigma \neq 0</m>, <m>R^{\sigma+1} W_\kappa R^\sigma</m>. Finally we prove that there is only one member
+            of <m>\nu_\kappa</m> whose <m>\nu</m>th power is <m>I_\kappa</m>. This will be what we may call the <q>principal</q>
+            <m>\nu</m>th submultiple of <m>I_\kappa</m>; in the case of angles, it will be the angle <m>2\pi/\nu</m>. It
+            will be observed that <m>2\pi\mu/\nu</m> always has identity for its <m>\nu</m>th power, and has no
+            lower power equal to identity if <m>\mu</m> is prime to <m>\nu</m>. Thus the uniqueness of the
+            <q>principal</q> <m>\nu</m>th submultiple depends upon the fact that it is a member of <m>\nu_\kappa</m>,
+            so that, by what has been proved in the previous number, no other member
+            of <m>\nu_\kappa</m> has the same <m>\nu</m>th power.
+        </p>
+
+        <!-- page 461 (PDF 475) -->
+        <p>
+            We next, in a short number (<xref ref="star-374" text="custom">*374</xref>), extend the last of the above results
+            to any vector, proving that, if <m>R</m> is any member of <m>\kappa \cup \mathrm{Cnv}\pdesc\kappa</m>, there is a
+            unique member of <m>\nu_\kappa</m> whose <m>\nu</m>th power is <m>R</m>. We may call this the <q>principal</q>
+            <m>\nu</m>th submultiple of <m>R</m>. We prove also in this number that, if <m>S</m> is the principal
+            <m>\nu</m>th submultiple of <m>I_\kappa</m>, <m>\nu_\kappa</m> consists of all vectors not earlier than <m>S</m> in the order
+            <m>W_\kappa</m>, <em>i.e.</em> of all vectors not greater than <m>S</m>.
+        </p>
+
+        <p>
+            Finally (<xref ref="star-375" text="custom">*375</xref>) we define <q>principal ratios</q> and show that they are one-one
+            and mutually exclusive. We denote the <q>principal ratio</q> corresponding
+            to <m>\mu/\nu</m> by <q><m>(\mu/\nu)_\kappa</m>.</q> This is defined as the relation holding between <m>R</m> and <m>S</m>
+            when the principal <m>\mu</m>th submultiple of <m>R</m> is identical with the principal <m>\nu</m>th
+            submultiple of <m>S</m>; that is, we put
+            <md>
+                <mrow>(\mu/\nu)_\kappa = \hat{R}\hat{S}\,\{(\exists T) \,.\, T \in \mu_\kappa \cap \nu_\kappa \,.\, R = T^\mu \,.\, S = T^\nu\} \quad \mathrm{Df.}</mrow>
+            </md>
+            It is obvious that <m>(\mu/\nu)_\kappa \mathrel{\dot{\subset}} (\mu/\nu) \restriction \kappa_\iota</m>; and there is no difficulty in showing
+            that principal ratios are one-one and mutually exclusive.
+        </p>
+
+        <p>
+            We have not thought it necessary to carry the development of this subject
+            any farther, since, from this point onwards, everything proceeds as in the case
+            of open families. We have given proofs rather shortly in this Section,
+            particularly in the case of purely arithmetical lemmas, of which the proofs
+            are perfectly straightforward, but tedious if written out at length.
+        </p>
+    </paragraphs>
 </chapter>
