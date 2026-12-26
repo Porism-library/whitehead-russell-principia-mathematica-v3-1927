@@ -1,0 +1,10 @@
+entry: star-350
+decisions:
+  - pdf_page: 426
+    where: "Summary, displays (*350·56) and (*350·6)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The zoom confirms that only a blank gap shows where the relative-product bar belongs in both displays: the bar failed to ink. Without it the formula has no sense. The propositions themselves (PDF 430) print the bar, and the file already keeps the bar with a comment saying what the page shows. That is the standing rule for a faint mark that does not change the mathematics, so nothing changes."
+summary: "One low-confidence finding: two relative-product bars in the summary on PDF 426 that failed to ink. The transcription already supplies them from *350·56 and *350·6, with comments, so the finding is rejected and the file is unchanged."
