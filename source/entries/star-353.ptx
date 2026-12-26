@@ -2,7 +2,495 @@
 <!-- Original: *353. Rational families -->
 <chapter xml:id="star-353" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Rational families</title>
-    <p>
-        Not yet transcribed (printed pages 431-435).
-    </p>
+    <!-- page 431 (PDF 445) -->
+    <!-- The scan prints the heading "*353. RATIONAL FAMILIES." below a blank upper third of the page. -->
+    <!-- Each definition and proposition is a paragraphs titled with its printed number (conventions: printed numbers kept, -->
+    <!-- PreTeXt numbers none of them), as in star-330 to star-337.  References inside the formulae (the hints of a proof) -->
+    <!-- are kept as text. -->
+    <!-- Signs: italic FM is \mathit{FM}; rt, cx, ap, conx, connex, subm, sr, trs, asym, NC ind, Cnv, Pot, Potid, Rl, rep, -->
+    <!-- smor, Hp, Prop, Transp upright; the dotted s is \dot{s}; the hook with its barb at the top left (lambda ↿ A_T) is -->
+    <!-- \upharpoonleft and the hook with its barb at the top right (*353·44, "↾ C‘H'") is \restriction, as in star-336; the -->
+    <!-- sign of *150 (A_a ; lambda, A_T ; H') is \pmsemi; the relative product with two commas below is \dblop{|}; the C -->
+    <!-- with a point inside is \mathrel{\dot{\subset}}; "not equal" (= with a vertical stroke) is \neq; the subscript c of -->
+    <!-- \times_c, +_c, -_c is \mathrm{c}; the subscript s of Y -_s X is italic, as in star-336. -->
+
+    <!-- Original: italic heading "Summary of *353." -->
+    <paragraphs xml:id="star-353-summary">
+        <title>Summary of *353</title>
+
+        <p>
+            A <q>rational family</q> is one which consists entirely of positive rational
+            multiples of one of its members. We denote rational families by <q><m>\mathit{FM}\,\mathrm{rt}</m></q>;
+            the definition is
+            <md>
+                <mrow>\text{*353·01.}\quad \mathit{FM}\,\mathrm{rt} = \mathit{FM} \cap \hat{\kappa}\,\{(\exists T) \,.\, T \in \kappa_\partial \,.\, \kappa \subset A_T\pdesc C\desc H'\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is obvious that, if <m>\kappa</m> is any family, <m>\kappa \cap A_T\pdesc C\desc H'</m>, which we considered
+            in the last number, is a rational family. If <m>\kappa</m> is a connected family, it does
+            not follow that <m>\kappa \cap A_T\pdesc C\desc H'</m> is a connected family, but the proofs of its
+            properties, as we saw in <xref ref="star-352" text="custom">*352</xref>, make use of the fact that it is contained in
+            a connected family. Many of the most important properties of connected
+            families hold equally of sub-classes of connected families, notably the property
+            that two members of <m>\kappa</m> or <m>\kappa_\iota</m> whose logical product exists are identical
+            (<xref ref="star-331-42" text="custom">*331·42</xref><xref ref="star-331-24" text="custom">·24</xref>). In dealing with rational families, a good many propositions
+            can be proved by merely assuming that they are contained in connected
+            families. We put
+            <md>
+                <mrow>\amp \text{*353·02.}\quad \mathit{FM}\,\mathrm{cx} = \mathit{FM} \cap \hat{\lambda}\,\{(\exists \kappa) \,.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \lambda \subset \kappa\} \quad \mathrm{Df}</mrow>
+                <mrow>\amp \text{*353·03.}\quad \mathit{FM}\,\mathrm{rt}\,\mathrm{cx} = \mathit{FM}\,\mathrm{rt} \cap \mathit{FM}\,\mathrm{cx} \qquad\qquad\qquad\qquad\quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+
+        <p>
+            We will call a family <q>sub-connected</q> when it is contained in a connected
+            family. When a family <m>\kappa</m> is open, rational, and sub-connected, any member
+            of <m>\kappa_\partial</m> may be taken as the <m>T</m> of the definition <xref ref="star-353-01" text="custom">*353·01</xref> (this is proved in
+            <xref ref="star-353-13" text="custom">*353·13</xref>); and if <m>S</m>, <m>T</m> are any two members of <m>\kappa_\partial</m>, some power of <m>S</m> will be
+            identical with some power of <m>T</m> (<xref ref="star-353-12" text="custom">*353·12</xref>). An open rational sub-connected
+            family is asymmetrical (<xref ref="star-353-2" text="custom">*353·2</xref>); no power of a member, and no product of
+            two members, is the converse of a non-zero member (<xref ref="star-353-22" text="custom">*353·22</xref><xref ref="star-353-23" text="custom">·23</xref>). Hence by
+            <xref ref="star-331-54" text="custom">*331·54</xref><xref ref="star-331-33" text="custom">·33</xref>, if the family is connected, and not merely sub-connected, it is
+            a group and transitive (<xref ref="star-353-25" text="custom">*353·25</xref><xref ref="star-353-27" text="custom">·27</xref>).
+        </p>
+
+        <!-- In "T \in \kappa_\partial" the page prints kappa, not lambda (PDF 445); kept as printed. -->
+        <!-- A dot stands in the left margin before the display (PDF 445); not transcribed. -->
+        <p>
+            If <m>\lambda</m> is a family which, besides being open and rational, has connexity,
+            then if <m>a</m> is a member of the field and <m>T \in \kappa_\partial</m> we shall have
+            <md>
+                <mrow>\dot{s}\desc\lambda_\partial = A_a \pmsemi \lambda \upharpoonleft A_T \pmsemi \breve{H}' \,.\, U_\lambda = \lambda \upharpoonleft A_T \pmsemi \breve{H}' \quad (\text{*353·32·33}).</mrow>
+            </md>
+            That is, the series of points in the field and the series of vectors are both
+            <!-- page 432 (PDF 446) -->
+            ordinally similar to part or the whole of the series of ratios; they will be
+            similar to the whole if <m>\lambda</m> is submultipliable (<xref ref="star-353-44" text="custom">*353·44</xref>). But when <m>\lambda</m> is
+            submultipliable, a smaller hypothesis suffices, for in that case we can prove
+            that if <m>\lambda</m> is connected, then <m>\lambda_\iota = \lambda \cup \mathrm{Cnv}\pdesc\lambda</m> (<xref ref="star-353-41" text="custom">*353·41</xref>), so that <m>\lambda</m> has connexity,
+            and is serial (<xref ref="star-353-42" text="custom">*353·42</xref>). Thus we have
+            <md>
+                <mrow>\amp \text{*353·44.}\quad \vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{subm} \,.\supset .\, \dot{s}\desc\lambda_\partial \mathrel{\mathrm{smor}} \breve{H}'</mrow>
+                <mrow>\amp \text{*353·45.}\quad \vdash .\, \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{subm} \subset \mathit{FM}\,\mathrm{sr}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the definitions and propositions. -->
+
+    <!-- Original: *353·01 -->
+    <paragraphs xml:id="star-353-01">
+        <title>*353·01</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{rt} = \mathit{FM} \cap \hat{\kappa}\,\{(\exists T) \,.\, T \in \kappa_\partial \,.\, \kappa \subset A_T\pdesc C\desc H'\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·02 -->
+    <paragraphs xml:id="star-353-02">
+        <title>*353·02</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{cx} = \mathit{FM} \cap \hat{\lambda}\,\{(\exists \kappa) \,.\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, \lambda \subset \kappa\} \quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·03 -->
+    <paragraphs xml:id="star-353-03">
+        <title>*353·03</title>
+        <p>
+            <md>
+                <mrow>\mathit{FM}\,\mathrm{rt}\,\mathrm{cx} = \mathit{FM}\,\mathrm{rt} \cap \mathit{FM}\,\mathrm{cx} \qquad\qquad\qquad\qquad\quad \mathrm{Df}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·1 -->
+    <paragraphs xml:id="star-353-1">
+        <title>*353·1</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \kappa \in \mathit{FM}\,\mathrm{rt} \,.\equiv :\, \kappa \in \mathit{FM} :\, (\exists T) \,.\, T \in \kappa_\partial \,.\, \kappa \subset A_T\pdesc C\desc H' \quad [(\text{*353·01})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·12 -->
+    <paragraphs xml:id="star-353-12">
+        <title>*353·12</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx} \,.\, S, T \in \lambda_\partial \,.\, \lambda \subset A_T\pdesc C\desc H' \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, S^\nu = T^\mu \quad [\text{*350·43}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·13 -->
+    <!-- In the third line of the Dem. the mark after the first mu, "(\exists \mu. \nu, \rho, \sigma)", is printed like a point -->
+    <!-- (PDF 446); read as a comma, as in the line above. -->
+    <paragraphs xml:id="star-353-13">
+        <title>*353·13</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx} \,.\, T \in \lambda_\partial \,.\supset .\, \lambda \subset A_T\pdesc C\desc H'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, S \in \lambda_\partial \,.\, \lambda \subset A_S\pdesc C\desc H' \,.\, R \in \lambda \,.\supset .</mrow>
+                <mrow>\amp \qquad (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \rho \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = S^\mu \,.\, T^\sigma = S^\rho \,.</mrow>
+                <mrow>\amp [\text{*333·5}]</mrow>
+                <mrow>\amp \quad \supset .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \rho \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^{\nu \times_{\mathrm{c}} \rho} = S^{\mu \times_{\mathrm{c}} \rho} = T^{\mu \times_{\mathrm{c}} \sigma} \,.</mrow>
+                <mrow>\amp [\text{*350·43}] \supset .\, R \in A_T\pdesc C\desc H' :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·14 -->
+    <paragraphs xml:id="star-353-14">
+        <title>*353·14</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·13} \,.\supset .\, \lambda_\iota \subset A_T\pdesc C\desc H_g</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\supset .\, (\exists X, Y) \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.</mrow>
+                <mrow>\amp [\text{*350·65}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\breve{R} \mathbin{|} S)\,(Y -_s X)\, T \,.</mrow>
+                <mrow>\amp [\text{*308·2}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, \breve{R} \mathbin{|} S \in A_T\pdesc C\desc H_g :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·15 -->
+    <paragraphs xml:id="star-353-15">
+        <title>*353·15</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{conx} \,.\, T \in \kappa_\partial \,.\supset .\, \kappa \cap A_T\pdesc C\desc H' \in \mathit{FM}\,\mathrm{rt}\,\mathrm{cx}</mrow>
+                <mrow>\amp [\text{*353·1} \,.\, (\text{*353·02})]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·2 -->
+    <!-- Specks stand above line (1) of the Dem., after tag (2) and before tag (3) (PDF 446); not transcribed. -->
+    <paragraphs xml:id="star-353-2">
+        <title>*353·2</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx} \,.\supset .\, \lambda_\partial \cap \mathrm{Cnv}\pdesc\lambda_\partial = \Lambda \,.\, \lambda \in \mathit{FM}\,\mathrm{asym}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R, \breve{R} \in \lambda_\partial \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R^\mu = \breve{R}^\nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*301·23} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R^{\mu +_{\mathrm{c}} \nu} \mathrel{\dot{\subset}} I \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*333·101} \,. \qquad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, \mathrm{Pot}\desc R \subset \mathrm{Rl}\desc J \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (2) \,.\, \mathrm{Transp} \,.\, (\text{*334·05}) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 433 (PDF 447) -->
+    <!-- Original: *353·22 -->
+    <paragraphs xml:id="star-353-22">
+        <title>*353·22</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·2} \,.\supset .\, s\desc\mathrm{Pot}\pdesc\lambda_\partial \cap \mathrm{Cnv}\pdesc\lambda_\partial = \Lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12·13} \,.\, \text{*301·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R, \breve{R}^\sigma \in \lambda_\partial \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \breve{R}^{\sigma \times_{\mathrm{c}} \nu} = R^\mu \,.</mrow>
+                <mrow>\amp [\text{*301·23}] \supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R^{\mu +_{\mathrm{c}} (\sigma \times_{\mathrm{c}} \nu)} \mathrel{\dot{\subset}} I \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*333·101} \,.\, \text{*330·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \lambda_\partial \,.\supset .\, \mathrm{Pot}\desc R \mathrel{\dot{\subset}} J \,.\, \dot{\Lambda} \mathrel{\sim\in} \mathrm{Pot}\desc R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (1) \,.\, \mathrm{Transp} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R \in \lambda_\partial \,.\supset .\, \sim\exists!\, \mathrm{Pot}\desc R \cap \mathrm{Cnv}\pdesc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·23 -->
+    <paragraphs xml:id="star-353-23">
+        <title>*353·23</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·2} \,.\supset .\, (s\desc\lambda \dblop{|}\pdesc\lambda) \cap \mathrm{Cnv}\pdesc\lambda_\partial = \Lambda \quad [\text{Proof as in *353·22}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·24 -->
+    <paragraphs xml:id="star-353-24">
+        <title>*353·24</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·2} \,.\, \lambda \in \mathit{FM}\,\mathrm{conx} \,.\supset .\, s\desc\mathrm{Pot}\pdesc\lambda \subset \lambda \quad [\text{*353·22} \,.\, \text{*331·54}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·25 -->
+    <paragraphs xml:id="star-353-25">
+        <title>*353·25</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·24} \,.\supset .\, s\desc\lambda \dblop{|}\pdesc\lambda \subset \lambda \qquad\qquad\qquad\qquad [\text{*353·23} \,.\, \text{*331·33}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·26 -->
+    <!-- A speck stands in the margin below the number *353·26 (PDF 447); not transcribed. -->
+    <paragraphs xml:id="star-353-26">
+        <title>*353·26</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·24} \,.\supset .\, s\desc\lambda_\partial \dblop{|}\pdesc\lambda_\partial \subset \lambda_\partial</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12·13} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda_\partial \,.\supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, R^\nu = S^\mu \,.</mrow>
+                <mrow>\amp [\text{*330·57}] \qquad\qquad\qquad\qquad\quad \supset .\, (\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, (R \mathbin{|} S)^\nu = S^{\mu +_{\mathrm{c}} \nu} \,.</mrow>
+                <mrow>\amp [\text{*333·101}] \qquad\qquad\qquad\qquad\; \supset .\, \exists!\, \mathrm{Pot}\desc(R \mathbin{|} S)^\nu \cap \mathrm{Rl}\desc J \,.</mrow>
+                <mrow>\amp [\text{*301·3} \,.\, \mathrm{Transp} \,.\, \text{*331·23}] \quad \supset .\, R \mathbin{|} S \in \mathrm{Rl}\desc J \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*353·25} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·27 -->
+    <paragraphs xml:id="star-353-27">
+        <title>*353·27</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·24} \,.\supset .\, \lambda \in \mathit{FM}\,\mathrm{trs}\,\mathrm{asym} \quad [\text{*353·26·2} \,.\, \text{*334·13}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·3 -->
+    <paragraphs xml:id="star-353-3">
+        <title>*353·3</title>
+        <p>
+            <md>
+                <mrow>\vdash :.\, \mathrm{Hp}\, \text{*353·2} \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, s\desc\mathrm{Pot}\pdesc\lambda \subset \lambda \,.\supset :\, RU_\lambda S \,.\supset .\, R^\nu U_\lambda S^\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists T) \,.\, T \in \lambda_\partial \,.\, R = T \mathbin{|} S \,.</mrow>
+                <mrow>\amp [\text{*330·57}] \qquad\qquad\qquad \supset .\, (\exists T) \,.\, T \in \lambda_\partial \,.\, R^\nu = T^\nu \mathbin{|} S^\nu \,.</mrow>
+                <mrow>\amp [\text{*336·41} \,.\, \mathrm{Hp}] \qquad\quad\;\; \supset .\, R^\nu U_\lambda S^\nu :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·31 -->
+    <!-- A dot stands in the left margin before line (3) of the Dem. (PDF 447); not transcribed. -->
+    <paragraphs xml:id="star-353-31">
+        <title>*353·31</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :.\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{connex} \,.\, R, S \in \lambda \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset :</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad RU_\lambda S \,.\equiv .\, R^\nu U_\lambda S^\nu</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \neq S \,.\, \sim(RU_\lambda S) \,.\supset .\, SU_\lambda R \,.</mrow>
+                <mrow>\amp [\text{*353·3·24}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, S^\nu U_\lambda R^\nu \,.</mrow>
+                <mrow>\amp [\text{*336·6·61} \,.\, \text{*353·27}] \qquad\qquad\qquad\qquad\; \supset .\, \sim(R^\nu U_\lambda S^\nu) \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·6} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R = S \,.\supset .\, \sim(R^\nu U_\lambda S^\nu) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sim(RU_\lambda S) \,.\supset .\, \sim(R^\nu U_\lambda S^\nu) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, \text{*353·3} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 434 (PDF 448) -->
+    <!-- Original: *353·32 -->
+    <!-- Lines (2), (6) and the line after (6) print H' with no breve, though the enunciation has \breve{H}' (PDF 448); -->
+    <!-- lines (4) and (5) to (8) print rep_\kappa and U_\kappa, with kappa, though the enunciation has U_\lambda; kept as printed. -->
+    <!-- The subscript of the two \times signs in the hypothesis of line (3) is a small round letter, nearly closed (PDF 448); -->
+    <!-- read as c, as in the exponents of the same line. -->
+    <paragraphs xml:id="star-353-32">
+        <title>*353·32</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{connex} \,.\, T \in \lambda_\partial \,.\supset .\, U_\lambda = \lambda \upharpoonleft A_T \pmsemi \breve{H}'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12·13} \,.\, \text{*350·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\, R \neq S \,.\supset .</mrow>
+                <mrow>\amp (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = T^\mu \,.\, S^\sigma = T^\rho \,.\, \mu/\nu \neq \rho/\sigma \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*350·43} \,.\supset \vdash :.\, \mathrm{Hp}\,(1) \,.\supset :\, R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S \,.\vee .\, S\,(\lambda \upharpoonleft A_T \pmsemi H')\,R \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·5} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = T^\mu \,.\, S^\sigma = T^\rho \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{R}^{\nu \times_{\mathrm{c}} \sigma} \mathbin{|} S^{\nu \times_{\mathrm{c}} \sigma} = T^{(\nu \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \sigma)} \tag{3}</mrow>
+                <mrow>\amp \vdash .\, \text{*334·21} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \breve{R} \mathbin{|} S \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.</mrow>
+                <mrow>\amp [\text{*331·54} \,.\, \text{*332·241}] \qquad\quad \supset .\, (\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc(\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma}</mrow>
+                <mrow>\amp [\text{*332·53} \,.\, (3)] \qquad\qquad\qquad\qquad\qquad\qquad\quad = T^{(\nu \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \sigma)} \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*353·24·2} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \breve{R} \mathbin{|} S \in \lambda \,.</mrow>
+                <mrow>\amp [\text{*336·41}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, SU_\kappa R \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*304·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S \,.\supset .\, SU_\kappa R \tag{6}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*304·4} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \sim\{R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S\} \,.\supset .\, S\,(\lambda \upharpoonleft A_T \pmsemi H')\,R \,.</mrow>
+                <mrow>\amp [(6)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, RU_\kappa S \,.</mrow>
+                <mrow>\amp [\text{*336·6·61} \,.\, \text{*353·27}] \qquad\qquad\qquad\qquad\qquad\qquad\; \supset .\, \sim(SU_\kappa R) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = S \,.\supset .\, \sim(SU_\kappa R) \tag{8}</mrow>
+                <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·33 -->
+    <paragraphs xml:id="star-353-33">
+        <title>*353·33</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·32} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\supset .\, \dot{s}\desc\lambda_\partial = A_a \pmsemi \lambda \upharpoonleft A_T \pmsemi \breve{H}'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*336·43} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, U_\lambda = \lambda \upharpoonleft \breve{A}_a \pmsemi \dot{s}\desc\lambda_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*336·2} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\lambda_\partial = A_a \pmsemi U_\lambda \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, \text{*353·32} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·34 -->
+    <paragraphs xml:id="star-353-34">
+        <title>*353·34</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{connex} \subset \mathit{FM}\,\mathrm{sr} \quad [\text{*353·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·4 -->
+    <!-- The enunciation prints rep_\lambda; lines (2) and (3) of the Dem. print rep_\kappa, and (3) ends "Cnv‘‘\kappa" (PDF 448); -->
+    <!-- kept as printed.  A speck stands before tag (3); not transcribed. -->
+    <paragraphs xml:id="star-353-4">
+        <title>*353·4</title>
+        <p>
+            <md>
+                <mrow>\amp \vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{rt}\,\mathrm{cx} \,.\, s\desc\mathrm{Pot}\pdesc\lambda \subset \lambda \,.\, L \in \lambda_{\iota\partial} \,.\supset .</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad (\exists \sigma) \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{rep}_\lambda\desc L^\sigma \in \lambda \cup \mathrm{Cnv}\pdesc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·12·13} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists \mu, \nu, R, S) \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, R, S \in \lambda \,.\, L = \breve{R} \mathbin{|} S \,.\, \mu \neq \nu \,.\, R^\nu = S^\mu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·23} \,.\supset</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, R, S \in \lambda \,.\, R^\nu = S^\mu \,.\supset :\, \mu \lt \nu \,.\supset .\, \breve{R}^\nu \mathbin{|} S^\nu = S^{\nu -_{\mathrm{c}} \mu} \,.</mrow>
+                <mrow>\amp [\text{*332·53}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{rep}_\kappa\desc(\breve{R} \mathbin{|} S)^\nu \in \lambda \tag{2}</mrow>
+                <mrow>\amp \text{Similarly } \vdash :.\, \mathrm{Hp}\,(2) \,.\supset :\, \mu \gt \nu \,.\supset .\, \mathrm{rep}_\kappa\desc(\breve{R} \mathbin{|} S)^\mu \in \mathrm{Cnv}\pdesc\kappa \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- page 435 (PDF 449) -->
+    <!-- Original: *353·41 -->
+    <!-- The Dem. prints rep_\kappa, with kappa (PDF 449); kept as printed. -->
+    <paragraphs xml:id="star-353-41">
+        <title>*353·41</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{subm} \,.\supset .\, \lambda_\iota = \lambda \cup \mathrm{Cnv}\pdesc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·4} \,.\supset</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L \in \lambda_{\iota\partial} \,.\supset .\, (\exists R, \sigma) \,.\, R \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{rep}_\kappa\desc L^\sigma = R^\sigma \,.</mrow>
+                <mrow>\amp [\text{*333·41}] \quad \supset .\, L \in \lambda \cup \mathrm{Cnv}\pdesc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·42 -->
+    <paragraphs xml:id="star-353-42">
+        <title>*353·42</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*353·41} \,.\supset .\, \lambda \in \mathit{FM}\,\mathrm{sr} \quad [\text{*353·41} \,.\, \text{*334·26} \,.\, \text{*353·27}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·43 -->
+    <!-- A speck stands over the sign of implication in line (1) of the Dem. (PDF 449); not transcribed. -->
+    <paragraphs xml:id="star-353-43">
+        <title>*353·43</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{cx}\,\mathrm{rt}\,\mathrm{subm} \,.\, T \in \lambda_\partial \,.\, \mathrm{Potid}\desc T \subset \lambda \,.\supset .\, C\desc H' \subset \breve{A}_T\pdesc\lambda</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*351·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu, \nu \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\supset .\, (\exists S) \,.\, S \in \lambda \,.\, S^\nu = T^\mu \,.</mrow>
+                <mrow>\amp [\text{*350·43}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists S) \,.\, S \in \lambda \,.\, S\,(\mu/\nu)\,T \tag{1}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*336·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, X \in C\desc H' \,.\supset .\, (\exists S) \,.\, S \in \lambda \,.\, SA_T X :\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·44 -->
+    <!-- A dot stands in the left margin before "Dem." (PDF 449); not transcribed. -->
+    <paragraphs xml:id="star-353-44">
+        <title>*353·44</title>
+        <p>
+            <md>
+                <mrow>\vdash :\, \lambda \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{subm} \,.\supset .\, \dot{s}\desc\lambda_\partial \mathrel{\mathrm{smor}} \breve{H}'</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em>
+            <md>
+                <mrow>\amp \vdash .\, \text{*353·42·33} \,. \qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\, a \in s\desc\convdom\pdesc\lambda \,.\supset .\, \dot{s}\desc\lambda_\partial = A_a \pmsemi \lambda \upharpoonleft A_T \pmsemi \breve{H}' \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*353·43} \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, C\desc H' \subset \convdom\desc(A_a \mathbin{|} \lambda \upharpoonleft A_T) \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·2} \,.\, \text{*352·15} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, A_a \mathbin{|} \lambda \upharpoonleft A_T \restriction C\desc H' \in 1 \to 1 \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: *353·45 -->
+    <paragraphs xml:id="star-353-45">
+        <title>*353·45</title>
+        <p>
+            <md>
+                <mrow>\vdash .\, \mathit{FM}\,\mathrm{ap}\,\mathrm{conx}\,\mathrm{rt}\,\mathrm{subm} \subset \mathit{FM}\,\mathrm{sr} \quad [\text{*353·42}]</mrow>
+            </md>
+        </p>
+    </paragraphs>
 </chapter>
