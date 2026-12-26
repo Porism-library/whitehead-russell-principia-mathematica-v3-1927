@@ -1,7 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part-6-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Summary of Part VI</title>
+    <!-- page 233 (PDF 247) -->
+    <!-- The scan prints the heading "SUMMARY OF PART VI." in capitals, below a blank upper quarter of the page; "THE" opening the text is in small capitals. -->
     <p>
-        Not yet transcribed (printed pages 233).
+        The purpose of this Part is to explain the kinds of applications of
+        numbers which may be called <em>measurement</em>. For this purpose, we have
+        first to consider generalizations of number. The numbers dealt with hitherto
+        have been only integers (cardinal or ordinal); accordingly, in
+        <xref ref="part-6-section-a" text="custom">Section A</xref>, we
+        consider positive and negative integers, ratios, and real numbers. (Complex
+        numbers are dealt with later, under geometry, because they do not form
+        a one-dimensional series.)
+    </p>
+    <p>
+        In <xref ref="part-6-section-b" text="custom">Section B</xref>, we deal with what may be called <q>kinds</q> of quantity:
+        thus <em>e.g.</em> masses, spatial distances, velocities, each form one kind of quantity.
+        We consider each kind of quantity as what may be called a <q>vector-family,</q>
+        <em>i.e.</em> a class of one-one relations all having the same converse domain, and all
+        having their domain contained in their converse domain. In such a case as
+        spatial distances, the applicability of this view is obvious; in such a case
+        as masses, the view becomes applicable by considering <em>e.g.</em> one gramme
+        as <m>+</m> one gramme, <em>i.e.</em> as the relation of a mass <m>m</m> to a mass <m>m'</m> when <m>m</m>
+        exceeds <m>m'</m> by one gramme. What is commonly called simply one gramme
+        will then be the mass which has the relation <m>+</m> one gramme to the zero
+        of mass. The reasons for treating quantities as vectors will be explained in
+        <xref ref="part-6-section-b" text="custom">Section B</xref>. Various different kinds of vector-families will be considered, the
+        object being to obtain families whose members are capable of measurement
+        either by means of ratios or by means of real numbers.
+    </p>
+    <p>
+        <xref ref="part-6-section-c" text="custom">Section C</xref> is concerned with measurement, <em>i.e.</em> with the discovery of
+        ratios, or of the relations expressed by real numbers, between the members
+        of a vector-family. A family of vectors is measurable if it contains
+        a member <m>T</m> (the unit) such that any other member <m>S</m> has to <m>T</m> a relation
+        which is either a ratio or a real number. It will be shown that certain
+        sorts of vector-families are in this sense measurable, and that measurement
+        so defined has the mathematical properties which we expect it to possess.
+    </p>
+    <p>
+        <xref ref="part-6-section-d" text="custom">Section D</xref> deals with <em>cyclic</em> families of vectors, such as angles or elliptic
+        straight lines<!-- the l of "lines" is broken in the print and looks like an i -->. The theory<!-- the t of "theory" is broken in the print, showing only its lower stroke --> of measurement as applied to such families
+        presents peculiar features, owing to the fact that any number of complete
+        revolutions may be added to a vector without altering it. Thus there is not
+        a single ratio of two vectors, but many ratios, of which we select one as the
+        <em>principal</em> ratio.
     </p>
 </chapter>
