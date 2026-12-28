@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page sets the formula as a centred display between “ and .”; PreTeXt allows no q around an md, so the marks kept as \\text{“} … \\text{”} inside the display are the faithful rendering. Setting it inline would break the display."
+  - pdf_page: 278
+    where: 'p. 264, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R^\eta = \Lambda,</mrow>'
+    corrected: 'R^\eta = \dot{\Lambda},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 283
+    where: 'p. 269, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\rho \times_{\mathrm{c}} \sigma \in C\desc U \cap t^3\desc R \tag{1}'
+    corrected: '\rho \times_{\mathrm{c}} \sigma \in C\desc U \cap t^3\desc P \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One minor markup finding (quotation marks inside a displayed formula on PDF 282), rejected: the page prints a quoted display and PreTeXt cannot wrap an md in q. No changes to the transcription."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

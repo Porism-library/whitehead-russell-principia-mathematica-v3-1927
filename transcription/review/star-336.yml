@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The scan sets \"Since ...\" flush left right after the display (*336·43), continuing the paragraph \"By the definition of A_a\"; the two p elements were joined."
+  - pdf_page: 414
+    where: 'p. 400, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{*336·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a = \mathrm{init}'
+    corrected: '\text{*336·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a = \mathrm{init}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 402, the first reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\vdash .\, (1 \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}'
+    corrected: '\vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding (a paragraph wrongly split after a display on PDF 408) was confirmed on the scan and fixed by joining the paragraphs. No other changes."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

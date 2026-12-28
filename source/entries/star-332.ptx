@@ -744,11 +744,9 @@
     <!-- Original: *332·63 -->
     <paragraphs xml:id="star-332-63">
         <title>*332·63</title>
-        <p>
-            <!-- The subscript of rep in the statement is printed as an italic k with an ascender (zoomed at 600 dpi), -->
-            <!-- not the kappa printed everywhere else; kept as printed.  A speck stands after the sign of inclusion. -->
+        <p><fn xml:id="star-332-corrected-1">The original prints <m>k</m> in the last formula, an apparent misprint.</fn>
             <md>
-                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·62} \,.\supset .\, \mathrm{rep}_k\pdesc\mathrm{Pot}\desc P \subset \kappa_\iota</mrow>
+                <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·62} \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \kappa_\iota</mrow>
             </md>
         </p>
         <p>
@@ -974,11 +972,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- In the first line the page prints the right side of the hypothesis without rep_kappa' before the brace, -->
-            <!-- unlike the statement; kept as printed.  The superscript after that brace is a broken nu (zoomed at 600 dpi). -->
+            <em>Dem.</em><fn xml:id="star-332-corrected-2">The original prints nothing before the brace in the right side of the equation, an apparent typo. The statement has it.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .</mrow>
+                <mrow>\amp \vdash .\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^{\nu +_{\mathrm{c}} 1} = \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} M)]</mrow>
                 <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^{\nu +_{\mathrm{c}} 1} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*113·621} \,.\, \text{*301·2} \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>

@@ -1,3 +1,58 @@
 entry: star-354
-decisions: []
+decisions:
+  - pdf_page: 453
+    where: 'p. 439, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P, Q \in \kappa \,.\, x ='
+    corrected: 'P, Q \in \lambda \,.\, x ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 453
+    where: 'p. 439, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P, Q \in \kappa \,.\, S\desc x'
+    corrected: 'P, Q \in \lambda \,.\, S\desc x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 453
+    where: 'p. 439, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P, R \in \kappa \,.\, S\desc x'
+    corrected: 'P, R \in \lambda \,.\, S\desc x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 454
+    where: 'p. 440, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc S'
+    corrected: 'P, Q, R, S \in \lambda \,.\, c = \breve{R}\desc S'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 454
+    where: 'p. 440, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc\breve{P}'
+    corrected: 'P, Q, R, S \in \lambda \,.\, c = \breve{R}\desc\breve{P}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 454
+    where: 'p. 440, the conclusion'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M, N \in \kappa \,.\, c'
+    corrected: 'M, N \in \lambda \,.\, c'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked all six pages (PDF 450-455) and reported no findings. I have nothing to add, so the transcription is unchanged."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

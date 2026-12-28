@@ -657,11 +657,10 @@
         </md>
         <md>
             <mrow>\vdash .\, (1) \,.\, \text{*201·63} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, xP^2z \,.\, z\breve{P}_1y \,.\supset .\, xPy \,.\, x, y \in \mathrm{D}\desc P \tag{2}</mrow>
-        </md>
-        <!-- The second line of this step reads "yPz" on the page (checked at 600 dpi); kept as printed. -->
+        </md><fn xml:id="star-250-corrected-1">The original prints <m>yPz</m> in the second line of step (3), an apparent misprint. Step (2) has it, and the next line needs it.</fn>
         <md>
             <mrow>\vdash .\, \text{*250·21} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\, x, y \in \mathrm{D}\desc P \,.\, xPy \,. \amp \supset .\, (\exists z) \,.\, yP_1z \,.</mrow>
-            <mrow>\text{[*201·63]}\qquad \amp \supset .\, (\exists z) \,.\, yPz \,.\, z\breve{P}_1y \,.</mrow>
+            <mrow>\text{[*201·63]}\qquad \amp \supset .\, (\exists z) \,.\, xP^2z \,.\, z\breve{P}_1y \,.</mrow>
             <mrow>\text{[*34·1]}\qquad \amp \supset .\, x\,(P^2 \mathbin{|} \breve{P}_1)\,y \tag{3}</mrow>
         </md>
         <md>

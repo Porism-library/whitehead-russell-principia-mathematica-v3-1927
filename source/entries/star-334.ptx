@@ -67,7 +67,7 @@
             Again, if there is a transitive point in a connected family, then
             <m>R, S \in \kappa_\partial \,.\supset .\, R \mathbin{|} S \in \kappa_\partial</m>, by <xref ref="star-331-32" text="custom">*331·32</xref>; hence <m>\kappa_\partial</m> is a group. The converse also
             <!-- page 384 (PDF 398) -->
-            holds, <em>i.e.</em> if <m>\kappa_\partial</m> is a group, any member <m>s\desc\convdom\pdesc\kappa</m> is a transitive point (<xref ref="star-334-11" text="custom">*334·11</xref>).
+            holds, <em>i.e.</em> if <m>\kappa_\partial</m> is a group, any member of <m>s\desc\convdom\pdesc\kappa</m><fn xml:id="star-334-corrected-1">The original prints <q>any member</q>, an apparent typo.</fn> is a transitive point (<xref ref="star-334-11" text="custom">*334·11</xref>).
             Hence if there is any transitive point, every point of <m>s\desc\convdom\pdesc\kappa</m> is a transitive
             point.
         </p>
@@ -264,13 +264,13 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-334-corrected-2">The original prints <m>\alpha</m> in the first condition, an apparent misprint. The point is <m>a</m>.</fn><fn xml:id="star-334-corrected-3">The original prints <m>\alpha</m> in the first condition after the sign of equivalence, an apparent misprint. The point is <m>a</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*331·33·24} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa_\partial \,.\supset .\, R \mathbin{|} S \in \kappa_\iota \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*331·32} \,.\supset \vdash :\, \mathrm{Hp} \,.\, T \in \kappa_\partial \,.\, R\desc S\desc a = T\desc a \,.\supset .\, R \mathbin{|} S = T \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, \text{*334·1} \,. \quad \supset \vdash ::\, \mathrm{Hp} \,.\supset :.</mrow>
-                <mrow>\amp \qquad\qquad\qquad a \in \mathrm{trs}\desc\kappa \,.\equiv :\, \alpha \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, R \mathbin{|} S = T :</mrow>
-                <mrow>\amp [\text{*13·195}] \qquad\qquad\qquad\quad \equiv :\, \alpha \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, R \mathbin{|} S \in \kappa_\partial ::\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp \qquad\qquad\qquad a \in \mathrm{trs}\desc\kappa \,.\equiv :\, a \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, (\exists T) \,.\, T \in \kappa_\partial \,.\, R \mathbin{|} S = T :</mrow>
+                <mrow>\amp [\text{*13·195}] \qquad\qquad\qquad\quad \equiv :\, a \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, R \mathbin{|} S \in \kappa_\partial ::\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

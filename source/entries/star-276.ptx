@@ -380,12 +380,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: kappa, not lambda, in s‘κ − p‘κ in the last two lines (PDF 238). -->
+            <em>Dem.</em><fn xml:id="star-276-corrected-1">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint. The statement and (1) are about <m>\lambda</m>.</fn><fn xml:id="star-276-corrected-2">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint. The statement and (1) are about <m>\lambda</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*40·12·13} \,. \qquad \supset \vdash :.\, p\desc\lambda = s\desc\lambda \,.\supset :\, \alpha, \beta \in \lambda \,.\supset_{\alpha, \beta} .\, \alpha = \beta \tag{1}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\, \text{*40·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, s\desc\kappa - p\desc\kappa \,.</mrow>
-                <mrow>\amp [\text{*250·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa) :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\, \text{*40·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, s\desc\lambda - p\desc\lambda \,.</mrow>
+                <mrow>\amp [\text{*250·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, \mathrm{E}!\, \mathrm{min}_P\desc(s\desc\lambda - p\desc\lambda) :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

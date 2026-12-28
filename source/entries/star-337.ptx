@@ -61,9 +61,9 @@
         <!-- The breve over R in the definition of lambda is as printed (PDF 417); *337·23 (PDF 419) prints a circumflex, \hat{R}. -->
         <p>
             The proof proceeds by taking two points <m>a</m>, <m>x</m> in the field of <m>\kappa</m>, of which <m>a</m> is
-            earlier than <m>x</m>, and considering the class
+            earlier than <m>x</m>, and considering the class<fn xml:id="star-337-corrected-1">The original prints a breve over <m>R</m> in the sign over <m>R</m>, an apparent misprint. It is the class of the <m>R</m> that satisfy the condition; *337·23 has the circumflex.</fn>
             <md>
-                <mrow>\lambda = \kappa_\partial \cap \breve{R}\,\{(R^\nu\desc a)\, Px\},</mrow>
+                <mrow>\lambda = \kappa_\partial \cap \hat{R}\,\{(R^\nu\desc a)\, Px\},</mrow>
             </md>
             <!-- page 404 (PDF 418) -->
             <em>i.e.</em> the class of vectors such that <m>\nu</m> repetitions of them, starting from <m>a</m>, do
@@ -207,10 +207,10 @@
     <!-- \partial (PDF 419); kept as printed.  Proof line (1) has "R \in \kappa_\partial". -->
     <paragraphs xml:id="star-337-22">
         <title>*337·22</title>
-        <p>
+        <p><fn xml:id="star-337-corrected-2">The original prints <m>\kappa</m> and a blank space, an apparent misprint. The proof has it.</fn>
             <md>
                 <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{sr} \,.\, \breve{P} = \dot{s}\desc\kappa_\partial \,.\, P \in \mathrm{comp} \,.\, aPx \,.\, \nu \in \mathrm{NC\,ind} - \iota\desc 0 \,.\supset .</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists R) \,.\, R \in \kappa \,.\, (R^\nu\desc a)\, Px</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists R) \,.\, R \in \kappa_\partial \,.\, (R^\nu\desc a)\, Px</mrow>
             </md>
         </p>
         <p>

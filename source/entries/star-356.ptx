@@ -252,7 +252,7 @@
                 <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{sr}\,\mathrm{subm} \,.</mrow>
                 <mrow>\amp X, Y \in C\desc H' \,.\, R \in \kappa_\partial \,.\, a \in s\desc\convdom\pdesc\kappa \,.\, \breve{Q} = \dot{s}\desc\kappa_\partial \,.\, \breve{P} = U_\kappa \,.\supset :</mrow>
                 <mrow>\amp XH'Y \,.\equiv .\, (X \fieldlim \kappa\desc R)\, P\, (Y \fieldlim \kappa\desc R) \,.\equiv .\, \{(X \fieldlim \kappa\desc R)\desc a\}\, Q\, \{(Y \fieldlim \kappa\desc R)\desc a\}</mrow>
-                <mrow>\amp [\text{*352·73} \,.\, \text{*336·4}\}</mrow>
+                <mrow>\amp [\text{*352·73} \,.\, \text{*336·4}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -425,9 +425,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-356-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the left side, an apparent misprint. The right side is the square of a sum.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*113·43·66} \,.\, \text{*116·34} \,.\supset \vdash .\, (\sigma \times_{\mathrm{c}} \tau)^2 = \sigma^2 +_{\mathrm{c}} (2 \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau) +_{\mathrm{c}} \tau^2 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*113·43·66} \,.\, \text{*116·34} \,.\supset \vdash .\, (\sigma +_{\mathrm{c}} \tau)^2 = \sigma^2 +_{\mathrm{c}} (2 \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau) +_{\mathrm{c}} \tau^2 \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*126·5} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\sigma +_{\mathrm{c}} \tau)^\nu \gt \sigma^\nu +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \sigma^{\nu -_{\mathrm{c}} 1} \times_{\mathrm{c}} \tau) \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad (\sigma +_{\mathrm{c}} \tau)^{\nu +_{\mathrm{c}} 1} \gt \sigma^{\nu +_{\mathrm{c}} 1} +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \sigma^\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\sigma^\nu \times_{\mathrm{c}} \tau) \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -599,7 +599,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-356-corrected-2">The original prints <m>Y_\kappa\desc R</m> in the last formula, an apparent misprint. The statement has it, and the line before proves it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*356·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \in C\desc\Theta \,.\, X = \dot{s}\desc\lambda \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\quad (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \gt \sigma \,.\, \{(\rho/\sigma) \fieldlim \kappa\desc R\}\, PS \,.</mrow>
@@ -608,7 +608,7 @@
                 <mrow>\amp [\text{*336·511}] \supset .\, (\exists \rho, \sigma, Y) \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \gt \sigma \,.\, Y \in \lambda \,.\, Y \times_s \rho/\sigma \in p\desc\overleftarrow{H}\pdesc\lambda \,.</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\quad \{Y \fieldlim \kappa\desc(\rho/\sigma) \fieldlim \kappa\desc R\}\, P\, \{Y \fieldlim \kappa\desc S\} \,.</mrow>
                 <mrow>\amp [\text{*351·31} \,.\, \text{*356·13}] \supset .\, (\exists \rho, \sigma, Y) \,.\, Y \fieldlim \kappa\desc(\rho/\sigma) \fieldlim \kappa\desc R \in p\desc\overleftarrow{P}\pdesc\overrightarrow{X}\desc R \cap P\pdesc\overrightarrow{X}\desc S \,.</mrow>
-                <mrow>\amp [\text{*356·1}] \qquad\qquad\quad \supset .\, X_\kappa\desc R \neq Y_\kappa\desc R :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp [\text{*356·1}] \qquad\qquad\quad \supset .\, X_\kappa\desc R \neq X_\kappa\desc S :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -851,7 +851,7 @@
                 <mrow>\amp [\text{*356·42}] = \mathrm{seq}_Q\desc A_a\pdesc s\desc\lambda \dblop{|}\pdesc\mu</mrow>
                 <mrow>\amp [\text{*336·11}] = \mathrm{seq}_Q\desc\hat{x}\,\{(\exists X, Y) \,.\, X \in \lambda \,.\, Y \in \mu \,.\, x = (X \mathbin{|} Y)\desc a\}</mrow>
                 <mrow>\amp [\text{*41·11}] \;\; = \mathrm{seq}_Q\desc\hat{x}\,\{(\exists X) \,.\, X \in \lambda \,.\, x \in X\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a\}</mrow>
-                <mrow>\amp \{\text{*41·11}] \;\; = \mathrm{seq}_Q\desc(\dot{s}\desc\lambda)\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp [\text{*41·11}] \;\; = \mathrm{seq}_Q\desc(\dot{s}\desc\lambda)\pdesc\overrightarrow{\dot{s}\desc\mu}\desc a :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

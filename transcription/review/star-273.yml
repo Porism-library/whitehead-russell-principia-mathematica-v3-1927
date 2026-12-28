@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The scan really prints 'Tbus' (the second letter has a closed b bowl, a misprint or damaged h); the transcription keeps it as printed with an XML comment, as the conventions require for misprints."
+  - pdf_page: 218
+    where: 'p. 204, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Hp}\ \text{*272·26} \,.\supset'
+    corrected: '\mathrm{Hp}\ \text{*273·26} \,.\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 220
+    where: 'p. 206, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\convdom\desc R_{SQP}\desc U'
+    corrected: '\convdom\desc R_{SPQ}\desc U'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The claude reviewer found nothing. The single check finding ('Tbus' on PDF 220) is a misprint that is really on the page and is already kept as printed with a comment, so it was rejected; the entry is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

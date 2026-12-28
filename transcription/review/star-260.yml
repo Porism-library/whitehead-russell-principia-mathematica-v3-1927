@@ -1,3 +1,13 @@
 entry: star-260
-decisions: []
+decisions:
+  - pdf_page: 128
+    where: 'p. 114, the end of the formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset_y .\, R\,(x \ivlboth y),'
+    corrected: '\supset_y .\, P\,(x \ivlboth y) = R\,(x \ivlboth y),'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF 123–131 and reported no findings; there is nothing to settle and the transcription is left unchanged. The structural remark (a connecting paragraph at chapter level on p. 112) is valid PreTeXt and the reviewer called it harmless, so it is left as it is. No independent check against the scan was made beyond the reviewer's."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

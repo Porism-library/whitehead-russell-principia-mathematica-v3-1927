@@ -426,13 +426,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-350-corrected-1">The original prints <m>\cap</m> without a dot in the sign after <m>L</m>, an apparent misprint. <m>L</m> is a relation.</fn><fn xml:id="star-350-corrected-2">The original prints <m>\cap</m> without a dot in the sign between <m>L</m> and <m>M^\mu</m>, an apparent misprint. The line above has the dot.</fn>
             <md>
                 <mrow>&amp; \vdash.\,{*}350{\cdot}4\,.\supset\vdash{:}.\,\mathrm{Hp}\,.\supset{:}\,L[\{(\mu/1)\fieldlim\kappa_\iota\}\mid\{(\nu/1)\fieldlim\kappa_\iota\}]N\,.\,\equiv\,.</mrow>
                 <mrow>&amp; \qquad\qquad(\exists M)\,.\,L, M, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\mathbin{\dot{\cap}}M^\mu\,.\,\dot{\exists}!\,M\mathbin{\dot{\cap}}N^\nu\,.</mrow>
-                <!-- PDF 430: in this line and the next the intersection after L is printed without a dot (L ∩ M^μ, L ∩ (rep‘N^ν)^μ), unlike the line above; kept as printed. -->
-                <mrow>[{*}333{\cdot}47]\quad &amp; \equiv\,.\,(\exists M)\,.\,L, M, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\cap M^\mu\,.\,M=\mathrm{rep}_\kappa\desc N^\nu\,.</mrow>
-                <mrow>[{*}333{\cdot}21]\quad &amp; \equiv\,.\,L, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\cap(\mathrm{rep}_\kappa\desc N^\nu)^\mu\,.</mrow>
+                <mrow>[{*}333{\cdot}47]\quad &amp; \equiv\,.\,(\exists M)\,.\,L, M, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\mathbin{\dot{\cap}} M^\mu\,.\,M=\mathrm{rep}_\kappa\desc N^\nu\,.</mrow>
+                <mrow>[{*}333{\cdot}21]\quad &amp; \equiv\,.\,L, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\mathbin{\dot{\cap}}(\mathrm{rep}_\kappa\desc N^\nu)^\mu\,.</mrow>
                 <mrow>[{*}333{\cdot}47]\quad &amp; \equiv\,.\,L, N\in\kappa_\iota\,.\,L=\mathrm{rep}_\kappa\desc\{(\mathrm{rep}_\kappa\desc N^\nu)^\mu\}\,.</mrow>
                 <mrow>[{*}333{\cdot}24]\quad &amp; \equiv\,.\,L, N\in\kappa_\iota\,.\,L=\mathrm{rep}_\kappa\desc(N^\nu)^\mu\,.</mrow>
                 <mrow>[{*}350{\cdot}41\,.\,{*}301{\cdot}5]\quad &amp; \equiv\,.\,L[\{(\nu\times_{\mathrm{c}}\mu)/1\}\fieldlim\kappa_\iota]N \tag{1}</mrow>

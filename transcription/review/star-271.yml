@@ -1,3 +1,13 @@
 entry: star-271
-decisions: []
+decisions:
+  - pdf_page: 204
+    where: 'p. 190, the second brace'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{\varsigma\desc(P \fieldlim \beta)\} \tag{1}'
+    corrected: '\{\varsigma\desc(Q \fieldlim \beta)\} \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) reported no findings for pages 200-204, and I have nothing to add, so the transcription is unchanged. The printed slips it keeps (P ⥏ β in *271·39, max_P without its inverted comma in *271·32, max_P without an arrow in *271·332) already carry comments saying they are on the page."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

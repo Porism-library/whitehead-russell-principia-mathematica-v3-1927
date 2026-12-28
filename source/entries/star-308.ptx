@@ -364,10 +364,10 @@
     <paragraphs xml:id="star-308-25">
         <title>*308·25</title>
         <p>
-            <!-- The sign before t_00 (a stem with a hook at the top and at the foot, 900 dpi) is the one star-304 writes \restriction -->
-            <!-- in "(μ/ν) ↾ t_11‘μ" of *304·261·28 (PDF 295, the same glyph); written \restriction here and throughout, to agree. -->
+            <!-- The sign before t_00 (a stem with a hook at the top and at the foot, 900 dpi) is the field-limiting sign, as -->
+            <!-- in "(μ/ν) ↾ t_11‘μ" of *304·261·28 (PDF 295, the same glyph); written \fieldlim throughout. -->
             <md>
-                <mrow>\vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \nu/\rho \lt_r \lambda/\mu \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \nu/\rho \lt_r \lambda/\mu \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
             </md>
         </p>
         <p>
@@ -386,7 +386,7 @@
         <title>*308·251</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \lambda/\mu \lt_r \nu/\rho \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H_n</mrow>
+                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \lambda/\mu \lt_r \nu/\rho \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \fieldlim t_{00}\desc\mu \in C\desc H_n</mrow>
                 <mrow>\amp [\text{*305·24} \,.\, \text{*308·241}]</mrow>
             </md>
         </p>
@@ -397,7 +397,7 @@
         <title>*308·252</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp \vdash :\, \lambda, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\lambda/\mu \mathbin{-_s} \nu/\rho) \fieldlim t_{00}\desc\mu \in C\desc H_g</mrow>
                 <mrow>\amp [\text{*308·25·251·12}]</mrow>
             </md>
         </p>
@@ -408,7 +408,7 @@
         <title>*308·26</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \fieldlim t_{00}\desc\mu \in C\desc H_g</mrow>
                 <mrow>\amp [\text{*308·252} \,.\, \text{*304·28}]</mrow>
             </md>
         </p>
@@ -419,7 +419,7 @@
         <title>*308·261</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·26}]</mrow>
+                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X \mathbin{-_s} Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·26}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -542,13 +542,13 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-308-corrected-1">The original prints <m>\mathbin{\dot{\cup}}</m> in the first bracket, an apparent misprint. The line above and the definition have it.</fn>
             <!-- As printed (600 dpi): "(X|Cnv ∪̇ Y|Cnv)|Cnv" in the line hinted [*308·21], with the dotted cup where +_s is expected. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*307·12} \,.\, \text{*34·26} \,.\, (\text{*308·02}) \,.\supset</mrow>
                 <mrow>\amp \vdash .\, (X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (X \mathbin{|} \mathrm{Cnv} \mathbin{-_s} Y) \mathbin{|} \mathrm{Cnv}</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathbin{\dot{\cup}} (Y \mathbin{|} \mathrm{Cnv} \mathbin{-_s} X) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (X \mathbin{+_s} Y)</mrow>
-                <mrow>\amp [\text{*308·21}] \qquad\qquad\qquad\qquad\qquad\quad = (X \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv})</mrow>
+                <mrow>\amp [\text{*308·21}] \qquad\qquad\qquad\qquad\qquad\quad = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (Y \mathbin{-_s} X \mathbin{|} \mathrm{Cnv})</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathbin{\dot{\cup}} (X \mathbin{-_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{\dot{\cup}} (X \mathbin{+_s} Y)</mrow>
                 <mrow>\amp [(\text{*308·02})] \qquad\qquad\qquad\qquad\qquad = X \mathbin{+_g} Y \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
@@ -912,10 +912,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: the first line ends "*307·12" with no "⊃". -->
+            <em>Dem.</em><fn xml:id="star-308-corrected-2">The original prints no sign of implication after *307·12 in the end of the first line, an apparent typo. The sign stands in every other line of the kind.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*308·323} \,.\, \text{*307·12}</mrow>
+                <mrow>\amp \vdash .\, \text{*308·323} \,.\, \text{*307·12} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (X \mathbin{+_g} Y) \mathbin{+_g} Z = (X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Z \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv}</mrow>
                 <mrow>\amp [\text{*308·411}] \qquad\qquad\qquad\qquad = \{(X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv}\} \mathbin{|} \mathrm{Cnv}</mrow>
                 <mrow>\amp [\text{*308·6} \,.\, \text{*306·22}] \qquad\qquad = \{X \mathbin{|} \mathrm{Cnv} \mathbin{+_g} (Y \mathbin{|} \mathrm{Cnv} \mathbin{+_g} Z \mathbin{|} \mathrm{Cnv})\} \mathbin{|} \mathrm{Cnv}</mrow>
@@ -941,7 +940,7 @@
                 <mrow>\amp \vdash .\, \text{*308·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma/\tau \lt_r \lambda/\mu \,.\supset .</mrow>
                 <mrow>\amp (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \,.</mrow>
                 <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_s} \nu/\rho = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \tag{1}</mrow>
-            </md>
+            </md><fn xml:id="star-308-corrected-3">The original prints <m>+_{\mathrm{c}}</m> in the hypothesis, an apparent misprint. It is the sum of ratios.</fn><fn xml:id="star-308-corrected-4">The original prints <m>(\mu \times_{\mathrm{c}} \tau) -_s (\lambda \times_{\mathrm{c}} \sigma)</m> in the numerator of the third line, an apparent misprint. The same difference is right in the proof of (3).</fn>
             <!-- page 307 (PDF 321) -->
             <!-- As printed (600 dpi): the minus signs inside the braces of the second and fifth lines have no subscript; -->
             <!-- "(μ ×c τ) -s (λ ×c σ)" in the third line has an italic s; "λ/μ +c ν/ρ" in line (5) has a c. -->
@@ -949,7 +948,7 @@
             <md>
                 <mrow>\amp \vdash .\, \text{*308·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu \mathbin{+_s} \nu/\rho \lt_r \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau</mrow>
                 <mrow>\amp \qquad\quad = [\{(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) - (\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) - (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \,.</mrow>
-                <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho = [\{(\mu \times_{\mathrm{c}} \tau) \mathbin{-_s} (\lambda \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \mathbin{+_g} \nu/\rho</mrow>
+                <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho = [\{(\mu \times_{\mathrm{c}} \sigma) -_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \mathbin{+_g} \nu/\rho</mrow>
                 <mrow>\amp [\text{*308·322·21}]</mrow>
                 <mrow>\amp \qquad\quad = [\{(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) - (\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) - (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)] \mathbin{|} \mathrm{Cnv} \tag{2}</mrow>
                 <mrow>\amp \vdash .\, \text{*308·24·241} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu \lt_r \sigma/\tau \,.\, \sigma/\tau \lt_r \lambda/\mu \mathbin{+_s} \nu/\rho \,.\supset .</mrow>
@@ -959,7 +958,7 @@
                 <mrow>\amp \vdash .\, \text{*308·16·12} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu = \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \nu/\rho = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho \tag{4}</mrow>
                 <mrow>\amp \vdash .\, \text{*308·12·53·17} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu +_{\mathrm{c}} \nu/\rho = \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = 0_q = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho \tag{5}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \lambda/\mu \mathbin{+_s} \nu/\rho = \sigma/\tau \,.\supset .\, (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = 0_q = (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_g} \nu/\rho \tag{5}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (3) \,.\, (4) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -1086,7 +1085,7 @@
         <p>
             <!-- The first 6 of "*306·64" is printed broken. -->
             <md>
-                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_g \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_g \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \fieldlim t_{00}\desc\mu \in C\desc H_g</mrow>
                 <mrow>\amp [\text{*308·32·321·322·323} \,.\, \text{*306·64} \,.\, \text{*308·26}]</mrow>
             </md>
         </p>
@@ -1097,7 +1096,7 @@
         <title>*308·81</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·8}]</mrow>
+                <mrow>\vdash :\, X, Y \in C\desc H_g \,.\supset .\, (X \mathbin{+_g} Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*308·8}]</mrow>
             </md>
         </p>
     </paragraphs>

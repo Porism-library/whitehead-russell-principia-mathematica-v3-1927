@@ -984,11 +984,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-264-corrected-1">The original prints no Nr before the last term in the last term, an apparent typo. The statement has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*264·36} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P_{\mathrm{pr}} = (B\desc P_{\mathrm{pr}}) \downarrow (B\desc\breve{P}_{\mathrm{pr}}) \,.</mrow>
                 <mrow>\amp [\text{*162·3} \,.\, \text{*264·39·13}] \quad \supset .\, P = B\desc P_{\mathrm{pr}} \relsum B\desc\breve{P}_{\mathrm{pr}} \,.</mrow>
-                <mrow>\amp [\text{*264·36·401}] \qquad\qquad\quad \supset .\, \mathrm{Nr}\desc P = \omega \dot{+} B\desc\breve{P}_{\mathrm{pr}} :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp [\text{*264·36·401}] \qquad\qquad\quad \supset .\, \mathrm{Nr}\desc P = \omega \dot{+} \mathrm{Nr}\desc B\desc\breve{P}_{\mathrm{pr}} :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

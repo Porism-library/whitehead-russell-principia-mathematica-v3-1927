@@ -264,9 +264,9 @@
             <!-- page 264 (PDF 278) -->
             This is done by taking two series <m>P</m> and <m>Q</m> having the same beginning
             and end, and having <m>C\desc P \in \sigma +_{\mathrm{c}} 1 \,.\, C\desc Q \in \rho +_{\mathrm{c}} 1</m>. Then if <m>R = P_1</m> and <m>S = Q_1</m>,
-            we have
+            we have<fn xml:id="star-303-corrected-1">The original prints <m>\Lambda</m> without a dot in the last formula, an apparent misprint. It is the null relation.</fn>
             <md>
-                <mrow>(B\desc P)\, R^\sigma\, (B\desc\breve{P}) \,.\, (B\desc P)\, S^\rho\, (B\desc\breve{P}) :\, \eta \gt \sigma \,.\supset .\, R^\eta = \Lambda,</mrow>
+                <mrow>(B\desc P)\, R^\sigma\, (B\desc\breve{P}) \,.\, (B\desc P)\, S^\rho\, (B\desc\breve{P}) :\, \eta \gt \sigma \,.\supset .\, R^\eta = \dot{\Lambda},</mrow>
             </md>
             whence the result. From this proposition it follows immediately that if
             <m>\rho\, \mathrm{Prm}\, \sigma \,.\, \xi\, \mathrm{Prm}\, \eta \,.\, \eta \gt \sigma</m>, and if <m>\rho_\lambda, \sigma_\lambda \in \mathrm{D}\desc U \cap \convdom\desc U</m>, we can find an <m>R</m> and
@@ -857,11 +857,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Line (1) prints "t³‘R" although the proposition is about P; kept as printed (checked at 400 dpi). -->
+            <em>Dem.</em><fn xml:id="star-303-corrected-2">The original prints <m>R</m> in the last term, an apparent misprint. The proposition is about <m>P</m>; there is no <m>R</m> in it.</fn>
             <!-- A speck between "=" and "0" in the line after (3); not part of the formula. -->
             <md>
-                <mrow>\amp \vdash .\, \text{*301·16} \,.\, \text{*14·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho \times_{\mathrm{c}} \sigma \in C\desc U \cap t^3\desc R \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*301·16} \,.\, \text{*14·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \rho \times_{\mathrm{c}} \sigma \in C\desc U \cap t^3\desc P \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*301·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \rho \neq 0 \,.\, \sigma \neq 0 \,.\supset .\, (P^\rho)^\sigma = P^{\rho \times_{\mathrm{c}} \sigma} = (P^\sigma)^\rho \,.</mrow>
                 <mrow>\amp [\text{*303·21}] \qquad\qquad\qquad\qquad\qquad\qquad \supset .\, P^\rho\, (\rho/\sigma)\, P^\sigma \tag{2}</mrow>
                 <mrow>\amp \vdash .\, \text{*301·2} \,. \quad \supset \vdash :\, \mathrm{Hp} \,.\, \rho = 0 \,.\supset .\, P^\rho = I \restriction C\desc P = P^{\rho \times_{\mathrm{c}} \sigma} \,.\, \dot{\exists}!\, I \restriction C\desc P \tag{3}</mrow>

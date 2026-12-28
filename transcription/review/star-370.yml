@@ -1,3 +1,13 @@
 entry: star-370
-decisions: []
+decisions:
+  - pdf_page: 479
+    where: 'p. 465, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{R} \mathbin{|} K \mathrel{\sim\in}'
+    corrected: '\breve{R} \mathbin{|} K_\kappa \mathrel{\sim\in}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings. I read all four pages (PDF 476-479) next to the transcription and found no error to add; the irregular spots on the page are already kept as printed, with comments. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

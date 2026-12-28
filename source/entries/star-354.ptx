@@ -367,11 +367,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-354-corrected-1">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-2">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-3">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in A_a\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q) \,.\, P, Q \in \kappa \,.\, x = \breve{P}\desc Q\desc a \,.</mrow>
-                <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, Q) \,.\, P, Q \in \kappa \,.\, S\desc x = \breve{P}\desc S\desc Q\desc a \,.</mrow>
-                <mrow>\amp [\text{*354·18}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, R) \,.\, P, R \in \kappa \,.\, S\desc x = \breve{P}\desc R\desc a \,.</mrow>
+                <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in A_a\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q) \,.\, P, Q \in \lambda \,.\, x = \breve{P}\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, Q) \,.\, P, Q \in \lambda \,.\, S\desc x = \breve{P}\desc S\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*354·18}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, R) \,.\, P, R \in \lambda \,.\, S\desc x = \breve{P}\desc R\desc a \,.</mrow>
                 <mrow>\amp [\text{*336·1}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\; \supset .\, S\desc x \in A_a\pdesc\lambda_\iota \,.</mrow>
                 <mrow>\amp [\text{*37·106}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x \in \breve{S}\pdesc A_a\pdesc\lambda_\iota :.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
@@ -450,12 +450,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-354-corrected-4">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-5">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-6">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*336·1} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, c \in A_b\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc S\desc\breve{P}\desc Q\desc a \,.</mrow>
-                <mrow>\amp [\text{*330·56}] \qquad\qquad \supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \kappa \,.\, c = \breve{R}\desc\breve{P}\desc S\desc Q\desc a \,.</mrow>
-                <mrow>\amp [\text{*354·18}] \qquad\qquad \supset .\, (\exists M, N) \,.\, M, N \in \kappa \,.\, c = \breve{M}\desc N\desc a \,.</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, c \in A_b\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \lambda \,.\, c = \breve{R}\desc S\desc\breve{P}\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*330·56}] \qquad\qquad \supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \lambda \,.\, c = \breve{R}\desc\breve{P}\desc S\desc Q\desc a \,.</mrow>
+                <mrow>\amp [\text{*354·18}] \qquad\qquad \supset .\, (\exists M, N) \,.\, M, N \in \lambda \,.\, c = \breve{M}\desc N\desc a \,.</mrow>
                 <mrow>\amp [\text{*336·1}] \qquad\qquad\; \supset .\, c \in A_a\pdesc\lambda_\iota \tag{1}</mrow>
                 <mrow>\amp \text{Similarly } \vdash :\, \mathrm{Hp} \,.\, c \in A_a\pdesc\lambda_\iota \,.\supset .\, c \in A_b\pdesc\lambda_\iota \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>

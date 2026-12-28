@@ -180,14 +180,14 @@
         </p>
         <!-- Lines (4) and (5) have "SYT" where (3) has "RYT" (PDF 439); as printed. -->
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-352-corrected-1">The original prints <m>SYT</m> in the last condition, an apparent misprint. Line (3) has it.</fn><fn xml:id="star-352-corrected-2">The original prints <m>SYT</m> in the last condition, an apparent misprint. Line (3) has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*336·1} \,. \qquad\ \supset \vdash :\, R(\kappa \upharpoonleft A_T \restriction C\desc H')X \,.\equiv .\, R \in \kappa \,.\, X \in C\desc H' \,.\, RXT \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*350·521} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \kappa \,.\, X \in C\desc H' \,.\, RXT \,.\, SXT \,.\supset .\, R = S \tag{2}</mrow>
                 <mrow>\amp \vdash .\, \text{*350·44} \,. \quad\ \supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa_\partial \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, RYT \,.\supset .\, X = Y \tag{3}</mrow>
                 <mrow>\amp \vdash .\, \text{*350·34·4} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R = I \restriction s\desc\convdom\pdesc\kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.\supset .\, X = 0_q \,.\, Y = 0_q \tag{4}</mrow>
-                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, SYT \,.\supset .\, X = Y \tag{5}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, R = I \restriction s\desc\convdom\pdesc\kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, RYT \,.\supset .\, X = 0_q \,.\, Y = 0_q \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (3) \,.\, (4) \,.\supset \vdash :\, \mathrm{Hp} \,.\, R \in \kappa \,.\, X, Y \in C\desc H' \,.\, RXT \,.\, RYT \,.\supset .\, X = Y \tag{5}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -552,10 +552,10 @@
     <!-- The point after "*352·3" in the first line of the proof is printed like a small comma (PDF 441); read ".". -->
     <paragraphs xml:id="star-352-41">
         <title>*352·41</title>
-        <p>
+        <p><fn xml:id="star-352-corrected-3">The original prints <m>H</m> without a prime in the last term, an apparent misprint. The other member of the equation has it.</fn>
             <md>
                 <mrow>\amp \vdash :\, \kappa \in \mathit{FM}\,\mathrm{ap}\,\mathrm{conx} \,.\, S, T \in \kappa_\partial \,.\, S \in C\desc T_\kappa \,.\supset .</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad C\desc S_\kappa = C\desc T_\kappa = \kappa \cap A_T\pdesc C\desc H' = \kappa \cap A_S\pdesc C\desc H</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad C\desc S_\kappa = C\desc T_\kappa = \kappa \cap A_T\pdesc C\desc H' = \kappa \cap A_S\pdesc C\desc H'</mrow>
             </md>
         </p>
         <!-- On PDF 442 a speck stands at the right of the first line, and the = of -->

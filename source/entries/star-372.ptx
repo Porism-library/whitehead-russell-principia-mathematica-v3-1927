@@ -129,9 +129,9 @@
     <!-- zoomed at 600 dpi), though the summary has K_kappa; kept as printed. -->
     <paragraphs xml:id="star-372-12">
         <title>*372·12</title>
-        <p>
+        <p><fn xml:id="star-372-corrected-1">The original prints <m>K</m> without a subscript, an apparent misprint. The summary has it.</fn>
             <md>
-                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in K \mathbin{|} \pdesc\kappa_\partial \,.\supset .\, R W_\kappa R^2</mrow>
+                <mrow>\vdash :\, \kappa \in \mathit{FM}\,\mathrm{cycl} \,.\, R \in K_\kappa \mathbin{|} \pdesc\kappa_\partial \,.\supset .\, R W_\kappa R^2</mrow>
             </md>
         </p>
         <p>
@@ -446,11 +446,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-372-corrected-2">The original prints <m>\nu</m> in the last formula, an apparent misprint. The statement has it; there is no <m>\nu</m> here.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*372·18·27} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \mu \leqslant \sigma \,.\, \mu \neq 0 \,.\supset_\mu .\, P^\mu \in \kappa_\partial \,.\, P^\mu W_\kappa Q^\mu \,.</mrow>
                 <mrow>\amp [\text{*371·16}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset_\mu .\, Q^\mu \in \kappa_\partial :</mrow>
-                <mrow>\amp [\text{*372·18}] \qquad\qquad\qquad\quad \supset :\, Q \in \nu_\kappa :.\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp [\text{*372·18}] \qquad\qquad\qquad\quad \supset :\, Q \in (2\sigma)_\kappa :.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

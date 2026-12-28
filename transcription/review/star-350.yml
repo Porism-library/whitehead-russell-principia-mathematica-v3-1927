@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The zoom confirms that only a blank gap shows where the relative-product bar belongs in both displays: the bar failed to ink. Without it the formula has no sense. The propositions themselves (PDF 430) print the bar, and the file already keeps the bar with a comment saying what the page shows. That is the standing rule for a faint mark that does not change the mathematics, so nothing changes."
+  - pdf_page: 430
+    where: 'p. 416, the sign between $L$ and $M^\mu$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'L\cap M^\mu\,.\,M='
+    corrected: 'L\mathbin{\dot{\cap}} M^\mu\,.\,M='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 430
+    where: 'p. 416, the sign after $L$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'L\cap(\mathrm{rep}_\kappa\desc N^\nu)^\mu\,.</mrow>'
+    corrected: 'L\mathbin{\dot{\cap}}(\mathrm{rep}_\kappa\desc N^\nu)^\mu\,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One low-confidence finding: two relative-product bars in the summary on PDF 426 that failed to ink. The transcription already supplies them from *350·56 and *350·6, with comments, so the finding is rejected and the file is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

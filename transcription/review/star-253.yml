@@ -1,3 +1,31 @@
 entry: star-253
-decisions: []
+decisions:
+  - pdf_page: 50
+    where: 'p. 36, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dot{+} 1 : \supset \vdash .\, \mathrm{Prop}'
+    corrected: '\dot{+} \dot{1} : \supset \vdash .\, \mathrm{Prop}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 50
+    where: 'p. 36, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Nr}\desc Q \dot{+} 1 \tag{1}'
+    corrected: '\mathrm{Nr}\desc Q \dot{+} \dot{1} \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'p. 40, the second clause'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{D}\desc P\ ) \mathrel'
+    corrected: '\mathrm{D}\desc P_\varsigma) \mathrel'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 46-57 and reported no findings, and there were no worker checks to settle. The transcription is left unchanged, with nothing added."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

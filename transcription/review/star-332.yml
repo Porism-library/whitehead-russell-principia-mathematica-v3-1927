@@ -14,4 +14,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The stroke carries a small round blob at its right side, not the flat barb at the top of the ↾ printed in I↾s on the same page. The same line has other specks (one over the second rep). The sense needs |, and the file already has a comment explaining that it reads the mark as a damaged bar."
+  - pdf_page: 387
+    where: 'p. 373, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{rep}_k\pdesc\mathrm{Pot}'
+    corrected: '\mathrm{rep}_\kappa\pdesc\mathrm{Pot}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 375, the right side of the equation'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .'
+    corrected: '\mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Settled both of the reviewer's glyph doubts on the scan. On PDF 383 the x-like κ stays κ, with a new comment recording the variant form. On PDF 386 the mark is a damaged bar, not a printed ↾, and it was already read as | with a comment."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

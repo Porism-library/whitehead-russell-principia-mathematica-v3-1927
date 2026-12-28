@@ -1,3 +1,13 @@
 entry: star-275
-decisions: []
+decisions:
+  - pdf_page: 234
+    where: 'p. 220, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\theta \cap t^{11}\desc x :\supset'
+    corrected: '\theta \cap t^{11}\desc \alpha :\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 232-234. A check of PDF 233 against the transcription found nothing to add, so the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

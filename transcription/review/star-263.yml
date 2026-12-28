@@ -1,3 +1,31 @@
 entry: star-263
-decisions: []
+decisions:
+  - pdf_page: 163
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x \neq v \,.\, Q = P'
+    corrected: 'x \neq y \,.\, Q = P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 167
+    where: 'p. 153, the sign inside the parentheses'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\iota\desc B\desc P \subset \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \subset'
+    corrected: '(\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \subset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 169
+    where: 'p. 155, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\downarrow\pdesc\convdom\desc P_1 \subset \convdom\desc(P_1 \times Q)_1'
+    corrected: '\downarrow\pdesc\convdom\desc P_1 \subset \convdom\desc(P \times Q)_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF 157-169 against the scan and reported no findings; there were no checks findings, and I have nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

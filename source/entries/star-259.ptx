@@ -228,7 +228,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-259-corrected-1">The original prints <m>A_W</m> without a breve in the last formula, an apparent misprint. The successor of a relation is written with the converse, as in the summary and the other propositions.</fn><fn xml:id="star-259-corrected-2">The original prints <m>A_W</m> without a breve in the last formula, an apparent misprint. The successor of a relation is written with the converse, as in the summary and the other propositions.</fn><fn xml:id="star-259-corrected-3">The original prints <m>A_W</m> without a breve in the first term, an apparent misprint. The successor of a relation is written with the converse, as in the summary and the other propositions.</fn><fn xml:id="star-259-corrected-4">The original prints <m>A_W</m> without a breve in the last formula, an apparent misprint. The successor of a relation is written with the converse, as in the summary and the other propositions.</fn>
             <!-- A speck over the sign of implication in the third line, and a comma-like mark for the point after -->
             <!-- "(3)" in the fifth; read as points. -->
             <!-- As printed: A_W (without the breve) in the fifth to eighth lines, where the summary writes the -->
@@ -238,10 +238,10 @@
                 <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \dot{s}\desc\lambda \in \lambda \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*257·3} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{s}\desc\lambda \in \mathrm{D}\desc A_W \,.</mrow>
                 <mrow>\amp [\text{*259·12}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mathrm{E}!\, W\desc\dot{s}\desc\lambda \tag{3}</mrow>
-                <mrow>\amp \vdash .\, (3) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\dot{s}\desc\lambda)\, A\, (A_W\desc\dot{s}\desc\lambda) \,.</mrow>
-                <mrow>\amp [\text{*257·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, A_W\desc\dot{s}\desc\lambda \in (A_W \ast A)\desc\dot{\Lambda} - \lambda \,.</mrow>
-                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \tag{4}</mrow>
-                <mrow>\amp \vdash .\, (2) \,.\, (4) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim\{x\,(\dot{s}\desc\lambda)\,y\} \,.\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \,.</mrow>
+                <mrow>\amp \vdash .\, (3) \,. \qquad\qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\dot{s}\desc\lambda)\, A\, (\breve{A}_W\desc\dot{s}\desc\lambda) \,.</mrow>
+                <mrow>\amp [\text{*257·121}] \qquad\qquad\qquad\qquad\qquad \supset .\, \breve{A}_W\desc\dot{s}\desc\lambda \in (A_W \ast A)\desc\dot{\Lambda} - \lambda \,.</mrow>
+                <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, x\,(\breve{A}_W\desc\dot{s}\desc\lambda)\,y \tag{4}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (4) \,. \qquad\qquad\quad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \sim\{x\,(\dot{s}\desc\lambda)\,y\} \,.\, x\,(\breve{A}_W\desc\dot{s}\desc\lambda)\,y \,.</mrow>
                 <mrow>\amp [(\text{*259·02})] \qquad\qquad\qquad\qquad\qquad \supset .\, x\,(W\desc\dot{s}\desc\lambda)\,y :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

@@ -6,4 +6,50 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The zoom confirms the D is set in italic, a wrong-fount slip for the roman domain D (the same line and the rest of the page use upright D). This is a typographic accident, not a misprint of sense: an italic D would read as a variable and mislead. The transcription keeps the intended roman D, and the XML comment already on line 37 records what the page shows. No change."
+  - pdf_page: 64
+    where: 'p. 50, the third condition'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'T \in P \mathrel{\mathrm{smor}} S \,.\, S'
+    corrected: 'T \in P \mathrel{\overline{\mathrm{smor}}} S \,.\, S'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 64
+    where: 'p. 50, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'T \pmsemi S'' \in \mathrm{D}\desc(T \pmsemi S) \tag{7}'
+    corrected: 'T \pmsemi S'' \in \mathrm{D}\desc(T \pmsemi S)_\varsigma \tag{7}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 67
+    where: 'p. 53, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{smor}}'
+    corrected: 'P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{smor}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 67
+    where: 'p. 53, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}}'
+    corrected: 'P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 57, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc R_\varsigma :</mrow>'
+    corrected: 'R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc P_\varsigma :</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding from one reviewer: an italic wrong-fount D on PDF 58. It is real on the page but changes nothing in the sense, and the file already notes it in a comment, so it was rejected and the file was left as it was."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -25,3 +25,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **C (field) / ⊂ (inclusion)**: Inclusion is a heavy C-shaped sign set between two terms (P‘x ⊂ σ, D‘+y ⊂ ...); write subset. The field is the letter C followed by an inverted comma (C‘P); write C. The two stand side by side, so decide by position: C directly before ‘ is the field, a C-shape between two terms is inclusion. Write: `\subset, C`. (see PDF 15, 361)
 - **∼ (negation)**: The negation sign is a swung dash set before what it denies (∼p); before membership it makes 'is not a member of' (Λ ∼ε κ, μ ∼ε 1). Write negation as `\sim`, and the negated membership as one relation, `\mathrel{\sim\in}`. (see PDF 15, 17)
 - **♀, field-limiting sign (as in Volume I)**: Book macros, already defined in main.ptx and the same in all three volumes: `\fsign` is the sign ♀ of *38, `\fieldlim` the upright stroke with a barb at the top and at the foot (*36, relation with limited field). MathJax has no \female.
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

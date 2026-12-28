@@ -1,3 +1,22 @@
 entry: star-276
-decisions: []
+decisions:
+  - pdf_page: 238
+    where: 'p. 224, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\exists!\, s\desc\kappa - p\desc\kappa \,.</mrow>'
+    corrected: '\exists!\, s\desc\lambda - p\desc\lambda \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 238
+    where: 'p. 224, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{min}_P\desc(s\desc\kappa - p\desc\kappa) :\supset'
+    corrected: '\mathrm{min}_P\desc(s\desc\lambda - p\desc\lambda) :\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 235-244 and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

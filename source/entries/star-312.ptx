@@ -92,11 +92,10 @@
     <!-- Original: *312·1 -->
     <paragraphs xml:id="star-312-1">
         <title>*312·1</title>
-        <p>
-            <!-- As printed: the reference is "[(*311·01)]", where the definition used is *312·01. -->
+        <p><fn xml:id="star-312-corrected-1">The original prints <m>311·01</m> in the reference, an apparent misprint. The definition used is *312·01.</fn>
             <md>
                 <mrow>\amp \vdash :.\, X \in \mu \mathbin{-_p} \nu \,.\equiv :\, \mu, \nu \in C\desc\Theta_g :\, (\exists\lambda) :\, \lambda \in C\desc\Theta_g :</mrow>
-                <mrow>\amp \qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \qquad [(\text{*311·01})]</mrow>
+                <mrow>\amp \qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \qquad [(\text{*312·01})]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -644,10 +643,9 @@
         </p>
         <p>
             <em>Dem.</em>
-            <!-- As printed: "Cuv" (a turned n) for "Cnv" in the second line. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*312·41·53} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, \lambda \mathbin{+_a} \mu = \lambda \mathbin{+_a} \nu \,.\equiv .\, \mu = (\lambda \mathbin{+_a} \nu) \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\lambda \,.</mrow>
-                <mrow>\amp [\text{*312·41·48}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu = \nu \mathbin{+_a} (\lambda \mathbin{+_a} \mathbin{|}\mathrm{Cuv}\pdesc\lambda) \,.</mrow>
+                <mrow>\amp [\text{*312·41·48}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu = \nu \mathbin{+_a} (\lambda \mathbin{+_a} \mathbin{|}\mathrm{Cnv}\pdesc\lambda) \,.</mrow>
                 <mrow>\amp [\text{*312·51·52}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv .\, \mu = \nu :.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

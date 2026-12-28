@@ -10,7 +10,7 @@
     <!-- Signs: the sum and product of ratios are +_{\mathrm{s}}, \times_{\mathrm{s}} (printed with a small subscript s), beside the -->
     <!-- cardinal +_{\mathrm{c}}, \times_{\mathrm{c}}, -_{\mathrm{c}}; the struck sign of identity is \neq; the slanted sign is \leqslant; -->
     <!-- "less than" among ratios is \lt_r; dotted existence, null relation and dotted inclusion are \dot{\exists}!, \dot{\Lambda}, -->
-    <!-- \dot{\subset}; the hook before t_00'mu (limitation of the converse domain) is \restriction. -->
+    <!-- \dot{\subset}; the sign before t_00'mu (barbs at top and foot) is \fieldlim. -->
 
     <!-- Original: italic heading "Summary of *306." -->
     <paragraphs xml:id="star-306-summary">
@@ -374,11 +374,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- As printed: the hypothesis of the first line reads "mu =|= 0 . nu =|= 0 . sigma =|= 0" (checked on the zoom), -->
+            <em>Dem.</em><fn xml:id="star-306-corrected-1">The original prints <m>\mu</m>, <m>\nu</m> and <m>\sigma</m> in the last three conditions, an apparent misprint. The denominators are <m>\mu</m>, <m>\rho</m> and <m>\tau</m>.</fn>
             <!-- although the denominators are mu, rho, tau. -->
             <md>
-                <mrow>\amp \vdash .\, \text{*306·14} \,.\supset \vdash :\, \lambda, \mu, \nu, \rho, \sigma, \tau \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .</mrow>
+                <mrow>\amp \vdash .\, \text{*306·14} \,.\supset \vdash :\, \lambda, \mu, \nu, \rho, \sigma, \tau \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, \tau \neq 0 \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad \lambda/\mu \times_{\mathrm{s}} (\nu/\rho +_{\mathrm{s}} \sigma/\tau) = \lambda/\mu \times_{\mathrm{s}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}/(\rho \times_{\mathrm{c}} \tau)</mrow>
                 <mrow>\amp [\text{*305·14}] = [\lambda \times_{\mathrm{c}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}]/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau)</mrow>
                 <mrow>\amp [\text{*303·23}] = [\lambda \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \{(\nu \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\rho \times_{\mathrm{c}} \sigma)\}]/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \mu \times_{\mathrm{c}} \tau)</mrow>
@@ -542,7 +541,7 @@
     <p>
         The following propositions are concerned with the existence of <m>X +_{\mathrm{s}} Y</m> in
         definite types. It will be shown that if <m>X, Y</m> exist in a given type, <m>X +_{\mathrm{s}} Y</m>
-        exists in the next type, <em>i.e.</em> if <m>X \restriction t_{11}\desc\mu</m> and <m>Y \restriction t_{11}\desc\mu</m> exist, then <m>(X +_{\mathrm{s}} Y) \restriction t_{00}\desc\mu</m>
+        exists in the next type, <em>i.e.</em> if <m>X \fieldlim t_{11}\desc\mu</m> and <m>Y \fieldlim t_{11}\desc\mu</m> exist, then <m>(X +_{\mathrm{s}} Y) \fieldlim t_{00}\desc\mu</m>
         exists, where <m>X, Y</m> are rationals.
     </p>
 
@@ -568,18 +567,17 @@
     <!-- Original: *306·61 -->
     <paragraphs xml:id="star-306-61">
         <title>*306·61</title>
-        <p>
-            <!-- As printed: the sign before t_00'mu here and in *306·62 is a cap (as in "(mu +_c rho) cap t'mu"), -->
-            <!-- where *306·63 to *306·67 and the prose above print the hook (\restriction); checked on the zoom. -->
+        <p><fn xml:id="star-306-corrected-2">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
+            <!-- where *306·63 to *306·67 and the prose above print the field-limiting sign (\fieldlim); checked on the zoom. -->
             <md>
-                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-306-corrected-3">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*306·13·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\nu = (\mu +_{\mathrm{c}} \rho)/\nu \,.\, (\mu +_{\mathrm{c}} \rho) \cap t\desc\mu, \nu \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U \,.</mrow>
-                <mrow>\amp [\text{*303·71}] \qquad\qquad\quad \supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp [\text{*303·71}] \qquad\qquad\quad \supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -587,9 +585,9 @@
     <!-- Original: *306·62 -->
     <paragraphs xml:id="star-306-62">
         <title>*306·62</title>
-        <p>
+        <p><fn xml:id="star-306-corrected-4">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
             <md>
-                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\rho) \cap t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\rho) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
         <p>
@@ -679,24 +677,24 @@
         <title>*306·63</title>
         <p>
             <md>
-                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-306-corrected-5">The original prints <m>\mu \gt \nu</m> in the second condition, an apparent misprint. The case <m>\nu \lt \mu</m> is (4).</fn>
             <!-- As printed: line (5) reads "Hp . mu > nu" (checked on the zoom), where the case "similar" to (4) would be nu > mu. -->
             <md>
-                <mrow>\amp \vdash .\, \text{*306·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu = \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*306·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu = \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*306·624} \,.\, \text{*305·24} \,.\, \text{*303·71} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \rho \leqslant \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{2}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \rho \leqslant \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{2}</mrow>
                 <mrow>\amp \text{Similarly}</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \mu \leqslant \rho \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{3}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \mu \leqslant \rho \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{3}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{4}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \nu \lt \mu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{4}</mrow>
                 <mrow>\amp \text{Similarly}</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \gt \nu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{5}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{6}</mrow>
-                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \sigma \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{7}</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mu \lt \nu \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (4) \,.\, (5) \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma \leqslant \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{6}</mrow>
+                <mrow>\amp \text{Similarly} \qquad\qquad \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \sigma \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{7}</mrow>
                 <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -711,7 +709,7 @@
         <title>*306·64</title>
         <p>
             <md>
-                <mrow>\vdash :\, (\mu/\nu) \restriction t_{11}\desc\mu, (\rho/\sigma) \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \restriction t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
+                <mrow>\vdash :\, (\mu/\nu) \fieldlim t_{11}\desc\mu, (\rho/\sigma) \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -721,7 +719,7 @@
         <title>*306·65</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in \mathrm{Rat\,def} \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in \mathrm{Rat\,def}</mrow>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat\,def} \,.\supset .\, (X +_{\mathrm{s}} Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -731,7 +729,7 @@
         <title>*306·66</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in C\desc H \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H</mrow>
+                <mrow>\vdash :\, X, Y \in C\desc H \,.\supset .\, (X +_{\mathrm{s}} Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in C\desc H</mrow>
             </md>
         </p>
     </paragraphs>
@@ -741,7 +739,7 @@
         <title>*306·67</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X +_{\mathrm{s}} Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H'</mrow>
+                <mrow>\vdash :\, X, Y \in C\desc H' \,.\supset .\, (X +_{\mathrm{s}} Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in C\desc H'</mrow>
             </md>
         </p>
     </paragraphs>

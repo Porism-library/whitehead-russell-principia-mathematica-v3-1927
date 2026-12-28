@@ -593,7 +593,7 @@
         </md>
         <md>
             <mrow>\vdash .\, \text{*265·352} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \in \overrightarrow{M}\desc\omega_1 \tag{3}</mrow>
-        </md>
+        </md><fn xml:id="star-265-corrected-1">The original prints no <m>P</m> before the interval in the last term, an apparent misprint. The line above has it.</fn>
         <md>
             <mrow>\vdash .\, (3) \,.\, \text{*265·361·35} \,.\supset</mrow>
             <mrow>\vdash :\, \mathrm{Hp} \,.\, \alpha \in \overrightarrow{M}\desc\omega_1 \,. \amp\supset .\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha \in \overrightarrow{M}\desc\omega_1 \,.</mrow>
@@ -601,8 +601,7 @@
             <mrow>\text{[*253·47·11]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha = \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc y \,.</mrow>
             <!-- page 176 (PDF 190) -->
             <mrow>\text{[*204·45]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \alpha = \mathrm{Nr}\desc P \fieldlim \overrightarrow{P}\desc x \dot{+} \mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \,.</mrow>
-            <!-- "Nr'P ... (x |- y)": no P is printed between the limiting sign and the interval on PDF 190; kept as printed. -->
-            <mrow>\text{[*255·564]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \alpha = \mathrm{Nr}\desc P \fieldlim (x \ivlleft y) \,.</mrow>
+            <mrow>\text{[*255·564]}\qquad \amp\supset .\, (\exists y) \,.\, x P_{\ast} y \,.\, \alpha = \mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \,.</mrow>
             <mrow>\text{[(1)]}\qquad \amp\supset .\, \alpha \in \mathrm{Nr}\pdesc\mathrm{D}\desc(P \fieldlim \overleftarrow{P}_{\ast}\desc x)_\varsigma \tag{4}</mrow>
         </md>
         <md>

@@ -75,7 +75,7 @@
             and the series of these representatives, <em>i.e.</em> <m>S \pmsemi Q_{R\mu}</m>, is similar to <m>Q_{R\mu}</m> with the
             final <m>\Lambda</m> omitted. Moreover every member of <m>\mu</m> occurs among these representatives,
             for, if <m>x</m> be any member of <m>\mu</m>, let <m>\kappa</m> be the class of those members
-            of <m>C\desc Q_{R\mu}</m> of which <m>x</m> is a member. (There are such classes, because <m>\mu \in C\desc Q_{Rx}</m><!-- As printed: the subscript is "Rx" here, "R mu" elsewhere in the passage. -->
+            of <m>C\desc Q_{R\mu}</m> of which <m>x</m> is a member. (There are such classes, because <m>\mu \in C\desc Q_{R\mu}</m><fn xml:id="star-258-corrected-1">The original prints <m>Q_{Rx}</m>, an apparent misprint. The series is <m>Q_{R\mu}</m> in the lines around it.</fn>
             and <m>x \in \mu</m>.) Then <m>x \in p\desc\kappa</m>, and by what was said earlier, <m>p\desc\kappa</m> is a member of<!-- A speck before p; not part of the text. -->
             <m>C\desc Q_{R\mu}</m>. Hence, by the definition of <m>\kappa</m>, <m>p\desc\kappa \in \kappa</m>, and therefore <m>p\desc\kappa = \mathrm{max}_Q\desc\kappa</m>.
             But no class smaller than <m>p\desc\kappa</m> can belong to <m>\kappa</m>, and therefore <m>p\desc\kappa - \iota\desc S\desc p\desc\kappa</m> is
@@ -367,7 +367,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-258-corrected-2">The original prints <m>x</m> in the last formula, an apparent misprint. The statement has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*258·1·13} \,.\, \text{*257·1} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\supset .\, (R \ast Q)\desc\alpha \subset \hat{\beta}\,(\alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma) \tag{1}</mrow>
@@ -375,8 +375,7 @@
                 <mrow>\amp \vdash .\, \text{*258·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \subset (R \ast Q)\desc\alpha \,.\, \exists!\, \mu \,.\supset .\, s\desc\mu \in (R \ast Q)\desc\alpha \tag{3}</mrow>
                 <mrow>\amp \vdash .\, \text{*257·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \in (R \ast Q)\desc\alpha \tag{4}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, (4) \,.\supset</mrow>
-                <!-- As printed: the last term of (5) is (R*Q)'x, with x, where the other lines have alpha. -->
-                <mrow>\amp \vdash :.\, \mathrm{Hp} :\, \alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma :\supset .\, \beta \in (R \ast Q)\desc x \tag{5}</mrow>
+                <mrow>\amp \vdash :.\, \mathrm{Hp} :\, \alpha \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma \,.\, s\pdesc\mathrm{Cl\,ex}\desc\sigma \subset \sigma \,.\supset_\sigma .\, \beta \in \sigma :\supset .\, \beta \in (R \ast Q)\desc \alpha \tag{5}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

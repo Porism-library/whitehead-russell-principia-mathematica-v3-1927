@@ -7,4 +7,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the 1 in α ×̇ (1 +̇ β) is printed without a dot, unlike the dotted signs beside it. The transcription had supplied the dot; now kept as printed, with a comment noting the misprint for the ordinal 1̇."
+  - pdf_page: 151
+    where: 'p. 137, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{*264·24}'
+    corrected: '\text{*262·24}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 155
+    where: 'p. 141, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha \mathbin{\dot{\times}} (1 \dot{+} \beta) ='
+    corrected: '\alpha \mathbin{\dot{\times}} (\dot{1} \dot{+} \beta) ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 142, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu_r = \mathrm{smor}\pdesc\nu \tag{5}'
+    corrected: '\mu_r = \mathrm{smor}\pdesc\nu_r \tag{5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 142, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} \beta \,.</mrow>'
+    corrected: '(\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} \alpha \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the scan: the undotted 1 in *262·66 had been silently mended to 1̇. It is now kept as printed, with a comment. Nothing else needed changing."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
