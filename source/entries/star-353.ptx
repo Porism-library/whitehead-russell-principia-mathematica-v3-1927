@@ -60,7 +60,7 @@
         <!-- A dot stands in the left margin before the display (PDF 445); not transcribed. -->
         <p>
             If <m>\lambda</m> is a family which, besides being open and rational, has connexity,
-            then if <m>a</m> is a member of the field and <m>T \in \kappa_\partial</m> we shall have
+            then if <m>a</m> is a member of the field and <m>T \in \lambda_\partial</m> we shall<fn xml:id="star-353-corrected-1">The original prints <m>\kappa</m>, an apparent misprint. The family is called <m>\lambda</m> here.</fn> have
             <md>
                 <mrow>\dot{s}\desc\lambda_\partial = A_a \pmsemi \lambda \upharpoonleft A_T \pmsemi \breve{H}' \,.\, U_\lambda = \lambda \upharpoonleft A_T \pmsemi \breve{H}' \quad (\text{*353·32·33}).</mrow>
             </md>
@@ -339,7 +339,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-353-corrected-2">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-3">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-4">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-5">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-6">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-7">The original prints <m>\kappa</m> in the right side, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*353·12·13} \,.\, \text{*350·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\, R \neq S \,.\supset .</mrow>
                 <mrow>\amp (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = T^\mu \,.\, S^\sigma = T^\rho \,.\, \mu/\nu \neq \rho/\sigma \tag{1}</mrow>
@@ -348,15 +348,15 @@
                 <mrow>\amp \vdash :\, \mathrm{Hp}\,(1) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = T^\mu \,.\, S^\sigma = T^\rho \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \breve{R}^{\nu \times_{\mathrm{c}} \sigma} \mathbin{|} S^{\nu \times_{\mathrm{c}} \sigma} = T^{(\nu \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \sigma)} \tag{3}</mrow>
                 <mrow>\amp \vdash .\, \text{*334·21} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \breve{R} \mathbin{|} S \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.</mrow>
-                <mrow>\amp [\text{*331·54} \,.\, \text{*332·241}] \qquad\quad \supset .\, (\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\kappa\desc(\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma}</mrow>
+                <mrow>\amp [\text{*331·54} \,.\, \text{*332·241}] \qquad\quad \supset .\, (\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma} = \mathrm{rep}_\lambda\desc(\breve{R} \mathbin{|} S)^{\nu \times_{\mathrm{c}} \sigma}</mrow>
                 <mrow>\amp [\text{*332·53} \,.\, (3)] \qquad\qquad\qquad\qquad\qquad\qquad\quad = T^{(\nu \times_{\mathrm{c}} \rho) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \sigma)} \tag{4}</mrow>
                 <mrow>\amp \vdash .\, (4) \,.\, \text{*353·24·2} \,.\supset \vdash :\, \mathrm{Hp}\,(3) \,.\supset .\, \breve{R} \mathbin{|} S \in \lambda \,.</mrow>
-                <mrow>\amp [\text{*336·41}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, SU_\kappa R \tag{5}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*304·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S \,.\supset .\, SU_\kappa R \tag{6}</mrow>
+                <mrow>\amp [\text{*336·41}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, SU_\lambda R \tag{5}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*304·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S \,.\supset .\, SU_\lambda R \tag{6}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, \text{*304·4} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\, \sim\{R\,(\lambda \upharpoonleft A_T \pmsemi H')\,S\} \,.\supset .\, S\,(\lambda \upharpoonleft A_T \pmsemi H')\,R \,.</mrow>
-                <mrow>\amp [(6)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, RU_\kappa S \,.</mrow>
-                <mrow>\amp [\text{*336·6·61} \,.\, \text{*353·27}] \qquad\qquad\qquad\qquad\qquad\qquad\; \supset .\, \sim(SU_\kappa R) \tag{7}</mrow>
-                <mrow>\amp \vdash .\, \text{*336·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = S \,.\supset .\, \sim(SU_\kappa R) \tag{8}</mrow>
+                <mrow>\amp [(6)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, RU_\lambda S \,.</mrow>
+                <mrow>\amp [\text{*336·6·61} \,.\, \text{*353·27}] \qquad\qquad\qquad\qquad\qquad\qquad\; \supset .\, \sim(SU_\lambda R) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R = S \,.\supset .\, \sim(SU_\lambda R) \tag{8}</mrow>
                 <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -426,10 +426,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-353-corrected-8">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*353·4} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L \in \lambda_{\iota\partial} \,.\supset .\, (\exists R, \sigma) \,.\, R \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{rep}_\kappa\desc L^\sigma = R^\sigma \,.</mrow>
+                <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L \in \lambda_{\iota\partial} \,.\supset .\, (\exists R, \sigma) \,.\, R \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{rep}_\lambda\desc L^\sigma = R^\sigma \,.</mrow>
                 <mrow>\amp [\text{*333·41}] \quad \supset .\, L \in \lambda \cup \mathrm{Cnv}\pdesc\lambda :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

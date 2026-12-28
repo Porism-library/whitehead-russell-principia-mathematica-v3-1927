@@ -587,7 +587,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-262-corrected-1">The original prints <m>264·24</m> in the reference, an apparent misprint. Proposition *262·24 says this; *264·24 comes later.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*262·1·13} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \alpha \in \mathrm{NO\,fin} \,.\supset .\, (\exists P) \,.\, P \in \Omega\,\mathrm{fin} \,.\, \alpha = \mathrm{Nr}\desc P \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
@@ -595,10 +595,9 @@
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
                 <mrow>\amp [\text{*13·172}] \quad\ \ \supset .\, (\exists P) \,.\, \alpha = (\mathrm{Nc}\desc C\desc P)_r \,.\, \mathrm{Nc}\desc C\desc P \in \mathrm{NC\,induct} \,.</mrow>
                 <mrow>\amp [\text{*200·12} \,.\, \text{*262·1} \,.\, \text{*155·13}] \supset .\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \tag{1}</mrow>
-                <mrow>\amp \vdash .\, \text{*264·24} \,.\supset \vdash :\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \,.\supset .\, \alpha \in \mathrm{NO\,fin} \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*262·24} \,.\supset \vdash :\, (\exists\mu) \,.\, \mu \in \mathrm{NC\,induct} - \iota\desc 1 - \iota\desc\Lambda \,.\, \alpha = \mu_r \,.\supset .\, \alpha \in \mathrm{NO\,fin} \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
-            <!-- "*264·24" in line (2) is as printed (zoomed); *262·24 is presumably meant. -->
         </p>
     </paragraphs>
 
@@ -1065,10 +1064,9 @@
     <!-- Original: *262·66 -->
     <paragraphs xml:id="star-262-66">
         <title>*262·66</title>
-        <p>
-            <!-- The 1 in (1 +̇ β) is printed without a dot (misprint for the ordinal 1̇); kept as printed. -->
+        <p><fn xml:id="star-262-corrected-2">The original prints 1 without a dot in the left side, an apparent typo. The sum is one of ordinals.</fn>
             <md>
-                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (1 \dot{+} \beta) = \alpha \dot{+} (\alpha \mathbin{\dot{\times}} \beta)</mrow>
+                <mrow>\amp \vdash :\, \alpha, \beta \in \mathrm{NO\,fin} \,.\, \beta \neq 0_r \,.\supset .\, \alpha \mathbin{\dot{\times}} (\dot{1} \dot{+} \beta) = \alpha \dot{+} (\alpha \mathbin{\dot{\times}} \beta)</mrow>
                 <mrow>\amp \qquad [\text{Proof as in *262·65}]</mrow>
             </md>
         </p>
@@ -1084,7 +1082,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-262-corrected-3">The original prints <m>\nu</m> without the subscript <m>r</m> in the last term, an apparent misprint.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*262·21} \,.\, \text{*117·12} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \gt \nu \,.\supset .\, \exists!\,\mu_r \,.\, \exists!\,\nu_r \,.</mrow>
                 <mrow>\amp [\text{*262·18}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, \mu = C\pdesc\mu_r \,.\, \nu = C\pdesc\nu_r \,. \tag{1}</mrow>
@@ -1094,7 +1092,7 @@
                 <mrow>\amp \vdash .\, \text{*262·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu = \mathrm{sm}\pdesc\nu \,.\supset .\, (\exists P) \,.\, \mu = \mathrm{N}_0\mathrm{c}\desc C\desc P \,.\, \mu = \mathrm{sm}\pdesc\nu \,.</mrow>
                 <mrow>\amp [\text{*103·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, (\exists P) \,.\, \mu = \mathrm{N}_0\mathrm{c}\desc C\desc P \,.\, \nu = \mathrm{Nc}\desc C\desc P \,.</mrow>
                 <mrow>\amp [\text{*262·241}] \qquad\qquad\qquad\qquad\qquad\qquad\ \supset .\, (\exists P) \,.\, \mu_r = \mathrm{N}_0\mathrm{r}\desc P \,.\, \nu_r = \mathrm{Nr}\desc P \,.</mrow>
-                <mrow>\amp [\text{*155·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r = \mathrm{smor}\pdesc\nu \tag{5}</mrow>
+                <mrow>\amp [\text{*155·4}] \qquad\qquad\qquad\qquad\qquad\qquad\quad\ \ \supset .\, \mu_r = \mathrm{smor}\pdesc\nu_r \tag{5}</mrow>
                 <mrow>\amp \vdash .\, (4) \,.\, (5) \,.\, \text{*117·104} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mu \leqslant \nu \,.\supset .\, \mu_r \ordleq \nu_r \tag{6}</mrow>
                 <mrow>\amp \vdash .\, (3) \,.\, (6) \,.\, \text{*255·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\, {\sim}(\mu \gt \nu) \,.\supset .\, {\sim}(\mu_r \gtrdot \nu_r) \tag{7}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, (7) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -1168,7 +1166,7 @@
             <!-- A blot in the right margin beside this line; not part of the text. -->
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-262-corrected-4">The original prints <m>\beta</m> in the last factor, an apparent misprint. The exponent <m>\beta \dot{+} \dot{1}</m> adds one factor <m>\alpha</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*255·33} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\exists\varpi) \,.\, \varpi \in \mathrm{NO} - \iota\desc 0_r \,.\, \gamma = \beta \dot{+} \varpi \,.\vee .\, \beta \neq 0_r \,.\, \gamma = \beta \dot{+} \dot{1} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*254·51} \,.\supset \vdash :\, Q \mathrel{\dot{\subset}} P \,.\supset .\, {\sim}(P \mathrel{\mathrm{less}} Q) \tag{2}</mrow>
@@ -1178,7 +1176,7 @@
                 <mrow>\amp \vdash .\, \text{*262·71·272} \,.\supset \vdash :\, \mathrm{Hp}\,(5) \,.\supset .\, (\exists\delta) \,.\, \delta \in \mathrm{NR} - \iota\desc 0_r \cup \iota\desc\dot{1} \,.\, \alpha \mathbin{\mathrm{exp}_r} \beta = \delta \dot{+} \dot{1} \,.</mrow>
                 <mrow>\amp [(5) \,.\, (4) \,.\, \text{*255·573}] \qquad\qquad\qquad\qquad \supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{6}</mrow>
                 <mrow>\amp \vdash .\, \text{*255·51} \,.\supset \vdash :\, \mathrm{Hp}\,(4) \,.\, \varpi \neq 0_r \,.\, \beta = 0_r \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{7}</mrow>
-                <mrow>\amp \vdash .\, \text{*186·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta \neq 0_r \,.\, \gamma = \beta \dot{+} \dot{1} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} \beta \,.</mrow>
+                <mrow>\amp \vdash .\, \text{*186·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \beta \neq 0_r \,.\, \gamma = \beta \dot{+} \dot{1} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma = (\alpha \mathbin{\mathrm{exp}_r} \beta) \mathbin{\dot{\times}} \alpha \,.</mrow>
                 <mrow>\amp [\text{*262·71} \,.\, \text{*255·573}] \qquad\qquad\qquad\qquad\quad \supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta \tag{8}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (6) \,.\, (7) \,.\, (8) \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \alpha \mathbin{\mathrm{exp}_r} \gamma \gtrdot \alpha \mathbin{\mathrm{exp}_r} \beta :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>

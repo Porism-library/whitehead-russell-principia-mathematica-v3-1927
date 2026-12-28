@@ -1,3 +1,22 @@
 entry: star-258
-decisions: []
+decisions:
+  - pdf_page: 111
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\mu \in C\desc Q_{Rx}</m>'
+    corrected: '<m>\mu \in C\desc Q_{R\mu}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 99, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\beta \in (R \ast Q)\desc x \tag{5}'
+    corrected: '\beta \in (R \ast Q)\desc \alpha \tag{5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for *258 (PDF pages 110-115), and I have no errors of my own to add; the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

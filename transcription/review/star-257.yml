@@ -1,3 +1,112 @@
 entry: star-257
-decisions: []
+decisions:
+  - pdf_page: 99
+    where: 'p. 85, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\breve{R}\pdesc\{(Q \ast R)\desc x \cap Q\pdesc\mu\}'
+    corrected: '<mrow>\breve{R}\pdesc\{(R \ast Q)\desc x \cap Q\pdesc\mu\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 85, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\subset (Q \ast R)\desc x \cap Q\pdesc\mu.</mrow>'
+    corrected: '\subset (R \ast Q)\desc x \cap Q\pdesc\mu.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\rho = (Q \ast R)\desc x \cap'
+    corrected: '\rho = (R \ast Q)\desc x \cap'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\delta_Q\desc\mu \subset \mu</m>.'
+    corrected: '<m>\delta_Q\desc\rho \subset \rho</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 99
+    where: 'p. 85'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Hence <m>\mu</m> is transfinitely'
+    corrected: 'Hence <m>\rho</m> is transfinitely'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 86'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\delta_Q\desc(Q \ast R)\desc x</m>, and its last'
+    corrected: '<m>\delta_Q\desc(R \ast Q)\desc x</m>, and its last'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 86, the first expression'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\breve{\iota}\desc\{(Q \ast R)\desc x - \mathrm{D}'
+    corrected: '\breve{\iota}\desc\{(R \ast Q)\desc x - \mathrm{D}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 86, the second expression'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{lt}_Q\desc\{(Q \ast R)\desc x \cap \mathrm{D}'
+    corrected: '\mathrm{lt}_Q\desc\{(R \ast Q)\desc x \cap \mathrm{D}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 102
+    where: 'p. 88, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y \in (R \ast Q)\desc\mu :\supset'
+    corrected: 'y \in (R \ast Q)\desc x :\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 91, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\subset Q_{Rx}\pdesc\mu \subset (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>'
+    corrected: '\subset Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 106
+    where: 'p. 92, the first equation'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\breve{Q}_{Rx})_*\pdesc\overleftarrow{\mathrm{lt}}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = p'
+    corrected: '(\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 93, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{seq}_P\desc\Lambda = x \tag{2}'
+    corrected: '\mathrm{seq}\,(Q_{Rx})\desc\Lambda = x \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 95-109, and I have nothing to add, so the transcription is left unchanged. I did not check the scan independently, because shell commands (./scan) were not permitted in this session."
+corrections: "2026-12-28: 12 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

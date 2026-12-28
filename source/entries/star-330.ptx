@@ -317,10 +317,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- The page prints the existence sign of line (1) with a dot over it (zoomed at 600 dpi), although what follows is a class. -->
+            <em>Dem.</em><fn xml:id="star-330-corrected-1">The original prints a dot over the sign of existence in the last formula, an apparent typo. What exists here is a class, not a relation.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*330·21·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \dot{\exists}!\, \mathrm{D}\desc(S \mathbin{|} T) \cap s\desc\convdom\pdesc\kappa \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*330·21·18} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, \mathrm{D}\desc(S \mathbin{|} T) \cap s\desc\convdom\pdesc\kappa \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*330·2} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -1012,16 +1011,14 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-330-corrected-2">The original prints a plus sign and a gap in the exponent, an apparent typo.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*330·56} \,.\, \text{*301·2} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^0\desc\breve{P}\desc x \,.\supset .\, Q\desc(\breve{P} \mathbin{|} Q)^0\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^1\desc x \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*330·56} \,.\, \text{*301·21} \,.\supset</mrow>
                 <mrow>\amp \vdash :.\, \mathrm{Hp} :\, \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x \,.\supset_x .\, Q\desc(\breve{P} \mathbin{|} Q)^{\rho -_{\mathrm{c}} 1}\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^\rho\desc x :\supset :</mrow>
                 <mrow>\amp \qquad\qquad\qquad \mathrm{E}!\, Q\desc(\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x \,.\supset .\, Q\desc(\breve{P} \mathbin{|} Q)^\rho\desc\breve{P}\desc x = (\breve{P} \mathbin{|} Q)^\rho\desc Q\desc\breve{P}\desc x</mrow>
-                <!-- In the exponent "ρ + 1" of line (2) no subscript c is printed after the plus sign (zoomed at 600 dpi: a gap where it -->
-                <!-- would stand); kept as printed. -->
-                <mrow>\amp [\text{*330·56} \,.\, \text{*301·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\breve{P} \mathbin{|} Q)^{\rho +\; 1}\desc x \tag{2}</mrow>
+                <mrow>\amp [\text{*330·56} \,.\, \text{*301·21}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\breve{P} \mathbin{|} Q)^{\rho +_{\mathrm{c}} 1}\desc x \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -1110,11 +1107,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Line (2) has x in its hypothesis and y in its conclusion, as printed. -->
+            <em>Dem.</em><fn xml:id="star-330-corrected-3">The original prints <m>x</m> on both sides of the equation in the hypothesis, an apparent misprint. The conclusion, (1) and (3) are about <m>y</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*330·56} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \breve{P}\desc y \,.\supset .\, Q\desc\breve{P}\desc y = \breve{P}\desc Q\desc y \tag{1}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc x = \breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc x \,.\, \mathrm{E}!\, \breve{P}^\rho\desc y \,.\supset .\, Q\desc\breve{P}^\rho\desc y = \breve{P}\desc Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc y</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\supset \vdash :\, \mathrm{Hp} \,.\, Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc y = \breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc y \,.\, \mathrm{E}!\, \breve{P}^\rho\desc y \,.\supset .\, Q\desc\breve{P}^\rho\desc y = \breve{P}\desc Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc y</mrow>
                 <mrow>\amp [\mathrm{Hp}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{P}\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc y</mrow>
                 <mrow>\amp [\text{*301·23}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\; = \breve{P}^\rho\desc Q\desc y \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \mathrm{Induct} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{E}!\, \breve{P}^\rho\desc y \,.\supset .\, Q\desc\breve{P}^\rho\desc y = \breve{P}^\rho\desc Q\desc y \tag{3}</mrow>

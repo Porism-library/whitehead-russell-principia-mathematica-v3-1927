@@ -1,3 +1,49 @@
 entry: star-306
-decisions: []
+decisions:
+  - pdf_page: 306
+    where: 'p. 292, the last three conditions'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu \neq 0 \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\supset .</mrow>'
+    corrected: '\mu \neq 0 \,.\, \rho \neq 0 \,.\, \tau \neq 0 \,.\supset .</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 309
+    where: 'p. 295, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Hp} \,.\, \mu \gt \nu \,.\, \sigma \leqslant \mu \,.\supset .'
+    corrected: '\mathrm{Hp} \,.\, \mu \lt \nu \,.\, \sigma \leqslant \mu \,.\supset .'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 308
+    where: 'p. 294, the sign before $t_{00}\desc\mu$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>'
+    corrected: '\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 308
+    where: 'p. 294, the sign before $t_{00}\desc\mu$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mu/\nu +_{\mathrm{s}} \rho/\nu) \cap t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset'
+    corrected: '(\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 308
+    where: 'p. 294, the sign before $t_{00}\desc\mu$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mu/\nu +_{\mathrm{s}} \rho/\rho) \cap t_{00}\desc\mu \in'
+    corrected: '(\mu/\nu +_{\mathrm{s}} \rho/\rho) \fieldlim t_{00}\desc\mu \in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 303-309 and reported no findings, and I have nothing to add, so the transcription of *306 is left unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,40 @@
 entry: star-259
-decisions: []
+decisions:
+  - pdf_page: 118
+    where: 'p. 104, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\dot{s}\desc\lambda)\, A\, (A_W'
+    corrected: '(\dot{s}\desc\lambda)\, A\, (\breve{A}_W'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 104, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset .\, A_W\desc\dot{s}\desc\lambda \in (A_W'
+    corrected: '\supset .\, \breve{A}_W\desc\dot{s}\desc\lambda \in (A_W'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 104, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset .\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \tag{4}'
+    corrected: '\supset .\, x\,(\breve{A}_W\desc\dot{s}\desc\lambda)\,y \tag{4}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 104, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\,.\, x\,(A_W\desc\dot{s}\desc\lambda)\,y \,.</mrow>'
+    corrected: '\,.\, x\,(\breve{A}_W\desc\dot{s}\desc\lambda)\,y \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for *259 (PDF 116-121), and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

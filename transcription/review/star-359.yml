@@ -1,3 +1,31 @@
 entry: star-359
-decisions: []
+decisions:
+  - pdf_page: 466
+    where: 'p. 452'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="star-359-22" text="custom">*359·25</xref>'
+    corrected: '<xref ref="star-359-22" text="custom">*359·22</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 466
+    where: 'p. 452'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="star-359-23" text="custom">*359·22</xref>'
+    corrected: '<xref ref="star-359-23" text="custom">*359·23</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 468
+    where: 'p. 454, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dot{s}\desc\kappa_\partial = H''</mrow>'
+    corrected: '\dot{s}\desc\kappa_\partial = \breve{H}''</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 466-470. A spot check of PDF 466 against the transcription agrees with it, and I found no unreported error, so the entry is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

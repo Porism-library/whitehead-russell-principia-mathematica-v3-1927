@@ -1,3 +1,31 @@
 entry: star-352
-decisions: []
+decisions:
+  - pdf_page: 439
+    where: 'p. 425, the last condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'RXT \,.\, SYT \,.\supset .\, X = 0_q'
+    corrected: 'RXT \,.\, RYT \,.\supset .\, X = 0_q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 439
+    where: 'p. 425, the last condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'RXT \,.\, SYT \,.\supset .\, X = Y \tag{5}'
+    corrected: 'RXT \,.\, RYT \,.\supset .\, X = Y \tag{5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 427, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\kappa \cap A_S\pdesc C\desc H</mrow>'
+    corrected: '\kappa \cap A_S\pdesc C\desc H''</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all eight pages (PDF 437-444) and reported no findings; the misprints kept as printed (C'H' in *352·31 (1), C'H in *352·41 and *352·7 (3), SYT in *352·12 (4)-(5)) were confirmed by that reviewer as on the page. No decisions were needed and the transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

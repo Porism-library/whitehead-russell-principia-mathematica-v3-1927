@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed, the page prints 'Infiu ax' with a whole turned n (u); restored as printed with a comment marking the misprint for 'Infin ax'."
+  - pdf_page: 348
+    where: 'p. 334, the right side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\qquad\quad = \mathrm{Cnv}\pdesc\{(\lambda \times_a \nu)'
+    corrected: '\qquad\quad = \mathbin{|}\mathrm{Cnv}\pdesc\{(\lambda \times_a \nu)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings confirmed on the scan: the turned-n misprints 'Iufin ax' (*313·52) and 'Infiu ax' (*313·54) had been silently mended and are now kept as printed, with comments. Nothing else needed changing."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,31 @@
 entry: star-272
-decisions: []
+decisions:
+  - pdf_page: 211
+    where: 'p. 197, the subscript of the sign of equivalence'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x \in C\desc P \,.\, y = \breve{T}\desc x :.\, (T\desc w)\, Px \,.\equiv_z'
+    corrected: 'x \in C\desc P \,.\, y = \breve{T}\desc x :.\, (T\desc w)\, Px \,.\equiv_w'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 197, the subscript of the sign of equivalence'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y \in C\desc Q \,.\, x = T\desc y :.\, (T\desc w)\, Px \,.\equiv_z'
+    corrected: 'y \in C\desc Q \,.\, x = T\desc y :.\, (T\desc w)\, Px \,.\equiv_w'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 212
+    where: 'p. 198, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(2) \,. \qquad\qquad \vdash :\, \mathrm{Hp}'
+    corrected: '(2) \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all eight pages (PDF 205-212) and reported no findings; there was nothing to settle and no change was made to the transcription."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

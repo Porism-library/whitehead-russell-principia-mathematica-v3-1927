@@ -1,3 +1,13 @@
 entry: star-265
-decisions: []
+decisions:
+  - pdf_page: 190
+    where: 'p. 176, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Nr}\desc P \fieldlim (x \ivlleft y) \,.</mrow>'
+    corrected: '\mathrm{Nr}\desc P \fieldlim P(x \ivlleft y) \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all ten pages (PDF 183-192) and reported no findings; I have nothing to add, and the transcription is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

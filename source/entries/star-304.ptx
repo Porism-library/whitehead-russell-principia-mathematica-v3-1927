@@ -9,7 +9,7 @@
     <!-- "[Proof as in ...]") are kept as text. -->
     <!-- Signs: cardinal product, sum and difference are \times_{\mathrm{c}}, +_{\mathrm{c}}, -_{\mathrm{c}}, as in star-302; -->
     <!-- the struck sign of identity is \neq; the slanted signs are \geqslant, \leqslant; "less than" among ratios is \lt_r; -->
-    <!-- the hook of limitation of the converse domain, (mu/nu) restricted to t_11'mu, is \restriction (conventions). -->
+    <!-- the sign with a barb at the top and at the foot, (mu/nu) limited to t_11'mu, is \fieldlim (conventions). -->
 
     <!-- Original: italic heading "Summary of *304." -->
     <paragraphs xml:id="star-304-summary">
@@ -178,7 +178,7 @@
         <p>
             <md>
                 <mrow>\amp \vdash :\, XHY \,.\equiv .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.</mrow>
-                <mrow>\amp \qquad\qquad\qquad X = (\mu/\nu) \restriction t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \restriction t_{11}\desc\mu \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho</mrow>
+                <mrow>\amp \qquad\qquad\qquad X = (\mu/\nu) \fieldlim t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \fieldlim t_{11}\desc\mu \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho</mrow>
                 <mrow>\amp [\text{*304·14·1} \,.\, \text{*303·71}]</mrow>
             </md>
         </p>
@@ -189,8 +189,8 @@
         <title>*304·151</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, XHY \,.\equiv .\, (\exists M, N, \mu) \,.\, M \lt_r N \,.\, M \restriction t_{11}\desc\mu, N \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad X = M \restriction t_{11}\desc\mu \,.\, Y = N \restriction t_{11}\desc\mu \quad [\text{*304·15}]</mrow>
+                <mrow>\amp \vdash :\, XHY \,.\equiv .\, (\exists M, N, \mu) \,.\, M \lt_r N \,.\, M \fieldlim t_{11}\desc\mu, N \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def} \,.</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad X = M \fieldlim t_{11}\desc\mu \,.\, Y = N \fieldlim t_{11}\desc\mu \quad [\text{*304·15}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -200,7 +200,7 @@
         <title>*304·152</title>
         <p>
             <md>
-                <mrow>\amp \vdash :.\, \mu\, \mathrm{Prm}\, \nu \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \{(\mu/\nu) \restriction t_{11}\desc\mu\}\, H\, \{(\rho/\sigma) \restriction t_{11}\desc\mu\} \,.\equiv .</mrow>
+                <mrow>\amp \vdash :.\, \mu\, \mathrm{Prm}\, \nu \,.\, \rho\, \mathrm{Prm}\, \sigma \,.\supset :\, \{(\mu/\nu) \fieldlim t_{11}\desc\mu\}\, H\, \{(\rho/\sigma) \fieldlim t_{11}\desc\mu\} \,.\equiv .</mrow>
                 <mrow>\amp \qquad\qquad\qquad \mu/\nu \lt_r \rho/\sigma \,.\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \quad [\text{*304·151} \,.\, \text{*303·731}]</mrow>
             </md>
         </p>
@@ -239,7 +239,7 @@
             <em>Dem.</em>
             <md>
                 <mrow>\amp \vdash .\, \text{*303·37} \,.\supset</mrow>
-                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, (\mu/\nu) \restriction t_{11}\desc\mu = (\rho/\sigma) \restriction t_{11}\desc\mu \,.\supset .\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.</mrow>
+                <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, (\mu/\nu) \fieldlim t_{11}\desc\mu = (\rho/\sigma) \fieldlim t_{11}\desc\mu \,.\supset .\, \mu \times_{\mathrm{c}} \sigma = \nu \times_{\mathrm{c}} \rho \,.</mrow>
                 <mrow>\amp [\text{*304·15}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset .\, \sim\{(\mu/\nu)\, H\, (\rho/\sigma)\} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
@@ -266,12 +266,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-304-corrected-1">The original prints an italic <m>u</m> in the second equation, an apparent misprint.</fn>
             <!-- As printed: "Y = (ρ/σ) ↾ t_11'u", with an italic u, not μ (checked at 600 dpi). -->
             <md>
                 <mrow>\amp \vdash .\, \text{*304·15} \,.\supset \vdash :\, XHY \,.\, YHZ \,.\supset .</mrow>
                 <mrow>\amp \qquad (\exists \mu, \nu, \rho, \sigma, \xi, \eta) \,.\, \mu, \nu, \rho, \sigma, \xi, \eta \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.</mrow>
-                <mrow>\amp \qquad \rho \times_{\mathrm{c}} \eta \lt \sigma \times_{\mathrm{c}} \xi \,.\, X = (\mu/\nu) \restriction t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \restriction t_{11}\desc u \,.\, Z = (\xi/\eta) \restriction t_{11}\desc\mu \tag{1}</mrow>
+                <mrow>\amp \qquad \rho \times_{\mathrm{c}} \eta \lt \sigma \times_{\mathrm{c}} \xi \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \fieldlim t_{11}\desc \mu \,.\, Z = (\xi/\eta) \fieldlim t_{11}\desc\mu \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*117·571} \,.\, \text{*120·51} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mu, \nu, \rho, \sigma, \xi, \eta \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.\, \rho \times_{\mathrm{c}} \eta \lt \sigma \times_{\mathrm{c}} \xi \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad \mu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \eta \lt \nu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \eta \lt \nu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \xi \,.</mrow>
@@ -415,7 +415,7 @@
         <p>
             <md>
                 <mrow>\amp \vdash .\, \mathrm{D}\desc H = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \sim(\mu +_{\mathrm{c}} 1 = B\desc U \,.\, \nu = 1) \,.</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = (\mu/\nu) \restriction t_{11}\desc\mu\} \quad [\text{*304·25·251·15}]</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = (\mu/\nu) \fieldlim t_{11}\desc\mu\} \quad [\text{*304·25·251·15}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -426,7 +426,7 @@
         <p>
             <md>
                 <mrow>\amp \vdash .\, \convdom\desc H = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, \sim(\mu +_{\mathrm{c}} 1 = B\desc U \,.\, \nu = 1) \,.</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = (\nu/\mu) \restriction t_{11}\desc\mu\} \quad [\text{*304·261·16}]</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad X = (\nu/\mu) \fieldlim t_{11}\desc\mu\} \quad [\text{*304·261·16}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -460,7 +460,7 @@
         <title>*304·28</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \exists!\, 3 \,.\supset .\, C\desc H = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, X = (\mu/\nu) \restriction t_{11}\desc\mu\}</mrow>
+                <mrow>\amp \vdash :\, \exists!\, 3 \,.\supset .\, C\desc H = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \mathrm{D}\desc U \cap \convdom\desc U \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu\}</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\quad = \mathrm{Rat\,def}</mrow>
             </md>
         </p>
@@ -588,7 +588,7 @@
             <md>
                 <mrow>\amp \vdash :\, XH'Y \,.\equiv .\, X, Y \in \mathrm{Rat\,def} \cup \iota\desc 0_q \,.\, X \lt_r Y \,.</mrow>
                 <mrow>\amp \qquad \equiv .\, (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \convdom\desc U \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, \mu \times_{\mathrm{c}} \sigma \lt \nu \times_{\mathrm{c}} \rho \,.</mrow>
-                <mrow>\amp \qquad\qquad X = (\mu/\nu) \restriction t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \restriction t_{11}\desc\mu \quad [\text{*303·71} \,.\, (\text{*304·03})]</mrow>
+                <mrow>\amp \qquad\qquad X = (\mu/\nu) \fieldlim t_{11}\desc\mu \,.\, Y = (\rho/\sigma) \fieldlim t_{11}\desc\mu \quad [\text{*303·71} \,.\, (\text{*304·03})]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -609,7 +609,7 @@
         <p>
             <md>
                 <mrow>\amp \vdash .\, \mathrm{D}\desc H' = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \convdom\desc U \,.\, \nu \neq 0 \,.\, \sim(\mu +_{\mathrm{c}} 1 = B\desc U \,.\, \nu = 1) \,.</mrow>
-                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad X = (\mu/\nu) \restriction t_{11}\desc\mu\}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad X = (\mu/\nu) \fieldlim t_{11}\desc\mu\}</mrow>
                 <mrow>\amp [\text{Proof as in *304·261}]</mrow>
             </md>
         </p>
@@ -620,7 +620,7 @@
         <title>*304·42</title>
         <p>
             <md>
-                <mrow>\vdash .\, \convdom\desc H' = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \convdom\desc U \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, X = (\mu/\nu) \restriction t_{11}\desc\mu\}</mrow>
+                <mrow>\vdash .\, \convdom\desc H' = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \convdom\desc U \,.\, \mu \neq 0 \,.\, \nu \neq 0 \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu\}</mrow>
             </md>
         </p>
     </paragraphs>
@@ -640,7 +640,7 @@
         <title>*304·44</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, \exists!\, 2 \,.\supset .\, C\desc H' = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \convdom\desc U \,.\, \nu \neq 0 \,.\, X = (\mu/\nu) \restriction t_{11}\desc\mu\}</mrow>
+                <mrow>\amp \vdash :\, \exists!\, 2 \,.\supset .\, C\desc H' = \hat{X}\,\{(\exists \mu, \nu) \,.\, \mu, \nu \in \convdom\desc U \,.\, \nu \neq 0 \,.\, X = (\mu/\nu) \fieldlim t_{11}\desc\mu\}</mrow>
                 <mrow>\amp [\text{*304·41·42}]</mrow>
             </md>
         </p>
@@ -710,7 +710,7 @@
         <title>*304·5</title>
         <p>
             <md>
-                <mrow>\vdash :\, X \in C\desc H \,.\supset .\, \dot{\exists}!\, X \restriction \mathrm{Rel\,num} \qquad [\text{*303·73} \,.\, \text{*304·14}]</mrow>
+                <mrow>\vdash :\, X \in C\desc H \,.\supset .\, \dot{\exists}!\, X \fieldlim \mathrm{Rel\,num} \qquad [\text{*303·73} \,.\, \text{*304·14}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -719,8 +719,8 @@
     <paragraphs xml:id="star-304-51">
         <title>*304·51</title>
         <p>
-            <!-- Here and in the line (1) below the hook is printed as a thin upward harpoon, where *304·5 has the bracket-like -->
-            <!-- hook of the rest of the entry; the same sign in another fount, written \restriction both times. -->
+            <!-- Here and in the line (1) below the hook is printed with a barb at the top only, where *304·5 has the field-limiting -->
+            <!-- sign of the rest of the entry (\fieldlim); written \restriction, as printed. -->
             <md>
                 <mrow>\vdash :\, X \in C\desc H' \,.\supset .\, \dot{\exists}!\, X \restriction \mathrm{Rel\,num}</mrow>
             </md>
@@ -739,7 +739,7 @@
         <title>*304·52</title>
         <p>
             <md>
-                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu \in C\desc H' \qquad [\text{*304·44} \,.\, \text{*300·18}]</mrow>
+                <mrow>\vdash :\, X \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu \in C\desc H' \qquad [\text{*304·44} \,.\, \text{*300·18}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -750,7 +750,7 @@
         <p>
             <!-- A speck below the assertion sign; not part of the formula. -->
             <md>
-                <mrow>\vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu \in C\desc H \quad [\text{*304·28} \,.\, \text{*300·18}]</mrow>
+                <mrow>\vdash :\, X \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu \in C\desc H \quad [\text{*304·28} \,.\, \text{*300·18}]</mrow>
             </md>
         </p>
     </paragraphs>

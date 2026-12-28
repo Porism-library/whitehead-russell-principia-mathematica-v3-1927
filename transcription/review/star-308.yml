@@ -1,3 +1,40 @@
 entry: star-308
-decisions: []
+decisions:
+  - pdf_page: 316
+    where: 'p. 302, the first bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(X \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (Y'
+    corrected: '(X \mathbin{|} \mathrm{Cnv} \mathbin{+_s} Y \mathbin{|} \mathrm{Cnv}) \mathbin{|} \mathrm{Cnv} \mathbin{\dot{\cup}} (Y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 321
+    where: 'p. 307, the numerator of the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{(\mu \times_{\mathrm{c}} \tau) \mathbin{-_s} (\lambda \times_{\mathrm{c}} \sigma)\}/(\mu'
+    corrected: '\{(\mu \times_{\mathrm{c}} \sigma) -_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \tau)\}/(\mu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 321
+    where: 'p. 307, the hypothesis'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda/\mu +_{\mathrm{c}} \nu/\rho = \sigma/\tau'
+    corrected: '\lambda/\mu \mathbin{+_s} \nu/\rho = \sigma/\tau'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 306, the end of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{*307·12}</mrow>'
+    corrected: '\text{*307·12} \,.\supset</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked PDF pages 313-322 and reported no findings, and I added none, so the transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

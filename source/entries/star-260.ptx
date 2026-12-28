@@ -489,9 +489,9 @@
             <md>
                 <mrow>\alpha \in \mathrm{NC\,induct} \,.\supset .\, \phi\alpha,</mrow>
             </md>
-            <em>i.e.</em>
+            <em>i.e.</em><fn xml:id="star-260-corrected-1">The original prints <m>R\,(x \ivlboth y)</m> alone in the end of the formula, an apparent misprint. The formula above has the equation; an interval alone asserts nothing.</fn>
             <md>
-                <mrow>\nu \in \mathrm{NC\,induct} \,.\supset :\, xR_\nu y \,.\supset_y .\, R\,(x \ivlboth y),<!-- As printed: "R (x ⊢⊣ y)" alone, where the formula above has "P (x ⊢⊣ y) = R (x ⊢⊣ y)". --></mrow>
+                <mrow>\nu \in \mathrm{NC\,induct} \,.\supset :\, xR_\nu y \,.\supset_y .\, P\,(x \ivlboth y) = R\,(x \ivlboth y),</mrow>
             </md>
             which is the inference drawn in the above proof.
         </p>

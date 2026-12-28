@@ -414,9 +414,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-370-corrected-1">The original prints <m>K</m> without a subscript in the last formula, an apparent misprint.</fn>
             <md>
-                <mrow>\vdash .\, \text{*370·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \breve{R} \in \kappa_\partial - \iota\desc K_\kappa \,. \amp \supset .\, \breve{R} \mathbin{|} K \mathrel{\sim\in} \kappa \,.</mrow>
+                <mrow>\vdash .\, \text{*370·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \breve{R} \in \kappa_\partial - \iota\desc K_\kappa \,. \amp \supset .\, \breve{R} \mathbin{|} K_\kappa \mathrel{\sim\in} \kappa \,.</mrow>
                 <mrow>[\text{*370·311} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad \amp \supset .\, R \mathrel{\sim\in} \kappa_\partial - \iota\desc K_\kappa \tag{1}</mrow>
                 <mrow>\vdash .\, (1) \,. \qquad \supset \vdash :.\, \mathrm{Hp} \,.\supset :\, R, \breve{R} \in \kappa \,. \amp \supset .\, R \in \iota\desc I_\kappa \cup \iota\desc K_\kappa \tag{2}</mrow>
                 <mrow>\vdash .\, (2) \,.\, \text{*370·26} \,.\supset \vdash .\, \mathrm{Prop} \amp</mrow>

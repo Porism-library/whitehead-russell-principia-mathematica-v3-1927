@@ -286,7 +286,7 @@
             But now consider the family consisting of all vectors of the form
             <m>(\times_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m>, where <m>\mu \in \mathrm{NC\,induct} - \iota\desc 0</m>. This is an initial
             family, its initial point being 1. But it does not have connexity. If
-            <m>R = (\times_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m> and <m>S = (\times_{\mathrm{c}} \nu) \fieldlim (\mathrm{NC\,induct} - \iota\desc\Lambda)</m>, <m>\breve{R} \mathbin{|} S</m> is the
+            <m>R = (\times_{\mathrm{c}} \mu) \fieldlim (\mathrm{NC\,induct} - \iota\desc 0)</m> and <m>S = (\times_{\mathrm{c}} \nu) \fieldlim (\mathrm{NC\,induct} - \iota\desc0)</m><fn xml:id="part-6-section-b-corrected-1">The original prints <m>\Lambda</m>, an apparent misprint. The same is said of <m>R</m> just before, and the family excludes 0.</fn>, <m>\breve{R} \mathbin{|} S</m> is the
             operation of multiplying by <m>\nu</m> and dividing by <m>\mu</m>, with its field confined to
             inductive cardinals other than 0. If <m>\nu</m> is prime to <m>\mu</m>, this relation has only
             multiples of <m>\mu</m> in its converse domain and only multiples of <m>\nu</m> in its domain.
@@ -412,8 +412,7 @@
             <md>
                 <mrow>M\,(\rho/\sigma)\,N \,.\equiv .\, \dot{\exists}!\, M^\sigma \mathbin{\dot{\cap}} N^\rho \,.\equiv .\, \mathrm{rep}_\kappa\desc M^\sigma = \mathrm{rep}_\kappa\desc N^\rho,</mrow>
             </md>
-            <!-- "R, T" so printed (zoomed), though the formula has R and S; kept as printed. -->
-            while if <m>R</m>, <m>T</m> are members of <m>\kappa</m>,
+            while if <m>R</m>, <m>S</m> are members<fn xml:id="part-6-section-b-corrected-2">The original prints <m>T</m>, an apparent misprint. The formula that follows has <m>R</m> and <m>S</m>.</fn> of <m>\kappa</m>,
             <md>
                 <mrow>R\,(\rho/\sigma)\,S \,.\equiv .\, R^\sigma = S^\rho.</mrow>
             </md>

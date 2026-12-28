@@ -586,7 +586,7 @@
         <md>
             <mrow xml:id="star-263-41">\text{*263·41.}\quad \vdash :\, P \in \omega \,.\supset .\, P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma = P \fieldlim \pmsemi \overrightarrow{P_*} \pmsemi P</mrow>
         </md>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-263-corrected-1">The original prints <m>v</m>, an apparent misprint. There is no <m>v</m> here; the next line has <m>y</m>.</fn>
         <!-- Between "Q = P limited to alpha" and "R = ..." the page (PDF 163) prints two dots, the lower one faint, like a colon; transcribed as a colon. -->
         <!-- In the third line from the end the page prints "x ≠ v" (italic v, clearly), where y is expected; kept as printed. -->
         <md>
@@ -596,7 +596,7 @@
             <mrow>\text{[*263·402]}</mrow>
             <mrow>\equiv .\, (\exists x, y) \,.\, x, y \in C\desc P \,.\, \overrightarrow{P_*}\desc x \subset \overrightarrow{P_*}\desc y \,.\, \overrightarrow{P_*}\desc x \neq \overrightarrow{P_*}\desc y \,.\, Q = P \fieldlim \overrightarrow{P_*}\desc x \,.\, R = P \fieldlim \overrightarrow{P_*}\desc y \,.</mrow>
             <mrow>\text{[*200·391]}</mrow>
-            <mrow>\qquad \equiv .\, (\exists x, y) \,.\, x, y \in C\desc P \,.\, \overrightarrow{P_*}\desc x \subset \overrightarrow{P_*}\desc y \,.\, x \neq v \,.\, Q = P \fieldlim \overrightarrow{P_*}\desc x \,.\, R = P \fieldlim \overrightarrow{P_*}\desc y \,.</mrow>
+            <mrow>\qquad \equiv .\, (\exists x, y) \,.\, x, y \in C\desc P \,.\, \overrightarrow{P_*}\desc x \subset \overrightarrow{P_*}\desc y \,.\, x \neq y \,.\, Q = P \fieldlim \overrightarrow{P_*}\desc x \,.\, R = P \fieldlim \overrightarrow{P_*}\desc y \,.</mrow>
             <mrow>\text{[*204·32.*90·12]}</mrow>
             <mrow>\qquad \equiv .\, (\exists x, y) \,.\, x P_* y \,.\, x \neq y \,.\, \overrightarrow{P_*}\desc x \subset \overrightarrow{P_*}\desc y \,.\, Q = P \fieldlim \overrightarrow{P_*}\desc x \,.\, R = P \fieldlim \overrightarrow{P_*}\desc y \,.</mrow>
             <!-- page 150 (PDF 164) -->
@@ -865,10 +865,9 @@
         </md>
         <md>
             <mrow>\vdash .\, (2) \,.\, \mathrm{Transp} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \subset \overrightarrow{B}\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \tag{3}</mrow>
-        </md>
-        <!-- As printed on PDF 167: inside the parentheses of step (4) the sign is an inclusion sign, where a sign of sum might be expected; kept as printed. -->
+        </md><fn xml:id="star-263-corrected-2">The original prints <m>\subset</m> in the sign inside the parentheses, an apparent misprint. The right side has it.</fn>
         <md>
-            <mrow>\vdash .\, (3) \,.\, \text{*93·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc(\iota\desc B\desc P \subset \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \subset \iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \tag{4}</mrow>
+            <mrow>\vdash .\, (3) \,.\, \text{*93·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc(\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \subset \iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \tag{4}</mrow>
         </md>
         <md>
             <mrow>\vdash .\, (1) \,.\, (4) \,.\, \text{*211·41} \,.\supset \vdash :\, \mathrm{Hp} \,. \amp \supset .\, \iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \in \mathrm{D}\desc(P_\epsilon \mathbin{\dot{\cap}} I) \,. \tag{5}</mrow>
@@ -1114,12 +1113,12 @@
         </md>
         <md>
             <mrow>\vdash .\, \text{*166·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \times Q \in -\iota\desc\Lambda \tag{2}</mrow>
-        </md>
+        </md><fn xml:id="star-263-corrected-3">The original prints <m>P_1</m> in the last term, an apparent misprint. The next line has it.</fn>
         <!-- As printed on PDF 169: the first line after "*263·642·643 . *261·24" ends with the converse domain of (P_1 × Q)_1, with a subscript 1 on P inside the parentheses; the next line has (P × Q)_1.  Kept as printed. -->
         <!-- A speck to the right of the subscript in step (3) on PDF 169 is not part of the text. -->
         <md>
             <mrow>\vdash .\, \text{*263·642·643} \,.\, \text{*261·24} \,.\supset</mrow>
-            <mrow>\vdash :\, \mathrm{Hp} \,. \amp \supset .\, (C\desc P \times \convdom\desc Q_1) \cup (B\desc Q) \downarrow\pdesc\convdom\desc P_1 \subset \convdom\desc(P_1 \times Q)_1 \,.</mrow>
+            <mrow>\vdash :\, \mathrm{Hp} \,. \amp \supset .\, (C\desc P \times \convdom\desc Q_1) \cup (B\desc Q) \downarrow\pdesc\convdom\desc P_1 \subset \convdom\desc(P \times Q)_1 \,.</mrow>
             <mrow>\text{[*263·49]}\qquad \amp \supset .\, (C\desc P \times \convdom\desc Q) \cup (B\desc Q) \downarrow\pdesc\convdom\desc P \subset \convdom\desc(P \times Q)_1 \,.</mrow>
             <mrow>\text{[*166·12·16]}\qquad \amp \supset .\, C\desc(P \times Q) - \overrightarrow{B}\desc(P \times Q) \subset \convdom\desc(P \times Q)_1 \,.</mrow>
             <mrow>\text{[*93·101.*201·63]}\qquad \amp \supset .\, \convdom\desc(P \times Q) = \convdom\desc(P \times Q)_1 \tag{3}</mrow>

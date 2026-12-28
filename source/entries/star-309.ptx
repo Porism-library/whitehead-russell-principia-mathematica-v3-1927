@@ -11,7 +11,7 @@
     <!-- (italic s), as in star-305; cardinal \times_{\mathrm{c}}, -_{\mathrm{c}}; "|Cnv" is \mathbin{|}\mathrm{Cnv}, as in star-307; -->
     <!-- the union of relations is the dotted cup \mathbin{\dot{\cup}}, the union of classes (*309·17) the plain \cup; the null -->
     <!-- relation is \dot{\Lambda}; the dotted existence sign is \dot{\exists}!; the struck sign of identity is \neq; "less than" -->
-    <!-- is \lt_r, \lt_g; the hook before t_11'mu, t_00'mu is \restriction. -->
+    <!-- is \lt_r, \lt_g; the sign before t_11'mu, t_00'mu (barbs at top and foot) is \fieldlim. -->
 
     <!-- Original: italic heading "Summary of *309." -->
     <paragraphs xml:id="star-309-summary">
@@ -685,7 +685,7 @@
         <title>*309·5</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_g \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H_g \,.\supset .\, (X \times_g Y) \restriction t_{00}\desc\mu \in C\desc H_g</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat}_g \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in C\desc H_g \,.\supset .\, (X \times_g Y) \fieldlim t_{00}\desc\mu \in C\desc H_g</mrow>
                 <mrow>\amp [\text{*309·14·141·142·143} \,.\, \text{*305·26}]</mrow>
             </md>
         </p>
@@ -696,7 +696,7 @@
         <title>*309·51</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in C\desc H_g \,.\supset .\, (X \times_g Y) \restriction t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*309·5}]</mrow>
+                <mrow>\vdash :\, X, Y \in C\desc H_g \,.\supset .\, (X \times_g Y) \fieldlim t_{00}\desc C\pdesc C\desc X \in C\desc H_g \qquad [\text{*309·5}]</mrow>
             </md>
         </p>
     </paragraphs>

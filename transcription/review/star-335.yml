@@ -1,3 +1,13 @@
 entry: star-335
-decisions: []
+decisions:
+  - pdf_page: 404
+    where: 'p. 390, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overleftarrow{\dot{s}\desc\kappa\partial}\desc a \tag{3}'
+    corrected: '\overleftarrow{\dot{s}\desc\kappa_\partial}\desc a \tag{3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) reported no findings, and my own check of PDF pages 404-406 against the transcription found nothing new to fix; the file is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

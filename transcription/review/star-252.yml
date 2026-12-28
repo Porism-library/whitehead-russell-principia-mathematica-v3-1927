@@ -1,3 +1,13 @@
 entry: star-252
-decisions: []
+decisions:
+  - pdf_page: 45
+    where: 'p. 31, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda = \iota\desc\dot{\Lambda} \,.</mrow>'
+    corrected: '\lambda = \iota\desc\Lambda \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) raised no findings for PDF pages 41-45. A spot check of PDF page 44 against the scan found the transcription in agreement, so the entry is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

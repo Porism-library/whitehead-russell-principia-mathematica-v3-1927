@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page does set this ∂ at full size on the line after κ, while the second arrowed term and the summary copy of *334·01 (PDF 397) set it as a subscript. This is a slipped piece of type, not a different sign: 'κ∂' on the line means nothing in the book's notation, so writing \\kappa\\partial would make a meaningless term. The subscript reading is the only one that makes sense, and the XML comment before *334·01 already records what the page shows. No change."
+  - pdf_page: 399
+    where: 'p. 385, the first condition after the sign of equivalence'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv :\, \alpha \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, (\exists T)'
+    corrected: '\equiv :\, a \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, (\exists T)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 399
+    where: 'p. 385, the first condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv :\, \alpha \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, R'
+    corrected: '\equiv :\, a \in s\desc\convdom\pdesc\kappa :\, R, S \in \kappa_\partial \,.\supset_{R,S} .\, R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 398
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'any member <m>s\desc\convdom'
+    corrected: 'any member of <m>s\desc\convdom'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One reviewer finding, a low-confidence note about a ∂ that slipped onto the line in the formal *334·01 (PDF 399). I checked it on the page: the slip is there, but the file already keeps the only sensible reading (κ_∂) and has a comment recording the slip, so I rejected it and left the transcription as it was."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

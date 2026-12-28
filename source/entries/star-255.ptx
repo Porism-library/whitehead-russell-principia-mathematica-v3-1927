@@ -670,10 +670,9 @@
     <!-- Original: *255·176 -->
     <paragraphs xml:id="star-255-176">
         <title>*255·176</title>
-        <p>
-            <!-- The page prints "Nr'C'P_s" at the end, with a single inverted comma after Nr (600 dpi); kept as printed. -->
+        <p><fn xml:id="star-255-corrected-1">The original prints one inverted comma after Nr in the last term, an apparent typo. It is the class of the relation-numbers of the members of <m>C\desc P_\varsigma</m>.</fn>
             <md>
-                <mrow>\amp \vdash :.\, \dot{\exists}!\, P \,.\supset :\, \mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P \,.\equiv .\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\desc C\desc P_\varsigma</mrow>
+                <mrow>\amp \vdash :.\, \dot{\exists}!\, P \,.\supset :\, \mathrm{Nr}\desc Q \ordleq \mathrm{Nr}\desc P \,.\equiv .\, P \in \Omega \,.\, \mathrm{Nr}\desc Q \in \mathrm{Nr}\pdesc C\desc P_\varsigma</mrow>
                 <mrow>\amp [\text{*213·158} \,.\, \text{*255·175}]</mrow>
             </md>
         </p>
@@ -688,9 +687,8 @@
             </md>
         </p>
         <p>
-            <!-- The page prints a dot over the sign of existence in "∃̇! Cl'β ∩ Nc'α" (600 dpi); kept as printed. -->
             This proposition has no analogue in cardinals, because it depends upon
-            <xref ref="star-254-4" text="custom">*254·4</xref>. In cardinals, if <m>\mathrm{Cl}\desc\alpha \cap \mathrm{Nc}\desc\beta = \Lambda</m>, it does not follow that <m>\dot{\exists}!\, \mathrm{Cl}\desc\beta \cap \mathrm{Nc}\desc\alpha</m>,
+            <xref ref="star-254-4" text="custom">*254·4</xref>. In cardinals, if <m>\mathrm{Cl}\desc\alpha \cap \mathrm{Nc}\desc\beta = \Lambda</m>, it does not follow that <m>\exists!\, \mathrm{Cl}\desc\beta \cap \mathrm{Nc}\desc\alpha</m><fn xml:id="star-255-corrected-2">The original prints a dot over the sign of existence, an apparent typo. What exists here is a class, not a relation.</fn>,
             so that <m>\mathrm{Nc}\desc\alpha</m> may be neither less than, nor equal to, nor greater than <m>\mathrm{Nc}\desc\beta</m>.
         </p>
     </paragraphs>
@@ -958,10 +956,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Line (1): the page prints "ν +̇ 1̇ ≠ ν" (600 dpi), where ν +̇ ϖ might be expected; kept as printed. -->
+            <em>Dem.</em><fn xml:id="star-255-corrected-3">The original prints <m>\dot{1}</m> in the last formula, an apparent misprint. The hypothesis is about <m>\varpi</m>, and (3) needs it.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*253·44} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \dot{1} \neq \nu \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*253·44} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \varpi \neq \nu \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*255·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \nu \dot{+} \varpi \ordgeq \nu \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*255·141} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \varpi \gtrdot \nu \tag{3}</mrow>
                 <mrow>\amp \vdash .\, \text{*255·141} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \nu \dot{+} \varpi \gtrdot \nu \,.\supset .\, \nu \dot{+} \varpi \neq \mathrm{smor}\pdesc\nu \,.</mrow>
@@ -1214,10 +1211,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Line (1): the page prints "μ = 0" without the subscript r (600 dpi); kept as printed. -->
+            <em>Dem.</em><fn xml:id="star-255-corrected-4">The original prints 0 without the subscript <m>r</m> in the last formula, an apparent misprint. <m>\mu</m> is an ordinal.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*255·53} \,.\, \mathrm{Transp} \,.\, \text{*255·281} \,.\supset \vdash :\, 2_r \gtrdot \mu \,.\equiv .\, \mu = 0 \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*255·53} \,.\, \mathrm{Transp} \,.\, \text{*255·281} \,.\supset \vdash :\, 2_r \gtrdot \mu \,.\equiv .\, \mu = 0_r \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*255·105} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -1422,10 +1418,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Line (1): the page prints the turned E (∃!) before B'P̆ (600 dpi), where *255·572 has E!; kept as printed. -->
+            <em>Dem.</em><fn xml:id="star-255-corrected-5">The original prints the sign <m>\exists</m> in the last formula, an apparent misprint. Proposition *255·572, which is used, has it.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*204·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \exists!\, B\desc\breve{P} \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*204·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*255·572} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
@@ -1563,13 +1558,13 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-255-corrected-6">The original prints 1 without a dot in the last formula, an apparent typo. The other side has it.</fn>
             <!-- The substitution "Q, P over P, Q" after *255·6 is written as a fraction.  Line (2): the second 1 is printed -->
             <!-- without its dot (600 dpi; "1 +̇ Nr'Q"); kept as printed.  A stray mark in the right margin beside the last line. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*255·6} \frac{Q, P}{P, Q} \,.\, \text{*255·103} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Nr}\desc P \lessdot \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \lessdot \dot{1} \dot{+} \mathrm{Nr}\desc Q \tag{1}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·108} \,.\supset \vdash :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \ordleq 1 \dot{+} \mathrm{Nr}\desc Q \tag{2}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, \text{*255·108} \,.\supset \vdash :\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.\supset .\, \dot{1} \dot{+} \mathrm{Nr}\desc P \ordleq \dot{1} \dot{+} \mathrm{Nr}\desc Q \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, \mathrm{Transp} \,.\, \text{*251·142} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \dot{1} \dot{+} \mathrm{Nr}\desc P, \dot{1} \dot{+} \mathrm{Nr}\desc Q \in \mathrm{NO} \,.\sim(\dot{1} \dot{+} \mathrm{Nr}\desc P \ordleq \dot{1} \dot{+} \mathrm{Nr}\desc Q) \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nr}\desc P, \mathrm{Nr}\desc Q \in \mathrm{NO} \,.\sim(\mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q) \tag{3}</mrow>
@@ -1761,12 +1756,11 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-255-corrected-7">The original prints the sign for ordinals, with a dot in the last formula, an apparent typo. It stands between cardinals.</fn>
             <!-- First line: a stray mark under the P of "Nr'P".  Second line: the sign between Nc'C'P and Nc'C'Q is printed -->
-            <!-- with the dot of the ordinal sign (600 dpi), where *255·711 has the plain cardinal sign; kept as printed. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*255·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.</mrow>
-                <mrow>\amp [\text{*255·711}] \qquad \supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nc}\desc C\desc P \ordleq \mathrm{Nc}\desc C\desc Q \,.</mrow>
+                <mrow>\amp [\text{*255·711}] \qquad \supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q \,.</mrow>
                 <mrow>\amp [\text{*152·7}] \qquad\quad \supset .\, C\pdesc\alpha \leqslant C\pdesc\beta :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

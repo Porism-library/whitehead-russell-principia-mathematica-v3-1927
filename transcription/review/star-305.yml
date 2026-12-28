@@ -1,3 +1,31 @@
 entry: star-305
-decisions: []
+decisions:
+  - pdf_page: 299
+    where: 'p. 285, the first formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R\,(\mu/\nu \times_{\mathrm{c}} \rho/\sigma)\, S'
+    corrected: 'R\,(\mu/\nu \times_s \rho/\sigma)\, S'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 299
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'whence <m>\mu/\nu \times_{\mathrm{c}} \rho/\sigma'
+    corrected: 'whence <m>\mu/\nu \times_s \rho/\sigma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 288, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\xi/\eta \times_{\mathrm{c}} \mathrm{Cnv}\desc(\mu/\nu) \tag{2}'
+    corrected: '\xi/\eta \times_s \mathrm{Cnv}\desc(\mu/\nu) \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) compared all six pages (PDF 297-302) with the scan and reported no findings; there was nothing to settle and the transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

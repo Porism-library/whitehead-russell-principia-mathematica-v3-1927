@@ -398,10 +398,9 @@
         </md>
     </p>
 
-    <!-- As printed on PDF 137: the statement ends with a reversed D of P equal to a reversed D of P, with no subscript 1 on the second P (step (6) has it). -->
-    <p>
+    <p><fn xml:id="star-261-corrected-1">The original prints <m>P</m> in the last term, an apparent misprint. Step (6) of the proof has it.</fn>
         <md>
-            <mrow xml:id="star-261-22">\text{*261·22.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,induct} \,.\supset .\, P = P_{\mathrm{fn}} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\, \convdom\desc P = \convdom\desc P</mrow>
+            <mrow xml:id="star-261-22">\text{*261·22.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,induct} \,.\supset .\, P = P_{\mathrm{fn}} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\, \convdom\desc P = \convdom\desc P_1</mrow>
         </md>
         <em>Dem.</em>
         <md>
@@ -483,10 +482,9 @@
         </md>
     </p>
 
-    <!-- As printed on PDF 138: in the condition for a regression both B's are of the converse (E! B'P-breve . ~E! B'P-breve). -->
     <p>
         When <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a progression;
-        when <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a regression
+        when <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc P</m>, <m>P</m> is a regression<fn xml:id="star-261-corrected-2">The original prints <m>\breve{P}</m>, as in the term before, an apparent misprint. A regression has a last term and no first; as printed the condition contradicts itself.</fn>
         (<em>i.e.</em> the converse of a progression); and when
         <md>
             <mrow>P = P_{\mathrm{fn}} \,.\sim \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P},</mrow>
@@ -602,12 +600,11 @@
         <!-- The point of "*120·213" in step (3) is faint on PDF 139; read as printed elsewhere. -->
         <md>
             <mrow>\vdash .\, \text{*120·213} \,.\supset \vdash .\, 1 \subset \mathrm{Cls\,induct} \tag{3}</mrow>
-        </md>
-        <!-- As printed on PDF 139: the last two lines have no "1 ∪" before C'' (the enunciation has it). -->
+        </md><fn xml:id="star-261-corrected-3">The original prints the right side without <m>1 \cup</m> in the right side, an apparent misprint. The statement has it.</fn><fn xml:id="star-261-corrected-4">The original prints the right side without <m>1 \cup</m> in the right side, an apparent misprint. The statement has it.</fn>
         <md>
             <mrow>\vdash .\, (1) \,.\, (2) \,.\, (3) \,.\supset</mrow>
-            <mrow>\vdash .\, \mathrm{Cls\,induct} \amp = C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\}</mrow>
-            <mrow>\text{[*250·121]}\qquad \amp = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+            <mrow>\vdash .\, \mathrm{Cls\,induct} \amp = 1 \cup C\pdesc\hat{P}\,\{P \in \mathrm{Ser} :\, \alpha \subset C\desc P \,.\, \exists!\, \alpha \,.\supset_\alpha .\, \mathrm{E}!\, \mathrm{min}_P\desc\alpha \,.\, \mathrm{E}!\, \mathrm{max}_P\desc\alpha\}</mrow>
+            <mrow>\text{[*250·121]}\qquad \amp = 1 \cup C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
         </md>
     </p>
     <!-- page 126 (PDF 140) -->

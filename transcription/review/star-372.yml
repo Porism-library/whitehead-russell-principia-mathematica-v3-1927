@@ -1,3 +1,22 @@
 entry: star-372
-decisions: []
+decisions:
+  - pdf_page: 485
+    where: 'p. 471'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \in K \mathbin{|} \pdesc\kappa_\partial'
+    corrected: 'R \in K_\kappa \mathbin{|} \pdesc\kappa_\partial'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 487
+    where: 'p. 473, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q \in \nu_\kappa :.\supset'
+    corrected: 'Q \in (2\sigma)_\kappa :.\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF 484-488 symbol by symbol and reported no findings; the printed oddities (K without subscript in *372·12, 'Q ∈ ν_κ' in the *372·3 Dem., the doubled stop after 'important') are already kept as printed with comments. Nothing to decide and no change to the transcription."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

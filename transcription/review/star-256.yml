@@ -1,3 +1,13 @@
 entry: star-256
-decisions: []
+decisions:
+  - pdf_page: 92
+    where: 'p. 78, the third couple'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1_r \downarrow 2_r \,.\, N \in \dot{1}'
+    corrected: '1_s \downarrow 2_r \,.\, N \in \dot{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked PDF pages 87-94 and reported no findings, so there was nothing to settle and the transcription is left unchanged. No independent check against the scan was made beyond the review."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

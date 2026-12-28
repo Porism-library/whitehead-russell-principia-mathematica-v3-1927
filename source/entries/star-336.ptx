@@ -799,9 +799,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-336-corrected-1">The original prints <m>336·41</m> in the reference, an apparent misprint. The formula is that of *336·43.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*336·41} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a = \mathrm{init}\desc\kappa \,.\supset .\, U_\kappa = \kappa \upharpoonleft \breve{A}_a \pmsemi \dot{s}\desc\kappa_\partial \tag{1}</mrow>
+                <mrow>\amp \vdash .\, \text{*336·43} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a = \mathrm{init}\desc\kappa \,.\supset .\, U_\kappa = \kappa \upharpoonleft \breve{A}_a \pmsemi \dot{s}\desc\kappa_\partial \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*336·21} \,.\supset \vdash :\, \mathrm{Hp} \,.\, a = \mathrm{init}\desc\kappa \,.\supset .\, \kappa \upharpoonleft \breve{A}_a \in 1 \to 1 \,.\, \convdom\desc(\kappa \upharpoonleft \breve{A}_a) = s\desc\convdom\pdesc\kappa \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\, \text{*334·19} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
@@ -1031,14 +1031,14 @@
         </p>
         <!-- Last line: "(1 ." lacks its closing bracket on the page (PDF 416, zoomed); kept as printed. -->
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-336-corrected-2">The original prints no closing parenthesis after 1 in the first reference, an apparent typo.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*330·612} \,.\supset \vdash :\, \mathrm{Hp} \,.\, L, M, N \in \kappa_\iota \,.\supset .\, \exists!\, \convdom\desc L \cap \convdom\desc M \cap \convdom\desc N \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*336·371} \,.\supset \vdash :\, \mathrm{Hp} \,.\, LV_\kappa M \,.\, MV_\kappa N \,.\, a \in \convdom\desc L \cap \convdom\desc M \cap \convdom\desc N \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad (L\desc a)\,(\dot{s}\desc\kappa_\partial)\,(M\desc a) \,.\, (M\desc a)\,(\dot{s}\desc\kappa_\partial)\,(N\desc a) \,.</mrow>
                 <mrow>\amp [\text{*334·14}] \qquad\qquad\qquad\qquad\qquad \supset .\, (L\desc a)\,(\dot{s}\desc\kappa_\partial)\,(N\desc a) \,.</mrow>
                 <mrow>\amp [(\text{*336·01})] \qquad\qquad\qquad\qquad\quad \supset .\, LV_\kappa N \tag{2}</mrow>
-                <mrow>\amp \vdash .\, (1 \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>
     </paragraphs>

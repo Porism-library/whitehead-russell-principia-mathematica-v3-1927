@@ -1,3 +1,13 @@
 entry: star-250
-decisions: []
+decisions:
+  - pdf_page: 25
+    where: 'p. 11, the second line of step (3)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\exists z) \,.\, yPz \,.\, z\breve{P}_1y'
+    corrected: '(\exists z) \,.\, xP^2z \,.\, z\breve{P}_1y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 18-31 and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

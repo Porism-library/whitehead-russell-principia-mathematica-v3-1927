@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints '{*41·11]', and the transcription had mended it to '[*41·11]'. It is now kept as printed ('\\{\\text{*41·11}]'), and the comment is updated to say so."
+  - pdf_page: 460
+    where: 'p. 446, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\sigma \times_{\mathrm{c}} \tau)^2'
+    corrected: '(\sigma +_{\mathrm{c}} \tau)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 462
+    where: 'p. 448, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'X_\kappa\desc R \neq Y_\kappa\desc R :\supset'
+    corrected: 'X_\kappa\desc R \neq X_\kappa\desc S :\supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed: two mismatched reference brackets (in *356·12 and *356·52) had been set right silently. They are now kept as printed, with comments."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

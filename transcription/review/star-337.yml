@@ -1,3 +1,22 @@
 entry: star-337
-decisions: []
+decisions:
+  - pdf_page: 417
+    where: 'p. 403, the sign over $R$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\kappa_\partial \cap \breve{R}\,\{'
+    corrected: '\kappa_\partial \cap \hat{R}\,\{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 419
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\exists R) \,.\, R \in \kappa \,.\, (R^\nu\desc a)\, Px</mrow>'
+    corrected: '(\exists R) \,.\, R \in \kappa_\partial \,.\, (R^\nu\desc a)\, Px</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for *337 (PDF 417-420), and a spot check of PDF 417 against the transcription found nothing to add, so the entry is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,40 @@
 entry: star-261
-decisions: []
+decisions:
+  - pdf_page: 137
+    where: 'p. 123, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\convdom\desc P = \convdom\desc P</mrow>'
+    corrected: '\convdom\desc P = \convdom\desc P_1</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 138
+    where: 'p. 124, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a regression'
+    corrected: '\mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc P</m>, <m>P</m> is a regression'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 125, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\vdash .\, \mathrm{Cls\,induct} \amp = C\pdesc\hat{P}'
+    corrected: '<mrow>\vdash .\, \mathrm{Cls\,induct} \amp = 1 \cup C\pdesc\hat{P}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 125, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp = C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}'
+    corrected: '\amp = 1 \cup C\pdesc(\Omega \cap \mathrm{Cnv}\pdesc\Omega) \,.\supset \vdash .\, \mathrm{Prop}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 132-144 and reported no findings. I added none of my own and did not change the transcription."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

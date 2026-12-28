@@ -72,7 +72,7 @@
             </md>
             <!-- page 284 (PDF 298) -->
             <md>
-                <mrow>\text{*305·25.}\quad \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\text{*305·25.}\quad \vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
             </md>
         </p>
 
@@ -80,7 +80,7 @@
             Thus a product of two ratios which both exist in a given type exists in
             the next type, <em>i.e.</em>
             <md>
-                <mrow>\text{*305·26.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\text{*305·26.}\quad \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
             </md>
         </p>
 
@@ -200,12 +200,12 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-305-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the first formula, an apparent misprint. It is the product of ratios.</fn>
             <!-- As printed: the second line has "μ/ν ×_c ρ/σ", with the subscript c of the cardinal product, not the s of -->
             <!-- the product of ratios (600 dpi).  A speck by the σ of that line is not part of the formula. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*305·1·132} \,.\supset</mrow>
-                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, R\,(\mu/\nu \times_{\mathrm{c}} \rho/\sigma)\, S \,.\equiv :</mrow>
+                <mrow>\amp \vdash ::\, \mathrm{Hp} \,.\supset :.\, R\,(\mu/\nu \times_s \rho/\sigma)\, S \,.\equiv :</mrow>
                 <mrow>\amp \qquad (\exists \mu', \nu', \rho', \sigma') \,.\, \mu', \nu', \rho', \sigma' \in \mathrm{NC\,ind} \,.\, \mu/\nu = \mu'/\nu' \,.\, \rho/\sigma = \rho'/\sigma' \,.\, \nu' \neq 0 \,.\, \sigma' \neq 0 :</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R\,\{(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma)\}\, S \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*303·181} \,.\, \text{*302·36} \,.\, \text{*120·512} \,.\supset</mrow>
@@ -216,8 +216,7 @@
         <p>
             The condition <m>\mu \neq 0 \,.\, \rho \neq 0</m> is required in the above proposition because if,
             <em>e.g.</em> <m>\mu = 0 \,.\, \rho \in \mathrm{NC\,infin}</m>, we shall have (if <m>\nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0</m>) <m>\mu/\nu = 0_q \,.\, \rho/\sigma = \dot{\Lambda}</m>,
-            <!-- As printed: "μ/ν ×_c ρ/σ", with the subscript c, not s (600 dpi). -->
-            whence <m>\mu/\nu \times_{\mathrm{c}} \rho/\sigma = \dot{\Lambda}</m>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>. If we assume <m>\mu, \rho \in \mathrm{NC\,ind}</m>,
+            whence <m>\mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</m><fn xml:id="star-305-corrected-2">The original prints <m>\times_{\mathrm{c}}</m>, an apparent misprint. It is the product of ratios.</fn>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>. If we assume <m>\mu, \rho \in \mathrm{NC\,ind}</m>,
             it is not necessary to assume <m>\mu \neq 0 \,.\, \rho \neq 0</m>. This is stated in <xref ref="star-305-142" text="custom">*305·142</xref>.
         </p>
     </paragraphs>
@@ -452,7 +451,7 @@
         <title>*305·25</title>
         <p>
             <md>
-                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\vdash :\, \mu, \nu, \rho, \sigma \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu \times_s \rho/\sigma) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
             </md>
         </p>
         <p>
@@ -469,7 +468,7 @@
         <title>*305·26</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in \mathrm{Rat\,def} \,.\supset .\, (X \times_s Y) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
                 <mrow>\amp [\text{*305·25} \,.\, \text{*304·28}]</mrow>
             </md>
         </p>
@@ -480,7 +479,7 @@
         <title>*305·27</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H</mrow>
+                <mrow>\amp \vdash :\, X, Y \in \mathrm{Rat} - \iota\desc 0_q \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \fieldlim t_{00}\desc\mu \in C\desc H</mrow>
                 <mrow>\amp [\text{*305·26} \,.\, \text{*303·721}]</mrow>
             </md>
         </p>
@@ -491,7 +490,7 @@
         <title>*305·28</title>
         <p>
             <md>
-                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \restriction t_{00}\desc\mu \in C\desc H' \quad [\text{*305·27·22}]</mrow>
+                <mrow>\vdash :\, X, Y \in \mathrm{Rat} \,.\supset .\, (\exists \mu) \,.\, (X \times_s Y) \fieldlim t_{00}\desc\mu \in C\desc H' \quad [\text{*305·27·22}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -530,7 +529,7 @@
         <p>
             <!-- A speck before the bracket of the second line; not part of the formula. -->
             <md>
-                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \restriction t_{11}\desc\nu \in C\desc H</mrow>
+                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in C\desc H \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \fieldlim t_{11}\desc\nu \in C\desc H</mrow>
                 <mrow>\amp [\text{*305·301} \,.\, \text{*304·53}]</mrow>
             </md>
         </p>
@@ -541,7 +540,7 @@
         <title>*305·32</title>
         <p>
             <md>
-                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \restriction t_{11}\desc\mu, Y \restriction t_{11}\desc\mu \in C\desc H' \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \restriction t_{11}\desc\nu \in C\desc H'</mrow>
+                <mrow>\amp \vdash :\, (\exists \mu) \,.\, X \fieldlim t_{11}\desc\mu, Y \fieldlim t_{11}\desc\mu \in C\desc H' \,.\equiv .\, (\exists \nu) \,.\, (X \times_s Y) \fieldlim t_{11}\desc\nu \in C\desc H'</mrow>
                 <mrow>\amp [\text{*305·3} \,.\, \text{*304·52}]</mrow>
             </md>
         </p>
@@ -615,7 +614,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-305-corrected-3">The original prints <m>\times_{\mathrm{c}}</m> in the right side, an apparent misprint. It is the product of ratios.</fn>
             <!-- A speck after the comma that follows ν in the second line, and one over the 5 of "*305·142" at the head of PDF 302; -->
             <!-- neither is part of the formula. -->
             <!-- As printed: line (2) has "ξ/η ×_c Cnv‘(μ/ν)", with the subscript c, not s (600 dpi). -->
@@ -628,7 +627,7 @@
                 <mrow>\amp \qquad \mu/\nu \times_s \rho/\sigma = \xi/\eta \,.\equiv .\, (\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = \xi/\eta \,.</mrow>
                 <mrow>\amp [\text{*303·38}] \qquad\qquad\qquad \equiv .\, \mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \eta = \nu \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \xi \,.</mrow>
                 <mrow>\amp [\text{*303·38}] \qquad\qquad\qquad \equiv .\, \rho/\sigma = (\nu \times_{\mathrm{c}} \xi)/(\mu \times_{\mathrm{c}} \eta)</mrow>
-                <mrow>\amp [\text{*305·142} \,.\, \text{*303·13}] \qquad\qquad = \xi/\eta \times_{\mathrm{c}} \mathrm{Cnv}\desc(\mu/\nu) \tag{2}</mrow>
+                <mrow>\amp [\text{*305·142} \,.\, \text{*303·13}] \qquad\qquad = \xi/\eta \times_s \mathrm{Cnv}\desc(\mu/\nu) \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (2) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
         </p>

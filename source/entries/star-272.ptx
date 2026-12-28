@@ -481,7 +481,7 @@
             <mrow xml:id="star-272-41">\amp \text{*272·41.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.</mrow>
             <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset .\, y(\breve{T})_{QP}x</mrow>
         </md>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-272-corrected-1">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint. The variable is <m>w</m>.</fn><fn xml:id="star-272-corrected-2">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint. The variable is <m>w</m>.</fn>
         <md>
             <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :</mrow>
             <mrow>\amp \qquad\qquad z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, yQ(\breve{T}\desc z) :.</mrow>
@@ -489,8 +489,8 @@
             <mrow>\amp \qquad\qquad z \in \mathrm{D}\desc T - \iota\desc x - \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc z \neq y \,.\sim \{(\breve{T}\desc z)Qy\} :.</mrow>
             <mrow>\amp [\mathrm{Transp}] \qquad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, z \in \mathrm{D}\desc T - \iota\desc x \,.\supset_z :\, zPx \,.\equiv .\, (\breve{T}\desc z)Qy :.</mrow>
             <mrow>\amp [\text{*204·1}] \qquad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, z \in \mathrm{D}\desc T \,.\supset_z :\, zPx \,.\equiv .\, (\breve{T}\desc z)\, Qy :.</mrow>
-            <mrow>\amp [\text{*72·243}] \quad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, (T\desc w)\, Px \,.\equiv_z .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
-            <mrow>\amp [\text{*71·362}] \quad \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, (T\desc w)\, Px \,.\equiv_z .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
+            <mrow>\amp [\text{*72·243}] \quad \supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :.\, (T\desc w)\, Px \,.\equiv_w .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
+            <mrow>\amp [\text{*71·362}] \quad \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, (T\desc w)\, Px \,.\equiv_w .\, w \in \convdom\desc T \,.\, wQy :.</mrow>
             <mrow>\amp [\text{*14·21} \,.\, \text{*33·43}] \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, w \in \convdom\desc T \,.\supset_w :\, (T\desc w)\, Px \,.\equiv .\, wQy :.</mrow>
             <mrow>\amp [\text{*204·3}] \qquad \supset :.\, y \in C\desc Q \,.\, x = T\desc y :.\, w \in \convdom\desc T \cap \overrightarrow{Q}\desc y \,.\supset_w .\, T\desc wPx :</mrow>
             <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad w \in \convdom\desc T \cap \overleftarrow{Q}\desc y \,.\supset_w .\, xP(T\desc w) :.</mrow>
@@ -518,14 +518,14 @@
             <mrow>\amp \qquad\qquad \convdom\desc T \subset \mathrm{D}\desc Q \cap \convdom\desc Q \,.\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \,.\, \mathrm{D}\desc T \in \mathrm{Cls\,induct} \,.\supset .</mrow>
             <mrow>\amp \qquad\qquad \mathrm{D}\desc T_{PQ} = C\desc P \,.\, \convdom\desc T_{PQ} = C\desc Q</mrow>
         </md>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-272-corrected-3">The original prints no sign of implication before the second assertion sign in the first line, an apparent typo. The sign stands in every other line of the kind.</fn>
         <!-- In the third line the page prints "⊢ . (2) .  ⊢ : Hp" with no implication sign before the -->
         <!-- second assertion sign; kept as printed.  A speck over the point after the first ⊢ of the -->
         <!-- last line; not part of the text. -->
         <md>
             <mrow>\amp \vdash .\, \text{*272·34} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{D}\desc T_{PQ} = C\desc P \tag{1}</mrow>
             <mrow>\amp \vdash .\, \text{*150·36} \,.\supset \vdash .\, T \pmsemi Q = T \pmsemi Q \fieldlim \convdom\desc T \,.\, \breve{T} \pmsemi P = \breve{T} \pmsemi P \fieldlim \mathrm{D}\desc T \tag{2}</mrow>
-            <mrow>\amp \vdash .\, (2) \,. \qquad\qquad \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \fieldlim \convdom\desc T \,.</mrow>
+            <mrow>\amp \vdash .\, (2) \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \fieldlim \mathrm{D}\desc T = T \pmsemi Q \fieldlim \convdom\desc T \,.</mrow>
             <mrow>\amp [\text{*151·25}] \qquad\qquad\qquad\qquad\qquad \supset .\, Q \fieldlim \convdom\desc T = \breve{T} \pmsemi P \fieldlim \mathrm{D}\desc T</mrow>
             <mrow>\amp [(2)] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \breve{T} \pmsemi P \tag{3}</mrow>
             <mrow>\amp \vdash .\, \text{*120·214} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \convdom\desc T \in \mathrm{Cls\,induct} \tag{4}</mrow>

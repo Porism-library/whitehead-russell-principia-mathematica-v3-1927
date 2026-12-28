@@ -720,10 +720,9 @@
     <!-- Original: *254·243 -->
     <paragraphs xml:id="star-254-243">
         <title>*254·243</title>
-        <p>
-            <!-- "T ∈ P smor S": printed without the bar over smor (600-dpi zoom), unlike *254·242 and ·244; kept as printed. -->
+        <p><fn xml:id="star-254-corrected-1">The original prints smor without a bar in the third condition, an apparent typo. <m>T</m> is a correlator, as in the propositions around it.</fn>
             <md>
-                <mrow>\vdash :\, Q \in \Omega \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, T \in P \mathrel{\mathrm{smor}} S \,.\, S'Q_\varsigma S \,.\supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S'</mrow>
+                <mrow>\vdash :\, Q \in \Omega \,.\, S \in \mathrm{D}\desc Q_\varsigma \,.\, T \in P \mathrel{\overline{\mathrm{smor}}} S \,.\, S'Q_\varsigma S \,.\supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S'</mrow>
             </md>
         </p>
         <p>
@@ -745,7 +744,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-254-corrected-2">The original prints no subscript after the last bracket in the last term, an apparent typo. The next line needs it.</fn>
             <!-- Line (7): printed "D'(T;S)" with no subscript after the bracket (600-dpi zoom); kept as printed. -->
             <!-- Line (9): the s of the subscript sm is broken (it looks like "am"); read sm. -->
             <md>
@@ -755,7 +754,7 @@
                 <mrow>\amp \vdash .\, (1) \,.\, (3) \,.\, \text{*254·22} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, T \pmsemi S' = P_{\mathrm{sm}}\desc S' \tag{4}</mrow>
                 <mrow>\amp \vdash .\, \text{*151·11} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, R = T \pmsemi S \,. \tag{5}</mrow>
                 <mrow>\amp [(2)] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, T \pmsemi S \in \mathrm{D}\desc P_\varsigma \tag{6}</mrow>
-                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*254·11} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, T \pmsemi S' \in \mathrm{D}\desc(T \pmsemi S) \tag{7}</mrow>
+                <mrow>\amp \vdash .\, (1) \,.\, (5) \,.\, \text{*254·11} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, T \pmsemi S' \in \mathrm{D}\desc(T \pmsemi S)_\varsigma \tag{7}</mrow>
                 <mrow>\amp \vdash .\, (6) \,.\, (7) \,.\, \text{*213·244} \,.\supset \vdash :\, \mathrm{Hp}\,(1) \,.\supset .\, (T \pmsemi S')\, P_\varsigma\, (T \pmsemi S) \tag{8}</mrow>
                 <mrow>\amp \vdash .\, (5) \,. \qquad\qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, T \pmsemi S = P_{\mathrm{sm}}\desc S \tag{9}</mrow>
                 <mrow>\amp \vdash .\, (9) \,.\, (4) \,.\, (8) \,.\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -1096,15 +1095,15 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-254-corrected-3">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn><fn xml:id="star-254-corrected-4">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn>
             <!-- Lines (3) and (4): printed "P ∈ ꓷ'P_sm" (600-dpi zoom), kept as printed; see the notes. -->
             <!-- Last line: a speck beside the point after the final assertion sign. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*254·2} \,. \qquad\qquad\quad \supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*254·181} \,. \qquad\quad\;\; \supset \vdash :\, Q \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{less}} Q) \tag{2}</mrow>
                 <mrow>\amp \vdash .\, \text{*253·421} \,. \qquad\quad\;\; \supset \vdash :\, Q \in \Omega \,.\, R \in \mathrm{D}\desc Q_\varsigma \,.\, P \mathrel{\mathrm{smor}} R \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) :</mrow>
-                <mrow>\amp [\text{*254·11}] \qquad\qquad\quad\; \supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) \tag{3}</mrow>
-                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*254·4} \,.\supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc P_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{4}</mrow>
+                <mrow>\amp [\text{*254·11}] \qquad\qquad\quad\; \supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, \sim(P \mathrel{\mathrm{smor}} Q) \tag{3}</mrow>
+                <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\, \text{*254·4} \,.\supset \vdash :\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.\supset .\, P \mathrel{\mathrm{less}} Q \tag{4}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, (4) \,. \qquad\quad\;\; \supset \vdash :\, P \mathrel{\mathrm{less}} Q \,.\equiv .\, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} \,.</mrow>
                 <mrow>\amp [\text{*254·1}] \qquad\qquad\qquad\qquad\qquad\qquad\qquad\; \equiv .\, P, Q \in \Omega \,.\, P \in \convdom\desc Q_{\mathrm{sm}} :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
@@ -1431,10 +1430,9 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- First line: printed "R ∈ D'R_s" (600-dpi zoom), kept as printed; see the notes. -->
+            <em>Dem.</em><fn xml:id="star-254-corrected-5">The original prints <m>R_\varsigma</m> in the last term, an apparent misprint. <m>R</m> is a proper section of <m>P</m>.</fn>
             <md>
-                <mrow>\amp \vdash .\, \text{*254·41} \,.\supset \vdash :.\, Q \mathrel{\mathrm{less}} P \,.\supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc R_\varsigma :</mrow>
+                <mrow>\amp \vdash .\, \text{*254·41} \,.\supset \vdash :.\, Q \mathrel{\mathrm{less}} P \,.\supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc P_\varsigma :</mrow>
                 <mrow>\amp [\text{*213·18}] \supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*254·54} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>

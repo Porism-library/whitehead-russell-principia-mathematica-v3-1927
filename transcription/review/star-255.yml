@@ -7,4 +7,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page shows a small point between P and Q ('P. Q ∈ Ω'). It is most likely a comma that lost its tail in printing: a point there means nothing in the notation, and *255·75 on PDF 86 prints 'P, Q ∈ Ω'. Since reading it as a comma changes neither the mathematics nor the sense, the faint-mark rule settles it. The transcription already reads a comma and has a comment saying what the page shows, so nothing changes. Shell commands were blocked in this session, so I could not use ./scan zoom; I checked the full 150 dpi page image."
+  - pdf_page: 77
+    where: 'p. 63, the last term'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Nr}\desc Q \in \mathrm{Nr}\desc C\desc P_\varsigma'
+    corrected: '\mathrm{Nr}\desc Q \in \mathrm{Nr}\pdesc C\desc P_\varsigma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 77
+    where: 'p. 63'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>\dot{\exists}!\, \mathrm{Cl}\desc\beta \cap'
+    corrected: '<m>\exists!\, \mathrm{Cl}\desc\beta \cap'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 79
+    where: 'p. 65, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varpi \neq 0_r \,.\supset .\, \nu \dot{+} \dot{1} \neq \nu \tag{1}'
+    corrected: '\varpi \neq 0_r \,.\supset .\, \nu \dot{+} \varpi \neq \nu \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 80
+    where: 'p. 66, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv .\, \mu = 0 \tag{1}'
+    corrected: '\equiv .\, \mu = 0_r \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 82
+    where: 'p. 68, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\exists!\, B\desc\breve{P} \tag{1}'
+    corrected: '\mathrm{E}!\, B\desc\breve{P} \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 84
+    where: 'p. 70, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ordleq 1 \dot{+} \mathrm{Nr}\desc Q \tag{2}'
+    corrected: '\ordleq \dot{1} \dot{+} \mathrm{Nr}\desc Q \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 72, the last formula'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Nc}\desc C\desc P \ordleq \mathrm{Nc}\desc C\desc Q \,.</mrow>'
+    corrected: '\mathrm{Nc}\desc C\desc P \leqslant \mathrm{Nc}\desc C\desc Q \,.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding, a point between P and Q in the summary's restatement of *255·75, is rejected: it is a broken comma, and the transcription already reads it as a comma with a comment saying what the page shows. The entry is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

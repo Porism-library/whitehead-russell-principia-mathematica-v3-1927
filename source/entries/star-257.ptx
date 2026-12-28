@@ -318,19 +318,18 @@
             <md>
                 <mrow>\breve{R}\desc z \in Q_{Rx}\pdesc\mu.</mrow>
             </md>
-            Hence
+            Hence<fn xml:id="star-257-corrected-1">The original prints <m>(Q \ast R)</m> in the right side, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-2">The original prints <m>(Q \ast R)</m> in the left side, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <!-- "Hence", "Also obviously", "Hence putting", "we have" are each set at the left margin on the line of the display. -->
-            <!-- "(Q*R)'x" (twice here, once in the definition of rho) is as printed, where (R*Q)'x is expected. -->
             <md>
-                <mrow>\breve{R}\pdesc\{(Q \ast R)\desc x \cap Q\pdesc\mu\} \subset (Q \ast R)\desc x \cap Q\pdesc\mu.</mrow>
+                <mrow>\breve{R}\pdesc\{(R \ast Q)\desc x \cap Q\pdesc\mu\} \subset (R \ast Q)\desc x \cap Q\pdesc\mu.</mrow>
             </md>
             Also obviously
             <md>
                 <mrow>\breve{R}\pdesc\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
             </md>
-            Hence putting
+            Hence putting<fn xml:id="star-257-corrected-3">The original prints <m>(Q \ast R)</m>, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <md>
-                <mrow>\rho = (Q \ast R)\desc x \cap (Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu),</mrow>
+                <mrow>\rho = (R \ast Q)\desc x \cap (Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu),</mrow>
             </md>
             we have
             <md>
@@ -358,9 +357,8 @@
         <p>
             On the other hand, if <m>\exists!\, \alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, then <m>\alpha \cap Q\pdesc\mu</m>, if it exists, does not
             affect the value of the limit of <m>\alpha</m>, which is the limit of <m>\alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, which is
-            obviously contained in <m>\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>. Hence <m>\delta_Q\desc\mu \subset \mu</m>. Hence <m>\mu</m> is transfinitely
+            obviously contained in <m>\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>. Hence <m>\delta_Q\desc\rho \subset \rho</m>.<fn xml:id="star-257-corrected-4">The original prints <m>\mu \subset \mu</m>, an apparent misprint. It is <m>\rho</m> whose derivative is to be contained in it.</fn> Hence <m>\rho</m> is transfinitely<fn xml:id="star-257-corrected-5">The original prints <m>\mu</m>, an apparent misprint. The property was to be proved of <m>\rho</m>.</fn>
             hereditary, and we have
-            <!-- "δQ'μ ⊂ μ" and "Hence μ is" are as printed (600 dpi), where ρ is expected. -->
             <md>
                 <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\supset .\, (R \ast Q)\desc x \subset Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
             </md>
@@ -421,10 +419,9 @@
         </p>
 
         <p>
-            The first derivative of <m>Q_{Rx}</m> is <m>\delta_Q\desc(Q \ast R)\desc x</m>, and its last term, if any, is
-            <!-- "(Q*R)'x" (three times in this paragraph) is as printed, where (R*Q)'x is expected.  A stray mark in the right margin. -->
+            The first derivative of <m>Q_{Rx}</m> is <m>\delta_Q\desc(R \ast Q)\desc x</m>, and its last<fn xml:id="star-257-corrected-6">The original prints <m>(Q \ast R)</m>, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn> term, if any, is<fn xml:id="star-257-corrected-7">The original prints <m>(Q \ast R)</m> in the second expression, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-8">The original prints <m>(Q \ast R)</m> in the first expression, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <md>
-                <mrow>\breve{\iota}\desc\{(Q \ast R)\desc x - \mathrm{D}\desc R\}, \ \textit{i.e.}\ \mathrm{lt}_Q\desc\{(Q \ast R)\desc x \cap \mathrm{D}\desc R\}.</mrow>
+                <mrow>\breve{\iota}\desc\{(R \ast Q)\desc x - \mathrm{D}\desc R\}, \ \textit{i.e.}\ \mathrm{lt}_Q\desc\{(R \ast Q)\desc x \cap \mathrm{D}\desc R\}.</mrow>
             </md>
         </p>
 
@@ -642,7 +639,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
+            <em>Dem.</em><fn xml:id="star-257-corrected-9">The original prints <m>\mu</m> in the last formula, an apparent misprint. The statement has it.</fn>
             <!-- Last line: "y ∈ (R*Q)'μ" is as printed (600 dpi), where (R*Q)'x is expected. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*257·101} \,.\, \text{*10·1} \,.\, \text{*22·1} \,.\supset \vdash ::\, \mu \subset (R \ast Q)\desc x \,.\supset :.</mrow>
@@ -653,7 +650,7 @@
                 <mrow>\amp \vdash :.\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset :\, \mathrm{Hp} \,.\, \mu \subset \sigma \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in \sigma \tag{3}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, (3) \,.\supset \vdash ::\, \mathrm{Hp} \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset :.</mrow>
                 <mrow>\amp \qquad\qquad x \in \sigma \,.\, \breve{R}\pdesc\sigma \subset \sigma :\, \nu \subset \sigma \,.\, \exists!\, \nu \cap C\desc Q \,.\supset_\nu .\, \overrightarrow{\mathrm{lt}}_Q\desc\nu \subset \sigma :\supset .\, y \in \sigma \tag{4}</mrow>
-                <mrow>\amp \vdash .\, (4) \,.\, \text{*10·11·21} \,.\, \text{*257·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in (R \ast Q)\desc\mu :\supset \vdash .\, \mathrm{Prop}</mrow>
+                <mrow>\amp \vdash .\, (4) \,.\, \text{*10·11·21} \,.\, \text{*257·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\, y \mathrel{\mathrm{lt}_Q} \mu \,.\supset .\, y \in (R \ast Q)\desc x :\supset \vdash .\, \mathrm{Prop}</mrow>
             </md>
             <!-- A stray point after "Hp . ⊃ :." in step (2), and a stray mark after "(3)". -->
         </p>
@@ -928,10 +925,9 @@
     <!-- Original: *257·241 -->
     <paragraphs xml:id="star-257-241">
         <title>*257·241</title>
-        <p>
-            <!-- The second sign of inclusion ("Q_Rx''μ ⊂ (Q̆_Rx)*''...") is as printed (600 dpi), where ∪ is expected. -->
+        <p><fn xml:id="star-257-corrected-10">The original prints <m>\subset</m> in the right side, an apparent misprint. The class on the left is the sum of the same two.</fn>
             <md>
-                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, \breve{R}\pdesc\{Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu\} \subset Q_{Rx}\pdesc\mu \subset (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
+                <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, \breve{R}\pdesc\{Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu\} \subset Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
             </md>
         </p>
         <p>
@@ -1105,11 +1101,11 @@
     <!-- Original: *257·28 -->
     <paragraphs xml:id="star-257-28">
         <title>*257·28</title>
-        <p>
+        <p><fn xml:id="star-257-corrected-11">The original prints an arrow to the left over lt in the first equation, an apparent typo. Proposition *257·251, which is cited, has it.</fn>
             <!-- Second line: the arrow over the first lt_Q points to the left on the page (464 dpi); kept. -->
             <md>
                 <mrow>\amp \vdash :\, \mathrm{Hp}\,\text{*257·27} \,.\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, \mu \,.\, \overrightarrow{\mathrm{max}}_Q\desc\mu = \Lambda \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset .</mrow>
-                <mrow>\amp \qquad p\desc\overleftarrow{Q_{Rx}}\pdesc\mu = (\breve{Q}_{Rx})_*\pdesc\overleftarrow{\mathrm{lt}}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \qquad [\text{*257·251·27}]</mrow>
+                <mrow>\amp \qquad p\desc\overleftarrow{Q_{Rx}}\pdesc\mu = (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \,.\, Q_{Rx}\pdesc\mu = p\desc\overrightarrow{Q_{Rx}}\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \qquad [\text{*257·251·27}]</mrow>
             </md>
         </p>
     </paragraphs>
@@ -1227,11 +1223,10 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em>
-            <!-- Step (2): "seq_P" is as printed (600 dpi), where seq (Q_Rx) is expected.  A stray mark beside (3). -->
+            <em>Dem.</em><fn xml:id="star-257-corrected-12">The original prints seq with the subscript <m>P</m> in the last formula, an apparent misprint. The series is <m>Q_{Rx}</m>; there is no <m>P</m> here.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*257·291} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc R \,.\supset .\, Q_{Rx} \in \Omega \tag{1}</mrow>
-                <mrow>\amp \vdash .\, \text{*257·29} \,.\, \text{*206·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset .\, \mathrm{seq}_P\desc\Lambda = x \tag{2}</mrow>
+                <mrow>\amp \vdash .\, \text{*257·29} \,.\, \text{*206·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset .\, \mathrm{seq}\,(Q_{Rx})\desc\Lambda = x \tag{2}</mrow>
                 <mrow>\amp \vdash .\, (2) \,.\, \text{*257·33} \,.\supset</mrow>
                 <mrow>\amp \vdash :.\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset :\, \mu \subset (R \ast Q)\desc x \,.\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc\mu \,.\supset_\mu .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\mu :</mrow>
                 <mrow>\amp [\text{*257·29} \,.\, \text{*206·131}] \supset :\, \exists!\, p\desc\overleftarrow{Q_{Rx}}\pdesc(\mu \cap C\desc Q_{Rx}) \,.\supset_\mu .\, \mathrm{E}!\, \mathrm{seq}\,(Q_{Rx})\desc\mu :</mrow>

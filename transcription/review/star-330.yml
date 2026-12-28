@@ -1,3 +1,31 @@
 entry: star-330
-decisions: []
+decisions:
+  - pdf_page: 366
+    where: 'p. 352, the last formula'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\supset .\, \dot{\exists}!\, \mathrm{D}\desc(S \mathbin{|} T)'
+    corrected: '\supset .\, \exists!\, \mathrm{D}\desc(S \mathbin{|} T)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 372
+    where: 'p. 358, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\breve{P} \mathbin{|} Q)^{\rho +\; 1}\desc x \tag{2}'
+    corrected: '(\breve{P} \mathbin{|} Q)^{\rho +_{\mathrm{c}} 1}\desc x \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 359, the hypothesis'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc x = \breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc x \,.\, \mathrm{E}'
+    corrected: 'Q\desc\breve{P}^{\rho -_{\mathrm{c}} 1}\desc y = \breve{P}^{\rho -_{\mathrm{c}} 1}\desc Q\desc y \,.\, \mathrm{E}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings for pages 364-373, and I have nothing to add. The transcription is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
