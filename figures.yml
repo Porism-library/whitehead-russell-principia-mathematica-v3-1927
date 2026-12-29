@@ -1,0 +1,25 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 1
+settled: 1
+figures:
+  part-6-section-d-figure-1:
+    entry: part-6-section-d
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.819
+      redraw_ink_matched: 0.991
+      renderer: rsvg-convert
+    note: "The redraw matches the scan. The outer circle, the diameter running a little past the circle at I kappa, and the W path all match within a line width: W starts on the diameter at x about 415, crosses the diameter near K kappa, and ends in an arrowhead at about (412, 287), short of the diameter. The four arrowheads (about (384,157) pointing down, (106,194) up, (95,310) up, and the end arrow) sit where the scan's do and point the same way. The five labels match the text, and the annotations state "
