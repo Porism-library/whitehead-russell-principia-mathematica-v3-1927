@@ -157,7 +157,8 @@
         <!-- The page sets the figure, without number or caption, at the right of the lines above, beside the definition of W_kappa. -->
         <figure xml:id="part-6-section-d-figure-1">
             <caption/>
-            <image source="part-6-section-d-figure-1" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/part-6-section-d-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                     A circle drawn as a double ring, cut by a horizontal diameter. The left end of the diameter is labelled K sub kappa and
@@ -167,6 +168,53 @@
                     and then up and over through the upper semi-circle back towards I sub kappa, ending just short of it.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="part-6-section-d-figure-1-diagram">
+                    <diagram dimensions="(538,512)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,538,512)">
+                        <definition>Kpt=(56.5,260)</definition>
+                        <definition>Ipt=(448.8,260)</definition>
+                        <definition>S=(417,260)</definition>
+                        <definition>A1=(383,159)</definition>
+                        <definition>A2=(106,194)</definition>
+                        <definition>A3=(96,311)</definition>
+                        <definition>E=(412.5,287)</definition>
+
+                        <spline at="upper" points="(Kpt,(57.5,290),(63.5,320),(75,350),(93.8,380),(121.8,410),(152.2,430),(190,445.2),(245,452.5),(300,443.8),(340,426.2),(380,398.2),(410,366.2),(430,332.8),(440,307),(446.5,280),Ipt)" thickness="4" stroke="black"/>
+                        <spline at="lower" points="(Kpt,(58.2,240),(62.2,220),(68.5,200),(77.5,180),(88,160),(102.5,140),(120.5,120),(146.2,100),(183,80),(220,69.2),(260,65),(304,70),(334,80),(369,100),(394.5,120),(412.2,140),(424.5,160),(434.8,180),(441.2,200),(446,220),(448.8,240),Ipt)" thickness="4" stroke="black"/>
+                        <line at="diameter" endpoints="((55,260),(465,260))" thickness="4"/>
+
+                        <group at="W">
+                          <spline at="W-lower-1" points="(S,(414.5,230),(410,210),(403,190),(394,172),A1)" thickness="4" stroke="black" arrows="1"/>
+                          <spline at="W-lower-2" points="(A1,(366.8,140),(340.5,120),(300,103),(260,97.5),(230,100.8),(200,108.2),(174.8,120),(147.2,140),(128.5,160),(114.5,180),A2)" thickness="4" stroke="black" arrows="1"/>
+                          <spline at="W-left" points="(A2,(100.2,210),(94,230),(90.5,250),(90,265),(91.2,280),A3)" thickness="4" stroke="black" arrows="1"/>
+                          <spline at="W-upper" points="(A3,(99,320),(108.2,340),(120.8,360),(138.5,380),(166,400),(200,413),(243,420),(290,412),(323.2,400),(353,380),(374.8,360),(389.5,340),(400.2,320),(407,305),E)" thickness="4" stroke="black" arrows="1"/>
+                        </group>
+
+                        <label at="lab-K" anchor="(29,256)" alignment="c"><m>K_\kappa</m></label>
+                        <label at="lab-I" anchor="(493,257)" alignment="c"><m>I_\kappa</m></label>
+                        <label at="lab-kappa" anchor="(244,476)" alignment="c"><m>\kappa_\partial</m></label>
+                        <label at="lab-lower" anchor="(290,33)" alignment="c"><m>K_\kappa \mid \text{\unicode{x201C}}\kappa_\partial</m></label>
+                        <label at="lab-W" anchor="(370,302)" alignment="c"><m>W_\kappa</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A circle cut by a horizontal diameter, with K kappa at its left end and I kappa at its right end, and inside it an arrowed path W kappa going round from I kappa through the lower semi-circle, then the upper. Four parts.">
+                          <annotation ref="diameter" text="The horizontal diameter, from K kappa on the left to I kappa on the right. I kappa is at the origin, K kappa opposite the origin.">
+                            <annotation ref="pt-K" text="K kappa, the left end of the diameter, opposite the origin."><annotation ref="lab-K"/></annotation>
+                            <annotation ref="pt-I" text="I kappa, the right end of the diameter where it meets the circle, at the origin. The line runs a little past the circle there."><annotation ref="lab-I"/></annotation>
+                          </annotation>
+                          <annotation ref="upper" text="The upper semi-circle, labelled kappa sub partial above it. Including both ends it is kappa; not including the right-hand end, I kappa, it is kappa sub partial."><annotation ref="lab-kappa"/></annotation>
+                          <annotation ref="lower" text="The lower semi-circle, labelled K kappa relative product plural-descriptive kappa sub partial below it. Including I kappa but not K kappa it is that class; including both ends it is Cnv plural-descriptive kappa."><annotation ref="lab-lower"/></annotation>
+                          <annotation ref="W" text="The path W kappa, drawn inside the ring with arrows along it. It starts from I kappa, proceeds through the lower semi-circle to K kappa, then through the upper semi-circle, stopping just short of I kappa.">
+                            <annotation ref="lab-W"/>
+                            <annotation ref="W-lower-1" text="From the diameter near I kappa, down the right side, with an arrow pointing down."/>
+                            <annotation ref="W-lower-2" text="Round the bottom, from right to left, with an arrow on the left pointing up."/>
+                            <annotation ref="W-left" text="Up the left side past the diameter near K kappa, with an arrow pointing up."/>
+                            <annotation ref="W-upper" text="Over the top, from left to right, ending in an arrowhead just short of the diameter near I kappa."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
