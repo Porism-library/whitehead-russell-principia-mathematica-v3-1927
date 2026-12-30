@@ -86,7 +86,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-335-corrected-1">The original prints <m>\partial</m> on the line in the last term, an apparent misprint.</fn>
+            <em>Dem.</em><fn xml:id="star-335-corrected-1">The original prints <m>\partial</m> on the line in the last term, an apparent misprint for a subscript.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*41·43} \,.\, \text{*33·4} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{\dot{s}\desc\kappa_\partial}\desc a = \Lambda \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*331·23·22} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \overleftarrow{\dot{s}\desc\kappa}\desc a = \overleftarrow{\dot{s}\desc\kappa_\partial}\desc a \cup \iota\desc a \tag{2}</mrow>

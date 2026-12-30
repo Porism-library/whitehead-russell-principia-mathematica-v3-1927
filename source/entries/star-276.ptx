@@ -380,7 +380,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-276-corrected-1">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint. The statement and (1) are about <m>\lambda</m>.</fn><fn xml:id="star-276-corrected-2">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint. The statement and (1) are about <m>\lambda</m>.</fn>
+            <em>Dem.</em><fn xml:id="star-276-corrected-1">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint for <m>s\desc\lambda - p\desc\lambda</m>. The statement and (1) are about <m>\lambda</m>.</fn><fn xml:id="star-276-corrected-2">The original prints <m>s\desc\kappa - p\desc\kappa</m> in the last formula, an apparent misprint for <m>s\desc\lambda - p\desc\lambda</m>. The statement and (1) are about <m>\lambda</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*40·12·13} \,. \qquad \supset \vdash :.\, p\desc\lambda = s\desc\lambda \,.\supset :\, \alpha, \beta \in \lambda \,.\supset_{\alpha, \beta} .\, \alpha = \beta \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \mathrm{Transp} \,.\, \text{*40·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \exists!\, s\desc\lambda - p\desc\lambda \,.</mrow>

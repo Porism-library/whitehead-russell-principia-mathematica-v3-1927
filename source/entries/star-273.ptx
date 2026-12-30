@@ -419,7 +419,7 @@
         </md>
     </p>
 
-    <p><fn xml:id="star-273-corrected-1">The original prints <m>272·26</m> in the reference, an apparent misprint.</fn>
+    <p><fn xml:id="star-273-corrected-1">The original prints <m>272·26</m> in the reference, an apparent misprint for <m>273·26</m>.</fn>
         <md>
             <mrow xml:id="star-273-28">\amp \text{*273·28.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·26} \,.\supset .\, T_{RSPQ} \in 1 \to 1 \,.\, \mathrm{D}\desc T_{RSPQ} = C\desc P \,.\, P = T_{RSPQ} \pmsemi Q</mrow>
         </md>
@@ -522,7 +522,7 @@
         <md>
             <mrow xml:id="star-273-34">\amp \text{*273·34.}\quad \vdash :\, \mathrm{Hp}\ \text{*273·31} \,.\supset .\, y \in \convdom\desc T_{RSPQ}</mrow>
         </md>
-        <em>Dem.</em><fn xml:id="star-273-corrected-2">The original prints <m>SQP</m> in the last term, an apparent misprint. The function is <m>R_{SPQ}</m> everywhere else.</fn>
+        <em>Dem.</em><fn xml:id="star-273-corrected-2">The original prints <m>SQP</m> in the last term, an apparent misprint for <m>SPQ</m>. The function is <m>R_{SPQ}</m> everywhere else.</fn>
         <md>
             <mrow>\amp \vdash .\, \text{*273·31·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists U) \,.\, U \in (RS)_{PQ} \,.\, y \in \convdom\desc R_{SPQ}\desc U \,.</mrow>
             <mrow>\amp \text{[*90·16.(*273·03)]} \qquad \supset .\, (\exists W) \,.\, W \in (RS)_{PQ} \,.\, y \in \convdom\desc W \,.</mrow>

@@ -39,12 +39,12 @@
             <m>X \in C\desc H'</m>, is initial, serial, open, and submultipliable (<xref ref="star-359-21" text="custom">*359·21</xref>), assuming the
             axiom of infinity. The family consisting of generalized additions of positive
             ratios to generalized ratios is serial, open, and submultipliable, but not initial
-            (<xref ref="star-359-22" text="custom">*359·22</xref><fn xml:id="star-359-corrected-1">The original prints <q>*359·25</q>, an apparent typo. That proposition says it.</fn>).
+            (<xref ref="star-359-22" text="custom">*359·22</xref><fn xml:id="star-359-corrected-1">The original prints <q>*359·25</q>, an apparent typo for <q>*359·22</q>. That proposition says it.</fn>).
         </p>
 
         <p>
             The family consisting of multiplications of positive ratios not <m>0_q</m> by positive
-            ratios not <m>0_q</m> is open and connected, but not serial or submultipliable (<xref ref="star-359-23" text="custom">*359·23</xref><fn xml:id="star-359-corrected-2">The original prints <q>*359·22</q>, an apparent typo. That proposition says it.</fn>);
+            ratios not <m>0_q</m> is open and connected, but not serial or submultipliable (<xref ref="star-359-23" text="custom">*359·23</xref><fn xml:id="star-359-corrected-2">The original prints <q>*359·22</q>, an apparent typo for <q>*359·23</q>. That proposition says it.</fn>);
             if we confine the multipliers to ratios not less than <m>1/1</m>, the family becomes
             serial (<xref ref="star-359-25" text="custom">*359·25</xref>).
         </p>
@@ -169,7 +169,7 @@
     <!-- The enunciation ends "= H'" with no breve (PDF 468, zoomed), though *359·2 has the breve; kept as printed. -->
     <paragraphs xml:id="star-359-21">
         <title>*359·21</title>
-        <p><fn xml:id="star-359-corrected-3">The original prints <m>H'</m> without a breve in the last term, an apparent misprint. Proposition *359·2, of which this is a part, has it.</fn>
+        <p><fn xml:id="star-359-corrected-3">The original prints <m>H'</m> without a breve in the last term, an apparent misprint for <m>\breve{H}'</m>. Proposition *359·2, of which this is a part, has it.</fn>
             <md>
                 <mrow>\vdash :\, \mathrm{Hp}\, \text{*359·2} \,.\supset .\, \kappa \in \mathit{FM}\,\mathrm{init}\,\mathrm{sr}\,\mathrm{subm} \,.\, \dot{s}\desc\kappa_\partial = \breve{H}'</mrow>
             </md>

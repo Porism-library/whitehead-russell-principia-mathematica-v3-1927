@@ -426,7 +426,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-350-corrected-1">The original prints <m>\cap</m> without a dot in the sign after <m>L</m>, an apparent misprint. <m>L</m> is a relation.</fn><fn xml:id="star-350-corrected-2">The original prints <m>\cap</m> without a dot in the sign between <m>L</m> and <m>M^\mu</m>, an apparent misprint. The line above has the dot.</fn>
+            <em>Dem.</em><fn xml:id="star-350-corrected-1">The original prints <m>\cap</m> without a dot in the sign after <m>L</m>, an apparent misprint for <m>\mathbin{\dot{\cap}}</m>. <m>L</m> is a relation.</fn><fn xml:id="star-350-corrected-2">The original prints <m>\cap</m> without a dot in the sign between <m>L</m> and <m>M^\mu</m>, an apparent misprint. The line above has the dot.</fn>
             <md>
                 <mrow>&amp; \vdash.\,{*}350{\cdot}4\,.\supset\vdash{:}.\,\mathrm{Hp}\,.\supset{:}\,L[\{(\mu/1)\fieldlim\kappa_\iota\}\mid\{(\nu/1)\fieldlim\kappa_\iota\}]N\,.\,\equiv\,.</mrow>
                 <mrow>&amp; \qquad\qquad(\exists M)\,.\,L, M, N\in\kappa_\iota\,.\,\dot{\exists}!\,L\mathbin{\dot{\cap}}M^\mu\,.\,\dot{\exists}!\,M\mathbin{\dot{\cap}}N^\nu\,.</mrow>

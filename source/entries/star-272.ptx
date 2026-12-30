@@ -481,7 +481,7 @@
             <mrow xml:id="star-272-41">\amp \text{*272·41.}\quad \vdash :\, P, Q \in \mathrm{Ser} \,.\, T \in 1 \to 1 \,.\, \mathrm{D}\desc T \subset C\desc P \,.\, \convdom\desc T \subset C\desc Q \,.</mrow>
             <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \in \mathrm{D}\desc T \,.\, xT_{PQ}y \,.\supset .\, y(\breve{T})_{QP}x</mrow>
         </md>
-        <em>Dem.</em><fn xml:id="star-272-corrected-1">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint. The variable is <m>w</m>.</fn><fn xml:id="star-272-corrected-2">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint. The variable is <m>w</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-272-corrected-1">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint for <m>w</m>. The variable is <m>w</m>.</fn><fn xml:id="star-272-corrected-2">The original prints <m>z</m> in the subscript of the sign of equivalence, an apparent misprint for <m>w</m>. The variable is <m>w</m>.</fn>
         <md>
             <mrow>\amp \vdash .\, \text{*272·13} \,.\supset \vdash ::\, \mathrm{Hp} \,.\supset :.\, x \in C\desc P \,.\, y = \breve{T}\desc x :</mrow>
             <mrow>\amp \qquad\qquad z \in \mathrm{D}\desc T \cap \overrightarrow{P}\desc x \,.\supset_z .\, \breve{T}\desc zQy :\, z \in \mathrm{D}\desc T \cap \overleftarrow{P}\desc x \,.\supset_z .\, yQ(\breve{T}\desc z) :.</mrow>

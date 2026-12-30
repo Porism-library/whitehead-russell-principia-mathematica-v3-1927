@@ -744,7 +744,7 @@
     <!-- Original: *332·63 -->
     <paragraphs xml:id="star-332-63">
         <title>*332·63</title>
-        <p><fn xml:id="star-332-corrected-1">The original prints <m>k</m> in the last formula, an apparent misprint.</fn>
+        <p><fn xml:id="star-332-corrected-1">The original prints <m>k</m> in the last formula, an apparent misprint for <m>\kappa</m>.</fn>
             <md>
                 <mrow>\vdash :\, \mathrm{Hp}\, \text{*332·62} \,.\supset .\, \mathrm{rep}_\kappa\pdesc\mathrm{Pot}\desc P \subset \kappa_\iota</mrow>
             </md>
@@ -972,7 +972,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-332-corrected-2">The original prints nothing before the brace in the right side of the equation, an apparent typo. The statement has it.</fn>
+            <em>Dem.</em><fn xml:id="star-332-corrected-2">The original prints nothing before the brace in the right side of the equation, an apparent typo: <m>\mathrm{rep}_\kappa\desc</m> is missing. The statement has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*332·33} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^\nu = \mathrm{rep}_\kappa\desc\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad \mathrm{rep}_\kappa\desc(L \mathbin{|} M)^{\nu +_{\mathrm{c}} 1} = \mathrm{rep}_\kappa\desc[\{\mathrm{rep}_\kappa\desc(L \mathbin{|} M)\}^\nu \mathbin{|} \mathrm{rep}_\kappa\desc(L \mathbin{|} M)]</mrow>

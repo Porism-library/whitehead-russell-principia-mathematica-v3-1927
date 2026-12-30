@@ -200,7 +200,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-305-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the first formula, an apparent misprint. It is the product of ratios.</fn>
+            <em>Dem.</em><fn xml:id="star-305-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the first formula, an apparent misprint for <m>\times_s</m>. It is the product of ratios.</fn>
             <!-- As printed: the second line has "μ/ν ×_c ρ/σ", with the subscript c of the cardinal product, not the s of -->
             <!-- the product of ratios (600 dpi).  A speck by the σ of that line is not part of the formula. -->
             <md>
@@ -216,7 +216,7 @@
         <p>
             The condition <m>\mu \neq 0 \,.\, \rho \neq 0</m> is required in the above proposition because if,
             <em>e.g.</em> <m>\mu = 0 \,.\, \rho \in \mathrm{NC\,infin}</m>, we shall have (if <m>\nu, \sigma \in \mathrm{NC\,ind} - \iota\desc 0</m>) <m>\mu/\nu = 0_q \,.\, \rho/\sigma = \dot{\Lambda}</m>,
-            whence <m>\mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</m><fn xml:id="star-305-corrected-2">The original prints <m>\times_{\mathrm{c}}</m>, an apparent misprint. It is the product of ratios.</fn>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>. If we assume <m>\mu, \rho \in \mathrm{NC\,ind}</m>,
+            whence <m>\mu/\nu \times_s \rho/\sigma = \dot{\Lambda}</m><fn xml:id="star-305-corrected-2">The original prints <m>\times_{\mathrm{c}}</m>, an apparent misprint for <m>\times_s</m>. It is the product of ratios.</fn>, but <m>(\mu \times_{\mathrm{c}} \rho)/(\nu \times_{\mathrm{c}} \sigma) = 0_q</m>. If we assume <m>\mu, \rho \in \mathrm{NC\,ind}</m>,
             it is not necessary to assume <m>\mu \neq 0 \,.\, \rho \neq 0</m>. This is stated in <xref ref="star-305-142" text="custom">*305·142</xref>.
         </p>
     </paragraphs>
@@ -614,7 +614,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-305-corrected-3">The original prints <m>\times_{\mathrm{c}}</m> in the right side, an apparent misprint. It is the product of ratios.</fn>
+            <em>Dem.</em><fn xml:id="star-305-corrected-3">The original prints <m>\times_{\mathrm{c}}</m> in the right side, an apparent misprint for <m>\times_s</m>. It is the product of ratios.</fn>
             <!-- A speck after the comma that follows ν in the second line, and one over the 5 of "*305·142" at the head of PDF 302; -->
             <!-- neither is part of the formula. -->
             <!-- As printed: line (2) has "ξ/η ×_c Cnv‘(μ/ν)", with the subscript c, not s (600 dpi). -->

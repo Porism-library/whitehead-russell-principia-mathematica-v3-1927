@@ -92,7 +92,7 @@
     <!-- Original: *312·1 -->
     <paragraphs xml:id="star-312-1">
         <title>*312·1</title>
-        <p><fn xml:id="star-312-corrected-1">The original prints <m>311·01</m> in the reference, an apparent misprint. The definition used is *312·01.</fn>
+        <p><fn xml:id="star-312-corrected-1">The original prints <m>311·01</m> in the reference, an apparent misprint for <m>312·01</m>. The definition used is *312·01.</fn>
             <md>
                 <mrow>\amp \vdash :.\, X \in \mu \mathbin{-_p} \nu \,.\equiv :\, \mu, \nu \in C\desc\Theta_g :\, (\exists\lambda) :\, \lambda \in C\desc\Theta_g :</mrow>
                 <mrow>\amp \qquad\qquad \nu \mathbin{+_p} \lambda = \mu \,.\, X \in \lambda \,.\vee .\, \mu \mathbin{+_p} \lambda = \nu \,.\, X \in \mathbin{|}\mathrm{Cnv}\pdesc\lambda \qquad [(\text{*312·01})]</mrow>

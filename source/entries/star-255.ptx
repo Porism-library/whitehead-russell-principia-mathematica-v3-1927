@@ -956,7 +956,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-255-corrected-3">The original prints <m>\dot{1}</m> in the last formula, an apparent misprint. The hypothesis is about <m>\varpi</m>, and (3) needs it.</fn>
+            <em>Dem.</em><fn xml:id="star-255-corrected-3">The original prints <m>\dot{1}</m> in the last formula, an apparent misprint for <m>\varpi</m>. The hypothesis is about <m>\varpi</m>, and (3) needs it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*253·44} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, \varpi \neq 0_r \,.\supset .\, \nu \dot{+} \varpi \neq \nu \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*255·31} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, \nu \dot{+} \varpi \ordgeq \nu \tag{2}</mrow>
@@ -1211,7 +1211,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-255-corrected-4">The original prints 0 without the subscript <m>r</m> in the last formula, an apparent misprint. <m>\mu</m> is an ordinal.</fn>
+            <em>Dem.</em><fn xml:id="star-255-corrected-4">The original prints 0 without the subscript <m>r</m> in the last formula, an apparent misprint for 0_r. <m>\mu</m> is an ordinal.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*255·53} \,.\, \mathrm{Transp} \,.\, \text{*255·281} \,.\supset \vdash :\, 2_r \gtrdot \mu \,.\equiv .\, \mu = 0_r \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*255·105} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -1418,7 +1418,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-255-corrected-5">The original prints the sign <m>\exists</m> in the last formula, an apparent misprint. Proposition *255·572, which is used, has it.</fn>
+            <em>Dem.</em><fn xml:id="star-255-corrected-5">The original prints the sign <m>\exists</m> in the last formula, an apparent misprint for <m>\mathrm{E}</m>. Proposition *255·572, which is used, has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*204·483} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{E}!\, B\desc\breve{P} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*255·572} \,.\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -1558,7 +1558,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-255-corrected-6">The original prints 1 without a dot in the last formula, an apparent typo. The other side has it.</fn>
+            <em>Dem.</em><fn xml:id="star-255-corrected-6">The original prints 1 without a dot in the last formula, an apparent typo for \dot{1}. The other side has it.</fn>
             <!-- The substitution "Q, P over P, Q" after *255·6 is written as a fraction.  Line (2): the second 1 is printed -->
             <!-- without its dot (600 dpi; "1 +̇ Nr'Q"); kept as printed.  A stray mark in the right margin beside the last line. -->
             <md>
@@ -1756,7 +1756,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-255-corrected-7">The original prints the sign for ordinals, with a dot in the last formula, an apparent typo. It stands between cardinals.</fn>
+            <em>Dem.</em><fn xml:id="star-255-corrected-7">The original prints the sign for ordinals, with a dot in the last formula, an apparent typo for the sign <m>\leqslant</m>. It stands between cardinals.</fn>
             <!-- First line: a stray mark under the P of "Nr'P".  Second line: the sign between Nc'C'P and Nc'C'Q is printed -->
             <md>
                 <mrow>\amp \vdash .\, \text{*255·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, (\exists P, Q) \,.\, \alpha = \mathrm{N}_0\mathrm{r}\desc P \,.\, \beta = \mathrm{N}_0\mathrm{r}\desc Q \,.\, \mathrm{Nr}\desc P \ordleq \mathrm{Nr}\desc Q \,.</mrow>

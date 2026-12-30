@@ -374,7 +374,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-306-corrected-1">The original prints <m>\mu</m>, <m>\nu</m> and <m>\sigma</m> in the last three conditions, an apparent misprint. The denominators are <m>\mu</m>, <m>\rho</m> and <m>\tau</m>.</fn>
+            <em>Dem.</em><fn xml:id="star-306-corrected-1">The original prints <m>\mu</m>, <m>\nu</m> and <m>\sigma</m> in the last three conditions, an apparent misprint for <m>\mu</m>, <m>\rho</m> and <m>\tau</m>. The denominators are <m>\mu</m>, <m>\rho</m> and <m>\tau</m>.</fn>
             <!-- although the denominators are mu, rho, tau. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*306·14} \,.\supset \vdash :\, \lambda, \mu, \nu, \rho, \sigma, \tau \in \mathrm{NC\,ind} \,.\, \mu \neq 0 \,.\, \rho \neq 0 \,.\, \tau \neq 0 \,.\supset .</mrow>
@@ -567,14 +567,14 @@
     <!-- Original: *306·61 -->
     <paragraphs xml:id="star-306-61">
         <title>*306·61</title>
-        <p><fn xml:id="star-306-corrected-2">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
+        <p><fn xml:id="star-306-corrected-2">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint for <m>\fieldlim</m>. It limits a relation, as in the propositions that follow.</fn>
             <!-- where *306·63 to *306·67 and the prose above print the field-limiting sign (\fieldlim); checked on the zoom. -->
             <md>
                 <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-306-corrected-3">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
+            <em>Dem.</em><fn xml:id="star-306-corrected-3">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint for <m>\fieldlim</m>. It limits a relation, as in the propositions that follow.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*306·13·6} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mu/\nu +_{\mathrm{s}} \rho/\nu = (\mu +_{\mathrm{c}} \rho)/\nu \,.\, (\mu +_{\mathrm{c}} \rho) \cap t\desc\mu, \nu \cap t\desc\mu \in \mathrm{D}\desc U \cap \convdom\desc U \,.</mrow>
                 <mrow>\amp [\text{*303·71}] \qquad\qquad\quad \supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\nu) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} :\supset \vdash .\, \mathrm{Prop}</mrow>
@@ -585,7 +585,7 @@
     <!-- Original: *306·62 -->
     <paragraphs xml:id="star-306-62">
         <title>*306·62</title>
-        <p><fn xml:id="star-306-corrected-4">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint. It limits a relation, as in the propositions that follow.</fn>
+        <p><fn xml:id="star-306-corrected-4">The original prints <m>\cap</m> in the sign before <m>t_{00}\desc\mu</m>, an apparent misprint for <m>\fieldlim</m>. It limits a relation, as in the propositions that follow.</fn>
             <md>
                 <mrow>\vdash :\, \mu, \nu, \rho \in \mathrm{D}\desc U \cap \convdom\desc U \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\rho) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def}</mrow>
             </md>
@@ -681,7 +681,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-306-corrected-5">The original prints <m>\mu \gt \nu</m> in the second condition, an apparent misprint. The case <m>\nu \lt \mu</m> is (4).</fn>
+            <em>Dem.</em><fn xml:id="star-306-corrected-5">The original prints <m>\mu \gt \nu</m> in the second condition, an apparent misprint for <m>\mu \lt \nu</m>. The case <m>\nu \lt \mu</m> is (4).</fn>
             <!-- As printed: line (5) reads "Hp . mu > nu" (checked on the zoom), where the case "similar" to (4) would be nu > mu. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*306·62} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \nu = \mu \,.\supset .\, (\mu/\nu +_{\mathrm{s}} \rho/\sigma) \fieldlim t_{00}\desc\mu \in \mathrm{Rat\,def} \tag{1}</mrow>

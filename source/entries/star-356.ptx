@@ -425,7 +425,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-356-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the left side, an apparent misprint. The right side is the square of a sum.</fn>
+            <em>Dem.</em><fn xml:id="star-356-corrected-1">The original prints <m>\times_{\mathrm{c}}</m> in the left side, an apparent misprint for <m>+_{\mathrm{c}}</m>. The right side is the square of a sum.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*113·43·66} \,.\, \text{*116·34} \,.\supset \vdash .\, (\sigma +_{\mathrm{c}} \tau)^2 = \sigma^2 +_{\mathrm{c}} (2 \times_{\mathrm{c}} \sigma \times_{\mathrm{c}} \tau) +_{\mathrm{c}} \tau^2 \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*126·5} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, (\sigma +_{\mathrm{c}} \tau)^\nu \gt \sigma^\nu +_{\mathrm{c}} (\nu \times_{\mathrm{c}} \sigma^{\nu -_{\mathrm{c}} 1} \times_{\mathrm{c}} \tau) \,.\supset .</mrow>
@@ -599,7 +599,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-356-corrected-2">The original prints <m>Y_\kappa\desc R</m> in the last formula, an apparent misprint. The statement has it, and the line before proves it.</fn>
+            <em>Dem.</em><fn xml:id="star-356-corrected-2">The original prints <m>Y_\kappa\desc R</m> in the last formula, an apparent misprint for <m>X_\kappa\desc S</m>. The statement has it, and the line before proves it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*356·23} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \lambda \in C\desc\Theta \,.\, X = \dot{s}\desc\lambda \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\quad (\exists \rho, \sigma) \,.\, \rho, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \rho \gt \sigma \,.\, \{(\rho/\sigma) \fieldlim \kappa\desc R\}\, PS \,.</mrow>

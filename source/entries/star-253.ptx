@@ -358,7 +358,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-253-corrected-1">The original prints 1 without a dot in the last term, an apparent typo. The statement has it.</fn>
+            <em>Dem.</em><fn xml:id="star-253-corrected-1">The original prints 1 without a dot in the last term, an apparent typo for \dot{1}. The statement has it.</fn>
             <!-- Last line: the page prints the final 1 without the dot over it (600-dpi zoom), kept as printed. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*253·12·121} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \mathrm{Nr}\desc P_\varsigma = \mathrm{Nr}\desc P \fieldlim \pmsemi \overrightarrow{P} \pmsemi P \fieldlim \convdom\desc P \dot{+} \dot{1}</mrow>
@@ -418,7 +418,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-253-corrected-2">The original prints 1 without a dot in the last term, an apparent typo. The left side has it.</fn>
+            <em>Dem.</em><fn xml:id="star-253-corrected-2">The original prints 1 without a dot in the last term, an apparent typo for \dot{1}. The left side has it.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*181·33} \,.\supset \vdash :\, \mathrm{Nr}\desc P = \mathrm{Nr}\desc Q \,.\equiv .\, \mathrm{Nr}\desc P \dot{+} \dot{1} = \mathrm{Nr}\desc Q \dot{+} \dot{1} \tag{1}</mrow>
                 <mrow>\amp \vdash .\, (1) \,.\, \text{*253·21} \,.\supset</mrow>
@@ -784,7 +784,7 @@
         <title>*253·463</title>
         <!-- Second clause: the page prints "(P_s | D'P )" with a space and no subscript after the last P (600-dpi zoom); -->
         <!-- kept as printed (D'P_s is probably meant, cf. the first clause and *253·22). -->
-        <p><fn xml:id="star-253-corrected-3">The original prints <m>P</m> and a blank space in the second clause, an apparent misprint. The first clause has it.</fn>
+        <p><fn xml:id="star-253-corrected-3">The original prints <m>P</m> and a blank space in the second clause, an apparent misprint for <m>P_\varsigma</m>. The first clause has it.</fn>
             <md>
                 <mrow>\amp \vdash :\, P \in \Omega \,.\supset .</mrow>
                 <mrow>\amp \qquad\qquad \mathrm{Nr} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \mathrel{\mathrm{smor}} P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma \,.\, \mathrm{Nr} \pmsemi (P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma) \mathrel{\mathrm{smor}} P \fieldlim \convdom\desc P</mrow>
