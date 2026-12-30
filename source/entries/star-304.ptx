@@ -266,7 +266,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-304-corrected-1">The original prints an italic <m>u</m> in the second equation, an apparent misprint.</fn>
+            <em>Dem.</em><fn xml:id="star-304-corrected-1">The original prints an italic <m>u</m> in the second equation, an apparent misprint for <m>\mu</m>.</fn>
             <!-- As printed: "Y = (ρ/σ) ↾ t_11'u", with an italic u, not μ (checked at 600 dpi). -->
             <md>
                 <mrow>\amp \vdash .\, \text{*304·15} \,.\supset \vdash :\, XHY \,.\, YHZ \,.\supset .</mrow>

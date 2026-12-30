@@ -744,7 +744,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-254-corrected-2">The original prints no subscript after the last bracket in the last term, an apparent typo. The next line needs it.</fn>
+            <em>Dem.</em><fn xml:id="star-254-corrected-2">The original prints no subscript after the last bracket in the last term, an apparent typo: <m>\varsigma</m> is missing. The next line needs it.</fn>
             <!-- Line (7): printed "D'(T;S)" with no subscript after the bracket (600-dpi zoom); kept as printed. -->
             <!-- Line (9): the s of the subscript sm is broken (it looks like "am"); read sm. -->
             <md>
@@ -1095,7 +1095,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-254-corrected-3">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn><fn xml:id="star-254-corrected-4">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn>
+            <em>Dem.</em><fn xml:id="star-254-corrected-3">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint for <m>Q_{\mathrm{sm}}</m>. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn><fn xml:id="star-254-corrected-4">The original prints <m>P_{\mathrm{sm}}</m> in the second condition, an apparent misprint for <m>Q_{\mathrm{sm}}</m>. It is the case with <m>P</m> and <m>Q</m> exchanged, as the statement shows.</fn>
             <!-- Lines (3) and (4): printed "P ∈ ꓷ'P_sm" (600-dpi zoom), kept as printed; see the notes. -->
             <!-- Last line: a speck beside the point after the final assertion sign. -->
             <md>
@@ -1430,7 +1430,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-254-corrected-5">The original prints <m>R_\varsigma</m> in the last term, an apparent misprint. <m>R</m> is a proper section of <m>P</m>.</fn>
+            <em>Dem.</em><fn xml:id="star-254-corrected-5">The original prints <m>R_\varsigma</m> in the last term, an apparent misprint for <m>P_\varsigma</m>. <m>R</m> is a proper section of <m>P</m>.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*254·41} \,.\supset \vdash :.\, Q \mathrel{\mathrm{less}} P \,.\supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \in \mathrm{D}\desc P_\varsigma :</mrow>
                 <mrow>\amp [\text{*213·18}] \supset :\, P, Q \in \Omega :\, (\exists R) \,.\, R \mathrel{\mathrm{smor}} Q \,.\, R \mathrel{\dot{\subset}} P \,.\, \exists!\, C\desc P \cap p\desc\overleftarrow{P}\pdesc C\desc R \tag{1}</mrow>

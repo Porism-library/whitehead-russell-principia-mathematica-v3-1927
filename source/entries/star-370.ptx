@@ -414,7 +414,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-370-corrected-1">The original prints <m>K</m> without a subscript in the last formula, an apparent misprint.</fn>
+            <em>Dem.</em><fn xml:id="star-370-corrected-1">The original prints <m>K</m> without a subscript in the last formula, an apparent misprint for <m>K_\kappa</m>.</fn>
             <md>
                 <mrow>\vdash .\, \text{*370·22} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \breve{R} \in \kappa_\partial - \iota\desc K_\kappa \,. \amp \supset .\, \breve{R} \mathbin{|} K_\kappa \mathrel{\sim\in} \kappa \,.</mrow>
                 <mrow>[\text{*370·311} \,.\, \mathrm{Transp}] \qquad\qquad\qquad\qquad \amp \supset .\, R \mathrel{\sim\in} \kappa_\partial - \iota\desc K_\kappa \tag{1}</mrow>

@@ -318,7 +318,7 @@
             <md>
                 <mrow>\breve{R}\desc z \in Q_{Rx}\pdesc\mu.</mrow>
             </md>
-            Hence<fn xml:id="star-257-corrected-1">The original prints <m>(Q \ast R)</m> in the right side, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-2">The original prints <m>(Q \ast R)</m> in the left side, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
+            Hence<fn xml:id="star-257-corrected-1">The original prints <m>(Q \ast R)</m> in the right side, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-2">The original prints <m>(Q \ast R)</m> in the left side, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <!-- "Hence", "Also obviously", "Hence putting", "we have" are each set at the left margin on the line of the display. -->
             <md>
                 <mrow>\breve{R}\pdesc\{(R \ast Q)\desc x \cap Q\pdesc\mu\} \subset (R \ast Q)\desc x \cap Q\pdesc\mu.</mrow>
@@ -327,7 +327,7 @@
             <md>
                 <mrow>\breve{R}\pdesc\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu \subset \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
             </md>
-            Hence putting<fn xml:id="star-257-corrected-3">The original prints <m>(Q \ast R)</m>, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
+            Hence putting<fn xml:id="star-257-corrected-3">The original prints <m>(Q \ast R)</m>, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <md>
                 <mrow>\rho = (R \ast Q)\desc x \cap (Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu),</mrow>
             </md>
@@ -357,7 +357,7 @@
         <p>
             On the other hand, if <m>\exists!\, \alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, then <m>\alpha \cap Q\pdesc\mu</m>, if it exists, does not
             affect the value of the limit of <m>\alpha</m>, which is the limit of <m>\alpha \cap \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>, which is
-            obviously contained in <m>\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>. Hence <m>\delta_Q\desc\rho \subset \rho</m>.<fn xml:id="star-257-corrected-4">The original prints <m>\mu \subset \mu</m>, an apparent misprint. It is <m>\rho</m> whose derivative is to be contained in it.</fn> Hence <m>\rho</m> is transfinitely<fn xml:id="star-257-corrected-5">The original prints <m>\mu</m>, an apparent misprint. The property was to be proved of <m>\rho</m>.</fn>
+            obviously contained in <m>\breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</m>. Hence <m>\delta_Q\desc\rho \subset \rho</m>.<fn xml:id="star-257-corrected-4">The original prints <m>\mu \subset \mu</m>, an apparent misprint for <m>\rho \subset \rho</m>. It is <m>\rho</m> whose derivative is to be contained in it.</fn> Hence <m>\rho</m> is transfinitely<fn xml:id="star-257-corrected-5">The original prints <m>\mu</m>, an apparent misprint for <m>\rho</m>. The property was to be proved of <m>\rho</m>.</fn>
             hereditary, and we have
             <md>
                 <mrow>\mu \subset \sigma \,.\, \exists!\, \mu \,.\sim\exists!\, \overrightarrow{\mathrm{max}}_Q\desc\mu \,.\supset .\, (R \ast Q)\desc x \subset Q\pdesc\mu \cup \breve{Q}_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu.</mrow>
@@ -419,7 +419,7 @@
         </p>
 
         <p>
-            The first derivative of <m>Q_{Rx}</m> is <m>\delta_Q\desc(R \ast Q)\desc x</m>, and its last<fn xml:id="star-257-corrected-6">The original prints <m>(Q \ast R)</m>, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn> term, if any, is<fn xml:id="star-257-corrected-7">The original prints <m>(Q \ast R)</m> in the second expression, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-8">The original prints <m>(Q \ast R)</m> in the first expression, an apparent misprint. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
+            The first derivative of <m>Q_{Rx}</m> is <m>\delta_Q\desc(R \ast Q)\desc x</m>, and its last<fn xml:id="star-257-corrected-6">The original prints <m>(Q \ast R)</m>, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn> term, if any, is<fn xml:id="star-257-corrected-7">The original prints <m>(Q \ast R)</m> in the second expression, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn><fn xml:id="star-257-corrected-8">The original prints <m>(Q \ast R)</m> in the first expression, an apparent misprint for <m>(R \ast Q)</m>. The class under discussion is <m>(R \ast Q)\desc x</m>.</fn>
             <md>
                 <mrow>\breve{\iota}\desc\{(R \ast Q)\desc x - \mathrm{D}\desc R\}, \ \textit{i.e.}\ \mathrm{lt}_Q\desc\{(R \ast Q)\desc x \cap \mathrm{D}\desc R\}.</mrow>
             </md>
@@ -639,7 +639,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-257-corrected-9">The original prints <m>\mu</m> in the last formula, an apparent misprint. The statement has it.</fn>
+            <em>Dem.</em><fn xml:id="star-257-corrected-9">The original prints <m>\mu</m> in the last formula, an apparent misprint for <m>x</m>. The statement has it.</fn>
             <!-- Last line: "y ∈ (R*Q)'μ" is as printed (600 dpi), where (R*Q)'x is expected. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*257·101} \,.\, \text{*10·1} \,.\, \text{*22·1} \,.\supset \vdash ::\, \mu \subset (R \ast Q)\desc x \,.\supset :.</mrow>
@@ -925,7 +925,7 @@
     <!-- Original: *257·241 -->
     <paragraphs xml:id="star-257-241">
         <title>*257·241</title>
-        <p><fn xml:id="star-257-corrected-10">The original prints <m>\subset</m> in the right side, an apparent misprint. The class on the left is the sum of the same two.</fn>
+        <p><fn xml:id="star-257-corrected-10">The original prints <m>\subset</m> in the right side, an apparent misprint for <m>\cup</m>. The class on the left is the sum of the same two.</fn>
             <md>
                 <mrow>\vdash :\, \mathrm{Hp}\,\text{*257·24} \,.\supset .\, \breve{R}\pdesc\{Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu\} \subset Q_{Rx}\pdesc\mu \cup (\breve{Q}_{Rx})_*\pdesc\overrightarrow{\mathrm{lt}}_Q\desc\mu</mrow>
             </md>
@@ -1223,7 +1223,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-257-corrected-12">The original prints seq with the subscript <m>P</m> in the last formula, an apparent misprint. The series is <m>Q_{Rx}</m>; there is no <m>P</m> here.</fn>
+            <em>Dem.</em><fn xml:id="star-257-corrected-12">The original prints seq with the subscript <m>P</m> in the last formula, an apparent misprint for seq with the subscript <m>Q_{Rx}</m>. The series is <m>Q_{Rx}</m>; there is no <m>P</m> here.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*257·291} \,. \qquad\qquad \supset \vdash :\, \mathrm{Hp} \,.\, x \mathrel{\sim\in} \mathrm{D}\desc R \,.\supset .\, Q_{Rx} \in \Omega \tag{1}</mrow>
                 <mrow>\amp \vdash .\, \text{*257·29} \,.\, \text{*206·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\, x \in \mathrm{D}\desc R \,.\supset .\, \mathrm{seq}\,(Q_{Rx})\desc\Lambda = x \tag{2}</mrow>

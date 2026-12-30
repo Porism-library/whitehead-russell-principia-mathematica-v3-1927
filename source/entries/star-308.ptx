@@ -542,7 +542,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-308-corrected-1">The original prints <m>\mathbin{\dot{\cup}}</m> in the first bracket, an apparent misprint. The line above and the definition have it.</fn>
+            <em>Dem.</em><fn xml:id="star-308-corrected-1">The original prints <m>\mathbin{\dot{\cup}}</m> in the first bracket, an apparent misprint for <m>\mathbin{+_s}</m>. The line above and the definition have it.</fn>
             <!-- As printed (600 dpi): "(X|Cnv ∪̇ Y|Cnv)|Cnv" in the line hinted [*308·21], with the dotted cup where +_s is expected. -->
             <md>
                 <mrow>\amp \vdash .\, \text{*307·12} \,.\, \text{*34·26} \,.\, (\text{*308·02}) \,.\supset</mrow>
@@ -940,7 +940,7 @@
                 <mrow>\amp \vdash .\, \text{*308·24} \,.\supset \vdash :\, \mathrm{Hp} \,.\, \sigma/\tau \lt_r \lambda/\mu \,.\supset .</mrow>
                 <mrow>\amp (\lambda/\mu \mathbin{+_s} \nu/\rho) \mathbin{-_s} \sigma/\tau = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \,.</mrow>
                 <mrow>\amp (\lambda/\mu \mathbin{-_s} \sigma/\tau) \mathbin{+_s} \nu/\rho = \{(\lambda \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) -_{\mathrm{c}} (\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \sigma) +_{\mathrm{c}} (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \tau)\}/(\mu \times_{\mathrm{c}} \rho \times_{\mathrm{c}} \tau) \tag{1}</mrow>
-            </md><fn xml:id="star-308-corrected-3">The original prints <m>+_{\mathrm{c}}</m> in the hypothesis, an apparent misprint. It is the sum of ratios.</fn><fn xml:id="star-308-corrected-4">The original prints <m>(\mu \times_{\mathrm{c}} \tau) -_s (\lambda \times_{\mathrm{c}} \sigma)</m> in the numerator of the third line, an apparent misprint. The same difference is right in the proof of (3).</fn>
+            </md><fn xml:id="star-308-corrected-3">The original prints <m>+_{\mathrm{c}}</m> in the hypothesis, an apparent misprint for <m>\mathbin{+_s}</m>. It is the sum of ratios.</fn><fn xml:id="star-308-corrected-4">The original prints <m>(\mu \times_{\mathrm{c}} \tau) -_s (\lambda \times_{\mathrm{c}} \sigma)</m> in the numerator of the third line, an apparent misprint for <m>(\mu \times_{\mathrm{c}} \sigma) -_{\mathrm{c}} (\lambda \times_{\mathrm{c}} \tau)</m>. The same difference is right in the proof of (3).</fn>
             <!-- page 307 (PDF 321) -->
             <!-- As printed (600 dpi): the minus signs inside the braces of the second and fifth lines have no subscript; -->
             <!-- "(μ ×c τ) -s (λ ×c σ)" in the third line has an italic s; "λ/μ +c ν/ρ" in line (5) has a c. -->

@@ -508,7 +508,7 @@
     <!-- Original: *301·242 -->
     <paragraphs xml:id="star-301-242">
         <title>*301·242</title>
-        <p><fn xml:id="star-301-corrected-1">The original prints nothing after the last sign of addition in the last exponent, an apparent typo. The proof ends with it.</fn>
+        <p><fn xml:id="star-301-corrected-1">The original prints nothing after the last sign of addition in the last exponent, an apparent typo: <m>1</m> is missing. The proof ends with it.</fn>
             <md>
                 <mrow>\vdash :\, \sigma \in C\desc U \cap t^3\desc R \,.\, \mu \leqslant \sigma \,.\, \nu \lt \mu \,.\, R^\mu = R^\nu \,.\supset .\, R^\sigma \mathbin{|} R = R^{\sigma -_{\mathrm{c}} \mu +_{\mathrm{c}} \nu +_{\mathrm{c}}1}</mrow>
             </md>

@@ -267,7 +267,7 @@
     <!-- A dot stands in the margin before the first ⊢ of (2) (PDF 491); a speck, not transcribed. -->
     <paragraphs xml:id="star-373-16">
         <title>*373·16</title>
-        <p><fn xml:id="star-373-corrected-1">The original prints <m>\mu</m> in the subscript of the last sign of implication, an apparent misprint. The variable is <m>\rho</m>.</fn>
+        <p><fn xml:id="star-373-corrected-1">The original prints <m>\mu</m> in the subscript of the last sign of implication, an apparent misprint for <m>\rho</m>. The variable is <m>\rho</m>.</fn>
             <md>
                 <mrow>\amp \vdash :.\, \kappa \in \mathit{FM}\,\mathrm{cycl\,subm} \,.\, \nu \in \mathrm{NC\,ind} \,.\, Q = M_{2\kappa}{}^\nu\desc K_\kappa \,.\supset :</mrow>
                 <mrow>\amp \qquad\qquad\qquad\qquad\qquad Q^{2^{\nu+1}} = I_\kappa : \rho \lt 2^{\nu+1} \,.\, \rho \neq 0 \,.\supset_\rho .\, Q^\rho \neq I_\kappa</mrow>

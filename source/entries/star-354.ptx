@@ -367,7 +367,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-354-corrected-1">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-2">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-3">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
+            <em>Dem.</em><fn xml:id="star-354-corrected-1">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-2">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-3">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*336·1} \,.\supset \vdash :.\, \mathrm{Hp} \,.\supset :\, x \in A_a\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q) \,.\, P, Q \in \lambda \,.\, x = \breve{P}\desc Q\desc a \,.</mrow>
                 <mrow>\amp [\text{*330·56}] \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset .\, (\exists P, Q) \,.\, P, Q \in \lambda \,.\, S\desc x = \breve{P}\desc S\desc Q\desc a \,.</mrow>
@@ -450,7 +450,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-354-corrected-4">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-5">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-6">The original prints <m>\kappa</m> in the conclusion, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
+            <em>Dem.</em><fn xml:id="star-354-corrected-4">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-5">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-354-corrected-6">The original prints <m>\kappa</m> in the conclusion, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*336·1} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, c \in A_b\pdesc\lambda_\iota \,.\supset .\, (\exists P, Q, R, S) \,.\, P, Q, R, S \in \lambda \,.\, c = \breve{R}\desc S\desc\breve{P}\desc Q\desc a \,.</mrow>

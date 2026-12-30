@@ -422,7 +422,7 @@
             <mrow xml:id="star-271-39">\text{*271·39.}\quad \vdash :\, P, Q \in \mathrm{Ser} \cap \mathrm{Ded} \,.\, \alpha \mathrel{\mathrm{med}} P \,.\, \beta \mathrel{\mathrm{med}} Q \,.\, (P \fieldlim \alpha) \mathrel{\mathrm{smor}} (Q \fieldlim \beta) \,.\supset .</mrow>
             <mrow>\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q</mrow>
         </md>
-        <em>Dem.</em><fn xml:id="star-271-corrected-1">The original prints <m>P</m> in the second brace, an apparent misprint. <m>\beta</m> belongs to <m>Q</m>, as in (2).</fn>
+        <em>Dem.</em><fn xml:id="star-271-corrected-1">The original prints <m>P</m> in the second brace, an apparent misprint for <m>Q</m>. <m>\beta</m> belongs to <m>Q</m>, as in (2).</fn>
         <md>
             <mrow>\vdash .\, \text{*212·72} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, \{\varsigma\desc(P \fieldlim \alpha)\} \mathrel{\mathrm{smor}} \{\varsigma\desc(Q \fieldlim \beta)\} \tag{1}</mrow>
         </md>

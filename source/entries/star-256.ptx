@@ -546,7 +546,7 @@
     <!-- Original: *256·413 -->
     <paragraphs xml:id="star-256-413">
         <title>*256·413</title>
-        <p><fn xml:id="star-256-corrected-1">The original prints <m>1_r</m> in the third couple, an apparent misprint. The first couple has it.</fn>
+        <p><fn xml:id="star-256-corrected-1">The original prints <m>1_r</m> in the third couple, an apparent misprint for <m>1_s</m>. The first couple has it.</fn>
             <md>
                 <mrow>\amp \vdash :\, M = 0_r \downarrow 2_r \,.\supset .\, N = 0_r \downarrow 1_s \mathbin{\dot{\cup}} 0_r \downarrow 2_r \mathbin{\dot{\cup}} 1_s \downarrow 2_r \,.\, N \in \dot{1} \dot{+} 2_r</mrow>
                 <mrow>\amp \qquad [\text{*256·41} \,.\, \text{*161·211}]</mrow>

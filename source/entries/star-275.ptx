@@ -189,7 +189,7 @@
         <md>
             <mrow xml:id="star-275-22">\amp \text{*275·22.}\quad \vdash :\, \exists!\, \eta \cap t_{00}\desc\alpha \,.\supset .\, \exists!\, \theta \cap t^{11}\desc\alpha</mrow>
         </md>
-        <em>Dem.</em><fn xml:id="star-275-corrected-1">The original prints <m>x</m> in the last formula, an apparent misprint. The statement has it.</fn>
+        <em>Dem.</em><fn xml:id="star-275-corrected-1">The original prints <m>x</m> in the last formula, an apparent misprint for <m>\alpha</m>. The statement has it.</fn>
         <!-- The last line has "t^11'x" where the statement has "t^11'α" (PDF 234, 600 dpi); kept as printed. -->
         <md>
             <mrow>\amp \vdash .\, \text{*64·55} \,.\supset \vdash :\, \exists!\, \eta \cap t_{00}\desc\alpha \,.\supset .\, (\exists P) \,.\, P \in \eta \,.\, C\desc P \subset t_0\desc\alpha \,.</mrow>

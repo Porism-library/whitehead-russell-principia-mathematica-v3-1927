@@ -424,7 +424,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-252-corrected-1">The original prints <m>\dot{\Lambda}</m> with a dot in the last term, an apparent misprint. <m>\lambda</m> is a class of classes, so its one member is the null class.</fn>
+            <em>Dem.</em><fn xml:id="star-252-corrected-1">The original prints <m>\dot{\Lambda}</m> with a dot in the last term, an apparent misprint for <m>\Lambda</m>. <m>\lambda</m> is a class of classes, so its one member is the null class.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*211·44·1} \,.\supset \vdash :\, \mathrm{Hp} \,.\, P = \dot{\Lambda} \,.\supset .\, \lambda = \iota\desc\Lambda \,.</mrow>
                 <mrow>\amp [\text{*53·01}] \qquad\qquad\qquad\qquad\qquad\quad \supset .\, p\desc\lambda \in \lambda \tag{1}</mrow>

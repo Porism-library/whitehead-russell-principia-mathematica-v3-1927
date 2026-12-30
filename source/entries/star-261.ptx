@@ -398,7 +398,7 @@
         </md>
     </p>
 
-    <p><fn xml:id="star-261-corrected-1">The original prints <m>P</m> in the last term, an apparent misprint. Step (6) of the proof has it.</fn>
+    <p><fn xml:id="star-261-corrected-1">The original prints <m>P</m> in the last term, an apparent misprint for <m>P_1</m>. Step (6) of the proof has it.</fn>
         <md>
             <mrow xml:id="star-261-22">\text{*261·22.}\quad \vdash :\, P \in \mathrm{Ser} \,.\, C\desc P \in \mathrm{Cls\,induct} \,.\supset .\, P = P_{\mathrm{fn}} \,.\, \mathrm{D}\desc P = \mathrm{D}\desc P_1 \,.\, \convdom\desc P = \convdom\desc P_1</mrow>
         </md>
@@ -484,7 +484,7 @@
 
     <p>
         When <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P}</m>, <m>P</m> is a progression;
-        when <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc P</m>, <m>P</m> is a regression<fn xml:id="star-261-corrected-2">The original prints <m>\breve{P}</m>, as in the term before, an apparent misprint. A regression has a last term and no first; as printed the condition contradicts itself.</fn>
+        when <m>P = P_{\mathrm{fn}} \,.\, \mathrm{E}!\, B\desc\breve{P} \,.\sim \mathrm{E}!\, B\desc P</m>, <m>P</m> is a regression<fn xml:id="star-261-corrected-2">The original prints <m>\breve{P}</m>, as in the term before, an apparent misprint for <m>P</m>. A regression has a last term and no first; as printed the condition contradicts itself.</fn>
         (<em>i.e.</em> the converse of a progression); and when
         <md>
             <mrow>P = P_{\mathrm{fn}} \,.\sim \mathrm{E}!\, B\desc P \,.\sim \mathrm{E}!\, B\desc\breve{P},</mrow>

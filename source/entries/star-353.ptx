@@ -60,7 +60,7 @@
         <!-- A dot stands in the left margin before the display (PDF 445); not transcribed. -->
         <p>
             If <m>\lambda</m> is a family which, besides being open and rational, has connexity,
-            then if <m>a</m> is a member of the field and <m>T \in \lambda_\partial</m> we shall<fn xml:id="star-353-corrected-1">The original prints <m>\kappa</m>, an apparent misprint. The family is called <m>\lambda</m> here.</fn> have
+            then if <m>a</m> is a member of the field and <m>T \in \lambda_\partial</m> we shall<fn xml:id="star-353-corrected-1">The original prints <m>\kappa</m>, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> here.</fn> have
             <md>
                 <mrow>\dot{s}\desc\lambda_\partial = A_a \pmsemi \lambda \upharpoonleft A_T \pmsemi \breve{H}' \,.\, U_\lambda = \lambda \upharpoonleft A_T \pmsemi \breve{H}' \quad (\text{*353·32·33}).</mrow>
             </md>
@@ -339,7 +339,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-353-corrected-2">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-3">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-4">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-5">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-6">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-7">The original prints <m>\kappa</m> in the right side, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
+            <em>Dem.</em><fn xml:id="star-353-corrected-2">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-3">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-4">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-5">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-6">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn><fn xml:id="star-353-corrected-7">The original prints <m>\kappa</m> in the right side, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*353·12·13} \,.\, \text{*350·5} \,.\supset \vdash :\, \mathrm{Hp} \,.\, R, S \in \lambda \,.\, R \neq S \,.\supset .</mrow>
                 <mrow>\amp (\exists \mu, \nu, \rho, \sigma) \,.\, \mu, \nu, \rho, \sigma \in \mathrm{NC\,ind} \,.\, \nu \neq 0 \,.\, \sigma \neq 0 \,.\, R^\nu = T^\mu \,.\, S^\sigma = T^\rho \,.\, \mu/\nu \neq \rho/\sigma \tag{1}</mrow>
@@ -426,7 +426,7 @@
             </md>
         </p>
         <p>
-            <em>Dem.</em><fn xml:id="star-353-corrected-8">The original prints <m>\kappa</m> in the last formula, an apparent misprint. The family is called <m>\lambda</m> in this proposition.</fn>
+            <em>Dem.</em><fn xml:id="star-353-corrected-8">The original prints <m>\kappa</m> in the last formula, an apparent misprint for <m>\lambda</m>. The family is called <m>\lambda</m> in this proposition.</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*353·4} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \mathrm{Hp} \,.\, L \in \lambda_{\iota\partial} \,.\supset .\, (\exists R, \sigma) \,.\, R \in \lambda \cup \mathrm{Cnv}\pdesc\lambda \,.\, \sigma \in \mathrm{NC\,ind} - \iota\desc 0 \,.\, \mathrm{rep}_\lambda\desc L^\sigma = R^\sigma \,.</mrow>

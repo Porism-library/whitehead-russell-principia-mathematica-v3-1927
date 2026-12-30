@@ -586,7 +586,7 @@
         <md>
             <mrow xml:id="star-263-41">\text{*263·41.}\quad \vdash :\, P \in \omega \,.\supset .\, P_\varsigma \fieldlim \mathrm{D}\desc P_\varsigma = P \fieldlim \pmsemi \overrightarrow{P_*} \pmsemi P</mrow>
         </md>
-        <em>Dem.</em><fn xml:id="star-263-corrected-1">The original prints <m>v</m>, an apparent misprint. There is no <m>v</m> here; the next line has <m>y</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-263-corrected-1">The original prints <m>v</m>, an apparent misprint for <m>y</m>. There is no <m>v</m> here; the next line has <m>y</m>.</fn>
         <!-- Between "Q = P limited to alpha" and "R = ..." the page (PDF 163) prints two dots, the lower one faint, like a colon; transcribed as a colon. -->
         <!-- In the third line from the end the page prints "x ≠ v" (italic v, clearly), where y is expected; kept as printed. -->
         <md>
@@ -865,7 +865,7 @@
         </md>
         <md>
             <mrow>\vdash .\, (2) \,.\, \mathrm{Transp} \,. \qquad \supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc\overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \subset \overrightarrow{B}\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \tag{3}</mrow>
-        </md><fn xml:id="star-263-corrected-2">The original prints <m>\subset</m> in the sign inside the parentheses, an apparent misprint. The right side has it.</fn>
+        </md><fn xml:id="star-263-corrected-2">The original prints <m>\subset</m> in the sign inside the parentheses, an apparent misprint for <m>\cup</m>. The right side has it.</fn>
         <md>
             <mrow>\vdash .\, (3) \,.\, \text{*93·101} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P\pdesc(\iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P) \subset \iota\desc B\desc P \cup \overleftarrow{P}_{\mathrm{fn}}\desc B\desc P \tag{4}</mrow>
         </md>
@@ -1113,7 +1113,7 @@
         </md>
         <md>
             <mrow>\vdash .\, \text{*166·14} \,.\supset \vdash :\, \mathrm{Hp} \,.\supset .\, P \times Q \in -\iota\desc\Lambda \tag{2}</mrow>
-        </md><fn xml:id="star-263-corrected-3">The original prints <m>P_1</m> in the last term, an apparent misprint. The next line has it.</fn>
+        </md><fn xml:id="star-263-corrected-3">The original prints <m>P_1</m> in the last term, an apparent misprint for <m>P</m>. The next line has it.</fn>
         <!-- As printed on PDF 169: the first line after "*263·642·643 . *261·24" ends with the converse domain of (P_1 × Q)_1, with a subscript 1 on P inside the parentheses; the next line has (P × Q)_1.  Kept as printed. -->
         <!-- A speck to the right of the subscript in step (3) on PDF 169 is not part of the text. -->
         <md>
