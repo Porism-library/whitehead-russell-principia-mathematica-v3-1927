@@ -327,15 +327,19 @@
     </paragraphs>
 
     <!-- page 323 (PDF 337) -->
-    <!-- UNREADABLE: PDF page 337, top of the page: the scan masks the running head (only "SEC" shows), the number of the first -->
-    <!-- proposition (only "*31" shows) and its enunciation; above the first line of the proof only a few dots show.  The number -->
-    <!-- *311·31 is supplied, since *311·32 and *311·33 cite *311·31 and the page begins with its proof; the enunciation and -->
-    <!-- the "Dem." are not supplied. -->
+    <!-- The scan of the second edition masks the top of PDF page 337: only "SEC" of the running head, "*31" of the number and a few dots show. -->
+    <!-- The number, the enunciation and "Dem." of *311·31 are supplied from page 323 of the first edition (1913), whose proof is the same: -->
+    <!-- https://archive.org/details/in.ernet.dli.2015.449496/page/n331 -->
     <!-- Original: *311·31 (printed number partly lost: "*31") -->
     <paragraphs xml:id="star-311-31">
         <title>*311·31</title>
         <p>
-            <!-- UNREADABLE: PDF page 337, the enunciation of *311·31 is lost in the scan. -->
+            <md>
+                <mrow>\vdash .\, \mathbin{|}\mathrm{Cnv}\pdesc(\mu +_p \nu) = (\mathbin{|}\mathrm{Cnv}\pdesc\mu) +_p (\mathbin{|}\mathrm{Cnv}\pdesc\nu)</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Dem.</em><fn xml:id="star-311-supplied-1">The top of this page is hidden in the scan of the second edition. The enunciation is supplied from page 323 of the first edition (1913).</fn>
             <md>
                 <mrow>\amp \vdash .\, \text{*311·13·1} \,.\supset</mrow>
                 <mrow>\amp \vdash :\, \sim\mathrm{concord}\,(\mu, \nu) \,.\supset .\, \mathbin{|}\mathrm{Cnv}\pdesc(\mu +_p \nu) = \Lambda \,.\, (\mathbin{|}\mathrm{Cnv}\pdesc\mu) +_p (\mathbin{|}\mathrm{Cnv}\pdesc\nu) = \Lambda \tag{1}</mrow>
